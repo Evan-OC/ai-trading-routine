@@ -1,0 +1,17 @@
+.env
+.env.*
+!env.template
+
+# Local fallback notification log at repo root (used if ClickUp creds missing).
+# Anchored to root with leading slash so it doesn't shadow .claude/commands/daily-summary.md
+# or routines/daily-summary.md on case-insensitive filesystems.
+/DAILY-SUMMARY.md
+
+# Claude Code local settings (per-machine permissions — not portable)
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
