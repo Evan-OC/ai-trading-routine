@@ -3,13 +3,20 @@
 These are the prompts pasted verbatim into Claude Code cloud routines.
 Each routine is one cron job; together they form the production trading bot.
 
-| Routine          | Cron (America/Chicago) | What it does                                  |
-|------------------|------------------------|-----------------------------------------------|
-| pre-market.md    | `0 6 * * 1-5`          | Research catalysts, write trade ideas         |
-| market-open.md   | `30 8 * * 1-5`         | Execute planned trades, set trailing stops    |
-| midday.md        | `0 12 * * 1-5`         | Cut losers, tighten winners                   |
-| daily-summary.md | `0 15 * * 1-5`         | EOD snapshot + ClickUp recap                  |
-| weekly-review.md | `0 16 * * 5`           | Friday recap + letter grade                   |
+All cron strings below assume timezone **America/New_York** (Eastern). Set the
+timezone field on each routine to `America/New_York` so DST is handled automatically —
+the cron strings stay the same year-round.
+
+| Routine          | Cron (America/New_York) | Local time      | What it does                               |
+|------------------|-------------------------|-----------------|--------------------------------------------|
+| pre-market.md    | `0 7 * * 1-5`           | 7:00 AM ET      | Research catalysts, write trade ideas      |
+| market-open.md   | `30 9 * * 1-5`          | 9:30 AM ET      | Execute planned trades, set trailing stops |
+| midday.md        | `0 13 * * 1-5`          | 1:00 PM ET      | Cut losers, tighten winners                |
+| daily-summary.md | `0 16 * * 1-5`          | 4:00 PM ET      | EOD snapshot + ClickUp recap               |
+| weekly-review.md | `0 17 * * 5`            | 5:00 PM ET Fri  | Friday recap + letter grade                |
+
+Market hours: open 9:30 AM ET, close 4:00 PM ET. The market-open routine fires
+right at the bell; the daily-summary routine fires at the close.
 
 ## Required environment variables on each routine
 

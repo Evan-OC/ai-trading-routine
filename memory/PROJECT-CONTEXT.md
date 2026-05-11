@@ -2,10 +2,13 @@
 
 ## Overview
 - What: Autonomous trading bot challenge
-- Starting capital: ~$10,000
+- Starting capital: ~$100,000 (Alpaca paper, account PA3KWFDK8Y28)
 - Platform: Alpaca (paper to start; switch to live once validated)
 - Duration: open-ended challenge window
-- Strategy: Swing trading stocks, no options
+- Strategy: Semi-aggressive swing trading — stock-led core (70-85%) plus a
+  small high-conviction options sleeve (0-15%, defined-risk debit only,
+  max 10% portfolio risk per options trade)
+- PDT rule does NOT apply at this equity level (>$25k)
 
 ## Rules
 - NEVER share API keys, positions, or P&L externally
