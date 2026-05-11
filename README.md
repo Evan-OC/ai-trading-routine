@@ -43,8 +43,9 @@ branch pushes" on each routine's environment).
 ## Strategy in one paragraph
 
 Semi-aggressive swing trading. Stock sleeve (70–85% of equity): max 4–6
-positions, 20% each, 3 new trades/week, real 10% trailing stop GTC on every
-position, cut losers at –7%, tighten trail to 7% at +15% and 5% at +20%.
+positions, 20% each, no weekly trade-count cap (conviction is the gate),
+real 10% trailing stop GTC on every position, cut losers at –7%, tighten
+trail to 7% at +15% and 5% at +20%.
 Options sleeve (0–15% hard cap): long premium and defined-risk debit spreads
 only — no naked shorts, no credit spreads, no 0DTE — max 10% portfolio risk
 per trade, only when the full confidence gate is met (trend + named catalyst

@@ -26,7 +26,7 @@ runs per trading day plus two ad-hoc helpers.
 
 Stocks sleeve (70-85% of equity):
 - Max 4-6 open stock positions, max 20% each.
-- Max 3 new stock trades per week.
+- No weekly trade-count cap. Conviction is the gate, not the calendar.
 - 10% trailing stop on every stock as a real GTC order.
 - Cut losers at -7% manually. Tighten trail to 7% at +15%, to 5% at +20%.
 - Never within 3% of current price. Never move a stop down.
@@ -42,7 +42,7 @@ Options sleeve (0-15% of equity, HARD CAP):
 - No buying premium in the 5 trading days before earnings.
 - Exit: take 50% off at +50% debit; full stop at -50% debit OR thesis broken;
   time stop if < 21 DTE and not in profit.
-- Max 2 new options trades per week (separate from the 3 stock trades).
+- No weekly options trade cap; max 3 open at once and ≤15% total premium-at-risk.
 
 Always:
 - Patience > activity. Most weeks, no options trade is correct.

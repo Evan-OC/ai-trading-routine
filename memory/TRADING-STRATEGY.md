@@ -38,11 +38,12 @@ Treat the account as two sleeves with separate rules.
 3. Manual cut at -7% if trail hasn't fired
 4. Tighten trail: 7% at +15% open profit, 5% at +20%
 5. Never place a stop within 3% of current price; never move a stop down
-6. Max 3 new stock trades per week
+6. No weekly trade-count cap — open as many positions as conviction supports,
+   subject to position-count and sleeve-size limits above
 7. Follow sector momentum (currently leading: Energy, Staples, Industrials,
    Materials per latest scan — refresh each pre-market)
 8. Exit a sector after 2 consecutive failed trades
-9. Patience > activity
+9. Patience > activity — conviction is the gate, not the calendar
 
 ## Options Rules (the new part — read carefully)
 1. **10% max premium-at-risk per options trade.** Position size = total debit
@@ -77,8 +78,12 @@ Treat the account as two sleeves with separate rules.
      invalidation level — whichever first
    - Time stop: close any option with < 21 DTE if not already in profit
    - Roll only when thesis still intact AND ≥ 60 DTE available on next contract
-6. **Trade cadence:** Max 2 new options trades per week (counts separately
-   from the 3 stock trades/week limit).
+6. **Trade cadence:** No weekly cap on options trades. Open as many as
+   independently clear the full confidence gate above, subject to the
+   "max 3 open options positions" and "≤15% total premium-at-risk" limits.
+   Every options trade must pass the gate on its own merits — do not relax
+   the gate to fill a quota, and do not skip a clean setup because "we
+   already traded this week."
 
 ## Entry Checklist (use before EVERY trade — stocks or options)
 - [ ] Specific catalyst named and dated?
