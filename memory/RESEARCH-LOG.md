@@ -89,3 +89,13 @@ TRADE or HOLD (default HOLD if no edge)
 - Futures already -0.4%; wrong direction to initiate
 - Zero open positions; preserve dry powder, wait for post-CPI clarity and direction confirmation
 - Revisit XLE/CVX/FCX ideas at market-open workflow after CPI settles
+
+### Midday Addendum (2026-05-12)
+- **CPI result:** +3.8% YoY (exp. 3.7%) / +0.6% MoM — hot miss. Core +2.8%. Energy +17.9% YoY accounted for >40% of headline. ([CNBC](https://www.cnbc.com/2026/05/12/cpi-inflation-april-2026-.html), [Fox Business](https://www.foxbusiness.com/economy/cpi-inflation-april-2026))
+- **Market reaction:** S&P 500 -0.67%, NASDAQ -1.11%, Dow -0.55%. Broad risk-off. Rate hike odds rose to ~30% by year-end. ([StockTwits](https://stocktwits.com/news-articles/markets/equity/us-consumer-inflation-april-2026-cpi-report/cZXXfE8Rei2))
+- **Oil:** Brent ~$107/barrel — surged further on hot energy CPI + Hormuz fears. ([Sunday Guardian](https://sundayguardianlive.com/business/us-stock-market-today-12-may-2026-dow-dips-nasdaq-sp-500-edge-higher-as-tech-rally-oil-surges-103-on-us-iran-deal-gold-silver-hit-bitcoin-retreats-81k-what-investors-should-watch-191547/))
+- **VIX:** ~18.41 intraday (+7.1%) — elevated but below 25; options remain permitted by rule.
+- **Watchlist update:** CVX trading at $184.74 — above our $175 dip-buy level; missed the entry window. XLE/FCX pricing unknown but market-wide selling reduces conviction on new entries today.
+- **Alpaca API:** Still returning 403 (Host not in allowlist). Cannot pull live positions or execute orders.
+- **Positions:** Zero open. No stops to manage. No losers to cut.
+- **Decision: HOLD.** Hot CPI + risk-off tape is not the environment to chase entries above thesis levels. Wait for stabilization and a clear re-entry signal. CVX/XLE thesis intact — oil fundamentals strong — but entry discipline requires waiting for a pullback or consolidation day, not chasing after a gap-up on hot inflation. Revisit pre-market tomorrow.
