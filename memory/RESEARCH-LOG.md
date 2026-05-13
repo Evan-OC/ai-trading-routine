@@ -99,3 +99,67 @@ TRADE or HOLD (default HOLD if no edge)
 - **Alpaca API:** Still returning 403 (Host not in allowlist). Cannot pull live positions or execute orders.
 - **Positions:** Zero open. No stops to manage. No losers to cut.
 - **Decision: HOLD.** Hot CPI + risk-off tape is not the environment to chase entries above thesis levels. Wait for stabilization and a clear re-entry signal. CVX/XLE thesis intact — oil fundamentals strong — but entry discipline requires waiting for a pullback or consolidation day, not chasing after a gap-up on hot inflation. Revisit pre-market tomorrow.
+
+---
+
+## 2026-05-13 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (baseline — Alpaca API still returning 403 "Host not in allowlist"; live pull blocked)
+- Cash: $100,000.00
+- Buying power: $100,000.00 (est. 4x margin = $400k paper)
+- Daytrade count: 0
+- Open positions: none
+
+### Market Context
+- WTI / Brent: WTI ~$102.18/bbl (+4.2% yesterday close), Brent ~$107.77/bbl (+3.4%) — Hormuz closure fears + hot CPI energy component sustaining bid ([CNBC](https://www.cnbc.com/2026/05/12/oil-prices-today-brent-wti-trump-iran-war-hormuz.html), [EIA](https://www.eia.gov/outlooks/steo/))
+- S&P 500 futures: ES +0.23% (~7,443) — modestly green; Polymarket 83% probability of green open; investors cautiously optimistic ahead of PPI ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52514751/sp500-may-13-open-up-or-down-polymarket-ppi-inflation), [CNBC](https://www.cnbc.com/2026/05/12/stock-market-today-live-updates.html))
+- VIX: ~18.11 (range 18.10–19.10, opened 18.77) — below 25; options permitted by rule ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- Today's catalysts: (1) April PPI (BLS, 8:30 AM ET) — #1 mover today; consensus +0.5% MoM; hot print after yesterday's CPI miss would confirm accelerating wholesale inflation; (2) Trump arrives Beijing for Xi summit May 14–15 — trade/AI chips/Taiwan/Iran agenda; deals on Boeing aircraft + ag goods expected; (3) EIA Crude Oil Inventories; (4) Nvidia earnings May 20 — AI/chip momentum building ([TheStreet](https://www.thestreet.com/latest-news/stock-market-today-may-13-2026-updates), [CNBC Trump-Xi](https://www.cnbc.com/2026/05/12/trump-xi-china-trade-iran-taiwan.html), [Fox Business](https://www.foxbusiness.com/economy/trump-readies-beijing-summit-xi-ai-chip-sales-farm-goods-top-agenda))
+- Earnings before open: DT (Dynatrace), ICL (Israel Chemicals), VSH (Vishay Intertechnology), WIX (Wix.com), BIRK (Birkenstock); ~187 total reports today ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260513/3))
+- Economic calendar: April PPI (BLS 8:30 AM ET) — primary; EIA crude inventories (10:30 AM ET); MBA Mortgage Applications; no FOMC this week ([BLS](https://www.bls.gov/schedule/news_release/ppi.htm), [Trading Economics](https://tradingeconomics.com/united-states/calendar))
+- Sector momentum (YTD 2026): Leading — Energy (+22%), Materials (+16%), Industrials (+14%), Consumer Staples; Lagging — Technology, Communications, Consumer Discretionary, Financials ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [StockTitan](https://www.stocktitan.net/rankings/stock-gains-ytd/2026))
+
+### Trade Ideas
+
+1. **CVX (Chevron) — oil major, energy sector leader**
+   - Catalyst: WTI >$102 sustained by Hormuz closure + hot CPI energy component; Hess integration + Permian ramp; Trump-Xi summit likely benign for oil demand (China ag imports signal engagement, not escalation)
+   - Premarket: ~$186.11 (-0.74%) — drifting back toward yesterday's levels
+   - Entry: $182–184 on a post-PPI pullback and hold above 50-day MA; do NOT chase above $187
+   - Stop: -10% trailing GTC (~$165–166)
+   - Target: $215 (prior high region; ~17–18% upside from $183)
+   - R:R: ~1.8:1 at $183 entry — borderline; tighten to $182 entry for clean 2:1
+   - Gate check: Energy leading ✓ | Catalyst named ✓ | Stop identified ✓ | No earnings inside expiry ✓ | VIX < 25 ✓ | R:R needs $182 entry
+   - Action: WATCH; enter only if PPI benign + price pulls to $182–184 range
+
+2. **XLE (Energy Select Sector ETF) — broad energy exposure**
+   - Catalyst: Same Hormuz + inflation tailwind; lower single-stock risk than CVX; captures OXY, COP, SLB as well
+   - Entry: ~$108–110 if PPI benign and energy sector confirms green open
+   - Stop: -10% trail (~$97–99)
+   - Target: $128 (~17% upside)
+   - R:R: ~1.7:1 — acceptable for ETF with lower vol; pair with CVX or use as lower-conviction alt
+   - Action: WATCH; secondary to CVX; enter only on confirmed post-PPI strength
+
+3. **FCX (Freeport-McMoRan) — copper / Materials leadership**
+   - Catalyst: Trump-Xi summit potential catalyst — Xi visit likely to include Chinese ag + Boeing deals; any thaw in trade signals copper demand recovery; Materials +16% YTD; AI infrastructure copper demand intact
+   - Entry: ~$48–50 hold above 20-day MA post-PPI
+   - Stop: -10% trail (~$43–45)
+   - Target: $62 (~28% upside from $48)
+   - R:R: 2.8:1 — best R:R on watchlist; Trump-Xi outcome (May 14-15) is the near-term trigger
+   - Action: WATCH; highest conviction if Trump-Xi signals trade progress; hold off until summit headlines tomorrow
+
+### Risk Factors
+- **PPI (8:30 AM ET):** Consensus +0.5% MoM; after hot CPI, a hot PPI confirms inflation acceleration; would push rate hike odds higher, risk-off selloff likely; energy could rally further but broader equities would suffer
+- **Hormuz overextension:** Oil already up 45%+ since Feb; any Iran ceasefire headline = sharp flush; CVX/XLE positions vulnerable to sudden reversal
+- **Trump-Xi summit uncertainty:** Unpredictable outcomes on tariffs, AI chip controls, Taiwan; could whipsaw industrials and materials; FCX specifically China-demand sensitive
+- **Higher-for-longer rates:** Goldman/BofA projecting no Fed cuts in 2026; every hot inflation print tightens financial conditions further; multiples under pressure
+- **Alpaca API blocked (403 Host not in allowlist):** Cannot execute orders or pull live positions from this environment; all trade decisions are advisory until API access restored
+
+### Decision
+**HOLD** — No new positions today.
+- PPI at 8:30 AM ET is the gating event; entering before print is binary risk
+- CVX premarket $186.11 is above thesis entry ($182–184); no chasing
+- Futures only modestly green (+0.23%); insufficient momentum signal to override patience rule
+- Trump-Xi summit (May 14–15) creates large uncertainty for FCX/industrials — wait for headline clarity
+- XLE/CVX thesis intact — energy fundamentals strong — but entry discipline requires PPI clarity + price confirmation
+- Revisit at market-open workflow post-PPI; if PPI benign + CVX/XLE pull to entry levels → qualify for first stock positions
