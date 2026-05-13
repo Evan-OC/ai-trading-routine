@@ -163,3 +163,11 @@ TRADE or HOLD (default HOLD if no edge)
 - FCX best R:R of the three at 2.5:1; China summit catalyst aligns; watch for entry signal
 - **API block is critical — until Alpaca 403 resolved, all ideas are watch-only**
 - Resume at market-open workflow once tape settles post-PPI and sector leaders are confirmed
+
+### Midday Addendum (2026-05-13)
+- **Tape:** S&P 500 ~7,401 (-0.16%), essentially flat — hot PPI (+1.4% MoM) being offset by China summit optimism. Not risk-off despite the inflation miss.
+- **VIX:** ~18.77 (range 18.10–19.10) — stable, below 25; options remain permitted by rule.
+- **Trump-Xi summit:** Trump arrived in Beijing; summit formally May 14–15. Jensen Huang (NVDA) confirmed in delegation. H200 chip deal progress is live catalyst — NVDA bid up intraday.
+- **Oil:** Brent ~$107, WTI ~$102 — sustained; no Hormuz de-escalation; CVX/XLE thesis intact.
+- **Alpaca API:** Still 403 (day 3). No positions to manage, no stops to tighten, no losers to cut.
+- **No actions taken.** Watch list priority: (1) NVDA — summit outcome binary event May 14–15; highest conviction catalyst materializing; (2) FCX — copper/China infrastructure demand; (3) CVX — need pullback to $174–177 for 2:1 R:R. All contingent on API fix.
