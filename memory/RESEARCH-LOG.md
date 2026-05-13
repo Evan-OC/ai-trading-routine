@@ -99,3 +99,67 @@ TRADE or HOLD (default HOLD if no edge)
 - **Alpaca API:** Still returning 403 (Host not in allowlist). Cannot pull live positions or execute orders.
 - **Positions:** Zero open. No stops to manage. No losers to cut.
 - **Decision: HOLD.** Hot CPI + risk-off tape is not the environment to chase entries above thesis levels. Wait for stabilization and a clear re-entry signal. CVX/XLE thesis intact — oil fundamentals strong — but entry discipline requires waiting for a pullback or consolidation day, not chasing after a gap-up on hot inflation. Revisit pre-market tomorrow.
+
+---
+
+## 2026-05-13 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (baseline — Alpaca API still 403 "Host not in allowlist"; live pull blocked for second consecutive day)
+- Cash: $100,000.00
+- Buying power: $400,000.00 (estimated 4x paper margin)
+- Daytrade count: 0
+- Open positions: none
+- Open orders: none
+
+### Market Context
+- WTI / Brent: WTI ~$102.18 (settled May 12, +4.2%), Brent ~$107.77 (settled) / ~$110.43 premarket May 13 — Trump rejected Iran counteroffer ("garbage"), Hormuz near-shutdown driving sustained energy bid; WTI+Brent +45% since Feb 28 conflict start ([CNBC](https://www.cnbc.com/2026/05/12/oil-prices-today-brent-wti-trump-iran-war-hormuz.html), [OilPrice.com](https://oilprice.com/), [Fortune](https://fortune.com/article/price-of-oil-05-12-2026/))
+- S&P 500 futures: ES +0.1% premarket; Nasdaq futures higher — China summit narrative overriding hot PPI print; mixed but constructive tone ([TheStreet](https://www.thestreet.com/latest-news/stock-market-today-may-13-2026-updates), [SimplyWallSt](https://simplywall.st/stocks/us/semiconductors/nasdaq-intc/intel/news/us-stock-market-today-sp-500-futures-rise-as-inflation-jitte))
+- VIX: ~18.11, range 18.10–19.10 (opening 18.77) — below 25 threshold; options permitted by rule ([Cboe](https://www.cboe.com/tradable-products/vix/), [StreetStats](https://streetstats.finance/markets/volatility))
+- Today's catalysts: (1) **PPI April** — released 8:30 AM ET, +1.4% MoM vs +0.5% expected / +6.0% YoY — extremely hot miss ([CNBC](https://www.cnbc.com/2026/05/13/ppi-inflation-report-april-2026-.html), [BLS](https://www.bls.gov/ppi/)); (2) **Trump-Xi summit May 14–15** — Jensen Huang (NVDA), Elon Musk (TSLA), Tim Cook, Larry Fink joining delegation; H200 chip deal potential, trade/AI/tariff agenda ([Bloomberg](https://www.bloomberg.com/news/articles/2026-05-13/nvidia-tesla-shares-advance-as-ceos-join-trump-s-trip-to-china), [Yahoo Finance](https://finance.yahoo.com/news/nvidia39s-jensen-huang-joins-trump39s-china-visit-013448882.html)); (3) Hormuz blockage + Trump rejects Iran deal — oil bid sustaining ([CNBC](https://www.cnbc.com/2026/05/12/oil-prices-today-brent-wti-trump-iran-war-hormuz.html))
+- Earnings before open: Vishay Intertechnology (VSH), Tower Semiconductor, Dynatrace (DT), ICL Israel Chemicals, Wix.com, Birkenstock (BIRK) — 187 reports total ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260513/3))
+- Economic calendar: PPI April (8:30 AM ET, already released) — primary event today; no FOMC this week; no CPI/NFP until June ([Investing.com](https://www.investing.com/economic-calendar), [BLS](https://www.bls.gov/schedule/2026/home.htm))
+- Sector momentum YTD: Leading — Energy (+22.7%), Materials (+16.3%), Industrials (+14.3%), Consumer Staples; Lagging — Technology, Communications, Consumer Discretionary, Financials ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [Barchart](https://www.barchart.com/stocks/market-performance))
+
+### Trade Ideas
+
+1. **NVDA — Trump-Xi summit H200 chip deal catalyst**
+   - Catalyst: Jensen Huang joins Trump delegation May 14–15; H200 export deal to China in play; NVDA +2.5% premarket
+   - Entry: ~$1 above prior close (confirm gap holds and doesn't fade); wait for 30-min tape to stabilize post-PPI
+   - Stop: -10% trailing GTC
+   - Target: +20-25% on confirmed deal news or continued summit progress
+   - R:R: ~2:1 assuming 10% stop (need live price to confirm exact levels)
+   - Constraints: Technology sector is in LAGGING tier → options sleeve gate fails; stock trade only
+   - Action: WATCH — no execution until Alpaca API resolved; high conviction but API block prevents entry
+
+2. **CVX — Energy leadership + Goldman PT raise**
+   - Catalyst: Brent ~$110 premarket; Goldman PT raised to $216 (Buy); ex-div May 19 ($1.78); Hormuz tensions sustained
+   - Entry: ~$185.95 (current) with pullback bid ~$182–184 preferred
+   - Stop: -10% trailing (~$167)
+   - Target: $216 (Goldman PT)
+   - R:R: $30 upside / $19 risk = ~1.6:1 at current levels — below 2:1 threshold; **does not qualify at current price**
+   - Action: WATCH — wait for 5-7% pullback to ~$173–177 range to improve R:R to 2:1+
+
+3. **FCX — China summit copper catalyst + Materials leadership**
+   - Catalyst: Trump-Xi summit → China infrastructure demand narrative for copper; Materials #2 YTD (+16.3%); AI buildout copper demand intact
+   - Entry: ~$48 hold above 20-day MA
+   - Stop: -10% trailing (~$43)
+   - Target: $60 (prior resistance)
+   - R:R: 2.5:1 — qualifies if entry confirmed
+   - Action: WATCH — China summit (May 14–15) is a near-term catalyst; entry on strength post-summit headline; blocked by API
+
+### Risk Factors
+- **PPI +1.4% MoM vs +0.5% expected** — inflation extremely sticky; rate hike probability rising; bond market likely to reprice today; equities could sell off despite China narrative
+- **Oil at multi-year highs** — WTI ~$102, Brent ~$110; overextension risk if Iran deal suddenly restores Hormuz traffic
+- **Trump-Xi summit uncertainty** — outcomes highly binary; no deal news = sharp reversal in NVDA/tech premarket gains
+- **Alpaca API 403 block (day 2)** — cannot execute any trades or pull real-time positions; CRITICAL operational blocker
+- **Dual inflation prints this week** — CPI +3.8% yesterday, PPI +1.4% today; Fed may be forced back to hawkish stance; risk-asset headwind
+
+### Decision
+**HOLD** — No new positions.
+- Hot PPI this morning is binary market risk; Nasdaq futures are up on China summit but the inflation data is ugly; tape direction unclear until first 30 minutes of session
+- CVX R:R does not qualify at $185.95; need pullback to ~$174–177
+- NVDA setup is compelling (specific catalyst, 2 days, named delegation) but Tech sector is lagging — stock-sleeve entry potentially valid; must wait for API fix to execute
+- FCX best R:R of the three at 2.5:1; China summit catalyst aligns; watch for entry signal
+- **API block is critical — until Alpaca 403 resolved, all ideas are watch-only**
+- Resume at market-open workflow once tape settles post-PPI and sector leaders are confirmed
