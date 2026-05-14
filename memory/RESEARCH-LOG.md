@@ -171,3 +171,80 @@ TRADE or HOLD (default HOLD if no edge)
 - **Oil:** Brent ~$107, WTI ~$102 — sustained; no Hormuz de-escalation; CVX/XLE thesis intact.
 - **Alpaca API:** Still 403 (day 3). No positions to manage, no stops to tighten, no losers to cut.
 - **No actions taken.** Watch list priority: (1) NVDA — summit outcome binary event May 14–15; highest conviction catalyst materializing; (2) FCX — copper/China infrastructure demand; (3) CVX — need pullback to $174–177 for 2:1 R:R. All contingent on API fix.
+
+---
+
+## 2026-05-14 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (Day 0 baseline — Alpaca API still 403, day 4)
+- Cash: $100,000.00
+- Buying power: ~$200,000 (paper, 2x margin assumed)
+- Daytrade count: 0 (no trades executed since launch)
+- Open positions: none confirmed
+- Open orders: none confirmed
+- **API STATUS: 403 "Host not in allowlist" — execution blocked day 4. All ideas remain watch-only until IP whitelisted.**
+
+### Market Context
+- **Oil:** WTI ~$102/bbl, Brent ~$107–110 — sustained high; Iranian export shipments stalled (first sustained interruption since Feb 28 conflict); no Hormuz de-escalation signal ([Fortune](https://fortune.com/article/price-of-oil-05-13-2026/), [CNBC](https://www.cnbc.com/2026/05/12/oil-prices-today-brent-wti-trump-iran-war-hormuz.html))
+- **S&P 500 futures:** ES +0.28% (~7,490) premarket — tech rally driving fresh record highs; Nasdaq futures higher ([Benzinga](https://www.benzinga.com/markets/equities/26/05/52551920/stock-market-today-sp-500-dow-jones-futures-gain-as-trump-clears-nvdas-h200-sales-to-china-cisco-systems-doximity-grocery-outlet-in-focus))
+- **VIX:** ~17.92–18.01 — below 25 threshold; options sleeve permitted by strategy rules ([Cboe](https://www.cboe.com/tradable-products/vix/))
+- **Today's catalysts:**
+  1. **NVDA H200 China approval (binary):** US Commerce Dept cleared ~10 Chinese firms (Alibaba, Tencent, ByteDance, JD.com, Lenovo, Foxconn) to buy H200 chips (up to 75,000 each), BUT Beijing has halted all deliveries — firms not ordering per govt guidance to protect domestic AI (Huawei). Jensen Huang in Beijing at summit today trying to clear final hurdles. Not one chip shipped yet. ([Benzinga](https://www.benzinga.com/markets/equities/26/05/52551772/trump-clears-nvidia-h200-sales-to-alibaba-tencent-and-8-others-but-beijing-halts-deliveries), [GuruFocus](https://www.gurufocus.com/news/8858508/nvidia-wins-china-h200-approval-but-shipments-stall))
+  2. **CSCO Q3 beat + AI pivot:** Record rev $15.84B (+12% YoY) vs $15.56B est; EPS $1.06 vs $1.04; AI hyperscaler orders $1.9B in Q3, $5.3B YTD; raised FY AI order forecast $5B → $9B; cutting 4,000 jobs to redirect to AI infra. Stock +17–20% premarket to 52-week high. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/cisco-q3-2026-earnings-beat-112834347.html), [GuruFocus](https://www.gurufocus.com/news/8857459/cisco-systems-inc-csco-q3-2026-earnings-call-highlights-record-revenue-and-strategic-growth-in-ai-infrastructure))
+  3. **April Retail Sales (8:30 AM ET, released):** +0.34% MoM, +6.07% YoY — 7th consecutive monthly gain; consumer resilient ([Census](https://www.census.gov/retail/sales.html), [NRF via Shelby Report](https://theshelbyreport.com/2026/05/13/nrf-retail-sales-rose-for-seventh-consecutive-month-in-april/))
+  4. **Kevin Warsh confirmed as Fed Chair** (54-45 Senate vote) — hawkish tilt; may reprice rate-cut expectations
+  5. **AMAT Q2 earnings after close** (4:30 PM ET call) — not tradeable today; expected rev $7.69B, EPS $2.68 ([StockTitan](https://www.stocktitan.net/news/AMAT/applied-materials-to-report-fiscal-second-quarter-2026-results-on-pqb2mdwuyd0d.html))
+- **Sector momentum (leading):** Energy (+22.7%), Materials (+22%), Industrials, Consumer Staples — unchanged from prior session ([Benzinga](https://www.benzinga.com/insights/sector-etfs/26/05/52366357/leading-and-lagging-sectors-for-may-7-2026), [Schwab](https://www.schwab.com/learn/story/stock-sector-outlook))
+- **Sector momentum (lagging):** Technology (XLK), Communications, Consumer Discretionary, Financials — note: semiconductors (SOXX) described separately as "runaway leader" within the lagging XLK bucket
+
+### Trade Ideas
+
+1. **NVDA — H200 China deal binary catalyst (watch-only)**
+   - Catalyst: Summit day 1 of 2 (May 14–15); Jensen Huang physically present in Beijing; US export approval granted but Beijing delivery hold is the final gating item; resolution today/tomorrow would be first chip sales to China since 2023 export controls
+   - Setup: Stock gapping up premarket on approval news — **do not chase gap**; wait for open, 30-min tape confirmation, pullback-to-VWAP entry if available
+   - Entry: ~$220–225 VWAP retest after open (live price unavailable due to API block)
+   - Stop: -10% trailing GTC
+   - Target: +20–25% on confirmed Beijing lift of delivery hold
+   - R:R: ~2:1–2.5:1 at VWAP entry (estimate)
+   - Gate check: Catalyst ✓ | Sector = Technology (XLK) — **LAGGING** ✗ (semis outperforming within XLK, but strategy sector gate fails on XLK classification) | IV rank unknown | Invalidation: Beijing maintains hold = exits immediately
+   - Action: **WATCH** — options gate fails (Tech sector lagging); stock sleeve entry possible if VWAP retest available after open; contingent on API fix
+   - Risk: Binary binary binary — no deal today = gap fills fast; Warsh hawkish Fed + hot inflation = headwind; Beijing may be playing long game on domestic semis
+
+2. **FCX — China summit copper / Materials leadership (best R:R)**
+   - Catalyst: Trump-Xi summit → China infrastructure demand; copper supply constrained by Hormuz/global disruption; Materials sector #2 YTD (+22%); AI data center buildout copper demand intact
+   - Entry: ~$48 on hold above 20-day MA; prefer pullback confirmation
+   - Stop: -10% trailing (~$43)
+   - Target: $60 (prior resistance)
+   - R:R: 2.5:1 — qualifies
+   - Gate check: Catalyst ✓ | Sector = Materials ✓ (leading) | Stop identified ✓ | R:R ≥ 2:1 ✓
+   - Action: **WATCH** — highest-conviction stock idea with clean R:R in a leading sector; entry pending API fix and tape confirmation post-open
+   - Risk: If summit produces no infrastructure commitment; if China deal disappoints
+
+3. **CVX — Energy leadership / oil sustained (still waiting on R:R)**
+   - Catalyst: Brent ~$107–110; Iranian export halt first sustained disruption since Feb 28; no Hormuz solution visible; Goldman PT $216
+   - Entry: Need pullback to ~$173–177 for 2:1 R:R (current ~$185 does not qualify)
+   - Stop: -10% trailing (~$158–160 from entry zone)
+   - Target: $216
+   - R:R: ~2.3:1 at $177 entry — qualifies at that level only
+   - Gate check: Catalyst ✓ | Sector = Energy ✓ | R:R at current price ✗ (need pullback)
+   - Action: **WATCH** — set alert at $177; do not chase
+
+### Risk Factors
+- **Alpaca API 403 (day 4, critical)** — zero execution capability; all setups are academic until IP whitelisted; escalation required
+- **NVDA H200 binary** — Beijing delivery hold could persist through summit or indefinitely; gap-fill risk if no resolution; do not chase gap open
+- **Kevin Warsh (hawkish Fed Chair)** — rate-cut expectations likely repriced; bond market adjustment could pressure growth/tech multiples
+- **CSCO +20% gap** — chasing this is a momentum trap; pattern is to fade oversized earnings gaps; PASS
+- **VIX ~18** — below 25 threshold, options permitted, but watch for intraday spike if summit news disappoints
+- **Dual inflation overhang** — CPI +3.8% (May 12) + PPI +1.4% (May 13); Warsh Fed may accelerate hawkish pivot; risk-asset headwind building
+- **Oil overextension** — WTI +45% since Feb; any Iran ceasefire signal would cause violent unwind of energy longs
+
+### Decision
+**HOLD** — No new positions.
+- API block (day 4) prevents all execution — this is the primary constraint
+- NVDA: compelling catalyst but Tech sector lagging (gate fails); gap open makes entry risky without VWAP retest; watch for summit resolution
+- FCX: cleanest setup (Materials leading, 2.5:1 R:R, China summit catalyst) — highest priority entry when API restored
+- CVX: still waiting on pullback to $173–177; energy thesis intact but R:R at current price doesn't qualify
+- CSCO: do not chase +20% gap — PASS
+- Retail sales strong (+0.34% MoM) and futures slightly higher — tape constructive, but binary NVDA summit outcome + Warsh hawkish risk argue for patience
+- **Resume at market-open when tape is readable; FCX is #1 target if API resolves**
