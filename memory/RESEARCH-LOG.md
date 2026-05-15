@@ -257,3 +257,84 @@ TRADE or HOLD (default HOLD if no edge)
 - **CVX ($185.98) — THESIS WEAKENING:** US-Iran ceasefire negotiations advancing; Hormuz may reopen. Oil has already pulled back from ~$107–110 toward/below $100 on deal progress headlines. The fundamental driver of the CVX bullish thesis (sustained WTI >$100 from Hormuz disruption) is deteriorating. Goldman PT $216 is no longer supported by the oil thesis trajectory. **Downgrade CVX from WATCH to PASS** — do not initiate until oil direction re-establishes post-ceasefire. ([CNBC](https://www.cnbc.com/2026/05/05/oil-prices-today-wti-brent-iran-war-trump-hormuz.html), [Euronews](https://www.euronews.com/business/2026/05/07/hopes-of-reopening-the-strait-of-hormuz-lift-shares-as-oil-remains-above-100))
 - **Alpaca API:** Still 403 (day 5). No positions to manage. No stops, no losers to cut.
 - **No actions taken.** Watchlist revised: NVDA — still watching summit Day 2 (May 15) for Beijing delivery hold lift; FCX — passed for now, entry missed; CVX — downgraded, thesis undermined by Iran deal. Sector focus shifts: if Hormuz reopens, Energy exits the leading tier; Materials (ex-copper rally) and Industrials remain. Revisit watchlist pre-market tomorrow with fresh sector scan.
+
+---
+
+## 2026-05-15 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (assumed — Day 0 baseline; API still unavailable)
+- Cash: $100,000.00
+- Buying power: $100,000.00
+- Daytrade count: 0
+- **API STATUS: 403 "Host not in allowlist" — DAY 6. Zero execution capability. All ideas are watch-list only.**
+
+### Market Context
+- **WTI:** ~$100–101/bbl — pulled back from $107–110 highs; ceasefire fragile but Hormuz remains partially blocked. ([CNBC](https://www.cnbc.com/quotes/@CL.1))
+- **Brent:** ~$105–106/bbl — little changed from Thu. ([TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil))
+- **S&P 500 futures:** -0.37% premarket; S&P closed at record 7,501.24 (+0.77%) Thu; 7th straight week of gains on track. ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52589502/sp500-may-15-open-up-or-down-polymarket-record-highs-tech-rally))
+- **VIX:** ~17.26–17.90 — well below 25 threshold; options sleeve rules NOT triggered. ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:**
+  - Powell's term as Fed Chair expires today; Kevin Warsh officially takes over (confirmed Senate 54–45, May 13). First FOMC under Warsh: June 16–17. Hawkish-inflation risk: market pricing NO cuts through year-end. ([CNN](https://www.cnn.com/2026/05/13/economy/kevin-warsh-confirmation-trump-fed-chair))
+  - Trump-Xi Beijing summit Day 2 concluding — positive trade signals but NVDA delivery hold not yet resolved. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nvidia-beijing-visit-h200-approval-221358669.html))
+  - NVDA H200 paradox persists: US cleared 10 Chinese firms (Alibaba, Tencent, ByteDance, JD.com) but Beijing State Council security audit blocking all deliveries — no chips delivered. Binary event for today. ([CNBC](https://www.cnbc.com/2026/05/14/us-clears-h200-chip-sales-to-10-china-firms-as-nvidia-ceo-looks-for-breakthrough.html))
+  - April industrial production & capacity utilization (today). ([Schwab](https://www.schwab.com/learn/story/stock-market-update-open))
+- **Earnings before open:** 98 reports scheduled; no marquee market-movers identified for pre-open. NVDA earns May 20 (next week — key upcoming catalyst for tech). ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260515/1))
+- **Economic calendar:**
+  - This week recap: CPI Apr (May 12) ~3.8% YoY (hot, 3-yr high driven by energy); PPI Apr (May 13) +1.4%; Retail Sales Apr (May 14) strong +0.34% MoM.
+  - **Today:** UMich Preliminary Consumer Sentiment (prelim) — key read on tariff/energy-shock consumer confidence. ([HeyGoTrade](https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-05-11/))
+- **Sector momentum (YTD 2026):**
+  - LEADING: Energy (XLE) #1 ~+22%; Industrials (XLI); Materials (XLB); Staples (XLP)
+  - LAGGING: Technology (XLK); Communications (XLC); Consumer Discretionary (XLY); Financials (XLF)
+  - ([Investing.com sector rotation](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### Trade Ideas
+
+1. **SLB or HAL — Energy services, Hormuz-duration play (NEW, WATCH)**
+   - Catalyst: Strait of Hormuz remains partially blocked (ceasefire fragile; US-Iran still exchanging fire); oil above $100; global drilling activity rising as OPEC+ cuts and war disrupt supply; energy services benefit from sustained elevated-price regime regardless of ceasefire outcome
+   - Entry: SLB ~$49–50 on pullback confirmation (leading sector, sector gate ✓); need live price for exact level (API blocked)
+   - Stop: -10% trailing GTC (~$44–45)
+   - Target: ~$62 (prior resistance)
+   - R:R: ~2.4:1 at $49 entry — qualifies (≥2:1 ✓)
+   - Gate check: Catalyst ✓ | Sector = Energy ✓ (leading) | Stop identified ✓ | R:R at entry zone ✓ | IV rank unknown (options would require check) | No earnings in near term ✓
+   - Action: **WATCH** — best new setup in leading sector with durable thesis regardless of ceasefire pace; confirm entry on tape after open when API restored
+   - Risk: If Hormuz fully reopens and oil collapses below $80, thesis breaks — that's the invalidation level for exit
+
+2. **NVDA — Summit Day 2 resolution watch (EXISTING, BINARY)**
+   - Catalyst: Beijing delivery hold lift today = near-term re-rating catalyst; Jensen Huang + Trump at summit; 10 Chinese firms approved but zero chips delivered
+   - Entry: ~$220–225 VWAP retest if open gap fills (do NOT chase gap); current stock ~$235 = no entry at market
+   - Stop: -10% trailing GTC
+   - Target: $270–280 (+20–25% on confirmed delivery unblock)
+   - R:R: ~2:1 at VWAP entry
+   - Gate check: Catalyst ✓ | Sector = Tech (XLK) LAGGING ✗ — stock gate requires sector in leading half; gate FAILS for stock sleeve; options gate also fails (sector lagging)
+   - Action: **WATCH only** — compelling catalyst but sector gate fails; no entry unless Tech rotates into leading tier; watch for Beijing announcement today
+   - Risk: Summit ends with no delivery resolution → gap fills fast
+
+3. **XLI / RTX or LMT — Industrials/Defense (NEW, WATCH)**
+   - Catalyst: Hormuz conflict driving defense spending urgency; Industrials in leading sector tier; US military operations in Strait (escort, interdiction) = near-term defense demand catalyst
+   - Entry: Prefer pullback entry on individual defense name (RTX ~$130 level; need live data); XLI ETF for broader exposure
+   - Stop: -10% trailing
+   - Target: +20% on continued sector leadership
+   - R:R: 2:1 — need live price to confirm
+   - Gate check: Catalyst ✓ | Sector = Industrials ✓ | Live data needed for exact entry/stop/R:R
+   - Action: **WATCH** — secondary idea; SLB/HAL preferred for more specific catalyst linkage; revisit once API restored
+
+### Risk Factors
+- **Alpaca API 403 (day 6, critical)** — zero execution capability; all setups academic; escalation required immediately
+- **Warsh transition today** — first hawkish Fed Chair since Volcker era in an inflationary environment; June FOMC = first real test; market repricing = rates unchanged or higher through year-end; growth/tech multiple compression continues
+- **NVDA binary** — summit Day 2 ends today; if no Beijing delivery hold lift, NVDA likely retraces toward $210–220; do not hold expectations into close
+- **UMich consumer sentiment** — if prints below consensus (energy/tariff shock eroding confidence), adds to -0.37% premarket weakness; could trigger broader risk-off intraday
+- **Oil overextension** — WTI pulled back from $107–110 to $100–101; if ceasefire advances meaningfully today, energy longs face violent unwind; Energy thesis depends on Hormuz remaining at least partially disrupted
+- **7-week rally exhaustion** — S&P at record 7,501; minor pullback premarket; any negative surprise (UMich, NVDA, Warsh statement) amplified after extended run
+- **Hot inflation + no rate cuts** — CPI 3.8%, PPI 1.4%; real rates rising; headwind for growth, duration, and discretionary; validates defensive/energy rotation
+
+### Decision
+**HOLD** — No new positions.
+- API block (day 6) = zero execution capability; primary constraint unchanged
+- SLB/HAL: strongest new setup (Energy #1 sector, durable Hormuz-driven thesis, 2.4:1 R:R at target entry) — **#1 priority when API restored**
+- NVDA: compelling binary catalyst today (summit Day 2) but Tech sector gate fails for both stock and options sleeves; watch only; entry only if Beijing delivery hold lifts AND Tech rotates to leading tier
+- XLI/defense: secondary watch; need live price data to confirm R:R
+- CVX: PASS — thesis weakened by ceasefire progression; oil below $107 peak and decelerating; do not initiate
+- FCX: PASS — copper rally ran the entry window; wait for pullback to $48–50
+- Premarket -0.37% + Warsh transition + UMich today = risk-off lean; patience correct
+- **Action required outside bot scope: whitelist this machine's IP in Alpaca paper account or switch to allowed host — day 6 of zero execution is unacceptable**
