@@ -257,3 +257,75 @@ TRADE or HOLD (default HOLD if no edge)
 - **CVX ($185.98) — THESIS WEAKENING:** US-Iran ceasefire negotiations advancing; Hormuz may reopen. Oil has already pulled back from ~$107–110 toward/below $100 on deal progress headlines. The fundamental driver of the CVX bullish thesis (sustained WTI >$100 from Hormuz disruption) is deteriorating. Goldman PT $216 is no longer supported by the oil thesis trajectory. **Downgrade CVX from WATCH to PASS** — do not initiate until oil direction re-establishes post-ceasefire. ([CNBC](https://www.cnbc.com/2026/05/05/oil-prices-today-wti-brent-iran-war-trump-hormuz.html), [Euronews](https://www.euronews.com/business/2026/05/07/hopes-of-reopening-the-strait-of-hormuz-lift-shares-as-oil-remains-above-100))
 - **Alpaca API:** Still 403 (day 5). No positions to manage. No stops, no losers to cut.
 - **No actions taken.** Watchlist revised: NVDA — still watching summit Day 2 (May 15) for Beijing delivery hold lift; FCX — passed for now, entry missed; CVX — downgraded, thesis undermined by Iran deal. Sector focus shifts: if Hormuz reopens, Energy exits the leading tier; Materials (ex-copper rally) and Industrials remain. Revisit watchlist pre-market tomorrow with fresh sector scan.
+
+---
+
+## 2026-05-15 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (Day 0 baseline — Alpaca API still 403 "Host not in allowlist", day 6)
+- Cash: $100,000.00
+- Buying power: ~$200,000 (estimated 2x paper margin)
+- Daytrade count: 0
+- Open positions: none confirmed
+- Open orders: none confirmed
+- **API STATUS: 403 "Host not in allowlist" — execution blocked, day 6. All ideas watch-only.**
+
+### Market Context
+- **WTI / Brent:** WTI ~$100–101/bbl, Brent ~$105–106/bbl — sustained; Hormuz at ~5% of pre-conflict vessel traffic; Iran refuses to reopen until US lifts naval blockade (no sign of US concession); ceasefire on "massive life support" per Trump; China called for "comprehensive and lasting ceasefire" at summit Day 2; EIA projects Brent ~$106 through June ([EIA STEO](https://www.eia.gov/outlooks/steo/), [PBS NewsHour](https://www.pbs.org/newshour/amp/world/iran-wars-fragile-ceasefire-tested-in-u-s-attempt-to-open-the-strait-of-hormuz), [Wikipedia/Hormuz](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis))
+- **S&P 500 futures:** ES -0.37% to -0.70% premarket; Thursday close = record 7,501.24 (+0.77%); 99% Polymarket implied probability of lower open; Friday pullback after record session ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52589502/sp500-may-15-open-up-or-down-polymarket-record-highs-tech-rally))
+- **VIX:** ~18.01 (+0.11%) — below 25 threshold; options sleeve permitted by rule ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:**
+  1. **Trump-Xi summit Day 2 (final)** — Jensen Huang in Beijing; US approved H200 sales to 10 Chinese firms (up to 75K chips each); Beijing delivery hold still active — zero chips shipped; summit conclusion is binary for NVDA/tech ([CNBC](https://www.cnbc.com/2026/05/14/us-clears-h200-chip-sales-to-10-china-firms-as-nvidia-ceo-looks-for-breakthrough.html))
+  2. **Industrial Production & Capacity Utilization (Fed G.17, 9:15 AM ET)** — April data; March IP was -0.5% MoM; secondary market mover ([Fed G.17](https://www.federalreserve.gov/releases/g17/))
+  3. **NVDA earnings May 20 after close** — 4 trading days away; within 5-day pre-earnings window; **NVDA options absolutely forbidden today through May 20**; stock at ATH ~$235+ ([MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/NVDA/earnings/))
+  4. **AI infrastructure rally** — Cerebras IPO +75%; Nebius earnings beat; hyperscaler capex intact; Nasdaq at records ([MSN/Nebius](https://www.msn.com/en-us/money/topstocks/nebius-earnings-surge-fuels-ai-infrastructure-rally-boosts-nvidia-outlook/ss-AA237VDX))
+- **Earnings before open:** ~98 reports today; no major macro-relevant names identified before open ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260515/3))
+- **Economic calendar:** Industrial Production/Cap Utilization (9:15 AM ET) — only major US release today; no FOMC, CPI, PPI, or NFP this week
+- **Sector momentum YTD:** Leading — Energy (+22%+), Materials (+22%+), Industrials (+14%+), Consumer Staples; Lagging — Technology (XLK), Communications, Consumer Discretionary, Financials; note: Semiconductors described as "runaway leader" within XLK bucket but classified as lagging per strategy sector rules ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [Barchart](https://www.barchart.com/stocks/market-performance))
+
+### Trade Ideas
+
+1. **DE (Deere & Company) — Industrials / China summit catalyst [NEW #1 PRIORITY]**
+   - Catalyst: Trump-Xi summit trade deal could restore China agricultural/equipment exports; Industrials sector leading YTD (+14%+); DE cited as top-3 summit beneficiary ([24/7 Wall St.](https://247wallst.com/investing/2026/05/13/nvidia-boeing-deere-3-stocks-with-the-most-to-gain-from-trumps-beijing-summit/)); summit concludes today
+   - Entry: VWAP retest post-summit headlines; need live price for full gate check (API blocked)
+   - Stop: -10% trailing GTC
+   - Target: +15–20% on sustained Industrials leadership
+   - Gate: Catalyst ✓ | Sector = Industrials ✓ (leading) | Stop/R:R: TBD (need live price)
+   - Action: **WATCH** — strongest sector alignment; upgrade to #1 entry candidate when API resolves
+
+2. **CVX (Chevron) — Energy pullback entry [RE-UPGRADED]**
+   - Catalyst: Hormuz ~5% of normal traffic; Iran-US deadlock (US won't lift naval blockade, Iran won't reopen); WTI ~$100, Brent ~$105 sustained; ceasefire "massive life support" reverses yesterday's thesis-weakening; Goldman PT $216; ex-div May 19 ($1.78 — potential near-term pullback catalyst post-div) ([PBS NewsHour](https://www.pbs.org/newshour/amp/world/iran-wars-fragile-ceasefire-tested-in-u-s-attempt-to-open-the-strait-of-hormuz))
+   - Entry: Pullback to ~$173–177 ONLY (est. current ~$185 → does not qualify)
+   - Stop: -10% trailing GTC (~$156–160 from entry zone)
+   - Target: $216 (Goldman PT)
+   - R:R: ~2.3:1 at $177 entry — qualifies at that level only
+   - Gate: Catalyst ✓ | Sector = Energy ✓ (leading) | R:R at current price ✗ | Stop ✓
+   - Action: **WATCH** — re-upgraded given Hormuz deadlock confirmation; set alert at $177; do not chase
+
+3. **NVDA — Summit Day 2 outcome watch (stock sleeve only)**
+   - Catalyst: Summit final day; Beijing delivery hold lift = first China H200 sales since 2023 export controls; stock at ATH $235+; NVDA market cap $5.7T ([Yahoo Finance/NVDA](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-as-nvidia-jumps-trump-xi-summit-kicks-off-223230348.html))
+   - Entry: Only on VWAP retest ~$220–225 after open — do not chase ATH
+   - Stop: -10% trailing GTC
+   - Target: +20–25% on confirmed Beijing hold lift
+   - R:R: ~2:1–2.5:1 at VWAP (estimated)
+   - Gate: Catalyst ✓ | Sector = Technology (XLK) — **LAGGING ✗** | Options: **FORBIDDEN** (pre-earnings window; earnings May 20 after close) | Stock sleeve: Tech sector LAGGING ✗
+   - Action: **WATCH only** — both stock and options gates fail; revisit May 21+ post-earnings if Tech re-enters leading tier and options ban lifts
+
+### Risk Factors
+- **Alpaca API 403 (day 6, critical)** — zero execution from this host; all setups academic until resolved
+- **Summit Day 2 binary** — no Beijing hold lift → NVDA gap fills; tech/semis risk-off spike
+- **Futures slightly negative + Friday** — lighter volume, wider spreads, gap risk; not a day to initiate new positions
+- **NVDA earnings May 20** — within 5-day pre-earnings window; options absolutely forbidden; stock at ATH → chasing is momentum trap
+- **Industrial Production (9:15 AM ET)** — secondary event; March -0.5%; another miss reinforces Warsh hawkish narrative, weighs on risk assets
+- **Iran ceasefire structural fragility** — any surprise deal flash-crashes energy positions; current deadlock favors energy longs, but binary risk remains
+- **Inflation overhang** — CPI +3.8% + PPI +1.4% + Warsh Fed; rate-hike odds rising; structural headwind for growth/risk assets
+
+### Decision
+**HOLD** — No new positions.
+- API block (day 6) = zero execution capability; primary constraint unchanged
+- Futures negative + Friday = worst session to initiate; patience is the rule
+- DE: cleanest setup (Industrials leading, specific summit catalyst, clean sector gate); **#1 entry priority when API resolves**; cannot size or execute today
+- CVX: re-upgraded given Hormuz deadlock; thesis stronger than yesterday's assessment; WATCH for pullback to $177
+- NVDA: triple gate fail (Tech lagging + pre-earnings window + ATH); PASS until May 21+
+- FCX: still above entry target (~$57–66 vs $48 thesis entry); R:R negative; PASS
