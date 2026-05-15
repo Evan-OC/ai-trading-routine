@@ -31,3 +31,16 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Second consecutive day with Alpaca 403 block. Daily summary ran Thu May 14; API still unreachable from this host. No positions, no trades, no stops placed this week. Portfolio assumed unchanged at $100,000.00 starting capital. IP whitelist or host change required before any trading can resume.
+
+---
+
+### May 15 — EOD Snapshot (Day 6, Friday)
+**Portfolio:** N/A | **Cash:** N/A | **Day P&L:** N/A | **Phase P&L:** N/A
+
+> **API UNAVAILABLE:** Alpaca paper API returned 403 "Host not in allowlist" — IP block persists for Day 6. Last known equity: $100,000.00 (Day 0 baseline, May 7). No trades executed or logged this week (Mon–Fri).
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Third consecutive day (and full week) with Alpaca 403 block. Daily summary ran Fri May 15; API unreachable from this host all week. No positions, no trades, no stops placed. Portfolio unchanged at $100,000.00 starting capital. Week 1 ends flat — zero trading activity due to IP block. Resolve before Monday: whitelist this host's IP in Alpaca paper account settings or switch to an allowed host.
