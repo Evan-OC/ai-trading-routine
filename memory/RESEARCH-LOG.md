@@ -339,3 +339,69 @@ TRADE or HOLD (default HOLD if no edge)
 - **CVX (~$186.64):** WTI ~$103.5/bbl (+10% weekly); Iran ceasefire on "massive life support"; Hormuz ~5% of normal traffic; IEA projects undersupply through October. Energy thesis intact and strengthening. Still above $173–177 entry zone — does not qualify at current price. WATCH — alert at $177.
 - **Alpaca API:** Still 403 (day 7). No positions, no stops, no losers to cut.
 - **No actions taken.** Watchlist priority: (1) CVX — energy thesis strongest; wait for $177 entry; (2) DE — summit thesis broken, demoted; (3) NVDA — PASS until May 21+ post-earnings. API resolution is the primary operational blocker.
+
+---
+
+## 2026-05-18 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (Day 0 baseline — Alpaca API still 403 "Host not in allowlist", day 8)
+- Cash: $100,000.00
+- Buying power: ~$200,000 (estimated 2x paper margin)
+- Daytrade count: 0
+- Positions: None | Orders: None
+
+### Market Context
+- **WTI / Brent:** WTI $107.26 (+1.75%); Brent $110.62 (+1.24%) — 2-week highs driven by UAE Barakah nuclear plant drone strike (May 17); WTI+Brent up ~45% since Feb 28 US-Israel-Iran war onset; Hormuz ~5% of normal traffic ([Global Banking & Finance](https://www.globalbankingandfinance.com/oil-rises-1-drone-attack-uae-nuclear-power-plant/), [FXStreet](https://www.fxstreet.com/news/wti-hold-gains-near-10250-after-drone-attacks-on-uae-saudi-arabia-202605180542))
+- **S&P 500 futures:** 7,382.25, -50pts (-0.67%) — risk-off Monday; drone strike on UAE nuclear facility triggering broad sell-off; UNH -5% (Berkshire fully exited $1.6B stake); REGN -11% (Phase 3 melanoma trial failure); Dominion Energy +11% (NextEra acquisition talks) ([Benzinga](https://www.benzinga.com/markets/equities/26/05/52627563/stock-market-today-dow-jones-sp-500-futures-drop-following-drone-strike-on-uae-nuclear-plant-regeneron-pharma-nextnrg-servicenow-in-focus))
+- **VIX:** 18.43, +1.17 (+6.78%) — rising but below 25 threshold; options sleeve technically permitted; monitor closely ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:** UAE Barakah nuclear plant drone strike (May 17 — fire outside inner perimeter, IAEA "grave concern," radiation normal, source under investigation by UAE MoD); oil at 2-week highs; broad global risk-off (India Sensex/Nifty sold off hard); NVDA earnings May 20 after close (week's dominant catalyst — 97% beat priced in on Polymarket; consensus $78B rev / $1.77 EPS / 78% YoY; stock fell in 3 of last 4 reports despite beats) ([Al Jazeera](https://www.aljazeera.com/news/2026/5/17/drone-strike-sparks-fire-at-uaes-barakah-nuclear-power-plant), [Times of Israel](https://www.timesofisrael.com/liveblog_entry/iaea-expresses-grave-concern-over-uae-nuclear-plant-drone-strike/), [Motley Fool](https://www.fool.com/investing/2026/05/14/will-nvidia-beat-q1-earnings-on-may-20-heres-what/))
+- **Earnings before open:** ~50 reports scheduled May 18; no major macro-relevant names confirmed before open ([EarningsWhispers](https://www.earningswhispers.com/calendar))
+- **Economic calendar:** Light today — NY Fed Business Leaders Survey (8:30 AM ET), SCE Household Spending Survey (11:00 AM ET); no CPI, PPI, FOMC, or NFP; week-ahead: Retail Sales Thursday, NVDA earnings Wednesday AC, Walmart earnings Thursday AC ([TradingEconomics](https://tradingeconomics.com/united-states/calendar))
+- **Sector momentum YTD:** Leading — Energy (XLE), Industrials (XLI), Materials (XLB), Consumer Staples (XLP), Defense (within Industrials); Lagging — Technology (XLK), Communications (XLC), Consumer Discretionary (XLY), Financials (XLF); Healthcare (XLV) weakening; note: semis (NVDA/AVGO) doing heavy YTD lifting within XLK bucket but XLK still classified lagging per strategy rules ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook))
+
+### Trade Ideas
+
+1. **CVX (Chevron) — Energy / UAE escalation + ex-div pullback [#1 PRIORITY, RE-UPGRADED]**
+   - Catalyst: UAE Barakah nuclear plant drone strike → WTI $107+ / Brent $110+; Hormuz ~5% of normal traffic; IEA undersupply through October; ex-div May 19 ($1.78) → post-div pullback opportunity; Q1 EPS beat ($1.41 vs $1.17 est); 42 analysts median PT $220; asset sale to Eneos $2.17B (portfolio streamlining positive); ceasefire thesis downgraded (Iran deal stalled)
+   - Entry: Post-ex-div pullback to $183–187 Tuesday–Wednesday (May 17 range $186.87–$191.48; need API-live price)
+   - Stop: -10% trailing GTC (~$165–169 from entry zone)
+   - Target: $220 (42-analyst median PT, 17.9% upside from current)
+   - R:R: $183 entry → $220 = $37 gain; stop $18.30 = 2.0:1 (borderline-acceptable); $177 entry = 2.4:1 (clean)
+   - Gate: Catalyst ✓ | Sector = Energy ✓ (leading) | Entry zone: tomorrow post-div | R:R: 2.0:1+ at ≤$183 | Options: IV rank unknown, skip options
+   - Action: **WATCH** — ex-div tomorrow; set alert at $183–185; do not chase above $187
+
+2. **XOM (ExxonMobil) — Energy / UAE escalation [NEW SECONDARY]**
+   - Catalyst: Same Hormuz/UAE thesis as CVX; XOM cited as YTD Energy leader; diversified upstream/downstream (less Hormuz-dependent than pure E&P but benefits from WTI spike)
+   - Entry: VWAP retest after open — need live price (API blocked)
+   - Stop: -10% trailing GTC
+   - Target: +15–20% sustained supply disruption
+   - Gate: Catalyst ✓ | Sector = Energy ✓ | Entry/R:R/IV: TBD — API blocked
+   - Action: **WATCH** — activate if CVX doesn't pull back to entry zone; same energy thesis
+
+3. **LMT (Lockheed Martin) — Defense / Middle East escalation [NEW TERTIARY]**
+   - Catalyst: UAE Barakah attack; Iran conflict expanding into Gulf; defense cited as leading YTD performer alongside energy; LMT named top YTD contributor
+   - Entry: Need live price and gate check — API blocked
+   - Stop: -10% trailing GTC
+   - Target: +15–20%
+   - Gate: Catalyst ✓ | Sector = Industrials ✓ (leading; defense within Industrials) | Entry/R:R/IV: TBD
+   - Action: **WATCH** — tertiary priority; only enter if energy positions established and conviction remains after gate check
+
+### Risk Factors
+- **Alpaca API 403 (day 8, critical)** — zero execution from this host; all setups academic; resolve IP allowlist before any trading
+- **UAE escalation binary** — source of drone still under investigation; if attributed to Iran, Hormuz closure could worsen; if de-escalation, energy could flash-crash 5–10% intraday
+- **NVDA earnings May 20** — "sell the news" risk is high (97% beat priced in; fell 3 of last 4 reports despite beats); entire tech/AI supply chain at risk of sharp sell-off Wednesday night
+- **VIX 18.43 and rising (+6.78%)** — not yet at 25 threshold but accelerating; any further escalation could pierce 20–22; monitor closely
+- **Risk-off Monday open** — futures -0.67%; global equities down; not a session to initiate new positions; wait for tape to stabilize
+- **Energy spike reversal risk** — any Iran deal news or Hormuz reopening headline flash-crashes energy; CVX/XOM positions would take immediate -5–10% hit
+- **Week macro-heavy** — Retail Sales Thursday + NVDA + Walmart = three large volatility events; hold dry powder until at least Thursday's data
+
+### Decision
+**HOLD** — No new positions.
+- API block (day 8) = zero execution capability; primary constraint unchanged
+- Risk-off Monday + UAE escalation = wrong tape for initiating; wait for settling post-open
+- CVX: thesis re-upgraded to #1 priority; ex-div May 19 ($1.78) → set alert for post-div pullback to $183–185 Tuesday; energy thesis strongest of all watchlist names; **next entry window: Tuesday May 19 post-open after ex-div drop**
+- XOM: secondary energy play; activate if CVX stays above $187 post-div
+- LMT: tertiary; defense thesis solid; revisit after API resolves and CVX/XOM gates confirmed
+- NVDA: PASS — options forbidden (5-day pre-earnings window through May 19); stock sleeve fails (Tech lagging); revisit May 21+ post-earnings
+- Options: No viable gate-clearing setup; IV rank unknown + VIX rising + pre-NVDA uncertainty = pass entirely this session
