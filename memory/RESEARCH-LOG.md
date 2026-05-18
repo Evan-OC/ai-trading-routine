@@ -405,3 +405,13 @@ TRADE or HOLD (default HOLD if no edge)
 - LMT: tertiary; defense thesis solid; revisit after API resolves and CVX/XOM gates confirmed
 - NVDA: PASS — options forbidden (5-day pre-earnings window through May 19); stock sleeve fails (Tech lagging); revisit May 21+ post-earnings
 - Options: No viable gate-clearing setup; IV rank unknown + VIX rising + pre-NVDA uncertainty = pass entirely this session
+
+### Midday Addendum (2026-05-18)
+- **Market:** S&P 500 ~7,406 (-0.03%) — stabilized sharply from premarket -0.67% fear; opened 7,415, range 7,371–7,434; effectively flat. Risk-off did not materialize.
+- **VIX:** 18.99 (+3.04%) — elevated vs prior sessions but well below 25 threshold; no restrictions triggered; options sleeve technically permitted.
+- **WTI:** Spiked to $108.70 (two-week high) at open on UAE drone strike news; pulled back intraday to ~$103–104 (range $101.64–$104.36). Escalation risk intact — Saudi Arabia intercepted additional drones from Iraq. Supply disruption thesis supported but some fear-premium already deflating intraday.
+- **CVX ($193.83, +1.43%):** Above our $183–187 entry zone — no entry signal today. Ex-div tomorrow (May 19, $1.78). Entry window: post-div pullback Tuesday; target zone $183–185 unchanged.
+- **XOM:** Energy sector broadly up on UAE escalation; price not confirmed; secondary to CVX for entry.
+- **LMT (~$513–516):** Moving on UAE/Saudi defense escalation bid; today's range $501.95–$516. Tertiary priority; full gate check needed (IV rank, exact R:R) when API resolves before initiating.
+- **Alpaca API:** Still 403 (day 9). No positions, no stops, no losers to cut. Zero execution capability.
+- **No actions taken.** Watchlist priority unchanged: (1) CVX — watch for post-div pullback to $183–185 Tuesday; (2) XOM — secondary energy, same thesis; (3) LMT — defense bid on UAE escalation, tertiary; (4) NVDA — PASS, pre-earnings window through May 19, options forbidden, Tech sector lagging.
