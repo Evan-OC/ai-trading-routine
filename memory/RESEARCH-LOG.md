@@ -339,3 +339,71 @@ TRADE or HOLD (default HOLD if no edge)
 - **CVX (~$186.64):** WTI ~$103.5/bbl (+10% weekly); Iran ceasefire on "massive life support"; Hormuz ~5% of normal traffic; IEA projects undersupply through October. Energy thesis intact and strengthening. Still above $173–177 entry zone — does not qualify at current price. WATCH — alert at $177.
 - **Alpaca API:** Still 403 (day 7). No positions, no stops, no losers to cut.
 - **No actions taken.** Watchlist priority: (1) CVX — energy thesis strongest; wait for $177 entry; (2) DE — summit thesis broken, demoted; (3) NVDA — PASS until May 21+ post-earnings. API resolution is the primary operational blocker.
+
+---
+
+## 2026-05-18 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (baseline — Alpaca API 403 "Host not in allowlist" persists; day 8 of block)
+- Cash: $100,000.00
+- Buying power: $100,000.00 est.
+- Daytrade count: 0
+- Open positions: none
+
+### Market Context
+- WTI / Brent: WTI ~$107/bbl, Brent ~$111/bbl — elevated; Hormuz supply crisis ongoing; IEA deficit forecast through Q4 2026; cumulative supply losses >1B barrels ([CNBC](https://www.cnbc.com/2026/05/14/oil-prices-today-wti-brent-hormuz-trump-xi-meeting.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-05-14/oil-flows-through-hormuz-creep-higher-as-more-supertankers-exit), [IEA](https://www.iea.org/reports/oil-market-report-may-2026))
+- S&P 500 futures: ES -0.67% (7,382.25, -50pts); Dow -0.83%; Nasdaq -0.68% — broad risk-off premarket ([CNBC Pre-Markets](https://www.cnbc.com/pre-markets/))
+- VIX: ~18.99 (+3.04%); last close 18.43; below 25 threshold — options sleeve technically permitted ([Yahoo Finance VIX](https://finance.yahoo.com/quote/%5EVIX/))
+- 10Y Treasury: ~4.63% (highest since Jan 2025); 30Y: >5.0% — rate hike bets rising; Fed cuts ruled out for 2026 ([TradingEconomics](https://tradingeconomics.com/united-states/government-bond-yield))
+- Today's catalysts: (1) NVDA earnings Wed May 20 AH — dominant event; consensus $78B rev; whisper Q2 guide $90B; miss on guide = AI selloff ([Motley Fool](https://www.fool.com/investing/2026/05/16/nvidia-reports-earnings-may-20-metric-matters/)); (2) Treasury yield surge weighing on growth assets; (3) Ackman takes MSFT stake; (4) Figma beat+raise (+15%); (5) Energy bid sustained on Hormuz ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/261902586-biggest-stock-winners-may-2026-breakout-plays-to-watch-next-week-tradingkey))
+- Earnings before open today (May 18): None major identified
+- Earnings this week: HD (May 19 before open, EPS est $3.41, rev $41.54B); NVDA (May 20 AH); WMT (May 21) ([Kiplinger](https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks))
+- Economic calendar: Retail sales (Thursday) — no CPI, PPI, or FOMC this week
+- Sector momentum YTD: Leading — Energy (+22%), Materials (+22%), Industrials (+14%), Consumer Staples; Lagging — Technology, Communications, Consumer Discretionary, Financials ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [Barchart](https://www.barchart.com/stocks/market-performance))
+
+### Trade Ideas
+
+1. **CVX (Chevron) — Energy, Hormuz supply crisis [#1 PRIORITY]**
+   - Catalyst: WTI $107 (+$4 vs Friday); Hormuz restricted to ~2M bbl/day vs 17M+ normal; IEA deficit through Q4 2026; structural supply shock deepening; Goldman PT $216 ([IEA](https://www.iea.org/reports/oil-market-report-may-2026), [Bloomberg](https://www.bloomberg.com/news/articles/2026-05-14/oil-flows-through-hormuz-creep-higher-as-more-supertankers-exit))
+   - Entry: Pullback to $173–177 ONLY — do not chase
+   - Current price: ~$190.72 (above entry zone — does not qualify today) ([TradingEconomics/CVX](https://tradingeconomics.com/cvx:us))
+   - Stop: -10% trailing GTC (~$156–160 from entry zone)
+   - Target: $216 (Goldman PT)
+   - R:R: ~2.3:1 at $177 entry
+   - Gate: Catalyst ✓ | Sector = Energy ✓ (leading) | R:R at current price ✗ | Stop ✓
+   - Action: **WATCH** — set alert at $177; energy thesis is the strongest in the book; do not chase $190+
+
+2. **XOM (ExxonMobil) — Energy alt to CVX**
+   - Catalyst: Identical Hormuz/supply thesis; XOM has Guyana production ramp as additional catalyst; diversified upstream/downstream offers slight edge in volatility
+   - Entry: Need live price to set entry zone (API blocked); target ~10% below recent high for R:R qualification
+   - Stop: -10% trailing GTC
+   - Target: Prior highs (~20% upside if entry right)
+   - Gate: Catalyst ✓ | Sector = Energy ✓ | Price/R:R: TBD (need live price)
+   - Action: **WATCH** — secondary to CVX; useful if CVX doesn't pull back
+
+3. **NEM (Newmont) — Materials, inflation hedge**
+   - Catalyst: Materials sector +22% YTD (tied leading with Energy); gold acting as inflation hedge with 10Y at 4.63% and rate hike bets rising; Hormuz supply shock feeding into CPI = gold tailwind
+   - Entry: VWAP or near 20-day MA (need live price — API blocked)
+   - Stop: -10% trailing GTC
+   - Target: +20–25% from entry if gold holds bid
+   - Gate: Catalyst ✓ | Sector = Materials ✓ (leading) | Price/R:R: TBD | Options: requires IV rank check — do not buy options pre-NVDA binary
+   - Action: **RESEARCH** — add to watchlist; check NEM price and 50/200-day MA alignment before next session
+
+### Risk Factors
+- **Alpaca API 403 (day 8)** — zero execution capability; all ideas remain academic
+- **NVDA earnings May 20 AH** — single biggest market binary this week; beat+raise = AI supply chain rip; miss or conservative guide = broad tech selloff; creates market-wide uncertainty Mon–Wed; do not initiate new positions ahead of this
+- **Treasury yields 4.63% (10Y) / >5% (30Y)** — rate hike increasingly priced in; structural headwind for all growth/risk assets; favors value/energy/materials but can pull entire market down on momentum
+- **Oil at $107** — feeding second-order CPI inflation; reinforces rate hike narrative; double-edged for energy longs (price support) vs macro (rate risk)
+- **Futures -0.67% premarket** — risk-off Monday; wrong environment to initiate new positions
+- **HD earnings Tue AM** — Consumer Discretionary (lagging sector); no trade signal; EPS est. -4.2% YoY; macro pressure from rates
+- **Hormuz flash resolution risk** — any surprise ceasefire/deal would flash-crash oil and energy positions; core thesis intact but binary tail risk present
+
+### Decision
+**HOLD** — No new positions.
+- API block (day 8) = zero execution; primary operational constraint unchanged
+- NVDA earnings Wednesday = market-wide binary; initiating positions Mon–Tue into this event is poor R:R on a macro basis
+- CVX $190.72 = above $177–$173 entry zone; thesis strongest in portfolio; wait for pullback — patience is the rule
+- NEM: added to watchlist as Materials inflation hedge; need live price and MA check before qualifying entry
+- Yield surge (10Y 4.63%) = potential acceleration of growth-to-value rotation; Energy/Materials thesis reinforced but execution requires working API
+- Week plan: HOLD Mon–Wed pre-NVDA; reassess Thursday post-NVDA with fresh sector rotation read
