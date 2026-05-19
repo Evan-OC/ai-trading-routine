@@ -415,3 +415,71 @@ TRADE or HOLD (default HOLD if no edge)
 - **LMT (~$513–516):** Moving on UAE/Saudi defense escalation bid; today's range $501.95–$516. Tertiary priority; full gate check needed (IV rank, exact R:R) when API resolves before initiating.
 - **Alpaca API:** Still 403 (day 9). No positions, no stops, no losers to cut. Zero execution capability.
 - **No actions taken.** Watchlist priority unchanged: (1) CVX — watch for post-div pullback to $183–185 Tuesday; (2) XOM — secondary energy, same thesis; (3) LMT — defense bid on UAE escalation, tertiary; (4) NVDA — PASS, pre-earnings window through May 19, options forbidden, Tech sector lagging.
+
+---
+
+## 2026-05-19 — Pre-Market Research (Day 10, Tuesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | ~$100,000.00 (assumed — API blocked) |
+| Cash | ~$100,000.00 (assumed) |
+| Buying Power | ~$100,000.00 (assumed) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | **403 BLOCKED (Day 10)** — all endpoints unreachable from this host |
+
+### Market Context
+- **S&P 500 Futures:** -0.4% premarket; Nasdaq 100 futures -0.6%; DJIA futures -77pts (-0.2%) — chip-led sell-off ahead of NVDA earnings tomorrow ([CNBC](https://www.cnbc.com/2026/05/18/stock-market-today-live-updates.html))
+- **VIX:** 17.82 (May 18 close, -3.31%) — declining from yesterday's 18.99; well below 25 threshold; no VIX-triggered restrictions ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **WTI:** ~$107.35; **Brent:** ~$109.33 — elevated but off intraday highs; Trump reportedly called off planned Iran attack → slight de-escalation but oil remains well-supported ([OilPrice.com](https://oilprice.com/), [TradingEconomics](https://tradingeconomics.com/commodity/crude-oil))
+- **10Y Treasury:** 4.60% (near 1-year highs); 30Y reportedly >5%; market pricing ~40% probability of additional 25bps Fed hike — rate headwind for equities ([TradingEconomics](https://tradingeconomics.com/united-states/government-bond-yield))
+- **Earnings today (May 19 BMO):** ~40 reports scheduled; no major macro-relevant names confirmed before open ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260519/1))
+- **Economic calendar:** Light — no CPI, PPI, FOMC, or NFP today; Retail Sales Thursday; NVDA earnings Wednesday AC; Walmart Thursday AC ([TradingEconomics](https://tradingeconomics.com/united-states/calendar))
+- **Sector momentum YTD:** Leading — Materials (+22% YTD), Industrials, Consumer Staples, Energy; Lagging — Technology, Communications, Consumer Discretionary, Financials ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook))
+- **NVDA ($222.75, -1.3%):** Fell into earnings day -1; options market pricing 8.65% move; earnings tomorrow (May 20) AC; consensus $79.2B rev / $1.78 EPS (+120% YoY) ([FinancialContent](https://markets.financialcontent.com/stocks/article/stockstory-2026-5-19-nvidia-nvda-reports-earnings-tomorrow-what-to-expect))
+- **CVX:** Ex-div TODAY ($1.78) — the entry window we've been waiting for; yesterday closed $193.83; ex-div adjusted open expected ~$192; watching for pullback to $183–187 ([Yahoo Finance](https://finance.yahoo.com/quote/CVX/))
+- **XOM:** $160.96 (+1.93% May 18); energy thesis intact on elevated WTI; secondary to CVX ([StockTwits](https://stocktwits.com/news-articles/markets/equity/uso-xom-cop-cvx-vg-rise-oil-prices-spike-amid-renewed-iran-tensions-china-commitment/cZXr5U5Relf))
+
+### Trade Ideas
+
+1. **CVX — Energy / Ex-Div Pullback [#1 PRIORITY]**
+   - Catalyst: Ex-div TODAY ($1.78) → mechanical post-div drop creates entry window; WTI $107 / Brent $109 keeps energy thesis intact; UAE Barakah escalation, Iran tensions, IEA undersupply; Q1 EPS beat ($1.41 vs $1.17 est); 42-analyst median PT $220
+   - Entry: $183–187 on post-div pullback today/tomorrow; do not chase above $188
+   - Stop: -10% trailing GTC (~$165–169 from $185 entry)
+   - Target: $220 (analyst median; 18.9% upside from $185)
+   - R:R: ~2.0:1 at $187 entry; 2.4:1 at $183 — acceptable
+   - Gate: Catalyst ✓ | Sector = Energy ✓ (leading) | R:R ≥ 2:1 ✓ | Options: skip (IV unknown, LEAPS preferred if gate clears)
+   - Action: **PRIORITY WATCH** — alert at $183–187; zero execution until API resolves
+
+2. **XOM — Energy / Secondary to CVX [#2]**
+   - Catalyst: Same elevated WTI/Brent thesis; Iran tensions intact despite Trump call-off claim; energy sector YTD momentum confirmed
+   - Entry: VWAP retest post-open; need live price (API blocked)
+   - Stop: -10% trailing GTC
+   - Target: +15–20%
+   - Action: **WATCH** — activate only if CVX stays above $188 post-div drop
+
+3. **LMT — Defense / Middle East Escalation [#3]**
+   - Catalyst: UAE Barakah drone strike; Saudi drone intercepts from Iraq; Gulf defense demand; defense within Industrials (leading sector YTD)
+   - Entry: Need live price and full gate check — API blocked
+   - Stop: -10% trailing GTC
+   - Target: +15–20%
+   - Action: **WATCH** — tertiary; full gate check required when API resolves
+
+### Risk Factors
+- **Alpaca API 403 (day 10, critical)** — zero execution capability; all setups remain academic
+- **NVDA earnings overhang (May 20 AC)** — options traders pricing 8.65% move; entire tech/AI supply chain on edge; sell-the-news risk elevated (97% beat priced in); chip sell-off already dragging Nasdaq -0.6% premarket
+- **Rising bond yields (10Y 4.60%, 30Y >5%)** — rate hike probability rising to 40%; persistent headwind for equities broadly; higher discount rates compress growth multiples
+- **Iran de-escalation partial risk** — Trump called off attack, but Iranian tensions and UAE Barakah investigation ongoing; any peace deal headline could flash-crash energy -5–10%
+- **VIX declining but premarket negative** — VIX 17.82 (below 25), but futures -0.4% = risk-off tone; not a session to initiate positions without clear entry signal
+- **CVX entry zone discipline** — must wait for $183–187; chasing above $188 violates R:R gate; ex-div math: $193.83 - $1.78 = ~$192.05 theoretical open; need another 2.6–4.6% pullback beyond that
+
+### Decision
+**HOLD** — No new positions.
+- API block (day 10) = zero execution capability; primary hard constraint unchanged
+- CVX ex-div moment is live today — entry window is theoretically open if price reaches $183–187; this remains the highest-conviction setup on the watchlist
+- NVDA pre-earnings window technically ends today at close (earnings May 20 AC), but buying premium on earnings day itself is exactly the IV-crush trap the strategy forbids; PASS
+- Bond yield pressure + chip sell-off = cautious tape; energy thesis holds, but need API to execute
+- Options: No viable gate-clearing setup; IV rank unknown across all watchlist names; VIX declining (positive) but yield headwind and NVDA uncertainty counsel patience
