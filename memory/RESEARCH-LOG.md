@@ -415,3 +415,76 @@ TRADE or HOLD (default HOLD if no edge)
 - **LMT (~$513–516):** Moving on UAE/Saudi defense escalation bid; today's range $501.95–$516. Tertiary priority; full gate check needed (IV rank, exact R:R) when API resolves before initiating.
 - **Alpaca API:** Still 403 (day 9). No positions, no stops, no losers to cut. Zero execution capability.
 - **No actions taken.** Watchlist priority unchanged: (1) CVX — watch for post-div pullback to $183–185 Tuesday; (2) XOM — secondary energy, same thesis; (3) LMT — defense bid on UAE escalation, tertiary; (4) NVDA — PASS, pre-earnings window through May 19, options forbidden, Tech sector lagging.
+
+---
+
+## 2026-05-19 — Pre-market Research
+
+### Account
+- Equity: $100,000.00 (Day 0 baseline — Alpaca API still 403 "Host not in allowlist", day 10)
+- Cash: $100,000.00
+- Buying power: ~$200,000 (estimated 2x paper margin)
+- Daytrade count: 0
+- Positions: None | Orders: None
+- **API STATUS: 403 block persists — all ideas remain watch-only**
+
+### Market Context
+- **WTI / Brent:** WTI ~$107.35 (+1.75% prior close); Brent ~$109–110 — sustained high; Hormuz still ~5% of normal traffic; Iran negotiations ongoing but unresolved; Trump called off a "scheduled attack" on Iran, citing "serious negotiations" underway — adds deal uncertainty to oil thesis ([CNBC](https://www.cnbc.com/2026/05/11/iran-war-trump-negotiation-hormuz-nuclear-talks.html), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-may-19-2026-updates))
+- **S&P 500 futures:** ES lower in premarket; Nasdaq futures falling on tech-led sell-off; rising Treasury yields (10yr >4.50%, 30yr >5.0%) creating risk-off pressure; futures edged lower in Asian trading ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-may-19-2026-updates), [CNBC](https://www.cnbc.com/pre-markets/))
+- **VIX:** ~18.99–19.25 (opening ~19.25) — rising but below 25 threshold; options sleeve technically permitted; watch for 20+ intraday if bond sell-off accelerates ([StreetStats](https://streetstats.finance/markets/volatility), [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **CVX ex-dividend day** — $1.78 quarterly div; stock likely opens ~$1.78 lower (~$192); post-div pullback toward $183–187 entry zone is primary watch today
+  2. **NVDA earnings tomorrow (May 20 AC)** — consensus $1.76–1.78 EPS / $78–79B rev (+79.5% YoY); 97% beat priced in; "sell the news" risk high; fell 3 of last 4 reports despite beats; forward guidance ($87B Q2 est) is the real tell ([Motley Fool](https://www.fool.com/investing/2026/05/18/nvidias-next-earnings-report-on-may-20-could-send/), [24/7 Wall St.](https://247wallst.com/investing/2026/05/14/nvidia-is-up-20-in-a-month-could-the-may-20-earnings-report-knock-it-right-back-down/))
+  3. **Trump-Iran deal uncertainty** — Trump called off attack; "serious negotiations" but Iran won't budge on Hormuz/sanctions; oil thesis partially at risk if deal materializes ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-may-19-2026-updates))
+  4. **Rising Treasury yields** — 10yr >4.50%, 30yr >5.0%; Warsh Fed hawkish; structural headwind for growth/tech; energy/value unaffected
+- **Earnings before open:** ~40 reports; no major macro-relevant names before open ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260519/1))
+- **Economic calendar:** New Residential Construction (8:30 AM ET); NAR Pending Home Sales Index (10:00 AM ET) — secondary housing data, no market-moving potential ([NY Fed](https://www.newyorkfed.org/research/calendars/i-may26.html))
+- **Sector momentum YTD:** Leading — Energy (XLE), Materials (XLB), Industrials (XLI), Consumer Staples (XLP), Healthcare (XLV, flight-to-safety); Lagging — Technology (XLK), Communications (XLC), Consumer Discretionary (XLY), Financials (XLF) ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [CSIMarket](https://csimarket.com/markets/markets_glance.php?days=ytd))
+
+### Trade Ideas
+
+1. **CVX (Chevron) — Ex-div pullback entry [#1 PRIORITY]**
+   - Catalyst: Today is ex-div day ($1.78); stock opens ~$192; Hormuz supply disruption sustained; WTI $107+; Goldman/analyst consensus PT ~$215–220; Hormuz deal talks add binary risk but Iran sticking points (reparations, sovereignty, sanctions) make near-term deal unlikely
+   - Entry: $183–187 pullback post-div (May 18 close $193.83; ex-div drop ~$192 open; intraday weakness target $183–187)
+   - Stop: -10% trailing GTC (~$165–168 from entry zone)
+   - Target: $215 (analyst consensus PT)
+   - R:R: $183 entry → $215 = $32 gain; $18.30 risk = **1.7:1** (below threshold at $183); **$176 entry → $215 = $39 gain; $17.60 risk = 2.2:1** ✓ — need deeper pullback for clean 2:1+
+   - Gate: Catalyst ✓ | Sector = Energy ✓ (leading) | R:R: borderline at $183 (1.7:1); clean at ≤$178 (2.2:1+) | Options: skip (IV rank unknown)
+   - Action: **WATCH** — set alert at $183; do not chase above $187; ideal entry $176–178 for 2:1+ R:R; contingent on API fix
+
+2. **XOM (ExxonMobil) — Secondary energy play**
+   - Catalyst: Same Hormuz/WTI thesis as CVX; Q1 EPS beat ($1.16 vs $0.98, +18%); Guyana production record >900K bpd; +29% YTD; already went ex-div May 15 ($1.03)
+   - Entry: VWAP retest post-open — need live price; ~$158 area per recent data
+   - Stop: -10% trailing GTC (~$142)
+   - Target: +15–20% on sustained supply disruption (~$182–190)
+   - R:R: ~1.5:1–2.0:1 (need confirmation at live price for clean 2:1)
+   - Gate: Catalyst ✓ | Sector = Energy ✓ | R:R: TBD | Entry: TBD — API blocked
+   - Action: **WATCH** — activate if CVX doesn't pull back to entry zone; secondary priority; same energy thesis
+
+3. **LMT (Lockheed Martin) — Defense escalation play [tertiary]**
+   - Catalyst: UAE Barakah drone strike; Iran conflict expanding into Gulf; $991M defense contract won; $3B South Korea helicopter deal (24 MH-60R); Citi PT $571 (down from $675 — some caution warranted); ex-div Jun 1 ($3.45)
+   - Entry: ~$510–515 VWAP retest; need live price and full gate check
+   - Stop: -10% trailing GTC (~$459–463)
+   - Target: $571 (Citi PT)
+   - R:R: $513 entry → $571 = $58 gain; $51 risk = **1.1:1** — does NOT qualify at current price
+   - Gate: Catalyst ✓ | Sector = Industrials ✓ (leading) | R:R ✗ at current $513–519 levels | PT too close for 2:1
+   - Action: **PASS** — R:R insufficient at current price; Citi PT $571 only 10% above $513; would need entry ~$380 for 2:1 to $571 which is unrealistic; downgrade from WATCH to PASS unless price pulls back significantly or analyst PT upgraded
+
+### Risk Factors
+- **Alpaca API 403 (day 10, critical)** — zero execution; all setups academic; IP whitelist is the #1 operational blocker
+- **Iran deal breakthrough risk** — Trump called off attack, "serious negotiations" cited; a sudden deal or Hormuz reopening would flash-crash energy -5–10% intraday; CVX/XOM longs directly exposed
+- **NVDA earnings tomorrow** — tech/AI supply chain could whipsaw; "sell the news" risk with 97% beat priced in; large options market could cause volatility in semis and broader Nasdaq
+- **Rising Treasury yields (30yr >5.0%)** — structural headwind for equities; value/energy less exposed but overall market pressure; watch for yield-driven sell-off accelerating
+- **VIX approaching 20** — not yet at 25 threshold but trending up; monitor for intraday acceleration
+- **LMT R:R failure** — confirmed PASS; defense thesis attractive but current price doesn't support entry vs PT
+- **Tuesday + pre-NVDA** — low conviction session; tape likely choppy ahead of Wednesday's earnings catalyst
+
+### Decision
+**HOLD** — No new positions.
+- API block (day 10) = zero execution capability; primary constraint
+- CVX: **highest conviction setup** — ex-div pullback is today's primary event; thesis intact (Hormuz deadlock, $107 oil, Goldman PT ~$215); but R:R only qualifies at ≤$178 (2.2:1) not $183 (1.7:1); watch for deeper intraday pullback; **set alert at $183 and $178**
+- XOM: secondary; no ex-div catalyst today; watch alongside CVX for energy thesis confirmation
+- LMT: PASS — R:R does not qualify at current price ($513 → $571 = 1.1:1)
+- NVDA: options absolutely forbidden (earnings tomorrow); stock sleeve fails (Tech lagging); PASS — reassess May 21+ post-earnings
+- Options: No viable setup — IV rank unknown, VIX rising, NVDA uncertainty, pre-earnings environment; pass entirely
+- Patience is correct — if Hormuz deal materializes, energy thesis breaks; wait for Iran/oil direction clarity before sizing into CVX/XOM
