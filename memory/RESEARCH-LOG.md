@@ -483,3 +483,13 @@ TRADE or HOLD (default HOLD if no edge)
 - NVDA pre-earnings window technically ends today at close (earnings May 20 AC), but buying premium on earnings day itself is exactly the IV-crush trap the strategy forbids; PASS
 - Bond yield pressure + chip sell-off = cautious tape; energy thesis holds, but need API to execute
 - Options: No viable gate-clearing setup; IV rank unknown across all watchlist names; VIX declining (positive) but yield headwind and NVDA uncertainty counsel patience
+
+### Midday Addendum (2026-05-19)
+- **Market:** S&P 500 -0.55%, Nasdaq -0.55%, Dow -0.85%, Russell 2000 -1.0% — broad selloff. Primary driver: 30Y Treasury yield hitting 5.198% (19-year high since 2007). ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-may-19-2026-updates), [CNN](https://www.cnn.com/2026/05/19/business/30-year-treasury-yield-bond-record))
+- **VIX:** ~17.96 intraday (+0.79%) — below 25 threshold; no VIX-triggered restrictions.
+- **30Y Treasury 5.198% — 19-year high (NEW RISK):** Highest since July 2007. CPI +3.8% + PPI +1.4% + Warsh hawkish Fed + Iran war oil premium → bond market signaling persistent inflation. Structural headwind for all equities; compresses growth multiples. ([CNBC](https://www.cnbc.com/2026/05/19/treasurys-yields-inflation-traders-fed-interest-rates.html))
+- **WTI:** $103.54 (range $102.16–$103.70) — pulled back; Trump called off planned Iran attack at Gulf states' request; Iran rejected latest US proposal; Hormuz ~5% normal traffic. Oil supported but fear premium deflating slightly.
+- **CVX:** Open $191.17, High $195.30, Low $189.03 — ex-div day ($1.78). Adjusted open ~$192.05; stock trading $189–195 range. **Still above $183–187 entry zone** by ~$2–6. Bond selloff + post-div drift could push into zone tomorrow. Entry discipline: do not chase above $187.
+- **NVDA:** IV rank = 61 (GATE FAILS — need <50). Earnings May 20 AC. Options double-forbidden: (1) IV rank >50; (2) pre-earnings window through close today. Implied move ±8–13%; consensus $78B rev / $1.77 EPS (+77% YoY). Tech sector lagging — stock sleeve gate also fails. PASS; revisit May 21+. ([heygotrade.com](https://www.heygotrade.com/en/blog/nvidia-q1-fy27-earnings-preview-may-20-2026/))
+- **Alpaca API:** Still 403 (Day 10). No positions, no stops, no losers to cut.
+- **No actions taken.** Watchlist: (1) CVX — $183–187 zone; post-div + bond pressure may deliver entry tomorrow; (2) XOM secondary; (3) LMT tertiary; (4) NVDA PASS until May 21+. New risk flagged: 30Y at 5.198% tightens R:R bar for all new entries.
