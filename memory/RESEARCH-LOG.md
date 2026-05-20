@@ -493,3 +493,77 @@ TRADE or HOLD (default HOLD if no edge)
 - **NVDA:** IV rank = 61 (GATE FAILS — need <50). Earnings May 20 AC. Options double-forbidden: (1) IV rank >50; (2) pre-earnings window through close today. Implied move ±8–13%; consensus $78B rev / $1.77 EPS (+77% YoY). Tech sector lagging — stock sleeve gate also fails. PASS; revisit May 21+. ([heygotrade.com](https://www.heygotrade.com/en/blog/nvidia-q1-fy27-earnings-preview-may-20-2026/))
 - **Alpaca API:** Still 403 (Day 10). No positions, no stops, no losers to cut.
 - **No actions taken.** Watchlist: (1) CVX — $183–187 zone; post-div + bond pressure may deliver entry tomorrow; (2) XOM secondary; (3) LMT tertiary; (4) NVDA PASS until May 21+. New risk flagged: 30Y at 5.198% tightens R:R bar for all new entries.
+
+---
+
+## 2026-05-20 — Pre-Market Research (Day 11, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | ~$100,000.00 (assumed — API blocked) |
+| Cash | ~$100,000.00 (assumed) |
+| Buying Power | ~$100,000.00 (assumed) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | **403 BLOCKED (Day 11)** — all endpoints unreachable from this host |
+
+### Market Context
+- **WTI / Brent:** WTI ~$103 (pullback from $107 yesterday); Brent ~$110–111 — Trump called off Iran strike; Gulf states requesting more time; Iran rejected latest US proposal; Hormuz ~5% of normal traffic; oil elevated but fear premium softening ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [OilPrice.com](https://oilprice.com/), [Fortune](https://fortune.com/article/price-of-oil-05-18-2026/))
+- **S&P 500 Futures:** +0.21% premarket; Polymarket 71% probability of green open; market supported by NVDA earnings optimism vs bond yield headwind; FOMC minutes at 2pm ET are the swing factor ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52683645/sp500-may-20-open-up-or-down-polymarket-nvidia-earnings-bond-yields), [Schwab](https://www.schwab.com/learn/story/stock-market-update-open))
+- **VIX:** ~18.17 (May 19 close); below 25 threshold — no VIX-triggered restrictions; options sleeve technically permitted ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/), [TradingEconomics](https://tradingeconomics.com/united-states/cboe-volatility-index-vix-fed-data.html))
+- **30Y Treasury:** 5.19–5.20% (18-year high, highest since 2007) — persistent structural headwind for equities; rate hike probability at ~40%; driven by CPI +3.8%, PPI +1.4%, Iran war oil premium, bond vigilante pressure ([CNN](https://www.cnn.com/2026/05/19/business/30-year-treasury-yield-bond-record), [Fortune](https://fortune.com/2026/05/19/bond-yields-30-year-vigilantes-inflation-kevin-warsh/), [TradingEconomics](https://tradingeconomics.com/united-states/30-year-bond-yield))
+- **Today's catalysts:** (1) **FOMC minutes 2pm ET** (April 28–29 meeting — Powell era final chapter; hawkish tone likely given 30Y at 5.2% and 40% hike probability; market-moving event); (2) **NVDA earnings AC** (Q1 FY27 — consensus $79.2B rev / $1.78 EPS +120% YoY; IV rank 61; 97% beat priced in; stock fell in 3 of last 4 reports despite beats); (3) **Figma beat-and-raise AC yesterday** (+15% today; not in strategy universe); (4) **Pershing Square new MSFT stake** (Ackman — Tech sector lagging per strategy, not actionable) ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52683645/sp500-may-20-open-up-or-down-polymarket-nvidia-earnings-bond-yields), [Intellectia.ai](https://intellectia.ai/blog/nvidia-earnings-preview-may-20-2026))
+- **Earnings before open:** 39+ companies reporting; no major macro-moving names before open today; NVDA reports AC ([EarningsWhispers](https://www.earningswhispers.com/calendar), [Motley Fool](https://www.fool.com/investing/2026/05/19/nvda-stock-earnings-beat-date-may-20/))
+- **Economic calendar:** FOMC minutes 2pm ET (HIGH IMPACT); Retail Sales Thursday; Walmart AC Thursday; no CPI/PPI/NFP today ([TradingEconomics](https://tradingeconomics.com/united-states/calendar), [FXStreet](https://www.fxstreet.com/economic-calendar/event/e10a1f69-915d-44b1-ad1d-0b8edf7853f3))
+- **CVX:** $195.51–$195.94 premarket (Day 1 post-ex-div) — still ~$8–12 above $183–187 entry zone; bond pressure and FOMC hawkishness could push toward zone intraday or tomorrow; entry discipline: do NOT chase above $187 ([Yahoo Finance](https://finance.yahoo.com/quote/CVX/), [TIKR.com](https://www.tikr.com/blog/chevron-stock-forecast-2026-why-the-q2-unwind-could-reprice-cvx-past-the-215-wall-street-mean))
+- **Sector momentum YTD:** Leading — Materials (+22% YTD), Energy, Industrials (Defense), Consumer Staples; Lagging — Technology, Communications, Consumer Discretionary, Financials; Improving — Real Estate, Utilities; Weakening — Healthcare ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [HeyGoTrade](https://www.heygotrade.com/en/blog/sp-500-outlook-2026/), [Benzinga](https://www.benzinga.com/markets/equities/26/05/52631836/sp500-momentum-rally-historical-analysis-goldman-sachs-2026))
+
+### Trade Ideas
+
+1. **CVX (Chevron) — Energy / Post-Ex-Div Pullback + Bond Selloff [#1 PRIORITY, UNCHANGED]**
+   - Catalyst: Ex-div passed ($1.78, May 19); WTI $103 / Brent $110 keeps energy thesis intact; 30Y at 5.2% + FOMC hawkishness may drive additional equity pressure toward entry zone today; Iran tensions persist; IEA undersupply through Oct; 42-analyst median PT $220; Q1 EPS beat ($1.41 vs $1.17 est)
+   - Entry: $183–187 — do not chase above $187; currently ~$195.60, need ~4–7% more pullback
+   - Stop: -10% trailing GTC (~$165–169 from $185 entry)
+   - Target: $220 (analyst median; 18.9% upside from $185 entry)
+   - R:R: 2.0:1 at $187; 2.4:1 at $183 — acceptable; tightens below 2:1 above $188
+   - Gate: Catalyst ✓ | Sector = Energy ✓ (leading YTD) | R:R ≥ 2:1 ✓ (at zone) | API: blocked — zero execution
+   - Action: **WATCH** — alert at $185 and $183; FOMC minutes today may be the catalyst driving into zone
+
+2. **XOM (ExxonMobil) — Energy / Secondary [#2]**
+   - Catalyst: Same WTI/Brent thesis as CVX; Iran/Hormuz disruption intact; energy YTD leader
+   - Entry: VWAP post-open — need live price (API blocked)
+   - Stop: -10% trailing GTC
+   - Target: +15–20%
+   - Action: **WATCH** — activate only if CVX entry zone not reached and energy thesis holds
+
+3. **LMT (Lockheed Martin) — Defense / Middle East Escalation [#3]**
+   - Catalyst: UAE Barakah investigation ongoing; Saudi/Iraq drone intercepts; Gulf defense procurement demand; Industrials leading sector YTD
+   - Entry: Need live price and full gate check — API blocked
+   - Stop: -10% trailing GTC
+   - Target: +15–20%
+   - Action: **WATCH** — tertiary; full gate check required when API resolves
+
+4. **NVDA — POST-EARNINGS SETUP (May 21+ ONLY)**
+   - Pre-earnings options: DOUBLE-FORBIDDEN — IV rank 61 (>50 gate fails) AND within 5-day pre-earnings window through today's close
+   - Stock sleeve: Tech sector lagging — stock gate also fails pre-earnings
+   - Plan: Evaluate May 21 open; if beat + positive reaction → assess IV reset, sector reclassification, and full entry gate; if sell-the-news → wait for stabilization
+   - Action: **PASS today** — revisit tomorrow morning
+
+### Risk Factors
+- **Alpaca API 403 (Day 11, critical)** — zero execution capability; all setups remain academic; IP allowlist resolution is single highest-priority action item
+- **FOMC minutes 2pm ET (TODAY)** — hawkish tone likely (40% rate hike priced in; 30Y at 5.2%); potential yield spike → equity selloff; paradoxically could push CVX toward entry zone, but also signals worsening rate headwind across all positions
+- **NVDA earnings AC (tonight)** — binary event; sell-the-news risk elevated (97% beat priced in; stock fell in 3 of last 4 reports despite beating); entire tech/AI supply chain facing ±8–13% implied move; do NOT initiate any positions sensitive to tech sentiment before close
+- **30Y Treasury 5.20% structural headwind** — highest since 2007; compresses growth multiples; validates energy/value over tech; R:R bar tightened for all new entries
+- **WTI retreating to $103** — down from $107 peak yesterday; any Iran de-escalation headline or Hormuz traffic recovery could flash-crash energy 5–10% intraday; CVX/XOM positions at risk on peace deal news
+- **CVX still $8–12 above entry zone** — patience required; chasing above $187 violates R:R gate; FOMC + continued bond pressure is the most likely path to zone
+
+### Decision
+**HOLD** — No new positions.
+- API block (Day 11) = zero execution capability; primary hard constraint unchanged
+- FOMC minutes at 2pm ET = do not initiate anything before 3pm regardless of API status
+- CVX still $195.60 vs $183–187 entry zone — wait for convergence; thesis intact, timing not yet right
+- NVDA: PASS through today's close; options and stock both gate-fail; reassess May 21 post-earnings
+- Options: No gate-clearing setup — IV rank unknown on watchlist names; NVDA IV rank 61 (>50 = fail); VIX 18.17 (below 25, technically permitted) but no qualified setup exists
+- Patience > activity — correct to hold zero positions until entry discipline and execution capability both align
