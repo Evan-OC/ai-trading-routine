@@ -564,3 +564,17 @@ TRADE or HOLD (default HOLD if no edge)
 - FOMC minutes at 2 PM ET = second volatility catalyst today; hawkish tone expected
 - Options: No viable gate-clearing setups; IV elevated pre-NVDA; FOMC uncertainty; all options pass today
 - **Priority actions post-today:** (1) Assess NVDA post-print tomorrow for Tech sector re-rating and potential entry signal; (2) Keep CVX alert active at $187; (3) Resolve Alpaca API block — critical; 11 trading days with zero execution since launch
+
+### Afternoon Addendum (Midday Scan ~12:30 PM ET)
+
+**Market:** S&P 500 +0.32% | Nasdaq +0.55% | Russell 2000 +1.93% | NVDA +1.99% (pre-earnings run-up)
+
+**FOMC Minutes (released 2 PM ET):** Hawkish. 4 dissents — most since October 1992. Three dissenters rejected the easing bias; one called for a cut. Language shifted toward "upside risks predominate." Futures have nearly fully priced out 2026 rate cuts; 30Y Treasury headwind intensifies. Confirms: no options trades, disciplined stock entry only.
+
+**CVX:** $195.60 (range $195.51–$195.94). Still above $183–187 entry zone — no entry signal. Thesis intact; oil ~$102 (WTI, slight pullback). No change to plan.
+
+**NVDA:** +2% into close ahead of AC earnings. Sector (XLK) still lagging — no pre-position. Full assessment tomorrow pre-market.
+
+**Alpaca API:** 403 block Day 11 — confirmed again. Zero positions. Zero orders.
+
+**Action taken:** None. No trades, no stops, no changes. Hold cash, watch CVX $187, assess NVDA tomorrow.
