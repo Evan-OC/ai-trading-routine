@@ -83,3 +83,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 21 — EOD Snapshot (Day 10, Thursday)
+**Portfolio:** $100,000.00 | **Cash:** $100,000.00 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** $0 (0.00%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 10 (Thu May 21, Week 2). Alpaca API accessible for the first time since launch — account, positions, and orders endpoints all live. No positions held; no trades executed today. Pre-market research flagged DE as #1 priority (EPS $6.55 vs $5.74 est, +14.1% beat; Revenue $13.369B vs $11.4B est; Industrials = leading sector) with a conditional open entry — market-open execution did not trigger. VIX 17.44, no strategy restrictions in effect. Portfolio unchanged at $100,000.00 starting capital. SPY closed +0.19% today ($742.71 from $741.31), +1.53% since our May 7 launch (from $731.53) — we are behind the benchmark by 1.53 points with zero trading activity across 10 trading days. Trades today: none. Trades this week (Mon–Thu): none. Top candidates for tomorrow: DE (VWAP confirmation, ≤20% position), WMT (reassess if guidance concerns ease), NVDA (XLK sector gate + IV normalization, 1–2 more sessions).
