@@ -12,10 +12,12 @@ STEP 1 — Read memory for context:
 - tail of memory/TRADE-LOG.md
 - tail of memory/RESEARCH-LOG.md
 
-STEP 2 — Pull live account state:
+STEP 2 — Pull live account state + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
 
 STEP 3 — Research market context using your native WebSearch tool. Run
 WebSearch for each:

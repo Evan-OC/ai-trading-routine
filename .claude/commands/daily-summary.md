@@ -11,11 +11,13 @@ STEP 1 — Read memory for continuity:
 - Count TRADE-LOG entries dated today (for "Trades today")
 - Count trades Mon-today this week (for 3/week cap)
 
-STEP 2 — Pull final state of the day:
+STEP 2 — Pull final state of the day + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
   bash scripts/alpaca.sh signals <each ticker that traded today + each open position>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
 
 STEP 3 — Compute metrics:
 - Day P&L ($ and %) = today_equity - yesterday_equity

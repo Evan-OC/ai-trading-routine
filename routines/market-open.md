@@ -30,14 +30,17 @@ STEP 1 — Read memory for today's plan:
   STEPS 1-3 inline using your WebSearch tool — do NOT use Perplexity)
 - tail of memory/TRADE-LOG.md (for weekly trade count)
 
-STEP 2 — Re-validate with live data:
+STEP 2 — Re-validate with live data + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh quote <each planned ticker>
   bash scripts/alpaca.sh signals <each planned ticker>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY   # for SPY intraday %
 At 9:30am sharp, today_volume is ~0 — use prior_session_volume vs the
 30-day average. Read next-earnings from today's RESEARCH-LOG entry
-(pre-market already looked it up).
+(pre-market already looked it up). Compute Portfolio scoreboard inputs
+per CLAUDE.md spec.
 
 STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:
@@ -67,6 +70,9 @@ template verbatim, one "Bought" block per trade.
   bash scripts/clickup.sh "$(cat <<'MSG'
   # 🔔 Trades Placed — <Mon DD>, 9:30am
 
+  <Portfolio scoreboard block per CLAUDE.md spec — label day numbers as
+  "Intraday" since we just opened.>
+
   ## Bought <TICKER> — <N> shares at $X.XX ($X,XXX total)
   **What this company does:** <one short sentence>
 
@@ -83,7 +89,13 @@ template verbatim, one "Bought" block per trade.
   S&P 500   ██ +X.X%
   ```
 
-  **News driving it:** [<headline>](<url>), [<headline 2>](<url>)
+  **News driving it:**
+  <2-3 headlines. Each one: bold headline in quotes, 1-2 sentence
+  plain-English summary with the substance, source link at end. Per
+  CLAUDE.md "News: summary + link" rule.>
+
+  **📊 Daily chart with moving averages and volume:**
+  ![<TICKER> chart](https://finviz.com/chart.ashx?t=<TICKER>&ty=c&ta=1&p=d&s=l)
 
   <Full signal card per CLAUDE.md "Trade Signal Card" spec — Trend, RSI,
   52-week range, typical daily move, next earnings (from RESEARCH-LOG),

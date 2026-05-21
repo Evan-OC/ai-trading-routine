@@ -71,6 +71,41 @@ headers. These are the bot's audit trail.
 plain English, easy to read, visually appealing. Follow the template in
 each routine. Rules:
 
+- **Every ClickUp message starts with the Portfolio scoreboard block**
+  (below). Pre-market, market-open, midday, daily-summary, weekly-review
+  — all of them lead with this block so the user always sees portfolio
+  context first.
+
+  ```
+  ## 💼 Portfolio scoreboard
+  - **Value: $XXX,XXX** — <▲/▼> ±$X,XXX <today/intraday> (**±X.X%**) · <▲/▼> ±$X,XXX since launch (**±X.X%**)
+  - **vs S&P 500 <today/intraday>:** Us ±X.X% vs SPY ±X.X% — <"we beat the market by X.X points ✅" / "we lagged by X.X points ⚠️" / "tied">
+  - **vs S&P 500 since launch:** Us ±X.X% vs SPY ±X.X% — <"we're ahead by X.X points" / "we're behind by X.X points" / "tied">
+  - **Cash: $XX,XXX (X% of portfolio)**
+
+  ```
+  <Today/Intraday>:   Us  <▓ bar ~12 chars> ±X.X%
+                      SPY <▓ bar ~12 chars> ±X.X%
+
+  Since launch:       Us  <▓ bar ~12 chars> ±X.X%
+                      SPY <▓ bar ~12 chars> ±X.X%
+  ```
+  ```
+
+  How to compute the four numbers:
+  - **Day/Intraday %**: (current_equity − yesterday_close_equity) /
+    yesterday_close_equity. Yesterday's close comes from the most recent
+    EOD snapshot in TRADE-LOG.md.
+  - **Since-launch %**: (current_equity − 100000) / 100000. Starting
+    capital is $100,000 (see PROJECT-CONTEXT.md).
+  - **SPY day/intraday %**: from a SPY quote or `bars SPY 2` (today's
+    bar vs prior close).
+  - **SPY since-launch %**: pull `bars SPY 30` (covers launch on
+    2026-05-07) and compute (current_close − 2026-05-07_close) /
+    2026-05-07_close.
+  Label as "Today" in the EOD routine, "Intraday" in pre-market,
+  market-open, and midday (the day isn't done yet).
+
 - NO trader jargon. Translate everything:
   - "trailing stop" -> "safety-net price (auto-sell if it drops to $X)"
   - "unrealized P&L" -> "paper gain" / "paper loss"
@@ -139,11 +174,32 @@ each routine. Rules:
 
   For **position size**, compute inline from the positions endpoint
   (`cost_basis` or `qty * avg_entry_price`) and account `equity`.
-- Cite news inline with `[source](url)` — Reuters, Bloomberg, WSJ, CNBC,
-  Yahoo Finance. The user should be able to click through.
+- **News: summary + link, not bare link.** For each cited headline, write
+  1-2 plain-English sentences that include the actual specifics (numbers,
+  names, dates) before the link. Format:
+  ```
+  - **"<headline>"** — <1-2 sentence summary with the substance>. [<source>](<url>)
+  ```
+  Bad: `[NVDA beats Q1](url)`. Good: `**"Nvidia tops Q1 estimates"** —
+  Nvidia reported $26B revenue vs $24.6B expected, with data-center
+  sales up 427% year-over-year. [Reuters](url)`. Sources: Reuters,
+  Bloomberg, WSJ, CNBC, Yahoo Finance, FT.
 - Use unicode bar charts for quick visuals (full block `█`, partial blocks
   `▓ ▒ ░`). Keep bars to one line each, scale so the biggest bar is ~12
   chars wide.
+- **Embed real charts as images, not just links.** Use markdown image
+  syntax `![alt text](url)` so ClickUp renders the chart inline. Two
+  reliable image sources:
+  - **Individual ticker chart** (daily candles + MAs + volume) via Finviz:
+    `![<TICKER> chart](https://finviz.com/chart.ashx?t=<TICKER>&ty=c&ta=1&p=d&s=l)`
+    Use this under every trade block.
+  - **Custom data chart** (e.g. portfolio vs SPY day-by-day) via QuickChart:
+    `![Us vs SPY](https://quickchart.io/chart?w=600&h=300&c={type:'line',data:{labels:[...],datasets:[{label:'Us',data:[...],borderColor:'green'},{label:'SPY',data:[...],borderColor:'blue'}]}})`
+    URL-encode the JSON config. Use this in the weekly review for a
+    real line chart, in addition to the ASCII bars.
+  Keep the unicode bar charts too — they always render even if the
+  image embeds are blocked by the user's ClickUp client. Images
+  enhance; ASCII guarantees.
 - Use comparison tables (the stock vs its sector ETF vs SPY) when the
   number alone doesn't tell the story.
 - Emojis are fine as status markers (📈 📉 ✅ ⚠️ 🟢 🔴) — sparingly, not

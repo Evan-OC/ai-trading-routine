@@ -11,13 +11,16 @@ STEP 1 — Read memory for full week context:
 - ALL this week's entries in memory/RESEARCH-LOG.md
 - memory/TRADING-STRATEGY.md
 
-STEP 2 — Pull week-end state:
+STEP 2 — Pull week-end state + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh signals <each ticker traded this week>
   bash scripts/alpaca.sh bars <best/worst trade ticker> 35
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
 The `signals` call gives the current full read; `bars` gives volume on
-the day a trade fired/broke.
+the day a trade fired/broke. SPY data feeds the Portfolio scoreboard
+and the day-by-day us-vs-SPY chart.
 
 STEP 3 — Compute the week's metrics:
 - Starting portfolio (Monday AM equity)

@@ -11,11 +11,13 @@ STEP 1 — Read memory for today's plan:
   STEPS 1-3 inline using your WebSearch tool — do NOT use Perplexity)
 - tail of memory/TRADE-LOG.md (for weekly trade count)
 
-STEP 2 — Re-validate with live data:
+STEP 2 — Re-validate with live data + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh quote <each planned ticker>
   bash scripts/alpaca.sh signals <each planned ticker>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
 At 9:30am today_volume is ~0 — use prior_session_volume vs avg_30d_volume.
 Read next-earnings from today's RESEARCH-LOG (pre-market looked it up).
 

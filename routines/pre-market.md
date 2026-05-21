@@ -31,10 +31,15 @@ STEP 1 — Read memory for context:
 - tail of memory/TRADE-LOG.md
 - tail of memory/RESEARCH-LOG.md
 
-STEP 2 — Pull live account state:
+STEP 2 — Pull live account state + SPY for the scoreboard:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
+  bash scripts/alpaca.sh bars SPY 30   # need launch-day close + recent for SPY% comparison
+  bash scripts/alpaca.sh signals SPY   # also gives today's SPY snapshot
+Compute the four scoreboard numbers per CLAUDE.md Portfolio scoreboard
+spec (current equity, day %, since-launch %, SPY day %, SPY since-launch
+%). Starting capital is $100,000; launch was 2026-05-07 (TRADE-LOG Day 0).
 
 STEP 3 — Research market context using your native WebSearch tool. Run
 WebSearch for each of these queries:
@@ -73,6 +78,10 @@ Cite news inline as [source](url). Scale unicode bars so the biggest is
   bash scripts/clickup.sh "$(cat <<'MSG'
   # 🌅 Pre-Market Brief — <Mon DD>
 
+  <Portfolio scoreboard block per CLAUDE.md spec — at top of EVERY
+  ClickUp message. Label the day numbers as "Intraday" since the market
+  hasn't opened yet (use yesterday's close vs starting equity).>
+
   ## How the market feels right now
   - S&P 500 futures: **±X.X%** (<one-line read: "calm", "risk-on", "jittery">)
   - Oil (WTI): **$XX** — <direction in plain English>
@@ -100,7 +109,14 @@ Cite news inline as [source](url). Scale unicode bars so the biggest is
   <SECTOR>  ███ +X.X%
   S&P 500   ██ +X.X%
   ```
-  **News driving it:** [<headline>](<url>), [<headline 2>](<url>)
+  **News driving it:**
+  <List 2-3 headlines. Each one: bold headline in quotes, 1-2 sentence
+  plain-English summary with the actual substance (numbers, names,
+  dates), source link at end. Format per CLAUDE.md "News: summary +
+  link" rule.>
+
+  **📊 Daily chart with moving averages and volume:**
+  ![<TICKER> chart](https://finviz.com/chart.ashx?t=<TICKER>&ty=c&ta=1&p=d&s=l)
 
   <Full signal card per CLAUDE.md "Trade Signal Card" spec — Trend, RSI,
   52-week range, typical daily move, next earnings, position size if we

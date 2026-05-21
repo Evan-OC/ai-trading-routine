@@ -28,14 +28,17 @@ STEP 1 — Read memory for continuity:
 - Count TRADE-LOG entries dated today (for "Trades today")
 - Count trades Mon-today this week (for 3/week cap)
 
-STEP 2 — Pull final state of the day:
+STEP 2 — Pull final state of the day + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
   bash scripts/alpaca.sh signals <each ticker that traded today>
   bash scripts/alpaca.sh signals <each open position ticker>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY   # full session SPY % for the scoreboard
 At 4pm, today_volume is the full session — direct compare to the
 30-day average. Read next-earnings from today's RESEARCH-LOG entry.
+Compute Portfolio scoreboard inputs per CLAUDE.md spec.
 
 STEP 3 — Compute metrics:
 - Day P&L ($ and %) = today_equity - yesterday_equity
@@ -57,30 +60,33 @@ use your native WebSearch tool with the query "S&P 500 daily return
   bash scripts/clickup.sh "$(cat <<'MSG'
   # 📊 End of Day — <Mon DD>
 
-  ## Today's scoreboard
-  - **Portfolio: $XXX,XXX**  (<▲/▼> $X,XXX today, **±X.X%**)
-  - **Cash: $XX,XXX (X% of portfolio)**
-  - **Since we started: ±X.X%** ($X,XXX <gained/lost>)
-
-  ## Us vs the market today
-  ```
-  Us    <▓ bar> ±X.X%
-  S&P   <▓ bar> ±X.X%
-  ```
-  <One line: "We beat the market by X.X points ✅" or "We lagged the market
-  by X.X points — see notes below" or "Tied with the market today.">
-  Source: [<S&P source>](<url>)
+  <Portfolio scoreboard block per CLAUDE.md spec — label day numbers as
+  "Today" since the session has closed.>
 
   ## Trades today
   <If trades happened, one block per trade. After each trade, embed the
   full signal card per CLAUDE.md "Trade Signal Card" spec.>
 
   - **Bought <TICKER>** — N sh at $X.XX. Why: <one short sentence>.
-    <full signal card>
+
+    **News driving it:** <2-3 bullets, each: bold headline in quotes,
+    1-2 sentence summary with substance, source link. Per CLAUDE.md
+    "News: summary + link" rule.>
+
+    **📊 Daily chart:**
+    ![<TICKER> chart](https://finviz.com/chart.ashx?t=<TICKER>&ty=c&ta=1&p=d&s=l)
+
+    <full signal card per CLAUDE.md "Trade Signal Card" spec>
 
   - **Sold <TICKER>** — N sh at $X.XX. Result: <±$X,XXX, ±X.X%>. Why: <one
     short sentence — "hit -7% auto-cut", "thesis broke on recall news", etc.>
-    <full signal card>
+
+    **News driving the exit:** <2-3 bullets, same format as above.>
+
+    **📊 Daily chart:**
+    ![<TICKER> chart](https://finviz.com/chart.ashx?t=<TICKER>&ty=c&ta=1&p=d&s=l)
+
+    <full signal card per CLAUDE.md "Trade Signal Card" spec>
 
   <If no trades:>
   - None today. <one-line reason: "Nothing met our bar", "Holding through

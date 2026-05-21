@@ -10,10 +10,13 @@ STEP 1 — Read memory:
 - tail of memory/TRADE-LOG.md (entries, original thesis, stops)
 - today's memory/RESEARCH-LOG.md entry
 
-STEP 2 — Pull current state:
+STEP 2 — Pull current state + scoreboard inputs:
+  bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
   bash scripts/alpaca.sh signals <each open ticker>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
 
 STEP 3 — Cut losers immediately. For every position where
 unrealized_plpc <= -0.07:
