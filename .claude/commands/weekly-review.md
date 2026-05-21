@@ -40,11 +40,7 @@ STEP 5 — If a rule needs to change (proven out for 2+ weeks, or failed
 badly), also update memory/TRADING-STRATEGY.md and call out the change
 in the review.
 
-STEP 6 — Send ONE ClickUp message. <= 15 lines:
-  bash scripts/clickup.sh "Week ending MMM DD
-  Portfolio: \$X (±X% week, ±X% phase)
-  vs S&P 500: ±X%
-  Trades: N (W:X / L:Y / open:Z)
-  Best: SYM +X%   Worst: SYM -X%
-  One-line takeaway: <...>
-  Grade: <letter>"
+STEP 6 — Send ONE ClickUp message. Use the same rich weekly template as
+`routines/weekly-review.md` STEP 6: letter grade with justification, week
+numbers, day-by-day us-vs-S&P bar chart, trades table, best/worst trades
+with news citations, what worked / didn't, and next week's plan.

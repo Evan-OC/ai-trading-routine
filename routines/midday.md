@@ -52,8 +52,47 @@ STEP 6 — Optional intraday research using your native WebSearch tool if
 something is moving sharply with no obvious cause. Do NOT use Perplexity.
 Append afternoon addendum to RESEARCH-LOG if relevant.
 
-STEP 7 — Notification: only if action was taken.
-  bash scripts/clickup.sh "<action summary>"
+STEP 7 — ClickUp notification. Only if you cut, tightened, or otherwise
+acted. Plain English, every action explained with the rule that
+triggered it. Use this template verbatim.
+
+  bash scripts/clickup.sh "$(cat <<'MSG'
+  # 🕐 Midday Check — <Mon DD>, 1:00pm
+
+  ## What we did
+  ### Sold <TICKER> — <N> shares at $X.XX
+  **Result:** Paper <gain/loss> of $X,XXX (<±X.X%>)
+  **Why we sold:**
+  - Hit our auto-cut rule (down 7%+ from where we bought).
+  - <If thesis-driven: "The reason we bought it broke — e.g. Cybertruck
+    recall headline this morning means demand story is at risk." Cite news.>
+  - News: [<headline>](<url>)
+  **What we learned:** <one sentence — e.g. "Should have checked for recall
+  headlines before entry yesterday.">
+
+  ### Tightened safety net on <TICKER>
+  **Old auto-sell price:** $X.XX (10% below price)
+  **New auto-sell price:** $X.XX (<7% / 5%> below price)
+  **Why:** Stock is up <15% / 20%>+ since we bought. This locks in more
+  of the paper gain in case it pulls back.
+
+  ## How everything else is doing right now
+  | Stock | Buy price | Now    | Paper gain | Auto-sell at | Status |
+  |-------|-----------|--------|------------|--------------|--------|
+  | SYM   | $X.XX    | $X.XX | ±X.X%      | $X.XX       | 📈 / 📉 / ✅ |
+
+  ## Watching into the close
+  - <one or two lines on what's on your radar — e.g. "Fed minutes at 2pm
+    could move tape", "NVDA earnings after close">
+  MSG
+  )"
+
+  If no action was taken at all (no cuts, no tightens, no thesis breaks):
+  stay SILENT — do not send a midday message. The daily summary at 4pm
+  will cover the day.
+
+  If env-var or API failure: send a one-line alert and exit.
+    bash scripts/clickup.sh "⚠️ Midday scan blocked: <reason>. Positions not checked."
 
 STEP 8 — COMMIT AND PUSH (if any memory files changed):
   git add memory/TRADE-LOG.md memory/RESEARCH-LOG.md

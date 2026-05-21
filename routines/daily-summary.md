@@ -45,14 +45,53 @@ STEP 4 — Append EOD snapshot to memory/TRADE-LOG.md:
 | Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
 **Notes:** one-paragraph plain-english summary.
 
-STEP 5 — Send ONE ClickUp message (always, even on no-trade days). <= 15 lines:
-  bash scripts/clickup.sh "EOD MMM DD
-  Portfolio: \$X (±X% day, ±X% phase)
-  Cash: \$X
-  Trades today: <list or none>
-  Open positions:
-    SYM ±X.X% (stop \$X.XX)
-  Tomorrow: <one-line plan>"
+STEP 5 — Send ONE ClickUp message (ALWAYS, even on no-trade days). Plain
+English, visually clean, every trade explained. For S&P 500 day return,
+use your native WebSearch tool with the query "S&P 500 daily return
+<DATE>" — cite the source inline.
+
+  bash scripts/clickup.sh "$(cat <<'MSG'
+  # 📊 End of Day — <Mon DD>
+
+  ## Today's scoreboard
+  - **Portfolio: $XXX,XXX**  (<▲/▼> $X,XXX today, **±X.X%**)
+  - **Cash: $XX,XXX (X% of portfolio)**
+  - **Since we started: ±X.X%** ($X,XXX <gained/lost>)
+
+  ## Us vs the market today
+  ```
+  Us    <▓ bar> ±X.X%
+  S&P   <▓ bar> ±X.X%
+  ```
+  <One line: "We beat the market by X.X points ✅" or "We lagged the market
+  by X.X points — see notes below" or "Tied with the market today.">
+  Source: [<S&P source>](<url>)
+
+  ## Trades today
+  <If trades happened, one block per trade:>
+  - **Bought <TICKER>** — N sh at $X.XX. Why: <one short sentence>.
+  - **Sold <TICKER>** — N sh at $X.XX. Result: <±$X,XXX, ±X.X%>. Why: <one
+    short sentence — "hit -7% auto-cut", "thesis broke on recall news", etc.>
+  <If no trades:>
+  - None today. <one-line reason: "Nothing met our bar", "Holding through
+    Fed minutes", etc.>
+
+  ## What we own right now
+  | Stock | Buy price | Close   | Paper gain | Auto-sell at | Status |
+  |-------|-----------|---------|------------|--------------|--------|
+  | SYM   | $X.XX    | $X.XX  | ±X.X%      | $X.XX       | 📈 / 📉 / ✅ |
+
+  ## What to watch tomorrow
+  - <Catalyst / event / earnings>
+  - <Sector or ticker to monitor>
+  - <Any "if X happens, we'll do Y" plan>
+  MSG
+  )"
+
+  If the wrappers failed (Alpaca 403, env var missing), still send a message
+  so the user knows the bot ran:
+    bash scripts/clickup.sh "⚠️ EOD <Mon DD> — couldn't pull live data: <reason>.
+    Last known portfolio value: $XXX,XXX. No trades today."
 
 STEP 6 — COMMIT AND PUSH (mandatory — tomorrow's Day P&L depends on this):
   git add memory/TRADE-LOG.md

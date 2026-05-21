@@ -57,8 +57,61 @@ STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Risk factors for the day
 - Decision: trade or HOLD (default HOLD — patience > activity)
 
-STEP 5 — Notification: silent unless urgent.
-  bash scripts/clickup.sh "<one line>"
+STEP 5 — ClickUp notification. ALWAYS send one pre-market briefing (the
+user wants to know what's coming, not just what fired). Use this template
+verbatim, filling in real values. Plain English only — no trader jargon.
+Cite news inline as [source](url). Scale unicode bars so the biggest is
+~12 chars (`█`); use `▓ ▒ ░` for partial.
+
+  bash scripts/clickup.sh "$(cat <<'MSG'
+  # 🌅 Pre-Market Brief — <Mon DD>
+
+  ## How the market feels right now
+  - S&P 500 futures: **±X.X%** (<one-line read: "calm", "risk-on", "jittery">)
+  - Oil (WTI): **$XX** — <direction in plain English>
+  - Fear gauge (VIX): **XX** — <"calm under 15", "normal 15-20", "nervous 20-25", "scared 25+">
+  - Big event today: <e.g. "Fed minutes 2pm", "Nvidia earnings after close", "none scheduled">
+
+  ## Sector scoreboard (who's leading this month)
+  ```
+  Energy    ████████ +X.X%
+  Tech      ██████ +X.X%
+  Staples   ████ +X.X%
+  S&P 500   ███ +X.X%
+  Banks     █ +X.X%
+  ```
+
+  ## Trade ideas for today
+  ### 1. <TICKER> — <buy / hold / sell>
+  **What it is:** <one sentence — the company in plain English>
+  **Why we like it today:** <2-3 sentences. Name the driver: product launch,
+  earnings, sector tailwind, headline. Say what would make us wrong.>
+  **How it stacks up vs peers:**
+  ```
+  <TICKER>  ████████ +X.X% this month
+  <PEER1>   ████ +X.X%
+  <SECTOR>  ███ +X.X%
+  S&P 500   ██ +X.X%
+  ```
+  **News driving it:** [<headline>](<url>), [<headline 2>](<url>)
+  **Plan:** Buy near $X. Safety-net (auto-sell) at $X — that caps the
+  worst-case loss at ~10%. Hoping for $X (about +X%).
+
+  ### 2. <TICKER 2> — <action>
+  (same format)
+
+  ## What could go wrong today
+  - <risk 1 in plain English>
+  - <risk 2>
+
+  ## Decision
+  **<TRADE / HOLD>** — <one sentence>. <If HOLD: "patience beats activity,
+  nothing meets our bar today.">
+  MSG
+  )"
+
+  If a critical wrapper failed (env var missing, Alpaca 403), send instead:
+    bash scripts/clickup.sh "⚠️ Pre-market blocked: <one-line reason>. No research today."
 
 STEP 6 — COMMIT AND PUSH (mandatory):
   git add memory/RESEARCH-LOG.md

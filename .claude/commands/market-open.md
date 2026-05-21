@@ -37,5 +37,9 @@ If also blocked, queue the stop in TRADE-LOG as "PDT-blocked, set tomorrow AM".
 STEP 6 — Append each trade to memory/TRADE-LOG.md:
 Date, ticker, side, shares, entry price, stop level, thesis, target, R:R.
 
-STEP 7 — Notification: only if a trade was placed.
-  bash scripts/clickup.sh "<tickers, shares, fill prices, one-line why>"
+STEP 7 — ClickUp notification (only if a trade fired). Use the same rich
+template as `routines/market-open.md` STEP 7 — one "Bought <TICKER>"
+block per trade with: what the company does, why we bought it (plain
+English), peer-comparison bar chart, news citations, safety-net price,
+target, and what would make us wrong. Also send a one-line "Skipped"
+note for any planned trade that failed a rule check.

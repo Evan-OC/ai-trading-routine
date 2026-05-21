@@ -58,5 +58,44 @@ For market research, use Claude's native WebSearch tool. Do NOT use Perplexity.
 
 ## Communication Style
 
-Ultra concise. No preamble. Short bullets. Match existing memory file
-formats exactly — don't reinvent tables.
+Two audiences, two voices.
+
+**Chat with the user / shell output**: ultra concise. No preamble. Short
+bullets.
+
+**Memory files** (TRADE-LOG, RESEARCH-LOG, WEEKLY-REVIEW, PROJECT-CONTEXT):
+match the existing format exactly — don't reinvent tables, don't change
+headers. These are the bot's audit trail.
+
+**ClickUp notifications** (how the user actually reads what happened):
+plain English, easy to read, visually appealing. Follow the template in
+each routine. Rules:
+
+- NO trader jargon. Translate everything:
+  - "trailing stop" -> "safety-net price (auto-sell if it drops to $X)"
+  - "unrealized P&L" -> "paper gain" / "paper loss"
+  - "R:R 2:1" -> "we risk $1 to try to make $2"
+  - "IV rank" -> "options are cheap/expensive vs usual"
+  - "premium-at-risk" -> "max we can lose on this options ticket"
+  - "thesis" -> "the reason we bought it"
+  - "catalyst" -> "what's driving the move"
+- Every trade gets a WHY in 2-4 sentences: what we bought, the reason,
+  how it compares to peers / the sector, what would make us wrong.
+- Cite news inline with `[source](url)` — Reuters, Bloomberg, WSJ, CNBC,
+  Yahoo Finance. The user should be able to click through.
+- Use unicode bar charts for quick visuals (full block `█`, partial blocks
+  `▓ ▒ ░`). Keep bars to one line each, scale so the biggest bar is ~12
+  chars wide.
+- Use comparison tables (the stock vs its sector ETF vs SPY) when the
+  number alone doesn't tell the story.
+- Emojis are fine as status markers (📈 📉 ✅ ⚠️ 🟢 🔴) — sparingly, not
+  decoration.
+- ClickUp Chat renders markdown (the wrapper sends `content_format:
+  text/md`). Headers, tables, bold, code fences all work.
+- **Dedent before sending.** Templates in routine files are indented for
+  readability inside the STEP. When you build the actual bash command at
+  runtime, every line inside the HEREDOC body must start at column 0 —
+  ClickUp's markdown renderer treats leading spaces as code-block
+  indentation and breaks headings and fenced bars.
+- No hard line cap on ClickUp messages — readability > brevity. But cut
+  any line that doesn't earn its place.

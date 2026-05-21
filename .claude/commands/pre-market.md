@@ -37,5 +37,7 @@ STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Risk factors for the day
 - Decision: trade or HOLD (default HOLD — patience > activity)
 
-STEP 5 — Notification: silent unless urgent.
-  bash scripts/clickup.sh "<one line>"
+STEP 5 — ClickUp briefing. Always send. Plain English, no jargon, cite
+news inline. Use the same template as `routines/pre-market.md` STEP 5 —
+the rich pre-market brief with sector scoreboard, trade ideas (with
+peer-comparison bars), risks, and a clear TRADE/HOLD decision.

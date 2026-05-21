@@ -57,14 +57,65 @@ STEP 5 — If a rule needs to change (proven out for 2+ weeks, or failed
 badly), also update memory/TRADING-STRATEGY.md and call out the change
 in the review.
 
-STEP 6 — Send ONE ClickUp message. <= 15 lines:
-  bash scripts/clickup.sh "Week ending MMM DD
-  Portfolio: \$X (±X% week, ±X% phase)
-  vs S&P 500: ±X%
-  Trades: N (W:X / L:Y / open:Z)
-  Best: SYM +X%   Worst: SYM -X%
-  One-line takeaway: <...>
-  Grade: <letter>"
+STEP 6 — Send ONE ClickUp message. Friday letter-grade recap, plain
+English, with visuals. Use this template verbatim.
+
+  bash scripts/clickup.sh "$(cat <<'MSG'
+  # 🗓️ Week Review — week ending <Mon DD>
+
+  ## Letter grade: **<A-F>**
+  <One-sentence justification — e.g. "Beat the market and stuck to the
+  plan; one trade we shouldn't have taken.">
+
+  ## The week in numbers
+  - **Portfolio: $XXX,XXX** (<▲/▼> $X,XXX this week, **±X.X%**)
+  - **Since launch: ±X.X%** ($X,XXX <gained/lost>)
+  - **vs S&P 500 this week: ±X.X points** <better / worse / tied>
+
+  ## Us vs the market this week (day by day)
+  ```
+  Mon   Us <▓ bar> ±X.X%   SPY <▓ bar> ±X.X%
+  Tue   Us <▓ bar> ±X.X%   SPY <▓ bar> ±X.X%
+  Wed   Us <▓ bar> ±X.X%   SPY <▓ bar> ±X.X%
+  Thu   Us <▓ bar> ±X.X%   SPY <▓ bar> ±X.X%
+  Fri   Us <▓ bar> ±X.X%   SPY <▓ bar> ±X.X%
+  ```
+
+  ## Trades this week — <N> total (<W winners> · <L losers> · <O still open>)
+  | Stock | Buy / Sell      | Result      | What happened |
+  |-------|-----------------|-------------|---------------|
+  | SYM   | $X.XX → $X.XX | ±X.X% / ±$X | <one short reason> |
+
+  ## Best trade
+  **<TICKER> +X%** — <one or two sentences explaining what worked. Cite
+  the news that drove it.> [<headline>](<url>)
+
+  ## Worst trade
+  **<TICKER> -X%** — <one or two sentences explaining what broke. What
+  we missed.> [<headline>](<url>)
+
+  ## What worked
+  - <bullet 1>
+  - <bullet 2>
+  - <bullet 3>
+
+  ## What didn't
+  - <bullet 1>
+  - <bullet 2>
+
+  ## Plan for next week
+  - <plain-English plan item 1>
+  - <plan item 2>
+  - <plan item 3>
+
+  <Only if a strategy rule changed this week:>
+  ## Rule change
+  <One paragraph explaining what changed, why, and what the new rule is.>
+  MSG
+  )"
+
+  For the S&P 500 week return, use your native WebSearch (already in STEP 3).
+  If wrappers failed entirely, send a one-line alert and skip the rich recap.
 
 STEP 7 — COMMIT AND PUSH (mandatory):
   git add memory/WEEKLY-REVIEW.md memory/TRADING-STRATEGY.md

@@ -28,11 +28,8 @@ STEP 4 — Append EOD snapshot to memory/TRADE-LOG.md:
 | Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
 **Notes:** one-paragraph plain-english summary.
 
-STEP 5 — Send ONE ClickUp message (always, even on no-trade days). <= 15 lines:
-  bash scripts/clickup.sh "EOD MMM DD
-  Portfolio: \$X (±X% day, ±X% phase)
-  Cash: \$X
-  Trades today: <list or none>
-  Open positions:
-    SYM ±X.X% (stop \$X.XX)
-  Tomorrow: <one-line plan>"
+STEP 5 — Send ONE ClickUp message (always, even on no-trade days). Use
+the same rich EOD template as `routines/daily-summary.md` STEP 5: today's
+scoreboard, us-vs-S&P bar chart, every trade explained in plain English,
+positions table with paper gain and safety-net price, and what to watch
+tomorrow. For the S&P 500 day return, use your native WebSearch tool.

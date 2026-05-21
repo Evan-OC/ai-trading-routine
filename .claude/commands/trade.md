@@ -21,4 +21,9 @@ Args: SYMBOL SHARES SIDE (buy or sell). If missing, ask.
      bash scripts/alpaca.sh order '{"symbol":"SYM","qty":"N","side":"buy|sell","type":"market","time_in_force":"day"}'
 6. For BUYs, immediately place 10% trailing stop GTC (same flow as market-open).
 7. Log to memory/TRADE-LOG.md with full thesis, entry, stop, target, R:R.
-8. bash scripts/clickup.sh with trade details.
+8. ClickUp notification. Use the same rich "Bought <TICKER>" block as
+   `routines/market-open.md` STEP 7 (plain English, peer-comparison bar
+   chart, news citations, safety-net price, target, what would make us
+   wrong). For a SELL, send a "Sold <TICKER>" block: result in dollars
+   and %, why we sold, and what we learned. End with a one-line update
+   on where the portfolio stands now.
