@@ -32,10 +32,10 @@ STEP 2 — Pull final state of the day:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
-  bash scripts/alpaca.sh volume <each ticker that traded today>
-  bash scripts/alpaca.sh volume <each open position ticker>
+  bash scripts/alpaca.sh signals <each ticker that traded today>
+  bash scripts/alpaca.sh signals <each open position ticker>
 At 4pm, today_volume is the full session — direct compare to the
-30-day average.
+30-day average. Read next-earnings from today's RESEARCH-LOG entry.
 
 STEP 3 — Compute metrics:
 - Day P&L ($ and %) = today_equity - yesterday_equity
@@ -72,31 +72,28 @@ use your native WebSearch tool with the query "S&P 500 daily return
   Source: [<S&P source>](<url>)
 
   ## Trades today
-  <If trades happened, one block per trade. After each trade, embed:>
+  <If trades happened, one block per trade. After each trade, embed the
+  full signal card per CLAUDE.md "Trade Signal Card" spec.>
 
   - **Bought <TICKER>** — N sh at $X.XX. Why: <one short sentence>.
-    ```
-    Today    <scaled bar> <X.XM>
-    Average  <scaled bar> <X.XM>
-    ```
-    **<X.XX>× normal volume** — <plain-English bucket label>.
+    <full signal card>
 
   - **Sold <TICKER>** — N sh at $X.XX. Result: <±$X,XXX, ±X.X%>. Why: <one
     short sentence — "hit -7% auto-cut", "thesis broke on recall news", etc.>
-    ```
-    Today    <scaled bar> <X.XM>
-    Average  <scaled bar> <X.XM>
-    ```
-    **<X.XX>× normal volume** — <plain-English bucket label>.
+    <full signal card>
 
   <If no trades:>
   - None today. <one-line reason: "Nothing met our bar", "Holding through
     Fed minutes", etc.>
 
   ## What we own right now
-  | Stock | Buy price | Close   | Paper gain | Auto-sell at | Status |
-  |-------|-----------|---------|------------|--------------|--------|
-  | SYM   | $X.XX    | $X.XX  | ±X.X%      | $X.XX       | 📈 / 📉 / ✅ |
+  | Stock | Buy price | Close | Paper gain | Auto-sell at | Trend | Momentum | Volume today | Earnings |
+  |-------|-----------|-------|------------|--------------|-------|----------|--------------|----------|
+  | SYM   | $X.XX     | $X.XX | ±X.X%      | $X.XX        | 📈 strong / ↩️ pullback / 📉 down | RSI XX (hot/healthy/neutral/oversold) | X.XX× normal | in X days / past |
+
+  (Trend/Momentum/Volume columns come from `signals SYM`. Earnings comes
+  from today's RESEARCH-LOG. Keep one row per position — short labels
+  only, no full sentences in the table.)
 
   ## What to watch tomorrow
   - <Catalyst / event / earnings>

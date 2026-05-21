@@ -13,7 +13,7 @@ STEP 1 — Read memory:
 STEP 2 — Pull current state:
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
-  bash scripts/alpaca.sh volume <each open ticker>
+  bash scripts/alpaca.sh signals <each open ticker>
 
 STEP 3 — Cut losers immediately. For every position where
 unrealized_plpc <= -0.07:

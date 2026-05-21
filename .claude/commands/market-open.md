@@ -15,8 +15,9 @@ STEP 2 — Re-validate with live data:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh quote <each planned ticker>
-  bash scripts/alpaca.sh volume <each planned ticker>
+  bash scripts/alpaca.sh signals <each planned ticker>
 At 9:30am today_volume is ~0 — use prior_session_volume vs avg_30d_volume.
+Read next-earnings from today's RESEARCH-LOG (pre-market looked it up).
 
 STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:

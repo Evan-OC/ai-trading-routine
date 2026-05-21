@@ -30,9 +30,12 @@ WebSearch for each:
 
 Cite sources inline. Do NOT use Perplexity.
 
-For each trade-idea ticker, also pull volume context:
-  bash scripts/alpaca.sh volume SYM
-At 7am, today_volume is 0 — use prior_session_volume vs avg_30d_volume.
+For each trade-idea ticker (and each held ticker), pull the full signal
+card and look up earnings:
+  bash scripts/alpaca.sh signals SYM
+  WebSearch: "<TICKER> next earnings date"
+Record next earnings in RESEARCH-LOG per ticker so later routines can
+read it without re-querying.
 
 STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Account snapshot (equity, cash, buying power, daytrade count)

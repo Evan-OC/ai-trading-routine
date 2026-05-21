@@ -50,10 +50,12 @@ WebSearch for each of these queries:
 Cite sources inline in the research log entry. Do NOT call any
 Perplexity wrapper — WebSearch only.
 
-For every ticker you put on the trade-idea list, ALSO pull the volume
-read (today's session hasn't started at 7am, so use prior_session_volume
-vs avg_30d_volume from the output):
-  bash scripts/alpaca.sh volume SYM
+For every ticker on the trade-idea list (and every currently-held
+ticker), pull the full signal card AND look up next earnings:
+  bash scripts/alpaca.sh signals SYM
+  WebSearch: "<TICKER> next earnings date"
+Record next earnings in the RESEARCH-LOG entry per ticker so later
+routines can read it without re-querying.
 
 STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Account snapshot (equity, cash, buying power, daytrade count)
@@ -99,12 +101,12 @@ Cite news inline as [source](url). Scale unicode bars so the biggest is
   S&P 500   ██ +X.X%
   ```
   **News driving it:** [<headline>](<url>), [<headline 2>](<url>)
-  **Yesterday's volume vs the usual:**
-  ```
-  Yesterday  <scaled bar> <X.XM>
-  Average    <scaled bar> <X.XM>
-  ```
-  That's **<X.XX>× normal** — <plain-English bucket label per CLAUDE.md>.
+
+  <Full signal card per CLAUDE.md "Trade Signal Card" spec — Trend, RSI,
+  52-week range, typical daily move, next earnings, position size if we
+  already hold it, volume read with two-row bar. Pull data from the
+  `signals SYM` call above; pull next-earnings from your WebSearch.>
+
   **Plan:** Buy near $X. Safety-net (auto-sell) at $X — that caps the
   worst-case loss at ~10%. Hoping for $X (about +X%).
 

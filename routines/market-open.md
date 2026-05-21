@@ -34,9 +34,10 @@ STEP 2 — Re-validate with live data:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh quote <each planned ticker>
-  bash scripts/alpaca.sh volume <each planned ticker>   # for the ClickUp WHY block
+  bash scripts/alpaca.sh signals <each planned ticker>
 At 9:30am sharp, today_volume is ~0 — use prior_session_volume vs the
-30-day average. That number is what's driving today's setup.
+30-day average. Read next-earnings from today's RESEARCH-LOG entry
+(pre-market already looked it up).
 
 STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:
@@ -84,12 +85,9 @@ template verbatim, one "Bought" block per trade.
 
   **News driving it:** [<headline>](<url>), [<headline 2>](<url>)
 
-  **Volume read (yesterday's session vs the usual):**
-  ```
-  Yesterday  <scaled bar> <X.XM>
-  Average    <scaled bar> <X.XM>
-  ```
-  **<X.XX>× normal** — <plain-English bucket label per CLAUDE.md>.
+  <Full signal card per CLAUDE.md "Trade Signal Card" spec — Trend, RSI,
+  52-week range, typical daily move, next earnings (from RESEARCH-LOG),
+  position size after the buy, volume read with two-row bar.>
 
   **Safety net:** Auto-sell set at $X.XX (10% below buy price). Worst-case
   loss capped at $X,XXX. We don't have to babysit this.

@@ -31,10 +31,11 @@ STEP 1 — Read memory for full week context:
 STEP 2 — Pull week-end state:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
-  bash scripts/alpaca.sh volume <each ticker traded this week>
+  bash scripts/alpaca.sh signals <each ticker traded this week>
   bash scripts/alpaca.sh bars <best/worst trade ticker> 35
-The `bars` call lets you look up the actual volume on the day each
-trade fired, not just today's snapshot.
+The `signals` call gives the current trend/RSI/range read for best/worst
+trades. The `bars` call lets you look up the actual volume on the day
+each trade fired.
 
 STEP 3 — Compute the week's metrics:
 - Starting portfolio (Monday AM equity)
@@ -93,20 +94,15 @@ English, with visuals. Use this template verbatim.
   ## Best trade
   **<TICKER> +X%** — <one or two sentences explaining what worked. Cite
   the news that drove it.> [<headline>](<url>)
-  ```
-  Day it moved  <scaled bar> <X.XM>
-  Average       <scaled bar> <X.XM>
-  ```
-  **<X.XX>× normal on the move** — <plain-English bucket label>.
+  <Full signal card per CLAUDE.md "Trade Signal Card" spec — current
+  state of the ticker. For the volume row, use the volume on the day
+  the trade fired (from `bars` data), not today's volume.>
 
   ## Worst trade
   **<TICKER> -X%** — <one or two sentences explaining what broke. What
   we missed.> [<headline>](<url>)
-  ```
-  Day it broke  <scaled bar> <X.XM>
-  Average       <scaled bar> <X.XM>
-  ```
-  **<X.XX>× normal on the break** — <plain-English bucket label>.
+  <Full signal card per spec, with volume row showing the volume on the
+  day the trade broke.>
 
   ## What worked
   - <bullet 1>

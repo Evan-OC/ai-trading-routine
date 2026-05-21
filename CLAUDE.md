@@ -81,22 +81,64 @@ each routine. Rules:
   - "catalyst" -> "what's driving the move"
 - Every trade gets a WHY in 2-4 sentences: what we bought, the reason,
   how it compares to peers / the sector, what would make us wrong.
-- Every trade also gets a **volume read**: today's volume (or yesterday's
-  if pre-open) vs the 30-day average, shown as a two-row unicode bar AND
-  a plain-English label. Pull the data with `bash scripts/alpaca.sh volume
-  SYM`. Translate the ratio:
+- Every trade also gets a **signal card** (7 lines) directly under the
+  trade block in the ClickUp message. Pull the data with one call:
+  `bash scripts/alpaca.sh signals SYM`. The card format:
+
+  ```
+  **Signals for <TICKER>**
+  - **Trend:** <emoji + plain-English from trend field — see table>
+  - **Momentum:** RSI <X> — <plain-English from rsi_state field>
+  - **52-week range:** <11-char bar> <X.X%> — <"near the high" / "mid range" / "near the low">
+  - **Typical daily move:** ±$<atr_14> (<atr_pct>%) — gives a sense of normal swings.
+  - **Next earnings:** <in X days / past, next on DATE / unknown> — <"event risk inside hold window" if ≤21d>
+  - **Position size:** $<cost> = <X.X>% of portfolio. (Cap is 20%.)
+  - **Volume today vs the usual:**
+    ```
+    Today    <scaled bar> <X.XM>
+    Average  <scaled bar> <X.XM>
+    ```
+    **<X.XX>× normal** — <plain-English volume bucket>
+  ```
+
+  Translation tables:
+
+  Trend (from `trend` field):
+  - `strong_uptrend`: "📈 Strong uptrend — above both the 50-day and 200-day averages."
+  - `recovering`: "🟢 Recovering — above both averages, but 50-day still below 200-day."
+  - `pullback_in_uptrend`: "↩️ Pullback within an uptrend — below the 50-day, still above the 200-day."
+  - `bouncing_off_lows`: "🔄 Bouncing off lows — above the 50-day but still below the 200-day."
+  - `weakening`: "⚠️ Weakening — below both averages, but 50-day still above 200-day."
+  - `downtrend`: "📉 Downtrend — below both averages."
+
+  RSI (from `rsi_state` field):
+  - `overbought`: "running hot, may need a breather (>70)"
+  - `bullish_momentum`: "healthy upward momentum (50–70)"
+  - `neutral`: "neutral, slight downward bias (30–50)"
+  - `oversold`: "beaten down, may bounce (<30)"
+
+  52-week range bar (scale to 11 chars): use `range_52w_pct`. Each 9.1%
+  fills one ▓. Then label: ≥75% "near the 1-year high", 25–75% "mid
+  range", <25% "near the 1-year low".
+
+  Volume ratio buckets (from `volume_ratio` field):
   - ≥ 2.0×: "unusual volume — strong conviction behind the move ⚡"
   - 1.5–2.0×: "elevated volume — meaningful interest"
   - 1.0–1.5×: "above-normal volume"
   - 0.8–1.0×: "about-normal volume"
   - 0.5–0.8×: "below-normal volume — weaker conviction"
   - < 0.5×: "very light volume — be skeptical of the move"
-  Format the visual like this (scale the longer bar to ~24 chars):
-  ```
-  Today    ████████████████████████ 89.4M
-  Average  ███████████ 40.6M
-  ```
-  Then a one-line plain-English label with the ratio and the bucket above.
+
+  At 9:30am sharp, `today_volume` is ~0 — use `prior_session_volume` vs
+  `avg_30d_volume` (yesterday's session is the relevant read).
+
+  For **next earnings**, Alpaca doesn't provide it. Look it up via
+  WebSearch in pre-market (query: "<TICKER> next earnings date") and
+  record in today's RESEARCH-LOG entry per ticker. Other routines read
+  from RESEARCH-LOG rather than re-querying.
+
+  For **position size**, compute inline from the positions endpoint
+  (`cost_basis` or `qty * avg_entry_price`) and account `equity`.
 - Cite news inline with `[source](url)` — Reuters, Bloomberg, WSJ, CNBC,
   Yahoo Finance. The user should be able to click through.
 - Use unicode bar charts for quick visuals (full block `█`, partial blocks

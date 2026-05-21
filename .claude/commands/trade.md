@@ -7,7 +7,9 @@ Execute a manual trade with full rule validation. Refuse if any rule fails.
 Args: SYMBOL SHARES SIDE (buy or sell). If missing, ask.
 
 1. Pull state: account, positions, quote SYMBOL (capture ask price P),
-   and `bash scripts/alpaca.sh volume SYMBOL` for the volume read.
+   and `bash scripts/alpaca.sh signals SYMBOL` for the full signal card
+   (trend, RSI, 52w range, ATR, volume). WebSearch SYMBOL's next earnings
+   date if not already in today's RESEARCH-LOG.
 2. For BUY, validate:
    - Total positions after fill <= 6
    - Trades this week + 1 <= 3
