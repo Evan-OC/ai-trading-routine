@@ -14,6 +14,9 @@ STEP 1 — Read memory for full week context:
 STEP 2 — Pull week-end state:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
+  bash scripts/alpaca.sh volume <each ticker traded this week>
+  bash scripts/alpaca.sh bars <best/worst trade ticker> 35
+The `bars` call gives you actual volume on the day a trade fired/broke.
 
 STEP 3 — Compute the week's metrics:
 - Starting portfolio (Monday AM equity)

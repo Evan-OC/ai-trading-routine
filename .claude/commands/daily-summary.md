@@ -15,6 +15,7 @@ STEP 2 — Pull final state of the day:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
+  bash scripts/alpaca.sh volume <each ticker that traded today + each open position>
 
 STEP 3 — Compute metrics:
 - Day P&L ($ and %) = today_equity - yesterday_equity

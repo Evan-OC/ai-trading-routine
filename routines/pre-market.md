@@ -50,6 +50,11 @@ WebSearch for each of these queries:
 Cite sources inline in the research log entry. Do NOT call any
 Perplexity wrapper — WebSearch only.
 
+For every ticker you put on the trade-idea list, ALSO pull the volume
+read (today's session hasn't started at 7am, so use prior_session_volume
+vs avg_30d_volume from the output):
+  bash scripts/alpaca.sh volume SYM
+
 STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Account snapshot (equity, cash, buying power, daytrade count)
 - Market context (oil, indices, VIX, today's releases)
@@ -94,6 +99,12 @@ Cite news inline as [source](url). Scale unicode bars so the biggest is
   S&P 500   ██ +X.X%
   ```
   **News driving it:** [<headline>](<url>), [<headline 2>](<url>)
+  **Yesterday's volume vs the usual:**
+  ```
+  Yesterday  <scaled bar> <X.XM>
+  Average    <scaled bar> <X.XM>
+  ```
+  That's **<X.XX>× normal** — <plain-English bucket label per CLAUDE.md>.
   **Plan:** Buy near $X. Safety-net (auto-sell) at $X — that caps the
   worst-case loss at ~10%. Hoping for $X (about +X%).
 

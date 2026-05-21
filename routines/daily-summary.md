@@ -32,6 +32,10 @@ STEP 2 — Pull final state of the day:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
+  bash scripts/alpaca.sh volume <each ticker that traded today>
+  bash scripts/alpaca.sh volume <each open position ticker>
+At 4pm, today_volume is the full session — direct compare to the
+30-day average.
 
 STEP 3 — Compute metrics:
 - Day P&L ($ and %) = today_equity - yesterday_equity
@@ -68,10 +72,23 @@ use your native WebSearch tool with the query "S&P 500 daily return
   Source: [<S&P source>](<url>)
 
   ## Trades today
-  <If trades happened, one block per trade:>
+  <If trades happened, one block per trade. After each trade, embed:>
+
   - **Bought <TICKER>** — N sh at $X.XX. Why: <one short sentence>.
+    ```
+    Today    <scaled bar> <X.XM>
+    Average  <scaled bar> <X.XM>
+    ```
+    **<X.XX>× normal volume** — <plain-English bucket label>.
+
   - **Sold <TICKER>** — N sh at $X.XX. Result: <±$X,XXX, ±X.X%>. Why: <one
     short sentence — "hit -7% auto-cut", "thesis broke on recall news", etc.>
+    ```
+    Today    <scaled bar> <X.XM>
+    Average  <scaled bar> <X.XM>
+    ```
+    **<X.XX>× normal volume** — <plain-English bucket label>.
+
   <If no trades:>
   - None today. <one-line reason: "Nothing met our bar", "Holding through
     Fed minutes", etc.>

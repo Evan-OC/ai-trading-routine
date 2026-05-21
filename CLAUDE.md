@@ -81,6 +81,22 @@ each routine. Rules:
   - "catalyst" -> "what's driving the move"
 - Every trade gets a WHY in 2-4 sentences: what we bought, the reason,
   how it compares to peers / the sector, what would make us wrong.
+- Every trade also gets a **volume read**: today's volume (or yesterday's
+  if pre-open) vs the 30-day average, shown as a two-row unicode bar AND
+  a plain-English label. Pull the data with `bash scripts/alpaca.sh volume
+  SYM`. Translate the ratio:
+  - ≥ 2.0×: "unusual volume — strong conviction behind the move ⚡"
+  - 1.5–2.0×: "elevated volume — meaningful interest"
+  - 1.0–1.5×: "above-normal volume"
+  - 0.8–1.0×: "about-normal volume"
+  - 0.5–0.8×: "below-normal volume — weaker conviction"
+  - < 0.5×: "very light volume — be skeptical of the move"
+  Format the visual like this (scale the longer bar to ~24 chars):
+  ```
+  Today    ████████████████████████ 89.4M
+  Average  ███████████ 40.6M
+  ```
+  Then a one-line plain-English label with the ratio and the bucket above.
 - Cite news inline with `[source](url)` — Reuters, Bloomberg, WSJ, CNBC,
   Yahoo Finance. The user should be able to click through.
 - Use unicode bar charts for quick visuals (full block `█`, partial blocks

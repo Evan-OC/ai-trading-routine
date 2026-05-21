@@ -30,6 +30,10 @@ WebSearch for each:
 
 Cite sources inline. Do NOT use Perplexity.
 
+For each trade-idea ticker, also pull volume context:
+  bash scripts/alpaca.sh volume SYM
+At 7am, today_volume is 0 — use prior_session_volume vs avg_30d_volume.
+
 STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Account snapshot (equity, cash, buying power, daytrade count)
 - Market context (oil, indices, VIX, today's releases)

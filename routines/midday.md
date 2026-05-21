@@ -32,6 +32,10 @@ STEP 1 — Read memory so you know what's open and why:
 STEP 2 — Pull current state:
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
+  bash scripts/alpaca.sh volume <each open ticker>
+At 1pm, today_volume is ~half a session — still meaningful. A ratio of
+~0.5 vs the 30-day average means today is roughly on pace; > 1.0 means
+today is already at a full normal day's volume by midday (i.e. heavy).
 
 STEP 3 — Cut losers immediately. For every position where
 unrealized_plpc <= -0.07:
@@ -67,6 +71,13 @@ triggered it. Use this template verbatim.
   - <If thesis-driven: "The reason we bought it broke — e.g. Cybertruck
     recall headline this morning means demand story is at risk." Cite news.>
   - News: [<headline>](<url>)
+  **Volume read (today so far vs the usual full day):**
+  ```
+  Today (so far)  <scaled bar> <X.XM>
+  Average day     <scaled bar> <X.XM>
+  ```
+  **<X.XX>× of a full normal day's volume by 1pm** — <"heavy, conviction
+  behind the sell-off" if >1.0; "light, watch for reversal" if <0.4>.
   **What we learned:** <one sentence — e.g. "Should have checked for recall
   headlines before entry yesterday.">
 
