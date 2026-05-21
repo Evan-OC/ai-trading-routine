@@ -578,3 +578,77 @@ TRADE or HOLD (default HOLD if no edge)
 **Alpaca API:** 403 block Day 11 — confirmed again. Zero positions. Zero orders.
 
 **Action taken:** None. No trades, no stops, no changes. Hold cash, watch CVX $187, assess NVDA tomorrow.
+
+---
+
+## 2026-05-21 — Pre-Market Research (Day 12, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,000.00 ✅ LIVE (API unblocked — first confirmed live pull since Day 0) |
+| Cash | $100,000.00 |
+| Buying Power | $200,000.00 (2x margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | **LIVE — 403 block resolved as of today** |
+
+### Market Context
+- **WTI / Brent:** WTI ~$98/bbl (dropped ~$10 on May 20 on Trump "ceasefire final stages" comments); Brent ~$105–108/bbl (fell >5% from $111) — largest single-day oil drop since war onset; Hormuz still ~2–5 ships/day but peace deal progress crushing fear premium ([Fortune](https://fortune.com/article/price-of-oil-05-19-2026/), [OilPrice.com](https://oilprice.com/))
+- **S&P 500 futures:** S&P 500 gained +1% on May 20 (NVDA beat + oil drop); futures for May 21 not yet confirmed but tone constructive ([CNBC](https://www.cnbc.com/2026/05/20/nvidia-nvda-earnings-report-q1-2027.html))
+- **VIX:** ~17.96 (+0.79%) — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:**
+  1. **Walmart Q1 FY27 earnings (BMO, 6 AM CDT / 7 AM ET call)** — consumer health barometer; consensus $174B rev / $0.65 EPS; Consumer Staples is a LEADING sector; post-print entry possible ([BusinessWire](https://www.businesswire.com/news/home/20260514910833/en/Walmart-To-Host-First-Quarter-Earnings-Conference-Call-May-21-2026))
+  2. **Deere Q2 FY26 earnings (BMO)** — EPS est. $5.81 (-12.5% YoY decline expected); Industrials sector LEADING; China summit catalyst broken but company fundamentals may stand on own ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/earnings-preview-deere-q2-earnings-140007839.html))
+  3. **NVDA post-earnings digest** — $1.87 EPS (beat $1.78 est) / $81.62B rev (beat $79.2B, +85% YoY) / Data Center $75.2B (2x YoY); Q2 guide $89.1–92.8B (beat $87.3B est); stock slid 2%+ after hours despite monster beat; Jensen Huang: "Demand has gone parabolic. Agentic AI has arrived." ([CNBC](https://www.cnbc.com/2026/05/20/nvidia-nvda-earnings-report-q1-2027.html))
+  4. **Iran-US peace deal progress** — Trump May 20 said ceasefire "in final stages"; WTI -$10 intraday; Hormuz reopening still uncertain but probability elevated; 1-page MOU being negotiated ([Wikipedia/ceasefire](https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire), [Axios](https://www.axios.com/2026/05/06/iran-us-deal-one-page-memo))
+  5. **Initial Claims + Philly Fed Manufacturing (8:30 AM ET)** — secondary; rate-path sensitivity given 30Y at 5.198%
+- **Earnings before open:** WMT, DE, RL (Ralph Lauren), ROST (Ross Stores), ZM (Zoom), DECK (Decker's) — WMT and DE are the macro-relevant prints ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260521/3))
+- **Economic calendar:** Initial Claims (8:30 AM ET), Philly Fed Manufacturing (8:30 AM ET), EIA Natural Gas Inventories; no CPI, PPI, or FOMC; light week after Monday's FOMC minutes
+- **Sector momentum YTD:**
+  - Leading: Consumer Staples (XLP), Industrials (XLI), Materials (XLB), Energy (XLE) — **Energy now threatened by oil drop; watch for reclassification**
+  - Lagging: Technology (XLK), Communications (XLC), Consumer Discretionary (XLY), Financials (XLF)
+  - Note: NVDA's monster print may begin a Tech sector re-rating; monitor 2–3 sessions ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### Trade Ideas
+
+1. **WMT (Walmart) — Consumer Staples / Post-BMO entry [#1 WATCH — NEW]**
+   - Catalyst: BMO earnings today; Consumer Staples is LEADING sector YTD; WMT is largest US retailer and consumer confidence proxy; retail sales environment was +6.07% YoY in April
+   - Entry: Only if print beats (rev >$174B, EPS >$0.65 with raised guide); wait for tape confirmation post-open, VWAP retest preferred; do NOT chase gap-open
+   - Stop: -10% trailing GTC
+   - Target: +15–20% on continued consumer resilience + sector leadership
+   - Gate: Catalyst ✓ | Sector = Consumer Staples ✓ (leading) | R:R: TBD at open price | Stop ✓ | Options: IV rank unknown; check at open
+   - Action: **PRIORITY WATCH — first viable post-API-fix entry candidate**; assess at 9:30 AM open based on print + tape
+
+2. **DE (Deere) — Industrials / Post-BMO entry [#2 WATCH — NEW]**
+   - Catalyst: BMO earnings today; Industrials sector LEADING YTD; Q2 EPS decline expected (-12.5% to $5.81) — a beat or maintained guide on declining revenue environment = positive surprise
+   - Entry: Only on beat with maintained or raised guidance; wait for VWAP retest post-open
+   - Stop: -10% trailing GTC
+   - Target: +15–20%
+   - Gate: Catalyst ✓ | Sector = Industrials ✓ (leading) | R:R: TBD | Stop ✓
+   - Action: **WATCH** — secondary to WMT; entry only on clear beat + positive tape; China catalyst broken so fundamentals must carry
+
+3. **NVDA — Post-earnings dip assessment [WATCH — NOT YET]**
+   - Catalyst: Monster beat ($1.87/$81.6B, Q2 guide $89–93B); stock down 2%+ despite best print in AI era; "sell the news" but thesis intact; agentic AI demand acceleration confirmed
+   - Barrier: XLK (Technology) sector remains **LAGGING** in YTD momentum table — stock sleeve gate fails under current rules; options gate fails (IV rank >50 post-earnings, needs 2–5 sessions to normalize)
+   - Action: **WATCH** — do NOT enter today; monitor XLK sector re-rating over next 2–3 sessions; reassess options when IV rank drops back below 50 (likely 1–2 days post-print); if XLK transitions to leading tier, NVDA becomes top priority
+   - If entry eventually unlocks: LEAPS (6–18 mo DTE, delta 0.70–0.85) preferred structure per strategy options rules
+
+### Risk Factors
+- **Iran peace deal binary** — if Hormuz fully reopens, CVX/XOM and entire Energy sector flash-crash 5–15%; oil bear case to $80s; **CVX thesis is BROKEN — remove from active watchlist**
+- **NVDA "sell the news" pattern** — fell 3 of 4 prior reports despite beats; market may use this print to rotate, not chase
+- **WMT / DE miss scenario** — if either miss, sector sentiment hurt and trade ideas invalidated; Consumer Staples and Industrials thesis at risk
+- **30Y Treasury 5.198% (19-year high)** — persistent structural headwind; Warsh hawkish Fed + no rate cuts in 2026; compresses multiples across all equities
+- **VIX 17.96 and rising (+0.79%)** — still below 25 but watch for spike if oil/peace-deal news reverses
+- **API now live** — execution risk is back (good problem to have); do not overtrade first day API works; conviction gate still rules
+
+### Decision
+**HOLD** — No new positions today at open; assess WMT and DE prints by 9:30 AM and re-evaluate.
+
+Key changes from prior sessions:
+- **CVX/XOM DEMOTED from watchlist** — oil dropped $10 on peace deal; energy thesis predicated on sustained Hormuz disruption; if deal closes, XLE could fall 10–15% rapidly; do not initiate new energy longs
+- **Alpaca API now live** — removes primary operational blocker; execution is now possible
+- **WMT is new #1 candidate** — Consumer Staples leading sector + major BMO print today; best opportunity if beats
+- **DE is new #2 candidate** — Industrials leading sector + BMO today; secondary
+- **NVDA** — massive beat but sector gate still fails; WATCH for re-rating over 2–3 sessions; most likely entry vehicle once gates clear = LEAPS
