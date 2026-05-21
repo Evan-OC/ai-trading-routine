@@ -12,10 +12,12 @@ STEP 1 — Read memory for context:
 - tail of memory/TRADE-LOG.md
 - tail of memory/RESEARCH-LOG.md
 
-STEP 2 — Pull live account state:
+STEP 2 — Pull live account state + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
 
 STEP 3 — Research market context using your native WebSearch tool. Run
 WebSearch for each:
@@ -30,6 +32,13 @@ WebSearch for each:
 
 Cite sources inline. Do NOT use Perplexity.
 
+For each trade-idea ticker (and each held ticker), pull the full signal
+card and look up earnings:
+  bash scripts/alpaca.sh signals SYM
+  WebSearch: "<TICKER> next earnings date"
+Record next earnings in RESEARCH-LOG per ticker so later routines can
+read it without re-querying.
+
 STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Account snapshot (equity, cash, buying power, daytrade count)
 - Market context (oil, indices, VIX, today's releases)
@@ -37,5 +46,7 @@ STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Risk factors for the day
 - Decision: trade or HOLD (default HOLD — patience > activity)
 
-STEP 5 — Notification: silent unless urgent.
-  bash scripts/clickup.sh "<one line>"
+STEP 5 — ClickUp briefing. Always send. Plain English, no jargon, cite
+news inline. Use the same template as `routines/pre-market.md` STEP 5 —
+the rich pre-market brief with sector scoreboard, trade ideas (with
+peer-comparison bars), risks, and a clear TRADE/HOLD decision.

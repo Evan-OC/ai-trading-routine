@@ -11,10 +11,15 @@ STEP 1 — Read memory for today's plan:
   STEPS 1-3 inline using your WebSearch tool — do NOT use Perplexity)
 - tail of memory/TRADE-LOG.md (for weekly trade count)
 
-STEP 2 — Re-validate with live data:
+STEP 2 — Re-validate with live data + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh quote <each planned ticker>
+  bash scripts/alpaca.sh signals <each planned ticker>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
+At 9:30am today_volume is ~0 — use prior_session_volume vs avg_30d_volume.
+Read next-earnings from today's RESEARCH-LOG (pre-market looked it up).
 
 STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:
@@ -37,5 +42,9 @@ If also blocked, queue the stop in TRADE-LOG as "PDT-blocked, set tomorrow AM".
 STEP 6 — Append each trade to memory/TRADE-LOG.md:
 Date, ticker, side, shares, entry price, stop level, thesis, target, R:R.
 
-STEP 7 — Notification: only if a trade was placed.
-  bash scripts/clickup.sh "<tickers, shares, fill prices, one-line why>"
+STEP 7 — ClickUp notification (only if a trade fired). Use the same rich
+template as `routines/market-open.md` STEP 7 — one "Bought <TICKER>"
+block per trade with: what the company does, why we bought it (plain
+English), peer-comparison bar chart, news citations, safety-net price,
+target, and what would make us wrong. Also send a one-line "Skipped"
+note for any planned trade that failed a rule check.

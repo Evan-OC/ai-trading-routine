@@ -30,10 +30,17 @@ STEP 1 — Read memory for today's plan:
   STEPS 1-3 inline using your WebSearch tool — do NOT use Perplexity)
 - tail of memory/TRADE-LOG.md (for weekly trade count)
 
-STEP 2 — Re-validate with live data:
+STEP 2 — Re-validate with live data + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh quote <each planned ticker>
+  bash scripts/alpaca.sh signals <each planned ticker>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY   # for SPY intraday %
+At 9:30am sharp, today_volume is ~0 — use prior_session_volume vs the
+30-day average. Read next-earnings from today's RESEARCH-LOG entry
+(pre-market already looked it up). Compute Portfolio scoreboard inputs
+per CLAUDE.md spec.
 
 STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:
@@ -56,8 +63,70 @@ If also blocked, queue the stop in TRADE-LOG as "PDT-blocked, set tomorrow AM".
 STEP 6 — Append each trade to memory/TRADE-LOG.md (matching existing format):
 Date, ticker, side, shares, entry price, stop level, thesis, target, R:R.
 
-STEP 7 — Notification: only if a trade was placed.
-  bash scripts/clickup.sh "<tickers, shares, fill prices, one-line why>"
+STEP 7 — ClickUp notification. Only if at least one trade fired. Plain
+English, every trade explained, peers shown, news cited. Use this
+template verbatim, one "Bought" block per trade.
+
+  bash scripts/clickup.sh "$(cat <<'MSG'
+  # 🔔 Trades Placed — <Mon DD>, 9:30am
+
+  <Portfolio scoreboard block per CLAUDE.md spec — label day numbers as
+  "Intraday" since we just opened.>
+
+  ## Bought <TICKER> — <N> shares at $X.XX ($X,XXX total)
+  **What this company does:** <one short sentence>
+
+  **Why we bought it:**
+  - <Driver 1 in plain English — e.g. "AI chip demand is still surging; MSFT
+    and META both raised AI spending this week">
+  - <Driver 2 — e.g. "The Tech sector is leading the market this month">
+  - <Driver 3 if relevant — recent breakout, earnings beat, etc.>
+
+  **How it compares this month:**
+  ```
+  <TICKER>  ████████████ +X.X%
+  <SECTOR>  ████ +X.X%
+  S&P 500   ██ +X.X%
+  ```
+
+  **News driving it:**
+  <2-3 headlines. Each one: bold headline in quotes, 1-2 sentence
+  plain-English summary with the substance, source link at end. Per
+  CLAUDE.md "News: summary + link" rule.>
+
+  **📊 Daily chart with moving averages and volume:**
+  ![<TICKER> chart](https://finviz.com/chart.ashx?t=<TICKER>&ty=c&ta=1&p=d&s=l)
+
+  <Full signal card per CLAUDE.md "Trade Signal Card" spec — Trend, RSI,
+  52-week range, typical daily move, next earnings (from RESEARCH-LOG),
+  position size after the buy, volume read with two-row bar.>
+
+  **Safety net:** Auto-sell set at $X.XX (10% below buy price). Worst-case
+  loss capped at $X,XXX. We don't have to babysit this.
+
+  **Hoping for:** $X (+X%) — that would be a paper gain of about $X,XXX.
+  **What would make us wrong:** <one sentence — e.g. "If NVDA misses
+  earnings tonight and the cloud-capex story cracks">
+
+  📊 [Chart](https://finance.yahoo.com/chart/<TICKER>) · [Latest news](https://finance.yahoo.com/quote/<TICKER>/news)
+
+  ---
+
+  (repeat the "Bought" block for each additional trade)
+
+  ## Where the portfolio stands now
+  - Cash left: **$X,XXX (X% of portfolio)**
+  - Open stock positions: **N of 6 allowed**
+  - Trades this week so far: **N**
+  MSG
+  )"
+
+  If a trade was SKIPPED because a rule failed, also send:
+    bash scripts/clickup.sh "⏭️ Skipped <TICKER>: <plain-English reason — e.g.
+    'would have been our 7th position, max is 6'>."
+
+  If env-var or API failure blocked execution, send instead:
+    bash scripts/clickup.sh "⚠️ Market-open blocked at 9:30am: <reason>. No trades placed."
 
 STEP 8 — COMMIT AND PUSH (mandatory if any trades executed):
   git add memory/TRADE-LOG.md

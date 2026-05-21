@@ -58,5 +58,158 @@ For market research, use Claude's native WebSearch tool. Do NOT use Perplexity.
 
 ## Communication Style
 
-Ultra concise. No preamble. Short bullets. Match existing memory file
-formats exactly — don't reinvent tables.
+Two audiences, two voices.
+
+**Chat with the user / shell output**: ultra concise. No preamble. Short
+bullets.
+
+**Memory files** (TRADE-LOG, RESEARCH-LOG, WEEKLY-REVIEW, PROJECT-CONTEXT):
+match the existing format exactly — don't reinvent tables, don't change
+headers. These are the bot's audit trail.
+
+**ClickUp notifications** (how the user actually reads what happened):
+plain English, easy to read, visually appealing. Follow the template in
+each routine. Rules:
+
+- **Every ClickUp message starts with the Portfolio scoreboard block**
+  (below). Pre-market, market-open, midday, daily-summary, weekly-review
+  — all of them lead with this block so the user always sees portfolio
+  context first.
+
+  ```
+  ## 💼 Portfolio scoreboard
+  - **Value: $XXX,XXX** — <▲/▼> ±$X,XXX <today/intraday> (**±X.X%**) · <▲/▼> ±$X,XXX since launch (**±X.X%**)
+  - **vs S&P 500 <today/intraday>:** Us ±X.X% vs SPY ±X.X% — <"we beat the market by X.X points ✅" / "we lagged by X.X points ⚠️" / "tied">
+  - **vs S&P 500 since launch:** Us ±X.X% vs SPY ±X.X% — <"we're ahead by X.X points" / "we're behind by X.X points" / "tied">
+  - **Cash: $XX,XXX (X% of portfolio)**
+
+  ```
+  <Today/Intraday>:   Us  <▓ bar ~12 chars> ±X.X%
+                      SPY <▓ bar ~12 chars> ±X.X%
+
+  Since launch:       Us  <▓ bar ~12 chars> ±X.X%
+                      SPY <▓ bar ~12 chars> ±X.X%
+  ```
+  ```
+
+  How to compute the four numbers:
+  - **Day/Intraday %**: (current_equity − yesterday_close_equity) /
+    yesterday_close_equity. Yesterday's close comes from the most recent
+    EOD snapshot in TRADE-LOG.md.
+  - **Since-launch %**: (current_equity − 100000) / 100000. Starting
+    capital is $100,000 (see PROJECT-CONTEXT.md).
+  - **SPY day/intraday %**: from a SPY quote or `bars SPY 2` (today's
+    bar vs prior close).
+  - **SPY since-launch %**: pull `bars SPY 30` (covers launch on
+    2026-05-07) and compute (current_close − 2026-05-07_close) /
+    2026-05-07_close.
+  Label as "Today" in the EOD routine, "Intraday" in pre-market,
+  market-open, and midday (the day isn't done yet).
+
+- NO trader jargon. Translate everything:
+  - "trailing stop" -> "safety-net price (auto-sell if it drops to $X)"
+  - "unrealized P&L" -> "paper gain" / "paper loss"
+  - "R:R 2:1" -> "we risk $1 to try to make $2"
+  - "IV rank" -> "options are cheap/expensive vs usual"
+  - "premium-at-risk" -> "max we can lose on this options ticket"
+  - "thesis" -> "the reason we bought it"
+  - "catalyst" -> "what's driving the move"
+- Every trade gets a WHY in 2-4 sentences: what we bought, the reason,
+  how it compares to peers / the sector, what would make us wrong.
+- Every trade also gets a **signal card** (7 lines) directly under the
+  trade block in the ClickUp message. Pull the data with one call:
+  `bash scripts/alpaca.sh signals SYM`. The card format:
+
+  ```
+  **Signals for <TICKER>**
+  - **Trend:** <emoji + plain-English from trend field — see table>
+  - **Momentum:** RSI <X> — <plain-English from rsi_state field>
+  - **52-week range:** <11-char bar> <X.X%> — <"near the high" / "mid range" / "near the low">
+  - **Typical daily move:** ±$<atr_14> (<atr_pct>%) — gives a sense of normal swings.
+  - **Next earnings:** <in X days / past, next on DATE / unknown> — <"event risk inside hold window" if ≤21d>
+  - **Position size:** $<cost> = <X.X>% of portfolio. (Cap is 20%.)
+  - **Volume today vs the usual:**
+    ```
+    Today    <scaled bar> <X.XM>
+    Average  <scaled bar> <X.XM>
+    ```
+    **<X.XX>× normal** — <plain-English volume bucket>
+  ```
+
+  Translation tables:
+
+  Trend (from `trend` field):
+  - `strong_uptrend`: "📈 Strong uptrend — above both the 50-day and 200-day averages."
+  - `recovering`: "🟢 Recovering — above both averages, but 50-day still below 200-day."
+  - `pullback_in_uptrend`: "↩️ Pullback within an uptrend — below the 50-day, still above the 200-day."
+  - `bouncing_off_lows`: "🔄 Bouncing off lows — above the 50-day but still below the 200-day."
+  - `weakening`: "⚠️ Weakening — below both averages, but 50-day still above 200-day."
+  - `downtrend`: "📉 Downtrend — below both averages."
+
+  RSI (from `rsi_state` field):
+  - `overbought`: "running hot, may need a breather (>70)"
+  - `bullish_momentum`: "healthy upward momentum (50–70)"
+  - `neutral`: "neutral, slight downward bias (30–50)"
+  - `oversold`: "beaten down, may bounce (<30)"
+
+  52-week range bar (scale to 11 chars): use `range_52w_pct`. Each 9.1%
+  fills one ▓. Then label: ≥75% "near the 1-year high", 25–75% "mid
+  range", <25% "near the 1-year low".
+
+  Volume ratio buckets (from `volume_ratio` field):
+  - ≥ 2.0×: "unusual volume — strong conviction behind the move ⚡"
+  - 1.5–2.0×: "elevated volume — meaningful interest"
+  - 1.0–1.5×: "above-normal volume"
+  - 0.8–1.0×: "about-normal volume"
+  - 0.5–0.8×: "below-normal volume — weaker conviction"
+  - < 0.5×: "very light volume — be skeptical of the move"
+
+  At 9:30am sharp, `today_volume` is ~0 — use `prior_session_volume` vs
+  `avg_30d_volume` (yesterday's session is the relevant read).
+
+  For **next earnings**, Alpaca doesn't provide it. Look it up via
+  WebSearch in pre-market (query: "<TICKER> next earnings date") and
+  record in today's RESEARCH-LOG entry per ticker. Other routines read
+  from RESEARCH-LOG rather than re-querying.
+
+  For **position size**, compute inline from the positions endpoint
+  (`cost_basis` or `qty * avg_entry_price`) and account `equity`.
+- **News: summary + link, not bare link.** For each cited headline, write
+  1-2 plain-English sentences that include the actual specifics (numbers,
+  names, dates) before the link. Format:
+  ```
+  - **"<headline>"** — <1-2 sentence summary with the substance>. [<source>](<url>)
+  ```
+  Bad: `[NVDA beats Q1](url)`. Good: `**"Nvidia tops Q1 estimates"** —
+  Nvidia reported $26B revenue vs $24.6B expected, with data-center
+  sales up 427% year-over-year. [Reuters](url)`. Sources: Reuters,
+  Bloomberg, WSJ, CNBC, Yahoo Finance, FT.
+- Use unicode bar charts for quick visuals (full block `█`, partial blocks
+  `▓ ▒ ░`). Keep bars to one line each, scale so the biggest bar is ~12
+  chars wide.
+- **Embed real charts as images, not just links.** Use markdown image
+  syntax `![alt text](url)` so ClickUp renders the chart inline. Two
+  reliable image sources:
+  - **Individual ticker chart** (daily candles + MAs + volume) via Finviz:
+    `![<TICKER> chart](https://finviz.com/chart.ashx?t=<TICKER>&ty=c&ta=1&p=d&s=l)`
+    Use this under every trade block.
+  - **Custom data chart** (e.g. portfolio vs SPY day-by-day) via QuickChart:
+    `![Us vs SPY](https://quickchart.io/chart?w=600&h=300&c={type:'line',data:{labels:[...],datasets:[{label:'Us',data:[...],borderColor:'green'},{label:'SPY',data:[...],borderColor:'blue'}]}})`
+    URL-encode the JSON config. Use this in the weekly review for a
+    real line chart, in addition to the ASCII bars.
+  Keep the unicode bar charts too — they always render even if the
+  image embeds are blocked by the user's ClickUp client. Images
+  enhance; ASCII guarantees.
+- Use comparison tables (the stock vs its sector ETF vs SPY) when the
+  number alone doesn't tell the story.
+- Emojis are fine as status markers (📈 📉 ✅ ⚠️ 🟢 🔴) — sparingly, not
+  decoration.
+- ClickUp Chat renders markdown (the wrapper sends `content_format:
+  text/md`). Headers, tables, bold, code fences all work.
+- **Dedent before sending.** Templates in routine files are indented for
+  readability inside the STEP. When you build the actual bash command at
+  runtime, every line inside the HEREDOC body must start at column 0 —
+  ClickUp's markdown renderer treats leading spaces as code-block
+  indentation and breaks headings and fenced bars.
+- No hard line cap on ClickUp messages — readability > brevity. But cut
+  any line that doesn't earn its place.

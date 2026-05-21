@@ -11,10 +11,13 @@ STEP 1 — Read memory for continuity:
 - Count TRADE-LOG entries dated today (for "Trades today")
 - Count trades Mon-today this week (for 3/week cap)
 
-STEP 2 — Pull final state of the day:
+STEP 2 — Pull final state of the day + scoreboard inputs:
   bash scripts/alpaca.sh account
   bash scripts/alpaca.sh positions
   bash scripts/alpaca.sh orders
+  bash scripts/alpaca.sh signals <each ticker that traded today + each open position>
+  bash scripts/alpaca.sh bars SPY 30
+  bash scripts/alpaca.sh signals SPY
 
 STEP 3 — Compute metrics:
 - Day P&L ($ and %) = today_equity - yesterday_equity
@@ -28,11 +31,8 @@ STEP 4 — Append EOD snapshot to memory/TRADE-LOG.md:
 | Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
 **Notes:** one-paragraph plain-english summary.
 
-STEP 5 — Send ONE ClickUp message (always, even on no-trade days). <= 15 lines:
-  bash scripts/clickup.sh "EOD MMM DD
-  Portfolio: \$X (±X% day, ±X% phase)
-  Cash: \$X
-  Trades today: <list or none>
-  Open positions:
-    SYM ±X.X% (stop \$X.XX)
-  Tomorrow: <one-line plan>"
+STEP 5 — Send ONE ClickUp message (always, even on no-trade days). Use
+the same rich EOD template as `routines/daily-summary.md` STEP 5: today's
+scoreboard, us-vs-S&P bar chart, every trade explained in plain English,
+positions table with paper gain and safety-net price, and what to watch
+tomorrow. For the S&P 500 day return, use your native WebSearch tool.
