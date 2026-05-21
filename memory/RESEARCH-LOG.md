@@ -712,3 +712,33 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+### Midday Addendum (2026-05-21, ~12:00 PM ET)
+
+**Market:** SPY $739.60 (−0.23% intraday, prior close $741.31) — broadly flat. No macro events driving tape.
+
+**Portfolio:** $100,000 cash. Zero positions. Zero orders. Day P&L: $0 (0.00%). Us +0.00% intraday vs SPY −0.23% — ahead by 0.23 points today ✅. Since launch: Us +0.00% vs SPY +1.10% — behind by 1.10 points ⚠️.
+
+**DE — Tape REJECTED entry (correct call):**
+- Prior close $560.67 → Opened $537.39 (gap DOWN 4.2%) → Now $517.78 = **−7.65% intraday**
+- VWAP today: $521.54. Stock is below VWAP — tape never confirmed. Entry condition not met. HOLD was correct.
+- Why it sold off despite massive beat: The headline EPS beat included a one-time **$272M IEEPA tariff recovery** flowing through production costs. Stripping that out, core Production & Precision Ag segment net sales fell 14% YoY with margins compressing to 15.7%. Full-year guidance maintained ($4.5–5.0B net income, Ag segment down 5–10%) — market read this as uninspiring given the beat was partly non-recurring. Construction & Forestry surged 29% but can't offset Ag core weakness. ([Alphastreet](https://news.alphastreet.com/deere-releases-q2-2026-financial-results/))
+- **Decision validated.** $20k conditional entry would be −$1,530 today if taken. Gap-down + VWAP failure = no entry.
+- **Watchlist status:** DEMOTE to WATCH/LOWER. Ag core declining; beat quality poor; no catalyst to reverse trend near-term. Reassess if stock stabilizes above $515–520 over 2–3 sessions and Ag demand narrative shifts.
+
+**WMT — HOLD confirmed correct:**
+- Prior close $130.93 → Opened $124.355 → Now $120.85 = **−7.70% intraday**
+- Volume 1.87× normal — distribution signal confirmed.
+- Why: Q2 EPS guide $0.72–$0.74 vs est $0.75 missed; full-year EPS guide also missed. Reason: "higher gas prices pinching consumers' wallets" per management. Consumer Staples thesis weakening — the same oil-price spike that crushed CVX/XOM thesis is now squeezing the consumer. ([CNBC](https://www.cnbc.com/2026/05/21/walmart-wmt-earnings-q1-2027.html), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/article/walmart-stock-falls-after-earnings-match-expectations-q2-outlook-disappoints-143704098.html))
+- **Watchlist status:** PASS for now. Guidance miss + elevated volume selloff = institutional distribution. Do not catch a falling knife. Reassess in 1–2 weeks if stock stabilizes and gas prices ease.
+
+**NVDA:** No intraday data pulled. Sector (XLK) still expected lagging. Options IV rank likely still elevated (1–2 sessions post-earnings needed to normalize). No entry today.
+
+**Watchlist priority for tomorrow:**
+1. **NVDA** — Check XLK sector re-rating and IV rank at pre-market; LEAPS structure if both gates clear
+2. **DE** — Downgraded; watch for base-building above $515 over multiple sessions before reassessing
+3. **WMT** — Pass; reassess in 1–2 weeks post-distribution
+4. **Energy (CVX/XOM)** — Still avoided; Iran peace deal progress continues
+5. **Materials/Industrials** — Scan fresh names; DE weakness may signal Industrials rotation risk
+
+**No actions taken at midday. Staying in 100% cash. Daily summary at 4pm will cover the session.**
