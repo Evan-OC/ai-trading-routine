@@ -652,3 +652,63 @@ Key changes from prior sessions:
 - **WMT is new #1 candidate** — Consumer Staples leading sector + major BMO print today; best opportunity if beats
 - **DE is new #2 candidate** — Industrials leading sector + BMO today; secondary
 - **NVDA** — massive beat but sector gate still fails; WATCH for re-rating over 2–3 sessions; most likely entry vehicle once gates clear = LEAPS
+
+---
+
+## 2026-05-21 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $100,000.00 | **Cash:** $100,000.00 | **Buying Power:** $200,000 (margin) / $100,000 (non-marginable)
+- **Positions:** None | **Open Orders:** None | **Daytrade Count:** 0
+- **API Status:** LIVE (confirmed working — Day 10)
+
+### Market Context
+- **WTI / Brent:** WTI ~$97–99/bbl (−6.55% day prior); Brent ~$104–106/bbl (−5.16%); Iran peace deal "final stages" comments driving 2nd straight session of oil declines; Hormuz reopening risk elevated ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-may-21-2026))
+- **S&P 500 futures:** Positive premarket — NVDA beat ($80B buyback + $89–93B Q2 guide) + oil drop + Iran deal progress = risk-on tone; Nasdaq futures rising ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-may-21-2026))
+- **VIX:** ~17.44 (−3.43% from prior close) — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:**
+  1. **WMT Q1 FY27 (BMO — REPORTED):** EPS $0.66 beat (est $0.65); Rev $175.7–177.75B beat (est $174.57B); Q2 guide $185.4B slightly below est; premarket −1.62% to ~$132 — market penalizing guidance miss ([Yahoo Finance / StockStory](https://finance.yahoo.com/markets/stocks/articles/walmart-nasdaq-wmt-q1-cy2026-112320359.html))
+  2. **DE Q2 FY26 (BMO — REPORTED):** EPS $6.55 MASSIVE BEAT (est $5.74, +14.1% surprise); Revenue $13.369B MASSIVE BEAT (est $11.4–11.5B, +16%+ surprise); FY2026 net income guide $4.5–5.0B; Industrials = LEADING sector ([StockTitan](https://www.stocktitan.net/sec-filings/DE/8-k-deere-co-reports-material-event-e372d7486f1a.html))
+  3. **NVDA post-earnings digest:** Trading $216–227 range today; EPS $1.87 beat, Rev $81.6B beat, Q2 guide $89–93B above est; XLK still classified as LAGGING — sector gate fails for stock sleeve; options IV rank likely elevated ([Kiplinger](https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-may-2026))
+  4. **Iran peace deal:** Trump May 20 "final stages"; WTI −$10+ since; Hormuz risk declining; Energy sector (XLE) thesis at risk — no energy longs on watchlist (correct)
+  5. **Initial Claims + Philly Fed Manufacturing (8:30 AM ET)**; PMI Composite Flash (9:45 AM ET); EIA Natural Gas (10:30 AM ET) — no CPI, PPI, or FOMC this week
+- **Sector momentum YTD (as of 5/20):**
+  - Leading: XLP (Consumer Staples), XLI (Industrials), XLB (Materials), XLE (Energy — threatened by peace deal)
+  - Lagging: XLK (23.19% YTD but momentum-lagging), XLC, XLY, XLF
+  - Monitor: XLK re-rating potential if NVDA + AI names sustain; reassess in 2–3 sessions ([Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### Trade Ideas
+
+1. **DE (Deere) — Industrials / Post-Beat Entry [#1 PRIORITY]**
+   - Catalyst: EPS $6.55 vs $5.74 est (+14.1% surprise); Revenue $13.369B vs $11.4–11.5B est (+16%+ surprise); Industrials = LEADING sector; stock down 6% last month and 15% from ATH (~$559 pre-earnings)
+   - Entry: Wait for tape at open; buy VWAP retest on confirmed gap-up; do NOT chase first-minute spike
+   - Stop: −10% trailing GTC placed immediately on fill
+   - Target: +15–20% (back toward prior ATH ~$660; ~+18% from $559 entry)
+   - Gate: Catalyst ✓ | Sector = Industrials ✓ (leading) | Beat magnitude = strong conviction ✓ | R:R ~1.8–2:1 ✓ (10% stop / 18–20% target) | Document in TRADE-LOG before order
+   - Action: **CONDITIONAL ENTRY** — strongest setup on board; assess tape at 9:30 AM; if holds above VWAP, initiate ≤20% position (≤$20k)
+
+2. **WMT (Walmart) — Consumer Staples / WATCH ONLY [#2]**
+   - Catalyst: Beat on EPS + revenue but Q2 guide light; premarket −1.62%; market penalizing guidance miss
+   - Gate: Guidance miss weakens conviction; market not rewarding beat = distribution signal
+   - Action: **HOLD** — no entry today; reassess next session if stock stabilizes and guidance concerns ease
+
+3. **NVDA — Technology / WATCH [#3]**
+   - Catalyst: Monster beat confirmed; trading $220+ today; thesis intact; $80B additional buyback authorized
+   - Gate fails: XLK still classified as lagging (stock sleeve gate fails); options IV rank elevated post-print (options gate fails)
+   - Action: **WATCH** — monitor XLK re-rating over 2–3 sessions; LEAPS structure (6–18 mo, delta 0.70–0.85) ready when IV normalizes below 50 and XLK transitions to leading tier
+
+### Risk Factors
+- **DE guidance conservative:** FY2026 Large Ag demand −15–20%; big beat may be 1-quarter anomaly; watch for gap-fill reversal if guidance disappoints at call
+- **WMT guidance miss:** Q2 rev guide $185.4B below est — consumer budget strain ("tighter budgets amid surging gas prices") may be real; Benzinga preview flagged this risk
+- **Iran peace deal binary:** Full Hormuz reopening accelerates XLE selloff 10–15%; no energy longs on watch (correct positioning); oil drop is a macro tailwind for consumer stocks
+- **VIX 17.44 and falling** — calm environment; complacency risk if Iran deal collapses and oil spikes
+- **First active trading day:** API live, $100k cash, zero positions — do not build a full book; one high-conviction entry is the correct move; conviction gate rules
+
+### Decision
+**CONDITIONAL ENTRY — DE if tape confirms at open; all others HOLD.**
+
+- **DE:** Enter if gap-up holds above VWAP on confirmed volume; max 15–20% position (≤$20k); set 10% trailing stop GTC on fill; document in TRADE-LOG before placing order
+- **WMT:** HOLD — guidance miss disqualifies as high-conviction today; reassess next session
+- **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
+- **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
+- **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
