@@ -83,3 +83,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 22 — EOD Snapshot (Day 11, Friday)
+**Portfolio:** $100,000.00 | **Cash:** $100,000.00 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** $0 (0.00%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 11 (Fri May 22, Week 2 close). Alpaca API confirmed live — 403 block fully resolved (Day 10 May 21 entry missed; last_equity confirmed $100,000 as of May 21 close). No positions held; $100,000 all cash. Pre-market research identified DE as a conditional entry (EPS beat +14%, revenue beat +16%+, Industrials = leading sector, R:R ~2:1) pending tape confirmation at open — no market-open execution occurred, entry not triggered. Trades today: 0. Trades this week (May 18–22): 0. SPY: +0.40% today, +1.93% since our May 7 launch — we are 1.93 points behind the benchmark. Week 2 ends flat at $100,000.00. Next session: Tuesday May 27 (Monday May 25 = Memorial Day, US markets closed). Priority: reassess DE setup post-earnings digestion and monitor XLK re-rating for NVDA LEAPS entry timing.
