@@ -83,3 +83,27 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 21 — EOD Snapshot (Day 10, Thursday)
+**Portfolio:** $100,000.00 | **Cash:** $100,000.00 (100%) | **Day P&L:** $0 | **Phase P&L:** $0
+
+> **API LIVE — first confirmed execution window since Day 0.** Alpaca 403 block resolved as of this session. No trades executed today.
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 10 (Thu May 21, Week 2). API unblocked — first live access since Day 0 (May 7). DE Q2 earnings: EPS $6.55 beat (est $5.74, +14.1% surprise) but beat partly inflated by $272M one-time tariff refund; core Production & Precision Ag Net Sales down 14%; FY2026 guidance held at $4.5–5.0B (not raised); stock gapped DOWN -4.2% at open ($537.39 vs $560.67 prior close) and closed -7.54% at $531.12 on 3× average volume. Conditional entry trigger required gap-UP and VWAP confirmation — tape confirmed gap-DOWN. No entry (correct). WMT guidance miss (Q2 guide $185.4B below estimates) — correctly avoided. SPY closed +0.49% cumulative for the week. Portfolio unchanged at $100,000.00.
+
+---
+
+### May 22 — EOD Snapshot (Day 11, Friday — Weekly Review)
+**Portfolio:** $100,000.00 | **Cash:** $100,000.00 (100%) | **Day P&L:** $0 | **Phase P&L:** $0
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 11 (Fri May 22, Week 2 end — weekly review day). No trades placed. No setups identified meeting the full conviction gate with API live. Portfolio unchanged at $100,000.00. Week 2 ends: 0 trades, 0.00% return, SPY +0.89% for the week and +1.93% since launch. Sector re-rating required Monday (XLE likely demotes, XLK likely promotes). See WEEKLY-REVIEW.md for full Week 2 analysis and adjustments.

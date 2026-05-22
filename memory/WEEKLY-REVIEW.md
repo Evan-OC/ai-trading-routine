@@ -101,3 +101,61 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-05-22
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $100,000.00 |
+| Ending portfolio | $100,000.00 |
+| Week return | +$0 (0.00%) |
+| S&P 500 week | +0.89% (SPY) / +0.91% (SPX) |
+| Bot vs S&P | -0.89% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*S&P 500 ref: May 15 close SPY 739.10 → May 22 close SPY 745.67 = +0.89%. Bot at $100k cash throughout. API unblocked Thu May 21.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | API blocked Mon–Wed; DE gapped -7.5% on beat Thu (tape-confirm rule correctly prevented entry); no setups Fri |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | — |
+
+### What Worked
+- DE conditional entry rule saved ~7.5%: EPS beat (+14.1%) was partly inflated by $272M one-time tariff refund; core Production & Precision Ag revenue -14%; guidance held flat; stock gapped open -4.2% at $537.39 (vs $560.67 prior close) and closed -7.54% — tape-confirmation requirement (gap-UP + VWAP hold required for entry) correctly prevented fill
+- CVX/XOM demotion (May 20) was correct: Trump "ceasefire in final stages" comments dropped WTI $10 in one session; any energy longs initiated during Weeks 1–2 would now be under water
+- WMT hold after guidance miss: Q2 revenue guide $185.4B below estimates; management flagged "tighter consumer budgets amid surging gas prices"; market penalized stock despite EPS beat — correctly avoided
+- NVDA sell-the-news discipline: XLK sector-lagging gate + 5-day pre-earnings rule prevented entry into a setup that closed -2%+ despite the strongest AI quarter ever reported
+
+### What Didn't Work
+- API blocked Mon–Wed (days 8–10): third straight week with early-week inaccessibility; 3 of 5 trading days lost to infrastructure
+- Zero trades for second consecutive week: 0.00% return vs SPY +0.89%; now 1.93 points behind SPY since launch with no positions
+- DE the only genuine entry candidate all week: structurally correct setup (Industrials leading, beat catalyst, clean R:R) but API unavailable until the tape had already confirmed a gap-down; lost the best pre-earnings window
+- No Friday setups identified: first fully live API day ended at 100% cash with no immediate entry candidates
+- Sector table not formally updated in real-time: Energy (XLE) thesis deteriorated all week as oil fell $10; Technology (XLK) quietly outperformed on NVDA; re-rating needed Monday
+
+### Key Lessons
+- **Tape confirmation is non-negotiable even on massive beats.** DE beat by $0.81 EPS (+14%) but beat was partially artificial ($272M tariff refund); core business was weakening; stock gapped down -7.5%. VWAP-confirmation rule is essential protection against "sell the news" on distorted earnings prints.
+- **Quality-of-beat check required for earnings-driven setups.** Before sizing any post-earnings position, verify the beat is organic — not driven primarily by one-time items (tariff refunds, asset sales, FX gains). One-sentence question: "Is the beat repeatable?"
+- **Two weeks in cash is active underperformance.** 0.00% vs +1.93% (SPY since launch) is a 1.93-point deficit that grows with every week of cash. API infrastructure is fixed as of May 21; the blocker is now trade selection, not execution capability.
+- **Sector re-rating requires a formal Monday step.** Energy (XLE) weakening on Iran deal; Technology (XLK) strengthening on NVDA/AI. Leading/lagging table must be formally refreshed every Monday pre-market before any gate check runs.
+
+### Adjustments for Next Week
+- **Monday sector re-rating (hard step before any gate check):** Reassess XLE (likely demote on oil drop + Iran deal) and XLK (likely promote on NVDA/AI momentum); update leading/lagging tiers accordingly
+- **NVDA LEAPS when gates clear:** Post-earnings blackout lifted; IV rank should normalize below 50 by ~May 27–28; once XLK promotes AND IV < 50, NVDA LEAPS (6–18 mo, delta 0.70–0.85) is the top options candidate — first real options trade since launch
+- **DE re-evaluation at $529:** Post-gap-down may have restored R:R (~2.5:1 at $529 with trail stop ~$476 and target ~$629 prior ATH); reassess tape stability Mon–Tue before committing
+- **Build at least one position next week:** Two weeks at $100k in a rising market is systematic underperformance. Conviction gate stands — do not force setups — but actively scan all sectors. Do not end another week at 100% cash.
+
+### Overall Grade: C
+*Process quality was solid: correctly avoided DE (-7.5%), CVX/XOM energy trap, WMT guidance miss, and NVDA sell-the-news. But two straight weeks of 0.00% return while SPY gains +1.93% since launch is not acceptable once the API is live. The infrastructure excuse expires with Week 2. Next week must produce at least one well-gated entry.*
