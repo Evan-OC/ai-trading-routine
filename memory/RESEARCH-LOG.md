@@ -712,3 +712,75 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-22 — Pre-Market Research (Day 13, Friday — market-open inline)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,000.00 (live — API working) |
+| Cash | $100,000.00 |
+| Buying Power | $200,000.00 (2x margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | **LIVE** |
+
+### Market Context
+- **WTI / Brent:** WTI ~$96.35/bbl (−2%); Brent ~$102.58/bbl (−2%) — Iran peace deal progress; Sec. Rubio cited "encouraging signs"; Supreme Leader says enriched uranium stays in Iran → not resolved but fear premium deflating ([CNBC](https://www.cnbc.com/2026/05/21/oil-price-today-iran-war-strait-hormuz-trump.html))
+- **S&P 500 / SPY:** SPY last $747.25 (prior close $742.71, intraday +0.61%); SPY since launch (May 7 close $731.53) = +2.15%; futures up — positive tone driven by oil drop + Iran deal optimism; SPX aiming for longest weekly win streak since 2023 ([Investing.com](https://www.investing.com/analysis/sp-500-pullback-looks-more-like-a-rates-problem-than-panic-200680413))
+- **VIX:** ~16.76 (−3.9%) — well below 25 threshold; no VIX-triggered restrictions; options sleeve permitted ([StreetStats](https://streetstats.finance/markets/volatility))
+- **SPY signals:** RSI 69.8 (bullish momentum), trend = strong_uptrend, 52-week range 98.7% (near record highs)
+- **Today's catalysts:** UMich Consumer Sentiment Final (10am ET); Conference Board LEI (10am ET); NY Fed Nowcast (12:45pm ET) — no major earnings today; lighter Friday session
+- **Sector momentum (live signals, May 22):**
+  - Leading: XLI (Industrials) — strong_uptrend, RSI 48 ✓; XLP (Consumer Staples) — strong_uptrend, RSI 55 ✓
+  - **Updated/Corrected:** XLB (Materials) — DOWNTREND per live signals (below both 50 & 200-day MAs, 52-week range 14%); prior YTD +22% narrative was top-of-range data; ETF now in technical downtrend → **remove from leading tier**
+  - Lagging: XLK (Technology), XLC, XLY, XLF; XLE (threatened by Iran deal + oil drop)
+- **May 21 recap:** DE fell 7.5% (to ~$517) despite massive earnings beat (EPS +14.1%, Rev +16.4%) — classic sell-the-news on 3x average volume (212,744 vs 70,693 avg); WMT fell 7.3% on light Q2 guidance; DE conditional entry trigger (gap-up above VWAP) was NOT met → no trades placed May 21
+
+### Trade Ideas
+
+1. **DE (Deere) — Industrials / Post-Beat Dip [WATCH]**
+   - Status: Fell 7.5% May 21 on earnings beat + guidance concerns; now at $525.66; above 200-day MA ($520.67) but below 50-day MA ($576.26)
+   - Catalyst: Earnings beat still documented (EPS $6.55 vs $5.74 est; Rev $13.37B vs $11.5B est; both +14-16% surprise) — durable catalyst
+   - Trend: ↩️ pullback_in_uptrend (below 50-day); RSI 32 (near oversold); prior-session volume 3.0x avg (unusual selling volume)
+   - R:R at $525.66: stop −10% = $473.09; target 52-wk high $673.87 = +$148.21 upside; R:R = 2.82:1 ✓
+   - Gate: Catalyst ✓ | Sector (XLI) ✓ | R:R ✓ | Below 50-day MA ⚠️ | Sell-the-news on 3× volume ⚠️ | Friday ⚠️
+   - **Conviction gate: NOT cleared.** 3× volume sell-off on a massive beat signals institutional distribution. Guidance weak: Large Ag demand −5 to −10%, Production & Precision Ag op profit −39%. Not high-conviction on Friday. Wait for volume normalization and stabilization before entry.
+   - Action: **WATCH** — reassess Monday pre-market; if stock holds $520-525 and volume normalizes, entry opens
+
+2. **WMT (Walmart) — Consumer Staples [PASS]**
+   - Fell 7.3% May 21 on guidance miss (Q2 EPS $0.72–0.74 vs $0.75 est; FY EPS $2.75–2.85 vs $2.92 est)
+   - Current price: ~$121.50 (bid $121.05, ask $122.00)
+   - Market explicitly punishing forward guidance; broken near-term thesis
+   - Action: **PASS** — no entry until guidance concern resolves or stock stabilizes at confirmed support
+
+3. **NVDA — Technology [WATCH]**
+   - Current price: $219.91; trend = strong_uptrend; RSI 58 (bullish momentum)
+   - Monster earnings beat (EPS $1.87 vs $1.78 est; Rev $81.6B; Q2 guide $89–93B); $80B buyback
+   - Gate fails: XLK sector still LAGGING per strategy rules (stock sleeve gate); options IV rank likely elevated post-earnings (options gate)
+   - Action: **WATCH** — monitor XLK sector re-rating over 2–3 additional sessions; LEAPS (6–18 mo, delta 0.70–0.85) preferred vehicle when gates clear (est. IV normalization 1–2 more days); reassess Monday
+
+4. **Next earnings blackout check (for options sleeve):**
+   - DE: Next ~mid-August 2026 — no blackout ✓
+   - WMT: Aug 20, 2026 — no blackout ✓
+   - NVDA: Aug 26, 2026 — no blackout until ~Aug 19 ✓
+
+### Risk Factors
+- **DE sell-the-news on 3× volume** — institutional distribution signal; guidance weak; below 50-day MA; do not chase
+- **WMT guidance miss** — consumer budget strain from gas prices flagged; broken near-term thesis
+- **XLB technical downtrend** — corrects prior research-log narrative; Materials ETF is NOT in a leading tier per live signals
+- **SPY near all-time highs (RSI 69.8, 98.7% of 52-week range)** — market overbought; elevated pullback risk
+- **Iran deal binary** — any ceasefire accelerates oil drop; energy sector at risk; correct to have no energy exposure
+- **Friday + thin volume** — worst session to initiate new positions; conviction must be exceptionally high
+
+### Decision
+**HOLD — No new positions.**
+- DE: Most compelling setup (Industrials leading, massive earnings beat, R:R 2.82:1) but sell-the-news on 3× volume removes conviction; Friday + below 50-day = wrong time to enter
+- WMT: Guidance miss = PASS
+- NVDA: Sector gate fails (XLK lagging)
+- XLB: Downtrend per live signals — corrected from prior research
+- Cash preserved at $100,000 (100%); reassess all three candidates Monday pre-market
+- If DE stabilizes $520–530 range with normalized volume Monday, strong candidate for first position
