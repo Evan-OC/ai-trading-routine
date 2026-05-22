@@ -712,3 +712,71 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-22 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $100,000.00 | **Cash:** $100,000.00 | **Buying Power:** $200,000 (margin) / $100,000 (non-marginable)
+- **Positions:** None | **Open Orders:** None | **Daytrade Count:** 0
+- **API Status:** LIVE (confirmed — Day 11, Fri May 22)
+
+### Market Context
+- **WTI / Brent:** WTI ~$96–97/bbl (Thu settled ~$96.35, down ~2%); day range $95.79–$102.61; consolidating below $100 resistance; catalyst = US-Iran draft agreement "final stages" (Trump May 20) + potential Hormuz reopening; oil down ~$10 over past 3 sessions ([FX Daily Report](https://fxdailyreport.com/wti-crude-oil-price-analysis-for-may-22-2026/), [CNBC](https://www.cnbc.com/quotes/@CL.1))
+- **S&P 500 futures:** +0.18–0.39% premarket; Polymarket 78% probability of higher open; Iran-US resolution optimism + oil retreat easing inflation fears ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52738797/sp500-may-22-open-up-or-down-polymarket-iran-deal-fed-warsh))
+- **VIX:** ~16.76 (−3.90% from prior close ~17.44; week trend: 18.17 Mon → 16.76 Fri); well below 25 threshold — no VIX-triggered restrictions ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Economic calendar today:** University of Michigan Consumer Sentiment (Final, May) 10:00 AM ET; no CPI, PPI, FOMC, or jobs data; light calendar
+- **Earnings BMO today:** No major S&P 500 names; DE and WMT absorbed yesterday (May 21)
+- **Key catalysts:**
+  1. **Iran-US peace deal** ("final stages"): Oil retreat is a macro tailwind for consumers; headwind for XLE — no energy longs on watch (correct)
+  2. **Samsung worker strike** (talks broke down May 22, strike through June 7; ~3% of global DRAM/NAND at risk): MU +3% in sympathy — memory supply disruption thesis emerging; add to Monday watchlist
+  3. **DE post-earnings digest:** EPS $6.55 beat $5.74 est (+14.1%), Rev $13.37B beat $11.4B est (+16%+); BUT stock fell 6.88–7.54% on Large Ag guidance weakness (–14% to –20% net sales, –39% operating profit); now $531.12, near 200-day MA $520.59
+  4. **WMT post-earnings digest:** Beat EPS $0.66 + Rev $175.7B; Q2 guide $185.4B below est; $175M fuel drag; CFO not passing costs; stock fell 7.11–7.27% to $121.34 on guidance miss
+  5. **NVDA post-print normalization:** Down ~1.77% today to ~$219; $80B buyback + Q2 guide $89–93B; XLK still momentum-lagging; mild profit-taking after initial gap-up
+- **Sector momentum YTD 2026:**
+  - Leading: XLP (Consumer Staples), XLI (Industrials), XLB (Materials), XLE (Energy — weakening on Iran deal)
+  - Lagging: XLK (23.19% YTD absolute but momentum-lagging vs peers)
+
+### Trade Ideas
+
+1. **DE (Deere) — WATCH / WAIT FOR CONFIRMATION [#1 PRIORITY]**
+   - Catalyst: Massive earnings beat (EPS +14.1%, Rev +16%+) but Large Ag guidance weak (–14–20%); market selling the news; post-earnings gap-down; Industrials = leading sector
+   - Current: $531.12 | 50-day MA: $577.47 | 200-day MA: $520.59 | RSI: 33.3 (approaching oversold) | ATR: $16.41 (3.09%)
+   - Setup: IF DE stabilizes above 200-day support ($520–525) over 1–2 sessions with narrowing range and declining volume → high-conviction Industrials entry; potential +8–24% to 50-day/prior ATH zone
+   - **Next earnings:** ~mid-August 2026 (~85 days) — no event risk in hold window
+   - Action: **WATCH ONLY** — do NOT enter into falling post-earnings gap; wait for stabilization signal; reassess Monday May 25
+
+2. **WMT (Walmart) — WATCH [#2]**
+   - Catalyst: EPS + Rev beat; Q2 guide light + $175M fuel cost drag; CFO not passing costs = margin squeeze signal
+   - Current: $121.34 | 50-day MA: $127.10 | 200-day MA: $114.70 | RSI: 35.2 (approaching oversold) | ATR: $3.28 (2.70%)
+   - 3.61x volume on selloff = distribution confirmed; Consumer Staples = leading sector
+   - **Next earnings:** August 19, 2026 (89 days) — no event risk in hold window
+   - Action: **HOLD** — guidance miss disqualifies today; reassess next session if stabilizes above $118
+
+3. **NVDA — WATCH [#3]**
+   - Catalyst: EPS $1.87 beat, Rev $81.6B beat, Q2 guide $89–93B; $80B buyback; 14 consecutive sequential revenue growth quarters
+   - Current: $219.47 | 50-day MA: $196.16 | 200-day MA: $186.85 | RSI: 57.7 (bullish) | ATR: $7.64 (3.48%)
+   - Gate fails: XLK momentum-lagging (sector gate fails, stock sleeve); options IV rank elevated post-print
+   - **Next earnings:** August 26, 2026 (96 days) — no event risk
+   - Action: **WATCH** — LEAPS preferred (6–18 mo, delta 0.70–0.85); reassess Monday when IV normalizes and XLK classification re-evaluates
+
+4. **MU (Micron) — NEW FLAG for Monday**
+   - Catalyst: Samsung worker strike through June 7 (~3% global DRAM/NAND at risk); MU +3% in sympathy; memory supply disruption thesis
+   - Action: Pull signals + earnings date Monday before evaluating
+
+### Risk Factors
+- **Falling-knife risk:** DE and WMT both fell 7% on heavy volume post-earnings; entering too early risks catching a sustained downtrend
+- **Iran binary:** Full Hormuz opening = additional XLE selloff 10–15%; also validates consumer spending recovery (bullish WMT longer term)
+- **UMich Consumer Sentiment 10am:** If disappoints (gas prices / budget stress per WMT CFO), could re-pressure WMT and consumer names
+- **VIX complacency:** 16.76 and declining; any Iran-deal reversal + oil spike = VIX toward 20+ quickly
+- **Friday light-volume:** Low participation = moves less trustworthy; any DE/WMT "stabilization" on thin Friday volume doesn't count as confirmation — wait for Monday tape
+- **SPY since-launch gap:** 11 days in, zero trades, SPY +1.53% ahead; urgency to deploy rising but patience > forced entries
+
+### Decision
+**HOLD — No new positions today.**
+- **DE:** WATCH above 200-day MA ($520.59); first stabilization candle + declining volume = Monday entry trigger
+- **WMT:** WATCH above $118; reassess next session
+- **NVDA:** WATCH; reassess Monday after IV normalizes
+- **MU:** Add to Monday watchlist — pull signals then
+- Priority order for next entry: DE > WMT > NVDA > MU
