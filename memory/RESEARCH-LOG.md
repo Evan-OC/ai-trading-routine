@@ -712,3 +712,102 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-25 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $100,000.00 | **Cash:** $100,000.00 | **Buying Power:** $200,000 (margin) / $100,000 (non-marginable)
+- **Positions:** None | **Open Orders:** None | **Daytrade Count:** 0
+- **API Status:** LIVE (confirmed working)
+- **Note:** No trades executed May 21-22 despite CONDITIONAL ENTRY on DE — post-earnings sell meant tape did not confirm gap-up at open. DE dropped from ~$559 area to $529.15 by May 22 close.
+- **Note:** Today is Memorial Day (US market CLOSED). Next open: Tuesday May 26.
+
+### Market Context
+- **WTI / Brent:** WTI ~$98/bbl; Brent ~$105/bbl — elevated but Iran peace-deal chatter capping upside ([Investing.com](https://www.investing.com/commodities/crude-oil-historical-data))
+- **S&P 500:** Closed at all-time highs (DJIA + Equal Weight both ATH) heading into the holiday weekend; risk-on tone driven by Iran talks + NVDA earnings beat ([CNBC](https://www.cnbc.com/2026/05/22/stock-market-next-week-outlook-for-may-25-29-2026.html))
+- **VIX:** 16.70 (Fri May 22 close) — calm, well below 25 threshold; all trading sleeves fully open ([TradingEconomics](https://tradingeconomics.com/united-states/cboe-volatility-index-vix-fed-data.html))
+- **Week's catalysts:**
+  1. Consumer Confidence: Tue May 26 10am ET
+  2. Salesforce (CRM) earnings: Wed May 27 AMC — key tech sector read
+  3. Core PCE April + GDP Q1 revision: Thu May 28 8:30am ET — macro landmine
+  4. Dell, Costco, Best Buy earnings: Thu May 28 AMC
+  5. Kevin Warsh sworn in as new Fed Chair — hawkish reputation; watch statements
+- **Sector momentum (recent flow, May 2026):**
+  - Leading: XLI (Industrials), XLB (Materials) +22% YTD, XLP (Consumer Staples), XLE (Energy)
+  - Lagging / rotation out: XLK (tech, +22.6% YTD but recent money rotating away), XLC, XLY
+  - Key signal: breadth expanding, mega-cap tech selling down, money moving into cyclicals/defensives ([Benzinga](https://www.benzinga.com/markets/equities/26/05/52631836/sp500-momentum-rally-historical-analysis-goldman-sachs-2026))
+
+### Ticker Research
+
+**DE — $529.26 (May 22 close)**
+- Trend: pullback_in_uptrend | RSI: 32.9 (neutral/near-oversold) | 52w pct: 39.8% (mid range)
+- Post-earnings selling: Q2 beat EPS $6.55 vs $5.74 est (+14.1%); Revenue $13.37B vs $11.4B est (+16.4%); BUT $272M tariff refund inflated result per TIKR analysis; FY2026 Large Ag guide -15-20%
+- 200-day MA support: $520.68 — critical level; stop-loss below this
+- **Next earnings: ~August 2026 (Q3 FY2026 — no exact date yet)** [MarketBeat](https://www.marketbeat.com/stocks/NYSE/DE/earnings/)
+- Prior session volume 110,619 vs avg 70,991 = 1.56× normal
+
+**NVDA — $215.34 (May 22 close)**
+- Trend: strong_uptrend (above both MAs: 50d $196.80, 200d $187.03) | RSI: 53.7 (bullish momentum) | 52w pct: 80.3% (near high)
+- Q1 beat: $81.6B rev, $1.87 EPS, $89-93B Q2 guide; $80B buyback authorized
+- 8.7% off May 14 ATH ($235.74); RSI cooled to healthy 53.7
+- Sector gate STILL FAILS: XLK classified as lagging in recent momentum data
+- CRM earnings Wed May 27 AMC is the sector gate read — beat required for XLK re-rating
+- **Next earnings: August 26, 2026** [MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/NVDA/earnings/)
+- Prior session volume 4,838,641 vs avg 4,364,339 = 1.11× normal
+
+**WMT — $120.26 (May 22 close / $120.27 May 24)**
+- Trend: pullback_in_uptrend (above 200d $114.79, below 50d $126.99) | RSI: 33.8 (near oversold)
+- Post-earnings selling: beat EPS $0.66 est; rev $177.8B beat; but Q2 guide light ($185.4B vs est); market penalizing valuation (P/E 48×)
+- Analyst avg 12-month target: $137.81 (+14.6% from $120)
+- **Next earnings: August 20, 2026** [MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/WMT/earnings/)
+- Prior session volume 1,051,260 vs avg 625,705 = 1.68× normal (elevated — post-earnings selling)
+
+**CRM — Earnings Wed May 27 AMC**
+- Down ~30% YTD; Q1 FY2027 cons: EPS $3.13, rev ~$11.06B; 35/38 analysts raised estimates
+- Key watch for Agentforce paid adoption acceleration
+- $25B buyback announced — management confident
+- **NO options premium buying** within 5 trading days of May 27 earnings (window: May 21-28)
+- [Salesforce IR](https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-First-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx)
+
+### Trade Ideas
+
+1. **DE (Deere) — CONDITIONAL WATCH / Potential Tuesday Entry [#1]**
+   - Catalyst: Post-earnings oversell at 200-day MA support; RSI near oversold; Industrials = leading sector
+   - Entry trigger: Tuesday open above $520 (200-day) + volume ≥ 1.5× normal; buy on VWAP retest, not first-minute spike
+   - Stop: 10% trailing GTC from entry (~$476 if entry $529)
+   - Target: $635+ (near prior ATH ~$674 area); R:R = ($635-$529) / ($529-$476) = $106 / $53 = 2.0:1 ✓ (barely meets gate)
+   - Gate check: Catalyst ✓ | Industrials = Leading ✓ | RSI near oversold ✓ | R:R = 2:1 ✓ | Risk: tariff-inflated beat; if $520 breaks, thesis fails immediately
+   - Max size: ≤20% ($20k / ~38 shares)
+   - Action: CONDITIONAL ENTRY if Tuesday tape confirms
+
+2. **NVDA (Nvidia) — WATCH ONLY [#2]**
+   - Catalyst: Strong earnings beat + $80B buyback + RSI cooled to 53.7 from overbought; stock 9% off ATH
+   - Sector gate: XLK STILL LAGGING — fails sector confirmation gate
+   - Trigger for entry: CRM beats Wed May 27 AMC → XLK re-rates → NVDA LEAPS become #1 priority
+   - Structure when ready: LEAPS (6-18 mo, delta 0.70-0.85); or stock sleeve ≤20%
+   - Next earnings Aug 26 — options expiring before then avoid earnings risk
+   - Action: WATCH — do not enter until sector gate clears
+
+3. **WMT (Walmart) — WATCH ONLY [#3]**
+   - Oversold bounce candidate near 200-day MA support
+   - Consumer Staples = leading sector ✓ but: guidance miss; valuation concern (P/E 48×); no near-term catalyst
+   - Action: WATCH only; no catalyst to enter now
+
+### Risk Factors
+- **Core PCE / GDP revision Thu May 28** — hot inflation print spikes VIX, compresses multiples across board
+- **Warsh hawkish surprise** — new Fed Chair unknown policy direction; hawkish statement at these ATH levels = bad
+- **CRM miss Wed** — confirms tech rotation not done; XLK sector gate stays closed for entire week
+- **Iran deal collapse** — WTI $98 spikes back to $110+; consumer spending headwind; VIX spike
+- **DE 200-day break** — if $520.68 fails on Tue open, post-earnings selling accelerates; thesis fails
+- **VIX 16.70, market at ATH** — complacency risk if macro surprise arrives
+
+### Decision
+**HOLD for now (holiday) — CONDITIONAL ENTRY on DE Tuesday if tape confirms.**
+
+Priority for Tuesday May 26:
+1. DE — watch first 30 min; only enter if holds above $520 with volume ≥ 1.5× avg
+2. NVDA — only enters if CRM beats Wed AND XLK re-rates; structure = LEAPS
+3. WMT — pass for now; no catalyst
+4. All others — patience > activity; one clean gated entry beats forcing the watchlist
