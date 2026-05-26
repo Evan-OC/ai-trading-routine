@@ -712,3 +712,77 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-26 — Pre-Market Research (Day 15, Tuesday — first day back from Memorial Day)
+
+### Account Snapshot
+- **Equity:** $100,000.00 | **Cash:** $100,000.00 | **Buying Power:** $200,000 (margin) / $100,000 (non-marginable)
+- **Positions:** None | **Open Orders:** None | **Daytrade Count:** 0
+- **API Status:** LIVE (balance_asof: 2026-05-22)
+
+### Market Context
+- **WTI / Brent:** WTI ~$92.85/bbl, Brent ~$98.11/bbl — small bounce (+0.9%) after prior week's 8–10% plunge on Iran peace-deal optimism. Talks ongoing; Sec. Rubio says "good signs" but Hormuz toll dispute remains unresolved. ([CNBC oil/Iran](https://www.cnbc.com/2026/05/26/oil-prices-today-brent-wti-iran-trump-hormuz.html), [Axios Iran talks](https://www.axios.com/2026/05/24/oil-prices-iran-war-hormuz-strait-trump-tehran-peace-talks))
+- **S&P 500 futures:** +0.54% — positive return from 3-day weekend; SPX hit record close 7,473.47 on May 22 (8th consecutive weekly gain). 91% Polymarket probability of a higher open. ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52769764/sp500-may-26-open-up-or-down-polymarket-iran-talks-oil-prices), [Schwab market open](https://www.schwab.com/learn/story/stock-market-update-open))
+- **VIX:** 16.68 (−0.12%) — well below 25; no VIX-triggered restrictions. Normal-to-calm environment.
+- **Today's catalysts:**
+  1. **Consumer Confidence (10am ET)** — Conference Board monthly release. Michigan Consumer Sentiment fell to a record low of 44.8 in May (revised from 48.2); budget pressure from elevated gas prices ongoing. Inflation expectations: year-ahead 4.8%, long-run 3.9% (highest in years). ([AimsFX](https://aimsfx.com/2026/05/22/us-consumer-confidence-declines-in-may-2026-amid-rising-inflation-expectations/))
+  2. **NVDA post-earnings consolidation** — Reported May 21: EPS $1.87 beat ($1.78 est), Rev $81.62B beat ($79.2B est), Q2 guide $89–93B above est, $80B buyback authorized. Stock fell −3.6% in two post-print sessions ("sell the news"). Now at $215.34 — potential re-entry level. ([Motley Fool NVDA](https://www.fool.com/investing/2026/05/26/heres-what-i-think-is-going-on-with-nvidia-stock-a/), [Intellectia NVDA](https://intellectia.ai/blog/nvidia-earnings-report-may-2026))
+  3. **Dell (DELL) earnings May 28 BMO** — analysts expect ~50% YoY revenue growth on AI server demand; potential ±10% stock move; watch for broader AI-hardware sector signal. ([Market Chameleon](https://marketchameleon.com/articles/b/2026/5/14/dell-fiscal-2027-earnings-release-may-28-preview))
+  4. **Iran peace talks ongoing** — WTI rebounded slightly; full Hormuz reopening still unclear; energy sector remains binary / volatile. ([Wikipedia Hormuz crisis](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis))
+  5. **Week ahead:** New Home Sales May 27, GDP Q1 2nd estimate + PCE May 28, no FOMC this week.
+- **Sector momentum:**
+  - **XLK RECLASSIFIED TO LEADING** — up 10.6% MTD May, ONLY sector beating S&P 500's +2.9% MTD; NVDA and AVGO driving AI/chip wave. This reverses the "XLK lagging" classification from prior sessions. ([Motley Fool sectors](https://www.fool.com/investing/2026/05/23/the-sectors-leading-the-market-into-the-final-days/), [Dispersion Brief](https://currentlogic.substack.com/p/dispersion-brief-may-14-2026))
+  - YTD leaders: Energy +34.5% (stalling, oil down), Tech +22.3%, Staples/Industrials/Materials +9–11%
+  - May laggards: Energy (oil -8% this month), Utilities (worst in May), XLC, XLY, XLF
+
+### Ticker Signals
+
+**NVDA** — last_price=$215.34 | trend=strong_uptrend (MA50=$196.80, MA200=$187.03) | RSI=53.7 (bullish_momentum) | range_52w_pct=80.3% (near high, ATH=$236.54) | ATR=$7.53 (3.50%) | next_earnings=2026-08-26 (92 days, no event risk) | prior_session_volume=4,838,641 vs avg_30d=4,364,339 (1.11× — above-normal)
+
+**DE** — last_price=$529.26 | trend=pullback_in_uptrend (MA50=$576.33, MA200=$520.68) | RSI=32.9 (neutral/near-oversold) | range_52w_pct=39.8% (mid range) | ATR=$16.02 (3.03%) | next_earnings=unknown (Deere typically reports Aug/Nov) | prior_session_volume=110,619 vs avg_30d=70,991 (1.56× — elevated, post-earnings)
+
+**AVGO** — last_price=$414.01 | trend=strong_uptrend (MA50=$377.01, MA200=$349.83) | RSI=53.1 (bullish_momentum) | range_52w_pct=86.9% (near high, ATH=$442.30) | ATR=$14.40 (3.48%) | next_earnings=2026-06-03 (8 days, 6 trading days — within premium restriction zone by Wed) | prior_session_volume=647,117 vs avg_30d=605,425 (1.07× — about-normal)
+
+**SPY** — last_price=$745.67 (May 22 close) | trend=strong_uptrend (MA50=$696.63, MA200=$678.83) | RSI=69.0 (bullish_momentum, near overbought) | range_52w_pct=97.8% (near ATH=$749.47) | futures +0.54% pre-market
+
+### Trade Ideas
+
+1. **NVDA (stock) — Technology / CONDITIONAL ENTRY [#1 PRIORITY]**
+   - Catalyst: XLK reclassified to LEADING (+10.6% MTD = only sector beating S&P). Post-earnings "sell the news" dip at $215 creates better entry than chasing the print. $80B buyback provides floor. Q2 guide $89–93B (best quarter in company history ahead). No earnings risk for 92 days (next: Aug 26).
+   - Entry: $215–218 zone at/near VWAP at open; do NOT chase >$220 pre-market
+   - Stop: 10% trailing GTC on fill immediately; manual cut at −7% = $200.27 if trail delayed
+   - Target: $255 (+18.4%) — break above prior ATH $236.54 then extend to $255 on AI-cycle momentum
+   - R:R: vs 7% stop ($200.27) = 18.4% / 7% = 2.63:1 ✓ (entry checklist: ≥2:1 required)
+   - Position: ≤15% ($15,000 = ~70 shares at $215)
+   - Gate check: Sector LEADING ✓ | Strong uptrend ✓ | Bullish RSI ✓ | Catalyst named ✓ | No near-term earnings ✓ | R:R 2.63:1 ✓ | Stop defined ✓
+   - Action: **CONDITIONAL ENTRY** — initiate if SPY opens positive AND NVDA holds above $212 at the bell; pause if Consumer Confidence at 10am surprises badly to downside
+
+2. **DE (stock) — Industrials / DEMOTED TO WATCH (was #1 last session)**
+   - Context: Massive Q2 beat ($6.55 EPS vs $5.74 est, Rev $13.4B vs $11.5B est) — market sold it anyway. Stock now −7.5% on the week, −10.2% MTD.
+   - Signals: Below MA50 ($576), barely above MA200 ($521). RSI 32.9 = neutral/near-oversold. Pattern breaks conviction: market absorbed a 14% earnings surprise and still distributed.
+   - Sector: Industrials +9–11% YTD but fading in May; Tech has stolen the leadership mantle.
+   - Gate fails: Stock below 50-day MA (fails "trend + momentum" standard for stock entry). Sell-the-news = distribution signal.
+   - Action: **WATCH** — no entry; wait for price to reclaim MA50 ($576) on volume before re-evaluating. At $529, too much repair needed.
+
+3. **AVGO (stock / options) — Technology / WATCH PRE-EARNINGS**
+   - Catalyst: AI infrastructure play, Wells Fargo upgrade $545 PT; XLK leading; strong uptrend; RSI healthy.
+   - Gate fails: Earnings June 3 (6 trading days). No premium buying within 5 trading days (violated by Wed May 28). IV likely elevated pre-event. Stock at 86.9% of 52-week range = near ATH = less margin of safety.
+   - Action: **WATCH** — do not enter stock or options before June 3 earnings. Post-beat, reassess immediately for LEAPS structure (6–18 mo DTE, delta 0.70–0.85) once IV crushes. This is likely the best options setup of the season if it beats.
+
+### Risk Factors
+- **Consumer Confidence miss (10am ET)** — Michigan fell to record-low 44.8; if Conference Board confirms deteriorating consumer health, market could pull back; hold NVDA entry until data clears
+- **NVDA sell-the-news continuation** — stock already −3.6% post-earnings; AI competition narrative (AMD MI300, Amazon Trainium, Google TPU) could weigh further
+- **Iran deal collapse** — talks still fluid; Hormuz toll dispute unresolved; oil spike would hit VIX and trigger VIX>25 rules (no new options, stops tighten to 7%)
+- **Dell earnings May 28** — miss or guidance cut would pressure AI-hardware complex and potentially stall XLK momentum
+- **SPY RSI 69.0** — approaching overbought; 8-week win streak; short-term mean-reversion risk elevated
+
+### Decision
+**CONDITIONAL ENTRY — NVDA at open if SPY positive and NVDA holds $212+. All others HOLD.**
+
+Key changes from May 21 session:
+- **XLK RECLASSIFIED TO LEADING** — removes the key sector gate that blocked NVDA in prior sessions. Biggest change.
+- **NVDA post-earnings consolidation at $215** — better entry than $220+ post-print; $80B buyback + Q2 guide provide structural support
+- **DE DEMOTED** — sell-the-news on massive beat = distribution signal; stock below MA50; Industrials momentum fading vs. Tech in May
+- **AVGO = WATCH** — ideal post-earnings candidate for LEAPS, but too close to June 3 event for any entry now
