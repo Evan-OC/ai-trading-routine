@@ -83,3 +83,32 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 26 — Trade Entry + Midday Snapshot (Day 15, Tuesday — first post-Memorial Day session)
+
+#### Open Position: GOOGL (Alphabet / Google)
+| Field | Value |
+|-------|-------|
+| Entry Date | 2026-05-26 |
+| Symbol | GOOGL |
+| Shares | 51 |
+| Avg Entry Price | $384.94 |
+| Total Cost Basis | $19,632.17 (19.6% of portfolio) |
+| Sleeve | Equity core |
+| Thesis | AI infrastructure + cloud acceleration. Q1 FY2026 beat: rev $109.9B (+22% YoY), EPS $5.11 vs $2.63 est; Cloud backlog doubled to $462B. XLK sector re-rating underway post-NVDA Q1 beat. Confirmed strong uptrend: price $384 > 50d MA $342 > 200d MA $297. Entry on post-holiday gap-up continuation. |
+| Invalidation | Stock closes below $360 (trend break); EU antitrust escalation; Cloud growth deceleration. |
+| Trailing Stop | 10% GTC placed 2026-05-26 ~1:48 PM ET |
+| Stop Order ID | d73efc76-6914-49c5-9e34-24b8fbf722fe |
+| Current Stop Price | $350.33 (HWM $389.26) |
+| Target | +15–20% (~$443–$462) |
+
+#### Midday Snapshot — 1:00 PM ET
+**Portfolio:** $100,069.13 | **Cash:** $80,367.83 (80.3%) | **Intraday P&L:** +$69.13 (+0.07%) | **Phase P&L:** +$69.13 (+0.07%)
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Stop | Status |
+|--------|--------|-------|---------|----------------|------|--------|
+| GOOGL | 51 | $384.94 | $386.26 | +$67.09 (+0.34%) | $350.33 | 📈 |
+
+**Actions:** None. No position at −7% (cut rule). No position at +15%/+20% (tighten rule). Thesis intact — no breaking news. EU antitrust fine (small, known risk). XLK MACD turned negative May 19 — yellow flag on sector momentum, not a thesis break.
