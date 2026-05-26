@@ -83,3 +83,29 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### 2026-05-26 — Trade Entry (Day 14, Tuesday — first trade since launch)
+
+**Buy GOOGL — 51 shares @ $384.94 avg — $19,632 cost (19.6% of equity)**
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-05-26 |
+| Ticker | GOOGL (Alphabet Inc.) |
+| Side | Buy |
+| Shares | 51 |
+| Avg Entry Price | $384.94 |
+| Stop Level | $346.31 (10% trailing GTC, Alpaca order d73efc76; trails up as price rises) |
+| Cost Basis | $19,632.17 |
+| Position % | 19.6% of $99,986 equity |
+| Sector | XLC (Communication Services) — recovering trend, #1 YTD sector ~+28% |
+| Individual Trend | strong_uptrend (price $384.81 > MA50 $342.79 > MA200 $297.14) |
+| Catalyst | NVDA Q1 FY27 earnings beat (May 20, 2026) — data center revenue +85% YoY, Q2 guide $89–93B; confirms AI hyperscaler capex acceleration; Google Cloud is direct beneficiary |
+| Thesis | AI spending is accelerating ("demand gone parabolic" — Jensen Huang May 20). Google Cloud is the #3 hyperscaler and growing fastest in % terms. Alphabet's AI search (Gemini) and cloud infrastructure sit at the center of the AI buildout. Stock is in a confirmed strong uptrend, RSI 58 (healthy momentum), and GOOGL has outperformed SPY +9.9% vs +4.8% over the last 30 days. |
+| Target | $461.93 (+20%); paper gain ~$3,926 |
+| R:R | 2:1 (10% risk / 20% target) |
+| Invalidation | Break below 50-day MA ($342.79) or reversal of AI hyperscaler capex thesis |
+| Daytrade Count | 1 of 5 (rolling 5 business days) |
+| Trades This Week | 1 |

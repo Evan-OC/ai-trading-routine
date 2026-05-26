@@ -712,3 +712,64 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-26 — Pre-Market Research (Day 14, Tuesday)
+
+### Account Snapshot
+- **Equity:** $99,986.00 | **Cash:** $80,367.83 | **Buying Power:** $180,354 (margin) / $90,177 (non-marginable)
+- **Positions:** GOOGL ×51 @ $384.94 avg (entered today) | **Open Orders:** 10% trailing stop GOOGL GTC ($346.31 initial) | **Daytrade Count:** 1
+- **API Status:** LIVE — Day 14 (first session after Memorial Day weekend)
+
+### Market Context
+- **VIX:** ~16.7 (range 16.56–16.94) — well below 25 threshold; no restrictions; options sleeve open
+- **S&P 500 futures:** Positive pre-open — SPX +0.71%, NDX +1.24%, Dow +0.41%; Nasdaq leading; risk-on tone
+- **Memorial Day:** Markets closed Mon May 25; today is first session of the week
+- **Kevin Warsh sworn in as Fed Chair:** Hawkish risk — first policy remarks could whipsaw rates and growth stocks
+- **Iran-US talks:** Progress on deal; Hormuz sticking point; if resolved = oil bearish / risk-on equity positive
+- **30-year Treasury:** Near 19-year high (~5.2%) — structural headwind for long-duration growth stocks
+- **Sector momentum (Alpaca trend classification as of 2026-05-26):**
+  - Strong uptrend: XLI (RSI 54.5, 85.9% of 52w range), XLP (RSI 52.6, 62.6%), XLRE (RSI 61.4, 99.1%)
+  - Recovering: XLC (RSI 46.7, 76.3%), XLV (RSI 59.7, 65.3%)
+  - Bouncing off lows: XLK (RSI 75.2, 31.5%), XLE (RSI 54.0, 31.5%), XLF (RSI 58.4, 51.2%), XLY (RSI 57.6, 10.3%), XLB (RSI 49.4, 15.1%)
+  - YTD leaders per external data: XLC ~+28%, XLK ~+25%, XLI ~+20%
+
+### Today's Catalysts
+1. **AZO (AutoZone) BMO:** EPS $38.07 beat (est $36.65); revenue $4.84B slight miss (est $4.88B); same-store +4.1% — mixed
+2. **ZS (Zscaler) after close:** Cloud/cybersecurity read-through
+3. **NVDA (reported May 20):** EPS $1.87 beat, Rev $81.6B (+85% YoY data center), Q2 guide $89–93B; "demand gone parabolic; agentic AI arrived" — AI hyperscaler spend confirmed
+4. **Warsh Fed Chair oath (today):** First remarks on policy; hawkish risk for growth names
+
+### Earnings Research
+- **GOOGL:** Next earnings expected ~late July 2026 (Q2 FY26 ends June 30; Alphabet reports ~3–4 weeks after). Estimated July 22–29, 2026 (~56–63 days away). No 5-trading-day earnings window concern.
+
+### Trade Ideas
+
+1. **GOOGL (Alphabet) — XLC / Long [EXECUTED at open]**
+   - Catalyst: NVDA Q1 FY27 beat (May 20) confirmed AI hyperscaler spend acceleration (+85% YoY data center, Q2 guide $89–93B); Google Cloud is a direct AI infrastructure beneficiary; Alphabet is a top-3 cloud provider and AI search leader
+   - Entry: $384.94 avg (51 shares, $19,632 cost basis, 19.6% of equity)
+   - Stop: $346.31 initial (10% trailing GTC, order d73efc76)
+   - Target: $461.93 (+20%); paper gain ~$3,926
+   - R:R: 2:1 (10% stop / 20% target)
+   - Gate: Catalyst ✓ | Sector XLC recovering (upper half, #1 YTD) ✓ | GOOGL individual strong_uptrend ✓ | RSI 58.7 ✓ | Not chasing gap-up ✓ | PDT count OK (1/5) ✓
+   - Peer comparison (30 days): GOOGL +9.9% vs XLC −0.5% vs SPY +4.8% — GOOGL outperforming both sector and market
+
+2. **MU (Micron) — XLK / SKIPPED**
+   - Reason: +8.3% gap-up at open; RSI 72 (overbought); at 99.6% of 52-week high — chasing gap-up rule violation; XLK sector "bouncing_off_lows" (not leading tier by trend classification)
+
+3. **META (Meta Platforms) — XLC / SKIPPED**
+   - Reason: Individual stock in downtrend (below both MAs, 50-day below 200-day) — trend gate fails despite sector leadership
+
+4. **DE (Deere) — XLI / DEFERRED**
+   - Reason: Stock fell 7.54% post-earnings on May 21 despite massive beat (EPS $6.55 vs $5.74, Rev +16%) due to conservative FY2026 Large Ag guidance (−15–20% volume). Market rejected the catalyst. Individual stock in pullback_in_uptrend; RSI 32.4 (near oversold) but no fresh catalyst. Watch for stabilization above 200-day MA ($520.79) before reassessing.
+
+### Risk Factors
+- **Warsh hawkish remarks:** Growth stocks (GOOGL) are rate-sensitive; hawkish signals = XLC/tech headwind
+- **Iran deal progress:** Risk-on positive if confirmed; no direct GOOGL impact
+- **30Y at 5.2%:** Structural multiple compression drag on GOOGL
+- **Post-holiday thin liquidity:** Wide bid-ask spreads observed early session (paper trading fill simulation issues at open)
+- **GOOGL MTD flat (−0.2%):** Stock underperformed SPY (+4%) in May; 30-day (+9.9%) shows underlying strength; AI re-rating thesis intact
+
+### Decision
+**EXECUTED — GOOGL ×51 @ $384.94 avg | 10% trailing stop GTC at $346.31 | Cost $19,632 (19.6% of equity)**
