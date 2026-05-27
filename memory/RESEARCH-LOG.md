@@ -712,3 +712,91 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-27 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $100,084.39 | **Cash:** $80,367.83 (80%) | **Buying Power:** $180,452.22 (margin)
+- **Positions:** GOOGL 51 shares @ avg $384.94, current $386.60 pre-market (−0.59%), unrealized +$84.39 (+0.43%)
+- **Open Orders:** 1 × GOOGL trailing stop GTC at $350.33 (10% trail, HWM $389.26)
+- **Daytrade Count:** 0
+
+### Market Context
+- **WTI / Brent:** WTI ~$90–94/bbl; Brent ~$99.18/bbl — Iran retaliation threat (May 26 overnight) re-injected risk premium after brief peace-deal optimism; oil back up ~3%+ from prior lows ([CNBC](https://www.cnbc.com/2026/05/26/oil-prices-today-brent-wti-iran-trump-hormuz.html), [Fortune](https://fortune.com/article/price-of-oil-05-26-2026/))
+- **S&P 500 futures:** ES +0.37% (~7,564) — Iran talks also described as "proceeding nicely"; AI spending enthusiasm; S&P and Nasdaq closed at fresh record highs Tuesday; mild risk-on pre-open ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52800148/sp500-may-27-open-up-or-down-polymarket-micron-ai-iran-talks), [Schwab](https://www.schwab.com/learn/story/stock-market-update-open))
+- **VIX:** 17.01 — normal; no restrictions triggered (below 25 threshold)
+- **Today's catalysts:**
+  1. **MRVL + CRM earnings after the close** — key AI/cloud prints; set up tomorrow's open
+  2. **ZS −22.9% premarket** — cut FCF margin guidance on AI capex; cloud software sentiment hit; GOOGL read-across watch
+  3. **VRRM −49.5% premarket** — Avis Budget terminated partnership; idiosyncratic, no sector read
+  4. **Economic data today:** Light — New Home Sales (10am ET), Richmond Fed Mfg (10am); no CPI/PPI/FOMC
+  5. **TOMORROW (May 28):** GDP 2nd release + PCE Deflator + Initial Claims all at 8:30am — major event risk
+- **Sector momentum (MTD est):** Materials +~5%, Industrials +~4%, SPY +4.2% (from bars), Staples +~3%, Tech +~3%, Energy +~1%; Industrials and Materials confirmed leading; XLK momentum-lagging despite elevated YTD absolute return
+- **Pre-market movers:** ZS −22.9% (cloud AI capex warning), VRRM −49.5% (Avis deal cancel), NCPL +31.3% (CEO strategy)
+
+### Ticker Research
+
+**GOOGL** (held — 19.6% of portfolio)
+- Last price: $388.91 (signals) / $386.60 (positions, pre-market down −0.59%)
+- Trend: strong_uptrend (above 50-day $342.88 and 200-day $297.16)
+- RSI 61.1 — bullish momentum
+- 52w range: 92.0% — near the 1-year high
+- Catalyst: Q1 revenue +22%, Cloud +63%; Google I/O 2026 AI feature upgrades across all products; dividend ex-date Jun 8 ($0.22/share)
+- Next earnings: **July 28, 2026** (~62 days out) — no event risk inside hold window
+- Volume: 950K prior session vs 926K avg (1.03×) — about-normal
+- Action: HOLD — stop at $350.33 GTC, at 20% cap; no new room
+- Sources: [Yahoo Finance GOOGL](https://finance.yahoo.com/quote/GOOGL/), [TipRanks 2026 forecast](https://www.tipranks.com/news/googl-stock-price-forecast-2026-what-financial-analysts-expect-right-now)
+
+**CAT** (new idea — Industrials)
+- Last price: $908.14
+- Trend: strong_uptrend (above 50-day $803.08 and 200-day $628.43)
+- RSI 60.9 — bullish momentum
+- 52w range: 96.3% — near the 1-year high (ATH $930.24)
+- Catalyst: Power Generation +41% (AI data center demand); Q1 beat; $63B record backlog; Evercore ISI raised PT to $1,103 from $878 (Outperform); CAT +3.05% on May 26
+- Sector: Industrials (XLI) = confirmed leading sector ✓
+- Next earnings: **August 4, 2026** (~69 days out) — no event risk inside hold window
+- Volume: 63K prior session vs 97K avg (0.65×) — below-normal (weaker conviction; noted as risk)
+- Entry gate check: Catalyst ✓ | Industrials leading ✓ | Strong uptrend ✓ | RSI <70 ✓ | R:R 2.1:1 (10% risk / 21% to $1,100 target) ✓ | Position ≤20% ✓ | Stop identified ✓
+- Risk flags: Light volume yesterday (0.65×); near 52w high; tariffs compressing mining segment profits; MRVL/CRM tonight could undercut data center thesis
+- Sources: [TradingKey CAT May 26](https://www.tradingkey.com/news/market-movers/261928792-market-movers-cat-20260526), [MarketBeat CAT earnings](https://www.marketbeat.com/stocks/NYSE/CAT/earnings/)
+
+**DE** (watch only)
+- Last price: $528.86; trend: pullback_in_uptrend (below 50-day $575.36, above 200-day $520.79)
+- RSI 32.7 — near oversold; post-earnings selloff not exhausted
+- 52w range: 39.6% — mid range
+- Beat was massive (May 21 EPS $6.55 vs $5.74 est.) but stock sold off ~5% post-report; DA Davidson cut PT to $685 (keeps Buy)
+- Action: WATCH — wait for stabilization; possible bounce in 2-3 sessions
+- Next earnings: Q3 FY2026 — ~Aug 2026 (not yet announced)
+
+### Trade Ideas
+
+1. **CAT — CONDITIONAL ENTRY [#1 PRIORITY]**
+   - Entry: At open ~$908 if holds above $900 on normal-to-strong volume
+   - Stop: 10% trailing GTC placed immediately on fill (~$817 initial stop)
+   - Target: ~$1,100 (Evercore PT $1,103); R:R ≈ 2.1:1
+   - Position: ≤20 shares (~$18,160 = 18.1% of portfolio)
+   - Action: CONDITIONAL — enter if open holds above $900; abort if opens weak or below $900
+
+2. **GOOGL — HOLD**
+   - Manage existing 51-share position; stop at $350.33 GTC; no new room (19.6% at cap)
+
+3. **DE — WATCH**
+   - No entry; wait for post-earnings selloff exhaustion; reassess in 2-3 sessions
+
+### Risk Factors
+- **Tomorrow's GDP/PCE/Claims (May 28, 8:30am)** — biggest macro event of the week; hot PCE = Fed hawkish repricing; could spike VIX and compress multiples
+- **MRVL/CRM tonight** — AI/cloud earnings; miss = data center thesis weakens, hits CAT and GOOGL
+- **Iran binary** — active retaliation threat and peace talk optimism on same day; oil whipsaw risk; VIX spike possible
+- **ZS selloff read-across** — cloud software margin compression from AI capex could pressure GOOGL sentiment
+- **SPY RSI 71.4 (overbought)** — market near 52w high; elevated correction risk if catalyst disappoints
+- **CAT light volume** — yesterday's +3.05% on 0.65× avg volume = less conviction behind the move
+
+### Decision
+**CONDITIONAL ENTRY — CAT if tape confirms at open; all others HOLD**
+
+- **CAT:** Enter ≤20 shares (~$18k, 18% of portfolio) if open holds above $900 on volume; set 10% trailing GTC on fill immediately; document in TRADE-LOG before placing order; abort if opens below $900 or weak volume
+- **GOOGL:** HOLD — position managed, stop active, at cap
+- **DE:** WATCH — no entry; wait for post-earnings selling exhaustion
+- **Default:** Patience > activity; one gated entry beats forcing the watchlist; if CAT doesn't confirm, HOLD everything
