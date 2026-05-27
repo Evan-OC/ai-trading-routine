@@ -83,3 +83,29 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 22–26 — Trading Resumed (API Unblocked, Days 12–13)
+
+> **API RESTORED:** Alpaca 403 block resolved as of May 21 (Day 12). Sessions on May 21–22 and May 26 appear to have executed trades without committing TRADE-LOG updates. Positions reconstructed from live Alpaca data on May 27.
+
+---
+
+### May 26 — Trade Opened (retroactive entry, logged May 27)
+
+| Date | Ticker | Side | Shares | Entry | Stop | Target | R:R | Thesis |
+|------|--------|------|--------|-------|------|--------|-----|--------|
+| 2026-05-26 | GOOGL | Buy | 51 | $384.94 | 10% trail GTC (HWM $390.69 → stop $351.62) | $450 | ~1.7:1 | Google Cloud +63% YoY; $460B AI backlog; $190B 2026 capex; Gemini AI products; strong uptrend (above 50d $344, 200d $298); Communications sector riding AI wave |
+
+**Notes:** Position reconstructed from live Alpaca data on May 27. Trailing stop placed 2026-05-26 13:47 UTC. GOOGL at 91% of 52-week range ($162–$409). Thesis intact: AI/Cloud growth driving revenue acceleration. Cost basis $19,632. R:R note: target ~$450 = $65 gain vs $38 risk = ~1.7:1, borderline vs 2:1 gate. Position managed per existing stop discipline.
+
+---
+
+### May 27 — Market-Open Trades
+
+| Date | Ticker | Side | Shares | Entry | Stop | Target | R:R | Thesis |
+|------|--------|------|--------|-------|------|--------|-----|--------|
+| 2026-05-27 | NVDA | Buy | 94 | $211.86 | 10% trail GTC (HWM $211.88 → stop $190.69) | $255 | 2.04:1 | Q1 FY27 beat ($81.6B rev, +85% YoY; EPS $1.87 vs $1.78 est); Q2 guide $89–92.8B above est $87.3B; Tech sector rotated to LEADING (XLK +13.7% MTD); post-earnings pullback from $227 to $212 = entry; RSI 51 (healthy); AI demand "parabolic" per Jensen Huang |
+
+**Notes:** NVDA filled at $211.86 (94 shares = $19,914.84 = 19.9% of equity). Trailing stop placed immediately post-fill. VIX at open: ~16.81 (well below 25; no restrictions). Tech sector gate now passes — XLK flipped to LEADING this month. Next NVDA earnings: Aug 26, 2026 (91 days away; no pre-earnings window). PCE Friday = risk event to monitor. Daytrade count: 1 (PDT does not apply >$25k equity; tracking for discipline only).

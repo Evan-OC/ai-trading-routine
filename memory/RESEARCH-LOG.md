@@ -712,3 +712,61 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-27 — Pre-Market Research (Day 14, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,133.14 pre-trade → $100,197.94 post-NVDA buy |
+| Cash | $80,367.83 pre-trade → $60,452.99 post-NVDA buy |
+| Buying Power | $160,650.93 |
+| Open Positions | 1 (GOOGL) → 2 (GOOGL + NVDA) |
+| Open Orders | 1 GTC trailing stop → 2 post-NVDA stop |
+| Daytrade Count | 0 → 1 post-NVDA fill |
+| API Status | **LIVE** |
+
+### Market Context
+- **VIX:** ~16.81 (open), range 16.53–17.02 — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/), [StreetStats](https://streetstats.finance/markets/volatility))
+- **S&P 500:** 7,519.12 (May 26 close, +0.61%); 61% Polymarket probability of higher open today; approaching record highs; SPY $750.46 prior close ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52800148/sp500-may-27-open-up-or-down-polymarket-micron-ai-iran-talks))
+- **SPY data:** May 7 launch close $731.53; May 26 close $750.46; today ~$750.84 (+0.05% intraday). SPY MTD (May 1 $720.49 → $750.84): +4.2%. SPY since-launch: +2.64%.
+- **Sector rotation — KEY CHANGE:** Technology (XLK) has rotated to **LEADING** (+13.7% MTD, was lagging all April/early May). Industrials (XLI), Materials (XLB) still leading. Energy (XLE) and Consumer Staples (XLP) now DECLINING (Iran ceasefire progress crushing oil fear premium). Healthcare (XLV) declining. ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52800148/sp500-may-27-open-up-or-down-polymarket-micron-ai-iran-talks), [HeyGoTrade](https://www.heygotrade.com/en/blog/5-sector-etfs-rotation-portfolio-xlk-xlv-xlf-xle-xlp/))
+- **WTI / Brent:** Declining on Iran ceasefire progress — energy thesis remains dead; no energy longs (correct positioning). Energy sector no longer in leading tier.
+- **Catalyst — Micron (MU):** +25.68% yesterday crossing $1 trillion market cap; UBS PT raised to $1,625; DRAM prices +125% in 2026; AI memory supercycle validates NVDA's AI hardware buildout thesis ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/05/52800148/sp500-may-27-open-up-or-down-polymarket-micron-ai-iran-talks))
+- **NVDA post-earnings digest:** Q1 FY27 beat ($1.87/$81.6B, Q2 guide $89–92.8B above consensus); stock pulled back from $227 post-earnings to ~$212; next earnings Aug 26, 2026 (91 days); IV rank normalizing post-May 20 print
+- **Risk events this week:** PCE (Personal Consumption Expenditures) print Friday — primary inflation gauge; hot print = tech/growth sell-off risk. Dell, Marvell, Salesforce earnings this week.
+- **Earnings before open:** No major macro-relevant BMO reports today; Dell (DELL) reports after close
+
+### Trade Ideas
+
+1. **NVDA — Technology / Post-Earnings Pullback Entry [EXECUTED]**
+   - Catalyst: Q1 FY27 beat ($81.6B, +85% YoY); Q2 guide $89–92.8B; Tech sector NOW LEADING; RSI 51 (healthy — room to run)
+   - Entry: $211.86 (market order, filled at open)
+   - Stop: 10% trailing GTC (HWM $211.88, stop $190.69)
+   - Target: $255 (~20% upside; Q2 guide acceleration drives to new ATH territory)
+   - R:R: 2.04:1 ✓
+   - Gate check: Catalyst ✓ | Sector = Technology (XLK) ✓ NOW LEADING | Trend = strong_uptrend ✓ | RSI 51 ✓ | Stop ✓ | R:R 2.04:1 ✓ | Next earnings 91 days ✓ | Position size 19.9% ✓
+   - Action: **EXECUTED** — 94 shares × $211.86 = $19,914.84 (19.9% of equity)
+   - Next earnings: Aug 26, 2026 (confirmed via Nvidia earnings calendar)
+
+2. **MU (Micron) — PASS**
+   - Post-25.68% gap — do not chase; entry window closed
+
+3. **GOOGL — Hold existing 51-share position**
+   - Avg entry: $384.94 | Current: ~$387.83 | Unrealized: +$147 (+0.75%)
+   - Trailing stop active at $351.62 (10% trail, HWM $390.69)
+   - Thesis intact: AI/Cloud growth thesis; manage per stop discipline
+
+### Risk Factors
+- **PCE Friday:** Hot inflation print → tech sell-off risk; monitor NVDA stop; if VIX spikes above 25 → tighten stops
+- **SPY RSI 71.6 (overbought):** Broad market at elevated RSI; correction risk; 10% trailing stops provide protection
+- **Iran ceasefire binary:** If deal collapses → oil spikes → rotation out of tech; low probability but monitor
+- **Dell/Marvell earnings:** AI semiconductor supply chain sentiment; positive results = NVDA tailwind; misses = headwind
+
+### Decision
+**TRADE — NVDA executed at market open. All others HOLD.**
+- **NVDA:** 94 shares at $211.86; target $255; R:R 2.04:1; all gates clear; EXECUTED
+- **GOOGL:** Hold; trailing stop managing risk at $351.62
+- **Dry powder:** $60,452.99 (60.3%) preserved for future high-conviction setups
