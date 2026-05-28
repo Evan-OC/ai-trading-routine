@@ -712,3 +712,69 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-28 — Pre-Market Research (Day 16, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,315.65 |
+| Cash | $60,452.99 (60.3% of portfolio) |
+| Buying Power | $160,768.64 |
+| Open Positions | 2 — GOOGL 51 shares @ $384.94 avg; NVDA 94 shares @ $211.86 avg |
+| Open Orders | 2 — 10% trailing stops GTC: GOOGL stop $354.49 (HWM $393.88); NVDA stop $192.54 (HWM $213.93) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI $90.26 (+1.78%); Brent $95.92 (+1.73%) — oil ~16% off May highs (~$107 WTI); Iran peace deal progressing but fragile; IRGC vowed retaliation for ceasefire violations; Hormuz partial restriction continues ([CNBC](https://www.cnbc.com/2026/05/26/oil-prices-today-brent-wti-iran-trump-hormuz.html))
+- **PCE inflation (8:30 AM ET, released today):** +3.8% YoY headline / +3.3% core ex-food & energy (April 2026) — elevated, well above Fed 2% target; confirms CPI+PPI trend; disposable income -$19.9B while PCE spending +$111.1B (spending > income = consumer strain ahead) ([BEA](https://www.bea.gov/news/2026/personal-income-and-outlays-april-2026))
+- **S&P 500 futures / tape:** Falling post-PCE print — risk-off reaction to hot inflation data; VIX 16.86 (-0.88%) — calm despite data
+- **VIX:** 16.86 — well below 25 threshold; no VIX-triggered restrictions; options sleeve permitted
+- **Today's catalysts:** (1) PCE April +3.8% (primary — released); (2) Durable Goods Orders (8:30 AM ET); (3) Initial Jobless Claims (8:30 AM ET); (4) New Home Sales — no FOMC, CPI, or NFP
+- **Sector momentum (updated):** XLK (Technology) now **LEADING** at +28.75% YTD following NVDA Q1 beat and Google I/O AI announcements — sector re-rating confirmed; XLI, XLB, XLP still leading; XLE weakening as oil drops with Iran deal progress; XLY, XLC, XLF lagging
+
+### Open Position Review
+| Ticker | Shares | Avg Entry | Current | Unrealized P&L | Stop | Distance to Stop | Days to Earnings |
+|--------|--------|-----------|---------|----------------|------|-----------------|-----------------|
+| GOOGL | 51 | $384.94 | $388.55 | +$156 (+0.80%) | $354.49 GTC trail 10% | −8.8% | ~54d (est. Jul 21-28) |
+| NVDA | 94 | $211.86 | $213.72 | +$168 (+0.85%) | $192.54 GTC trail 10% | −9.9% | 89d (Aug 26 confirmed) |
+
+Both in **strong_uptrend** (price above both 50-day and 200-day MAs). Trailing stops active. No immediate action required.
+
+### Trade Ideas
+
+1. **HOLD GOOGL — XLK ✓ / AI catalyst intact**
+   - Catalyst: Google I/O 2026 showcased Gemini 3.5 Flash, Gemini Spark AI agent, GCP +63% YoY; analyst PTs raised to $433-440 post-I/O; external TPU sales to launch H2 2026
+   - Signals: strong_uptrend | RSI 60.2 (bullish) | 91.7% of 52-week range (near high, $408.57 all-time) | HWM $393.88
+   - Next earnings: ~Jul 21-28 (~54d — well outside 5-day options window)
+   - Action: **HOLD** — already at 19.7% of equity, at position limit; thesis intact, stop protecting gains
+
+2. **HOLD NVDA — XLK ✓ / AI demand confirmed**
+   - Catalyst: Q1 FY27 beat ($1.87 EPS / $81.6B rev / Q2 guide $89-93B); agentic AI demand "gone parabolic" per Jensen Huang
+   - Signals: strong_uptrend | RSI 52.0 (bullish) | 77.9% of 52-week range (mid-high) | HWM $213.93
+   - Next earnings: Aug 26, 2026 (89 days — well outside window; LEAPS viable when IV normalizes)
+   - Action: **HOLD** — already at 20.0% of equity, at position limit; stop protecting gains
+
+3. **Potential 3rd position — XLK name (MSFT / AVGO / META) [WATCH]**
+   - Thesis: XLK now leading (+28.75% YTD); cash 60% → strategy targets 70-85% in equities; adding 1-2 positions appropriate
+   - Candidates: MSFT (Azure AI, Copilot traction), AVGO (AI networking chips, semiconductor), META (AI infra ROI, ad recovery)
+   - Gate: Sector ✓ (XLK leading) | Catalyst: needs confirmation | R:R: TBD | IV rank: unknown
+   - Action: **WATCH** — do NOT enter today; PCE print released this morning is causing tape to fall; wait for price stability before initiating; reassess pre-market tomorrow with specific catalyst and live gate check
+
+### Risk Factors
+- **PCE +3.8% / +3.3% core (hot)** — Fed's preferred inflation metric elevated; Warsh hawkish Fed; rate-hike probability rising; 30Y Treasury at 5.2% (19-year high); structural equity headwind
+- **Tape negative post-PCE** — futures falling at open; wrong session to add new positions; existing positions have trailing stops for protection
+- **GOOGL near 52-week high ($408.57)** — RSI 60.2 is healthy, not overbought; trailing stop at $354.49 protects; watch for reversal if $393.88 HWM resistance fails to break
+- **Iran ceasefire fragility** — IRGC retaliation threats; oil rising slightly (+1.78%) despite deal progress; binary risk to energy prices persists
+- **Consumer strain signal** — PCE spending +$111B while disposable income −$19.9B; drawdown of savings accelerating; watch for consumer-facing sector headwind
+
+### Decision
+**HOLD — No new positions. Existing positions healthy, no action needed.**
+- PCE print (+3.8% YoY) released this morning → tape falling; entry into new positions into a falling tape violates conviction gate
+- GOOGL and NVDA both in strong_uptrend with 10% trailing stops GTC confirmed active; thesis intact for both; no adjustments needed today
+- Cash 60% → plan to add 1-2 positions (XLK names) in upcoming sessions when tape stabilizes post-PCE and sector catalyst confirmed
+- GOOGL/NVDA both at ~20% of equity — position limits reached; no adds to either
+- NVDA LEAPS: August 26 earnings 89 days out; assess IV rank next session; LEAPS viable structure if gate clears (XLK leading ✓, catalyst ✓, need IV rank < 50)
