@@ -83,3 +83,45 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+> **Log Gap (May 21–25):** Memory file commits were not persisted in the fresh-clone environment for sessions May 21–25. Entries below are reconstructed from Alpaca API data on 2026-05-28. Original thesis documentation from those sessions was lost; theses noted below are best-effort reconstructions from signal context.
+
+---
+
+### May 26 — Trade Entry: GOOGL
+
+**BUY 51 shares GOOGL @ $384.94 avg**
+- **Cost basis:** $19,632.17 | **Position size:** 19.6% of $100,000 ✓ (max 20%)
+- **Sector:** Communication Services (XLC)
+- **Stop placed:** 10% trailing GTC (order d73efc76) | HWM $393.88 | stop $354.49
+- **Thesis:** [Reconstructed] AI-driven search/advertising re-rating + Google Cloud momentum; strong uptrend (price above 50-day $346 / 200-day $299); RSI bullish momentum; Communication Services leading.
+- **Invalidation:** Close below 50-day MA ~$346 or fundamental thesis breaks.
+- **Target:** +15–20% (~$443–$462)
+
+---
+
+### May 27 — Trade Entry: NVDA
+
+**BUY 94 shares NVDA @ $211.86 avg**
+- **Cost basis:** $19,914.84 | **Position size:** 19.9% of $100,000 ✓ (max 20%)
+- **Sector:** Technology (XLK)
+- **Stop placed:** 10% trailing GTC (order cbd0da54) | HWM $214.29 | stop $192.86
+- **Thesis:** [Reconstructed] Post-earnings AI demand acceleration confirmed — Q1 FY27: $1.87 EPS / $81.6B rev / Q2 guide $89–93B (all beats); Blackwell ramp + agentic AI catalyst; $80B buyback; strong uptrend (price above 50-day $198.69 / 200-day $187.50).
+- **Invalidation:** Close below 50-day MA ~$198.69 or AI infrastructure spend thesis breaks.
+- **Target:** +15–20% (~$243–$254)
+
+---
+
+### May 28 — Midday Scan (1:00 PM ET)
+
+**No action taken.** Both positions intact; no -7% losers; no +15%/+20% tighten triggers.
+
+| Ticker | Entry | Current | Unrealized P&L | Stop | Action |
+|--------|-------|---------|----------------|------|--------|
+| GOOGL | $384.94 | $390.45 | +$280.78 (+1.43%) | $354.49 (10% trail) | Hold |
+| NVDA | $211.86 | $212.43 | +$53.11 (+0.27%) | $192.86 (10% trail) | Hold |
+
+**Portfolio:** $100,334.36 | **Cash:** $60,452.99 (60.2%) | **Intraday P&L:** +$66.64 (+0.07%)
+**Stops verified:** Both trailing correctly from HWM — not moved down. ✓

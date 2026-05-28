@@ -712,3 +712,46 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-28 — Midday Scan (1:00 PM ET)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,334.36 |
+| Cash | $60,452.99 (60.2%) |
+| Long Market Value | $39,881.37 |
+| Yesterday Close Equity | $100,267.72 |
+| Open Positions | 2 — GOOGL (51 sh), NVDA (94 sh) |
+| Open Orders | 2 — trailing stops (GTC) |
+
+### Scoreboard Inputs
+- **Us intraday:** +$66.64 (+0.07%) vs yesterday close
+- **Us since launch:** +$334.36 (+0.33%) vs $100,000 baseline
+- **SPY intraday:** +0.46% (754.01 vs 750.59 prior close)
+- **SPY since launch:** +3.07% (754.01 vs 731.53 on launch day May 7)
+- **Vs SPY intraday:** lagging by 0.39 points ⚠️
+- **Vs SPY since launch:** lagging by 2.74 points ⚠️
+
+### Position Review
+
+| Ticker | Entry | Current | Unrealized | Stop | Trend | RSI | 52w % | Vol Ratio |
+|--------|-------|---------|------------|------|-------|-----|-------|-----------|
+| GOOGL | $384.94 | $390.47 | +1.43% | $354.49 | strong_uptrend | 62.1 (bullish) | 92.7% (near high) | 0.46× (light) |
+| NVDA | $211.86 | $212.41 | +0.27% | $192.86 | strong_uptrend | 50.9 (bullish) | 76.7% (near high) | 0.49× (light) |
+
+### Actions Taken
+- **Losers cut (−7% rule):** None — GOOGL +1.43%, NVDA +0.27%
+- **Stops tightened:** None — neither position above +15% threshold
+- **Thesis check:** Both in confirmed strong uptrend; light volume = quiet session, not distribution; no thesis-breaking news identified; stops correctly trailing from HWM
+- **Step 6 research:** Not triggered — no sharp intraday moves on either name
+
+### Market Context (intraday)
+- **SPY:** RSI 73.2 (overbought), 99.8% of 52-week range — extended; no correction yet
+- **SPY volume:** 0.35× avg (very light — holiday-adjacent tape on May 28, day before Memorial Day weekend)
+- **Note:** Low volume day; price action unreliable. Both positions holding steady with no concerning signals.
+
+### Decision
+**No action. No ClickUp notification sent.** Daily summary at 4 PM will cover full-day picture.
