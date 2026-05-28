@@ -712,3 +712,76 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-28 — Pre-Market Research (Day 16, Thursday)
+
+### Account Snapshot
+- **Equity:** $99,995.59 | **Cash:** $60,452.99 (60.5%) | **Buying Power:** $160,448.58
+- **Long Market Value:** $39,542.60 | **Daytrade Count:** 0
+- **Positions:** 2 open
+  - GOOGL: 51 shares @ $384.94 avg | Current: $387.49 | Paper gain: +$130 (+0.66%) | Intraday: -$68 (-0.34%)
+  - NVDA: 94 shares @ $211.86 avg | Current: $210.43 | Paper loss: -$134 (-0.67%) | Intraday: -$204 (-1.02%)
+- **Open Orders:**
+  - NVDA 10% trailing stop GTC: stop $191.99, HWM $213.32
+  - GOOGL 10% trailing stop GTC: stop $354.49, HWM $393.88
+
+### Market Context
+- **WTI / Brent:** WTI ~$88–90/bbl; Brent ~$96.30/bbl (+2.13%). Oil rebounding after new U.S. military strikes on Iranian military site reported overnight — Iran ceasefire now fragile; oil still down 16%+ from March/April highs but peace deal binary is active. ([CNBC](https://www.cnbc.com/2026/05/26/oil-prices-today-brent-wti-iran-trump-hormuz.html))
+- **S&P 500 futures:** Down ~0.2% pre-market. PCE release today + oil spike + Iran ceasefire fragility weighing on sentiment. ([CNBC](https://www.cnbc.com/2026/05/27/stock-market-today-live-updates.html))
+- **VIX:** ~17.01 (May 27 close) — calm, well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted.
+- **Today's catalysts:**
+  1. **April PCE inflation (BEA, ~8:30 AM ET)** — Fed's preferred inflation gauge; forecast headline +3.8% YoY, core +3.3% YoY (BofA est.); hot print = rate-hike fear = growth stock pressure ([Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar))
+  2. **Q1 GDP second estimate (BEA today)** — potential upward or downward revision from first estimate
+  3. **Weekly jobless claims + new home sales** — secondary macro
+  4. **Earnings today: DELL, DLTR (beat, raised guidance), BBY, COST, MDB, ADSK, GAP** — 73 reports total; none on our watchlist ([EarningsWhispers](https://www.earningswhispers.com/calendar))
+  5. **Iran ceasefire fragile** — new U.S. military strikes on Iranian military site reported overnight; Brent +2%; oil binary risk active ([TS2 Space](https://ts2.tech/en/stock-market-today-28-05-2026/))
+- **Sector momentum YTD:**
+  - Leading: XLB (Materials +22% YTD), XLP (Consumer Staples est. +15%), XLI (Industrials est. +13%), XLE (Energy; volatile, Iran deal binary) ([Benzinga](https://www.benzinga.com/markets/equities/26/05/52631836/sp500-momentum-rally-historical-analysis-goldman-sachs-2026))
+  - Lagging: XLK (Technology), XLC (Communications), XLY (Discretionary), XLF (Financials)
+  - XLK still lagging — no new tech positions per strategy rules; existing GOOGL and NVDA are holds
+
+### Positions Review
+
+**GOOGL** (51 shares, avg $384.94, current $387.49, +$130 / +0.66%)
+- Trailing stop: $354.49 GTC (HWM $393.88)
+- Next earnings: July 28, 2026 (~61 days)
+- Thesis intact: Q1 rev $109.9B (+22% YoY); Google Cloud $20B (+63% YoY); EPS $5.11 (94% beat); $190B AI capex plan; strong uptrend (above both MAs, 92% of 52-week range)
+- At 19.6% of portfolio — near 20% cap; no add signal
+
+**NVDA** (94 shares, avg $211.86, current $210.43, -$134 / -0.67%)
+- Trailing stop: $191.99 GTC (HWM $213.32)
+- Next earnings: August 26, 2026 (~90 days)
+- Thesis intact: Q1 rev $81.6B (+85% YoY); Q2 guide $91B (beat $87.2B est.); $80B buyback; analyst avg target $296 (+40%); strong uptrend; 76.9% of 52-week range
+- Paper loss within tolerance: -7% manual cut at ~$197.12; stop $191.99; both safe
+- At 19.9% of portfolio — at 20% cap; no add
+
+### Trade Ideas
+
+1. **GOOGL — HOLD existing position**
+   - Thesis intact; no action today; stop in place; no add (at 20% cap)
+
+2. **NVDA — HOLD existing position**
+   - Small paper loss (-0.67%); well within tolerance; monitor on PCE print at 8:30 AM
+   - If PCE benign and market recovers by midday, both positions fully intact
+
+3. **XLB / Materials sector — WATCHLIST (no entry today)**
+   - Leading sector at +22% YTD; names to research next session: FCX, NEM, CF Industries, LIN
+   - PCE binary event today — no new entries; assess at midday scan if PCE benign
+
+### Risk Factors
+- **PCE hot print today (8:30 AM ET)** — forecast core +3.3% YoY; if above estimates → rate-hike fear → GOOGL and NVDA both hit as growth names; primary risk for our portfolio today
+- **Iran ceasefire fragile** — U.S. strikes overnight; if Hormuz re-escalates, oil spikes 5%+ → broad risk-off; both positions hit
+- **NVDA paper loss -0.67%** — monitor vs -7% manual cut level ($197.12); stop at $191.99 provides automatic protection; comfortable for now
+- **S&P 500 futures -0.2% pre-market** — slight risk-off tone; both positions likely to open flat to red
+- **GOOGL near 20% sleeve cap** — at 19.6%; no add regardless; thesis must carry from here
+
+### Decision
+**HOLD — No new positions today. PCE data at ~8:30 AM ET is the gate.**
+
+- GOOGL: Hold, trailing stop $354.49 GTC. Thesis intact.
+- NVDA: Hold, trailing stop $191.99 GTC. Monitor for PCE-driven selling; -7% manual cut is $197.12.
+- No new stock or options positions until PCE print and market reaction are assessed.
+- If PCE benign and market reverses higher, reassess adding a Materials sector name at midday scan.
+- GOOGL next earnings July 28 (61d); NVDA August 26 (90d) — no near-term earnings risk for either hold.
