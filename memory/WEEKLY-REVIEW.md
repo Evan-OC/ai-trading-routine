@@ -101,3 +101,117 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-05-22
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $100,000.00 |
+| Ending portfolio | $100,000.00 |
+| Week return | $0 (0.00%) |
+| S&P 500 week | +0.89% (SPY $739.10→$745.67) |
+| Bot vs S&P | -0.89 pts |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*Alpaca API restored May 21 (Day 10). DE order placed May 21, canceled at open when tape confirmation failed. Portfolio remained all-cash. No review was filed at the time — logged retroactively in weekly review for May 29.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| DE (attempted) | — | — | — | Market order canceled May 21; open tape failed to confirm gap-hold |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | — |
+
+### What Worked
+- DE order correctly canceled when first-minute tape failed to confirm — no chasing
+- API restored — 10-day operational blocker resolved
+- Watched NVDA post-earnings without entering (sector gate still failing + IV elevated)
+
+### What Didn't Work
+- Third consecutive week at $100k flat while market gained 0.89%
+- No pre-market RESEARCH-LOG entry filed this week (missed session)
+- NVDA monster beat on May 20 created no entry signal under current gates (correct discipline, but opportunity cost real)
+
+### Key Lessons
+- Once API is live, the pre-market workflow runs every day — no skipping sessions
+- Missed entries (DE at $48, FCX at $48) cannot be recaptured after stocks run away; accept the miss and move to the next setup
+
+### Adjustments for Next Week
+- Build fresh watchlist for Memorial Day week: NVDA (post-earnings re-rating), GOOGL (AI cloud), Industrials leaders
+- File pre-market RESEARCH-LOG before every session; no exceptions
+
+### Overall Grade: C+
+*Correct to cancel DE when tape failed. Still no trades despite API being live. Three straight weeks flat while market gained. Time to deploy.*
+
+---
+
+## Week ending 2026-05-29
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $100,000.00 |
+| Ending portfolio | $99,859.21 |
+| Week return | -$140.79 (-0.14%) |
+| S&P 500 week | +1.43% (SPY $745.67→$756.34) |
+| Bot vs S&P | -1.57 pts |
+| Trades | 2 (W:0 / L:0 / open:2) |
+| Win rate | N/A (no closed trades) |
+| Best trade | NVDA +$72.38 (+0.36%) open |
+| Worst trade | GOOGL -$210.35 (-1.07%) open |
+| Profit factor | N/A |
+
+*Memorial Day week — 4 trading days (Tue–Fri). First week with actual positions since launch. Both GOOGL and NVDA entries lack pre-trade RESEARCH-LOG/TRADE-LOG documentation — logged retroactively.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No closed trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| GOOGL | $384.94 | $380.82 | -$210.35 (-1.07%) | 10% trail GTC ~$351 |
+| NVDA | $211.86 | $212.63 | +$72.38 (+0.36%) | 10% trail GTC ~$193 |
+
+### What Worked
+- First real positions since launch — finally deployed capital after 3+ weeks
+- NVDA entry ($211.86) on post-earnings dip; waited 5+ days for IV normalization as planned; currently in profit
+- Trailing stops placed on both positions at entry — risk discipline held
+- Position sizing clean: GOOGL 19.6%, NVDA 19.9% — both within 20% cap
+- DE order correctly stayed canceled — no forced trades into a questionable setup
+
+### What Didn't Work
+- Lagged SPY by 1.57 points this week (-0.14% vs SPY +1.43%)
+- GOOGL (XLC — Communication Services) entered while sector was consistently labeled "lagging" in all prior research — sector gate discipline potentially compromised
+- Pre-trade documentation skipped for both entries — no RESEARCH-LOG decision or TRADE-LOG checklist before either order
+- GOOGL down 2.39% on Friday (down 6 of last 10 sessions); advertising legal headwinds and sector rotation weighing on position
+- $60k+ cash drag (~60% uninvested) dampened performance as SPY ran +1.43%
+
+### Key Lessons
+- **Documentation is non-negotiable.** The entry checklist item "Documented in TRADE-LOG.md BEFORE order is placed?" already exists in the strategy. Both entries skipped it. Operational failure — implement hard stop: no order without completed checklist.
+- **Sector gate at entry time, not research time.** XLC was "lagging" in all prior research. If it had not re-rated to "leading" by May 26, GOOGL violated the gate. Re-verify sector classification at the moment of entry, not 3 days earlier.
+- **Post-earnings dip entries need full patience.** NVDA worked because we waited 5+ trading days for IV normalization. Apply the same patience to any future post-earnings setup.
+- **Cash drag is a real cost.** $60k idle while SPY +1.43% = ~$860 in opportunity cost this week. Getting 70-85% deployed in leading-sector names is a performance requirement, not optional.
+
+### Adjustments for Next Week
+- Re-verify sector rankings Monday — is XLC (GOOGL sector) now in the leading tier? If not, evaluate exit
+- Deploy remaining $60k: target 2-3 Industrials (XLI), Staples (XLP), or Materials (XLB) setups that pass the full entry checklist
+- Reinstate documentation discipline: RESEARCH-LOG entry + TRADE-LOG pre-trade block required before every order — #1 operational priority
+- NVDA: thesis intact (agentic AI demand, XLK re-rating); watch for LEAPS setup when IV rank < 50 (options sleeve currently unused and available)
+- GOOGL: if XLC still lagging Monday, hold review; if stock bounces above $384.94 on volume and sector confirms, hold; below $375 warrants exit evaluation
+
+### Overall Grade: C
+*First real trades since launch — positive. NVDA entry timing solid; stops clean; sizing correct. But lagged SPY by 1.57 points, documentation discipline broke on both entries, GOOGL sector gate unverified, and $60k cash drag.*
+
+---
