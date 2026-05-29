@@ -712,3 +712,77 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+- **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-29 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $100,336.34 | **Cash:** $60,452.99 (60.2%) | **Buying Power:** $160,789.33
+- **Positions:** GOOGL 51 shares @ $384.94 avg (19.6% of portfolio) · NVDA 94 shares @ $211.86 avg (20.1%)
+- **Open Orders:** NVDA 10% trailing stop @$193.97 (HWM $215.52, GTC) · GOOGL 10% trailing stop @$354.49 (HWM $393.88, GTC)
+- **Daytrade Count:** 0
+- **Unrealized P&L:** GOOGL +$41.18 (+0.21%) · NVDA +$295.16 (+1.48%)
+- **Intraday so far:** GOOGL −$223.28 (−1.12% from $390.13 yesterday) · NVDA +$70.50 (+0.35%)
+- **Portfolio day change:** −$152.78 (−0.15%) from yesterday's close of $100,489.12
+
+### Market Context
+- **WTI:** ~$91/bbl; Brent ~$96.57/bbl — pulling back on tentative US-Iran agreement to reopen Strait of Hormuz; VP Vance says "a couple of language points remain"; deal not yet final; WTI up +52% YoY ([CNBC](https://www.cnbc.com/2026/05/26/oil-prices-today-brent-wti-iran-trump-hormuz.html))
+- **S&P 500 futures:** ES ~7,585.50 — modestly positive pre-market; DJIA and Equal-Weight S&P 500 hitting fresh all-time highs; broad market strength ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-may-29-2026))
+- **VIX:** 15.74 (−3.38% from prior close) — well below 25/30 thresholds; no restrictions triggered; risk-on tone ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **US-Iran Hormuz tentative deal** — not finalized; oil pulling back, equities edging up; binary risk remains if talks collapse
+  2. **Pre-holiday session** — Memorial Day Monday June 2; expect thin, low-conviction volume; do not mistake quiet price movement for real signal
+  3. **No major earnings** — 26 small names reporting (BKE, GCO); no mega-cap or market-moving names today
+  4. **No major macro data** — no CPI, PPI, FOMC, or jobs; next NFP June 6; clean backdrop for the session ([TradingEconomics](https://tradingeconomics.com/calendar))
+- **Sector momentum YTD 2026 (approximate):**
+  - **Leading:** Materials (XLB) ~+22%, Energy (XLE) ~+22% (Iran risk active), Healthcare (XLV) ~+15%
+  - **Mid:** Industrials (XLI) ~+12%, Tech (XLK) ~+10%
+  - **Lagging:** S&P 500 broad ~+7%, Financials ~+4%, Consumer Disc ~+3%
+  - S&P 500 momentum factor at record rally; just 10 names supplied ~78% of index YTD gains through mid-May ([Benzinga](https://www.benzinga.com/markets/equities/26/05/52631836/sp500-momentum-rally-historical-analysis-goldman-sachs-2026))
+- **SPY status:** last $754.68; trend=strong_uptrend; RSI 73.5 (overbought — broad market stretched); since-launch (May 7) +3.16% vs us +0.34%
+
+### Held Positions — Thesis Check
+
+**GOOGL**
+- Signals: trend=strong_uptrend (price $385.75, above 50d $346.12, above 200d $299.04); RSI 61.9 bullish_momentum; range_52w_pct 92.5% (near 1-year high); ATR $9.21 (2.36%); prior-session volume 966,796 (1.04× avg — about-normal)
+- Trailing stop: $354.49 (10%, HWM $393.88) — intact; do NOT move
+- Thesis: Google Cloud +63% YoY to $20B/quarter (first time >$20B — inflection confirmed); Alphabet committed up to $40B into Anthropic; analyst consensus Strong Buy, avg target $429 (+11% vs today)
+- **Next earnings:** Q2 2026, ~July 22–28 — ~56 days out; no event risk in current hold window [MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/GOOGL/earnings/)
+
+**NVDA**
+- Signals: trend=strong_uptrend (price $215.00, above 50d $198.73, above 200d $187.51); RSI 52.6 bullish_momentum (healthy — not overbought post-earnings); range_52w_pct 78.5% (near 1-year high); ATR $7.11 (3.32%); prior-session volume 4,856,752 (1.11× avg — above-normal)
+- Trailing stop: $193.97 (10%, HWM $215.52) — intact; do NOT move
+- Thesis: Q1 FY2027 revenue $81.6B (record, +20% QoQ); $80B buyback authorized; Q2 guide $89–93B above street; Dell and Micron revenues surging on NVDA chip demand — AI infrastructure cycle intact
+- **Next earnings:** Q2 FY2027, August 26 — 89 days out; no event risk [Market Chameleon](https://marketchameleon.com/Overview/NVDA/Earnings/Earnings-Dates/)
+
+### Trade Ideas
+
+1. **GOOGL — HOLD existing position**
+   - Catalyst: Cloud inflection ($20B+/qtr, +63% YoY), Anthropic investment, Strong Buy consensus
+   - Position at 19.6% — at cap; no add
+   - Stop: $354.49 | Target: $420–429 (analyst consensus) | R:R ~2.5:1 from entry
+   - Action: HOLD; reassess if closes below $375 on elevated volume
+
+2. **NVDA — HOLD existing position**
+   - Catalyst: Record Q1 revenue $81.6B, AI infrastructure cycle, $80B buyback, Q2 guide above street
+   - RSI 52.6 — healthy consolidation post-earnings; not overbought
+   - Position at 20.1% — at cap; no add
+   - Stop: $193.97 | Target: $240–250 | R:R ~2:1 from entry
+   - Action: HOLD; if RSI climbs back above 70, evaluate tightening trail to 7%
+
+3. **COST (Costco) — WATCH for next week**
+   - Thesis: Consumer Staples = confirmed leading sector (XLP); Costco has pricing power and membership fee resilience; defensive growth with consistent comps
+   - Gate: Pull signals Monday; confirm XLP sector momentum; check VIX and market context post-holiday
+   - Action: WATCH only today — holiday Friday thin volume; no entry; full signals + entry range at Monday market open
+
+### Risk Factors
+- **US-Iran deal not final** — oil spike back possible if talks collapse; geopolitical premium returns; growth names sell off; trailing stops are protection
+- **Pre-holiday thin volume** — low liquidity; wide spreads; do not react to last-hour price action on Friday
+- **GOOGL intraday weakness** — down −1.12% from yesterday's close pre-market ($390 → $385.75); within normal ATR range; watch for thesis break below $375
+- **SPY RSI 73.5 overbought** — broad market technically stretched; mean reversion risk post–3-day weekend is elevated but stops have room
+- **Concentration risk** — 78% of S&P 500 YTD gains from 10 names; GOOGL and NVDA are in that cohort; crowded trade risk
+
+### Decision
+**HOLD** — No new positions today. Pre-holiday Friday with thin volume and no fresh catalysts. GOOGL and NVDA thesis intact with stops in place. Cash at 60% ready for deployment next week. COST to watchlist for Monday.
