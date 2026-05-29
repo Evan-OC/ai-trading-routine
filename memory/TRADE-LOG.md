@@ -83,3 +83,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 29 — EOD Snapshot (Day 15, Friday)
+**Portfolio:** $99,867 | **Cash:** $60,453 (60.5%) | **Day P&L:** −$622 (−0.62%) | **Phase P&L:** −$133 (−0.13%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| GOOGL | 51 | $384.94 | $380.79 | −2.39% | −$212 (−1.08%) | $354.49 GTC |
+| NVDA | 94 | $211.86 | $212.70 | −0.73% | +$79 (+0.39%) | $196.07 GTC |
+
+**Notes:** End of Week 4, Day 15 (Friday May 29). No trades today. Two active positions: GOOGL (51 shares, opened May 26 via limit fill avg $384.94) and NVDA (94 shares, opened May 27 via market fill $211.86). Both 10% trailing stops GTC and active. Portfolio −0.62% today vs SPY +0.22% — lagged market by 0.84 points; behind benchmark 3.52 points since launch (us −0.13% vs SPY +3.39%), primarily because the API block forced 11 days of cash inactivity (May 8–22) while SPY ran. GOOGL shed 2.39% on no clear catalyst — has fallen 6 of last 10 sessions; still in strong uptrend above both MAs; RSI 52.9; thesis intact but XLC sector momentum needs confirmation Monday. NVDA −0.73%, essentially flat on total return (+$79). Trades this week: 2 (GOOGL May 26, NVDA May 27). Memory gap note: no TRADE-LOG or RESEARCH-LOG entries for May 21–28 — this snapshot captures the position state forward. GOOGL next earnings ~Jul 28 (~60 days), NVDA ~Aug 26 (~89 days) — both well outside 21-day options window.
