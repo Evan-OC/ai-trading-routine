@@ -83,3 +83,45 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 26 — Trade Entry (Day 13, Monday)
+
+**GOOGL — BUY**
+| Field | Value |
+|-------|-------|
+| Date | 2026-05-26 |
+| Ticker | GOOGL |
+| Side | Buy |
+| Shares | 51 |
+| Entry Price | $384.94 |
+| Cost Basis | $19,632.17 |
+| Stop Level | $346.45 (10% trailing GTC — active; hwm $393.88 → stop $354.49 as of May 29) |
+| Thesis | Alphabet re-entry: XLK/tech sector re-rating following NVDA monster Q1 beat ($81.6B rev, +85% YoY) and agentic AI demand acceleration. GOOGL's AI integration (Gemini) + Search dominance + Waymo expansion provide multiple long-term drivers. Post-NVDA-earnings risk-on rotation into broader tech. |
+| Target | $460 (~+19.5% from entry; prior ATH range) |
+| R:R | ~2:1 (19% target / 10% stop) |
+| Sector Gate | XLK reclassified to leading by late May (from lagging); GOOGL in XLC but correlates with AI/tech rotation |
+
+**Stop placed:** Trailing stop 10% GTC (order ID d73efc76; stop $354.492, hwm $393.88)
+
+---
+
+### May 27 — Trade Entry (Day 14, Tuesday)
+
+**NVDA — BUY**
+| Field | Value |
+|-------|-------|
+| Date | 2026-05-27 |
+| Ticker | NVDA |
+| Side | Buy |
+| Shares | 94 |
+| Entry Price | $211.86 |
+| Cost Basis | $19,914.84 |
+| Stop Level | $190.67 (10% trailing GTC — active; hwm $215.52 → stop $193.97 as of May 29) |
+| Thesis | Post-earnings dip entry after monster Q1 beat ($1.87 EPS, $81.6B rev, Q2 guide $89–93B). "Demand has gone parabolic. Agentic AI has arrived." — Jensen Huang. Stock pulled back ~10% from $235 ATH on sell-the-news; fundamentals intact. XLK sector re-rated to leading. |
+| Target | $260 (~+22.7% from entry; below analyst consensus $304) |
+| R:R | ~2.3:1 (22.7% target / 10% stop) |
+| Sector Gate | XLK re-rated to leading ✓ | Catalyst: agentic AI demand + Q2 guide $91B ✓ | Earnings 5-day window clear (reported May 20) ✓ |
+
+**Stop placed:** Trailing stop 10% GTC (order ID cbd0da54; stop $193.97, hwm $215.52)

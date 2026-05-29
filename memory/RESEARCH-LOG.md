@@ -712,3 +712,81 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-05-29 — Pre-Market Research (Day 16, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $99,977.46 (LIVE) |
+| Cash | $60,452.99 (60.4%) |
+| Buying Power | $160,430.45 (2x margin) |
+| Open Positions | 2 (GOOGL 51sh · NVDA 94sh) |
+| Open Orders | 2 trailing stops (GOOGL $354.49 / NVDA $193.97) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **S&P 500:** Closed May 28 at 7,563.63 (+0.58%); futures flat/steady pre-market May 29; +9% over past month ([Schwab](https://www.schwab.com/learn/story/stock-market-update-open))
+- **Nasdaq:** Closed May 28 at 26,917.47 (+0.91%); Technology sector +10.6% in May alone
+- **VIX:** 15.74 (closed May 28, -3.38%) — well below 25 threshold; no restrictions triggered ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Economic calendar today:** No major releases scheduled; next catalysts June 1 (ISM Manufacturing, HPE earnings). April PCE (May 28): 0.4% headline, 0.2% core — slightly below consensus; Q1 GDP revised down to +1.6% annualized ([CNN](https://www.cnn.com/2026/05/28/economy/us-pce-inflation-april))
+- **Earnings today:** No major reports
+- **Sector momentum YTD (updated):**
+  - Leading: Energy (XLE +34.5%), Technology (XLK +22–28%), Consumer Staples (XLP), Industrials (XLI)
+  - Lagging: Communications (XLC), Financials (XLF), Consumer Discretionary (XLY)
+  - **Key change vs prior sessions: XLK has re-rated to LEADING** — AI/tech rotation post-NVDA earnings drove May surge ([Motley Fool](https://www.fool.com/investing/2026/05/23/the-sectors-leading-the-market-into-the-final-days/), [Benzinga](https://www.benzinga.com/insights/sector-etfs/26/05/52837014/leading-and-lagging-sectors-for-may-28-2026))
+
+### Current Positions
+| Ticker | Shares | Avg Entry | Current | Unrealized P&L | Day % | Stop |
+|--------|--------|-----------|---------|----------------|-------|------|
+| GOOGL | 51 | $384.94 | $381.85 | -$157.82 (-0.80%) | -2.12% | $354.49 (10% trail) |
+| NVDA | 94 | $211.86 | $213.33 | +$138.18 (+0.69%) | -0.43% | $193.97 (10% trail) |
+
+- Both stops active and correctly placed (GOOGL 7.2% below current; NVDA 9.1% below current)
+- Neither position near -7% manual cut level
+- No stop tightening required (neither at +15% or +20% profit thresholds)
+
+### Portfolio Scoreboard (Intraday)
+- Equity: $99,977.46 | Yesterday close: $100,489.12
+- Intraday P&L: -$511.66 (-0.51%)
+- Since launch: -$22.54 (-0.023%) vs starting capital $100,000
+- SPY intraday: +0.23% ($756.40 vs $754.68 yesterday) — we lag by 0.74 pts ⚠️
+- SPY since launch: +3.40% ($756.40 vs $731.53 on 2026-05-07) — we trail by 3.42 pts ⚠️
+
+### Trade Ideas
+
+1. **NVDA Options (LEAPS) — XLK now leading [WATCH]**
+   - Catalyst: Agentic AI demand confirmed (Jensen Huang: "Demand has gone parabolic"); Q2 guide $89–93B; analyst consensus PT $304 (43% upside); $80B buyback authorized
+   - Gate: Sector = XLK ✓ (now leading) | Catalyst ✓ | Earnings window clear (reported May 20, next ~Aug) ✓ | **IV rank = unknown** (cannot confirm <50 without options data) ✗
+   - Structure: LEAPS (6–18 mo DTE, delta 0.70–0.85) per strategy preference
+   - Action: **WATCH** — IV rank must be confirmed <50 before entry; options gate incomplete
+   - Note: Stock position already at 20% cap ($20,053 = 20.06%); additional exposure only via options sleeve
+
+2. **XLE Energy Names (CVX/XOM) — [PASS]**
+   - Iran deal: VP Vance says "couple of language points" remain; could be signed today; US-Iran forces exchanged fire May 28 — binary risk unresolved
+   - Action: **PASS** — Iran deal signing = energy flash-crash; deal breakdown = oil spike; too binary on a Friday
+
+3. **Industrials (CAT) — Durable Goods Catalyst [WATCH]**
+   - Catalyst: April Durable Goods +0.8% (beat); Industrials still leading YTD; AI data center infrastructure buildout driving equipment demand
+   - Gate: Sector = XLI ✓ | Catalyst ✓ | Entry/R:R: TBD (no live gate check done yet)
+   - Action: **WATCH** — potential next entry; research further on Monday for entry levels, IV rank, R:R
+
+### Risk Factors
+- **SPY RSI 74.4 (overbought)** — market has run hard for 5+ sessions; pullback risk elevated; not a day to initiate new positions aggressively
+- **Friday + light calendar** — lower volume, wider spreads, gap risk; conviction gap is harder to fill
+- **Iran deal binary** — VP Vance says "couple of language points" remain; signing today = energy crash and possible broader market reaction; collapse = risk-off spike ([WaPo](https://www.washingtonpost.com/world/2026/05/24/us-iran-near-deal-extend-ceasefire-reopen-hormuz/))
+- **GOOGL -2.12% intraday** — Indian court ruling on online advertising/AdWords policy creating overhang; thesis intact but headwind; above -7% cut threshold and above stop — no action required
+- **No major catalyst today** — in the absence of a specific, named, datable catalyst, the confidence gate fails by definition
+
+### Decision
+**HOLD — No new positions.**
+- Market overbought (SPY RSI 74.4); Friday; no catalyst
+- NVDA options gate incomplete (IV rank unverified); stock at 20% cap
+- Energy thesis blocked by Iran deal binary
+- GOOGL -2.12% intraday but above -7% cut level and stop is active — no action
+- NVDA +0.69% unrealized — no tightening needed (below +15% threshold)
+- Both trailing stops properly placed and active
+- **Monday priority:** (1) Verify NVDA options IV rank and confirm LEAPS entry levels; (2) Research CAT (Industrials) entry setup with R:R; (3) Monitor Iran deal outcome this weekend
