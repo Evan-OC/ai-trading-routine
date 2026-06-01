@@ -712,3 +712,32 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-01 — Midday Addendum (1:00pm scan)
+
+### Account Snapshot
+- **Equity:** $100,296.87 | **Cash:** $60,452.99 (60.3%) | **Intraday P&L:** +$599.38 (+0.60%)
+- **Since launch:** +$296.87 (+0.30%) vs SPY since launch: +3.46% (behind by 3.16 pts)
+- **Positions:** GOOGL (51 sh), NVDA (94 sh)
+
+### Position Status
+| Ticker | Entry | Now | Unrealized | Stop | Status |
+|--------|-------|-----|------------|------|--------|
+| GOOGL | $384.94 | $375.37 | -$491 (-2.50%) | $354.49 (10% trail, HWM $393.88) | Thesis intact |
+| NVDA  | $211.86 | $220.23 | +$790 (+3.97%) | $199.95 (10% trail, HWM $222.17) | Thesis strengthened |
+
+### Intraday Moves
+- **NVDA +4.32% today** — driven by Jensen Huang Computex 2026 keynote (June 1, Taiwan). Announced RTX Spark superchip (AI for laptops) and Vera CPUs. Stock hit $222.17 intraday high (matching trailing stop HWM). Clear positive catalyst; thesis intact and strengthened.
+  - Source: [Motley Fool — NVDA Computex](https://www.fool.com/investing/2026/05/31/nvda-stock-jensen-huang-keynote-computex/)
+- **GOOGL -1.32% today** — no thesis-breaking news. Q1 FY26 fundamentals remain strong (EPS $5.17, Rev +22%, Cloud +63%). Pullback from recent highs. Still in strong uptrend (price $375 > MA50 $349 > MA200 $301). Piper Sandler raised PT to $445.
+
+### Rules Checks — All Clear
+- Neither position at -7% loss → no manual cut
+- NVDA at +3.97% (needs +15% for stop tightening) → no action
+- GOOGL at -2.50% → no action
+- No thesis breaks → no cuts
+
+### Decision
+**NO ACTION** — hold all positions, stops unchanged. EOD routine will do full summary.
