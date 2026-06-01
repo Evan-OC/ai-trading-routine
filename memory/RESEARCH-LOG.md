@@ -712,3 +712,72 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-01 — Pre-Market Research
+
+### Account
+- **Equity:** $99,995.49 | **Cash:** $60,452.99 | **Buying Power:** $160,448.48
+- **Daytrade count:** 0 | **API status:** LIVE
+- **Positions:**
+  - NVDA: 94 sh @ $211.86 avg · mkt $215.71 · unrealized +$361.90 (+1.82%) · trailing stop $196.07 (HWM $217.86)
+  - GOOGL: 51 sh @ $384.94 avg · mkt $377.76 · unrealized −$366.41 (−1.87%) · trailing stop $354.49 (HWM $393.88)
+- **Open orders:** 2 GTC trailing stops (NVDA 10%; GOOGL 10%)
+- **Next earnings:** NVDA → 2026-08-27 AMC (~87d) | GOOGL → ~2026-07-22 AMC (~51d)
+
+### Market Context
+- **WTI / Brent:** WTI ~$88/bbl; Brent ~$91/bbl — down 16–17% in May on US-Iran ceasefire progress and Hormuz shipping restrictions easing; 6-week low ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [EIA](https://www.eia.gov/todayinenergy/detail.php?id=67424))
+- **S&P 500 futures:** +0.3% premarket — risk-on; Nasdaq futures rising; AI/NVDA Computex catalyst + oil drop extending May record-setting rally ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-01-2026))
+- **VIX:** 15.32 (May 29 close, −2.67% on the day) — calm; well below 25; no VIX restrictions active ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:**
+  1. Jensen Huang Computex keynote (11 AM Taipei / 11 PM ET May 31) — new AI/GB200/photonics announcements; direct NVDA catalyst
+  2. ISM Manufacturing Index (10 AM ET) — first June economic read; key for XLI/DE thesis
+  3. Construction Spending (10 AM ET)
+  4. Friday: May nonfarm payrolls — rate-expectations catalyst under new Fed Chair Kevin Warsh
+  5. Mid-June FOMC: Warsh hawkish; market pricing no 2026 cuts; 30Y Treasury 5.198%
+- **Earnings before open:** No major S&P 500 components reporting today ([EarningsWhispers](https://www.earningswhispers.com/calendar))
+- **Sector momentum (approx YTD):** Leading: XLE (~+14%), XLP (~+12%), XLI (~+10%), XLB (~+8%) | Lagging: XLK (~+5%), XLC, XLY, XLF | XLK improving — Computex may accelerate re-rating ([Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+- **NVDA:** Computex keynote today; Q1 FY27 EPS $1.87/Rev $81.6B beat; Q2 guide $89–93B above est; $80B buyback; ex-dividend June 4 ($0.25/sh); analyst consensus Strong Buy, $296 avg target ([Motley Fool](https://www.fool.com/investing/2026/05/31/nvda-stock-jensen-huang-keynote-computex/))
+- **GOOGL:** Google Cloud 63% YoY growth; $462B backlog; Q1 EPS $5.17 (+82% YoY), Rev $109.9B (+22%); analyst target raised to $493 ([Motley Fool](https://www.fool.com/investing/2026/05/25/prediction-alphabet-stock-is-buy-before-june-2026/))
+
+### Trade Ideas
+
+1. **NVDA (held, 94 sh) — HOLD; Computex catalyst watch**
+   - Catalyst: Jensen Huang keynote today; AI demand sustained; potential XLK sector re-rating from lagging to improving
+   - Position at cap: 20.3% of portfolio — NO ADDING
+   - Stop: $196.07 trailing (10% from HWM $217.86) — GTC active
+   - Target: prior ATH $236 (+9%); analyst target $296 (+37%)
+   - Risk: XLK still technically lagging; keynote disappointment = gap-down; ex-div June 4 minor
+
+2. **GOOGL (held, 51 sh) — HOLD; Cloud thesis intact**
+   - Catalyst: 63% Cloud growth, $180–190B 2026 capex, $493 analyst target
+   - Position near cap: 19.3% — NO ADDING
+   - Stop: $354.49 trailing (10% from HWM $393.88) — GTC active
+   - Current: −1.87% paper loss ($367) — within normal ATR ($9.39/day); watch $358 (−7% manual cut level)
+   - Next earnings: ~July 22 AMC; no options premium 5 trading days before July 15
+
+3. **DE (Deere) — WATCHLIST; conditional entry on confirmed setup**
+   - Catalyst: Q2 FY26 beat (EPS +14%, Rev +16% both massive); XLI = leading sector; RSI 40.7 approaching oversold; above 200-day MA ($521)
+   - Entry trigger: Retest of 200-day MA (~$521) for value entry OR confirmed above-50-day breakout ($573+) with volume ≥1.5× avg
+   - Current: $542.44 | trend = pullback in uptrend (below 50-day $573, above 200-day $521)
+   - Stop: −10% trailing from entry ($488 at $542; $469 at $521)
+   - Target: ~$674 (52w high); R:R 2.4–2.9:1 ✓
+   - Next earnings: ~August 2026 Q3 FY26 (~85d)
+   - Blockers: volume 0.89× normal; stock failed to hold post-earnings gap; Large Ag demand −15–20%; ISM print needed to confirm XLI momentum
+   - Action: **WATCH — no entry today**; re-evaluate after ISM data (10 AM ET)
+
+### Risk Factors
+- **Nonfarm payrolls Friday** — strong print feeds Warsh hawkish narrative, compresses multiples; weak print = risk-off
+- **NVDA Computex disappointment** — if keynote underwhelms, XLK and NVDA pull back; first hour after announcement is key
+- **GOOGL near −7% cut level** — manual cut at $358; trailing stop at $354; XLC sector lagging; no catalyst until next earnings
+- **ISM Manufacturing today** — print below 50 (contraction) hits XLI/DE thesis; check before any DE entry
+- **Iran deal finalization** — Hormuz fully reopened → XLE crashes (no XLE exposure, correct); brief broad risk-off digestion possible
+
+### Decision
+**HOLD — no new entries today.**
+- NVDA: hold; stop in place; ride Computex catalyst
+- GOOGL: hold; monitor $358 manual-cut level
+- DE: watch only; ISM data and volume confirmation required before entry
+- No options candidates: XLK and XLC sector gates fail; DE below 50-day MA fails options uptrend gate
+- Patience > activity: existing positions managed with stops; no edge before ISM and payrolls week
