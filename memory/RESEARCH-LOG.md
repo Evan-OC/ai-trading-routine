@@ -712,3 +712,77 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-01 — Pre-Market Research (inline at market-open, Day 17, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,130.32 (LIVE) |
+| Cash | $60,452.99 |
+| Buying Power | $160,583.31 (2x margin) |
+| Open Positions | 2 — GOOGL (51 shares) · NVDA (94 shares) |
+| Open Orders | 2 trailing stops (GOOGL $354.49 · NVDA $198.09) |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Market Context
+- **WTI / Brent:** Oil down ~9% today; down ~20% from 2026 highs (worst May since COVID). Iran-US ceasefire "mostly agreed" on 60-day MOU — pending Trump sign-off. Hormuz still largely closed but peace deal probability high. Energy sector thesis structurally broken; no energy longs on watch.
+- **S&P 500:** Opened ~7,579 (positive June start); May +5% record-setting run. Nasdaq futures up on NVDA Computex keynote. SPY RSI 73.8 — overbought; caution on adding new longs at ATH.
+- **VIX:** 15.32 (May 29 close) — very calm, well below 25 threshold. No VIX-triggered restrictions.
+- **Computex 2026 (June 1–4, Taipei):** NVDA CEO Jensen Huang keynote June 1; AMD CEO Lisa Su also present; AVGO earnings June 3 AC.
+- **Sector momentum (current):** Technology (XLK) — re-rated to LEADING on AI/NVDA wave; Industrials (XLI) — still strong; Energy (XLE) — declining on oil drop; Materials (XLB) — declining with commodities.
+- **Upcoming earnings:** AVGO June 3 AC (AI networking catalyst but pre-earnings blackout applies). GOOGL next earnings July 28. NVDA next earnings ~August 2026.
+
+### Existing Position Review
+1. **GOOGL (51 shares, avg $384.94, current ~$374.65, unrealized -2.69%):**
+   - Trend: strong_uptrend · RSI 48.5 (neutral) · 52-wk range 86.2% (near high)
+   - Trailing stop: $354.49 (HWM $393.88)
+   - Down -1.51% today — "controversial Google Search overhaul" news + regulatory scrutiny cited
+   - Fundamental thesis intact: Q1 rev +22%, net income +81%, Cloud +63%; dividend ex-date June 8 ($0.22); 32-analyst Strong Buy, $430 PT
+   - Manual cut at -7% from entry = $357.99; well above current stop and price
+   - Next earnings: July 28, 2026 (57 days away — no pre-earnings concern)
+   - **Decision: HOLD** — stop in place, thesis intact, temporary sentiment pressure
+
+2. **NVDA (94 shares, avg $211.86, current ~$218.97, unrealized +3.35%):**
+   - Trend: strong_uptrend · RSI 56.5 (bullish momentum) · 52-wk range 83.0% (near high)
+   - Trailing stop: $198.09 (HWM $220.10); stop auto-adjusts higher as price rises
+   - Up +3.70% today — Jensen Huang Computex 2026 keynote driving AI infrastructure sentiment
+   - Computex continues June 2–4: sustained catalyst window this week
+   - Stop not yet triggering tightening (unrealized +3.35% < +15% threshold)
+   - Next earnings: ~August 20, 2026 (79 days away — no pre-earnings concern)
+   - **Decision: HOLD** — active catalyst, strong uptrend, auto-trailing stop working
+
+### New Trade Ideas Evaluated
+
+1. **AMD — Computex 2026 · SKIPPED**
+   - Considered: Lisa Su at Computex, AI inference growth, server CPU TAM raised to $120B
+   - Problem: NVDA announced new PC chips at Computex; AMD -3.8% on event that was supposed to be its showcase. Catalyst broke wrong direction.
+   - Signal check: last ~$495.95 · trend strong_uptrend · RSI 68.8 (approaching overbought) · 52-wk range 92.6% (near ATH) · ATR $25.45 (5.1%)
+   - Gate fails: Catalyst reversed; R:R borderline ($50 risk for ~$70-100 upside); stock at 93% of 52-wk range
+   - **Decision: SKIP** — wait for AMD to set up on its own merits, not as a coattail play
+
+2. **AVGO (Broadcom) — AI networking / Computex · SKIPPED**
+   - Considered: Custom silicon thesis, AI hyperscaler networking, Computex week context
+   - Problem: Earnings June 3 after close (2 trading days away) — binary pre-earnings event risk
+   - Gate fails: Pre-earnings binary risk unacceptable for new entry; options forbidden by rule
+   - **Decision: SKIP** — revisit post-earnings June 4+ if thesis confirmed and IV normalizes
+
+### Risk Factors
+- **SPY RSI 73.8 (overbought):** Market running hot after +5% May; caution on adding new longs at ATH territory
+- **GOOGL search controversy:** "Controversial overhaul" narrative may linger; watch $370 as near-term support; if breaks, monitor for -7% cut discipline
+- **AVGO earnings June 3:** Could move AI sector broadly; NVDA sympathy move possible (up or down)
+- **Iran ceasefire binary:** If deal collapses → oil spikes → risk-off; tail risk but MOU "mostly agreed"
+- **VIX 15.32 = complacency:** Market pricing near-zero fear; any surprise accelerates volatility
+
+### Decision
+**HOLD — No new positions today.**
+- AMD thesis broken by NVDA Computex PC move; AVGO pre-earnings binary risk
+- SPY overbought (RSI 73.8) — not the session to add new longs
+- NVDA: active Computex catalyst, strong uptrend, let winner run with trailing stop
+- GOOGL: in mild pullback, thesis intact, stop protecting downside; dividend ex-date June 8
+- Computex continues June 2–4: reassess if AMD or other names set up clean entries
+- AVGO: reassess post-earnings June 4+
+- Earnings for NVDA: look up next earnings date in August pre-market before any options consideration
