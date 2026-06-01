@@ -83,3 +83,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 01 — EOD Snapshot (Day 16, Monday)
+**Portfolio:** $100,754.72 | **Cash:** $60,452.99 (60.0%) | **Day P&L:** +$1,057.23 (+1.06%) | **Phase P&L:** +$754.72 (+0.75%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 94 | $211.86 | $224.41 | +6.3% | +$1,179.70 (+5.9%) | $202.38 GTC trail |
+| GOOGL | 51 | $384.94 | $376.63 | −1.0% | −$424.04 (−2.2%) | $354.49 GTC trail |
+
+**Notes:** Day 16 (Mon Jun 1, Week 4 open). Portfolio +1.06% on the day, beating SPY (+0.28%) by 0.78 pts. NVDA jumped +6.3% — Jensen Huang keynoted COMPUTEX 2026 in Taiwan (Sun night ET) and unveiled the RTX Spark laptop processor; AI narrative intact; trailing stop HWM at $224.87, stop at $202.38. GOOGL slipped −1.0% after Druckenmiller disclosed $153M GOOGL sale (385K shares), citing 28× fwd P/E vs 17× a year ago — no action, unrealized loss −2.2% is above −7% cut level ($358 threshold). No trades today; trades this week (Mon only): 0. Note: EOD entries for Days 10–15 (May 21–29) were not committed to this log — GOOGL entered May 26 @ $384.94/sh, NVDA entered May 27 @ $211.86/sh.
