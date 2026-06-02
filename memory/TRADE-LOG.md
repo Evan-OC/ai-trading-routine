@@ -83,3 +83,25 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+## Trade History
+
+| Date | Ticker | Side | Shares | Entry | Stop | Target | R:R | Thesis |
+|------|--------|------|--------|-------|------|--------|-----|--------|
+| 2026-05-26 | GOOGL | BUY | 51 | $384.94 | $346.45 (10% trail) | $460 | ~2:1 | AI/cloud re-rating play; XLK sector beginning momentum shift post-NVDA earnings beat; Alphabet Gemini + cloud growth |
+| 2026-05-27 | NVDA | BUY | 94 | $211.86 | $190.67 (10% trail) | $270 | ~2.6:1 | AI infrastructure supercycle; post-Q1-FY27 monster beat ($81.6B rev, Q2 guide $89–93B); XLK re-rating; Computex catalysts |
+| 2026-06-02 | GOOGL | SELL | 51 | $359.27 | — | — | — | Thesis broken: Alphabet announced $80B dilutive equity raise (June 1); HSBC PT cut $420; Druckenmiller sold $153M. Down -6.15% from entry, approaching -7% manual cut level. Exit rule: thesis broken. Realized P&L: -$1,310 |
+
+---
+
+### June 2 — Midday Snapshot (Day 19, Tuesday)
+**Portfolio:** $99,958.41 | **Cash:** $78,775.51 (78.8%) | **Day P&L:** -$779.29 (-0.77%) | **Phase P&L:** -$41.59 (-0.04%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 94 | $211.86 | $225.37 | +0.45% | +$1,270 (+6.38%) | $204.75 trail (HWM $227.50) |
+| GOOGL | 51 | $384.94 | $359.27 ✂️ | -3.82% | -$1,310 (SOLD) | — |
+
+**Notes:** GOOGL sold at market open (2026-06-02). Thesis broken by Alphabet's $80B dilutive equity raise announced June 1 — $40B ATM program + $30B underwritten + $10B Berkshire deal. Position was -5.96% from entry and approaching the -7% manual cut rule; with thesis break, early exit taken at -6.15%. NVDA held — Computex 2026 (June 2–5, Taipei) is active catalyst; trailing stop at $204.75 (HWM $227.50). No new entries today: CVX R:R 1.56:1 (fails 2:1 gate at ~$187), XOM R:R ~1.77:1 (fails), LMT trend=weakening (gate fails). Portfolio at $99,958.41 (-$42 since launch vs SPY +3.54%). Dry powder: $78,775.51 (78.8%).

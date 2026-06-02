@@ -712,3 +712,64 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-02 — Pre-Market Research (Day 19, Tuesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,114.80 (pre-open) → $99,958.41 post-GOOGL-sale |
+| Cash | $60,452.99 (pre-open) → $78,775.51 post-sale |
+| Buying Power | $160,567.79 → $178,733.92 post-sale |
+| Open Positions | 2 (GOOGL, NVDA) → 1 (NVDA only) |
+| Open Orders | GOOGL trail stop (cancelled), NVDA trail stop $204.75 |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Market Context
+- **WTI / Brent:** WTI spiked +8% to ~$92+/bbl at open, pared to +6% (~$90.4); Iran suspended communications with US via intermediaries + threatened full Hormuz closure; Trump later said Lebanon ceasefire agreed and Iran talks continuing, oil pulled back from highs. Hormuz still constrained.
+- **S&P 500:** Nine consecutive weekly gains; near all-time highs. Futures pointed lower Tuesday on geopolitical uncertainty + oil spike. Nasdaq under pressure from GOOGL dilution news.
+- **VIX:** 16.05 (June 1 close) — well below 25 threshold; all options technically permitted; no VIX restrictions triggered.
+- **Today's catalysts:**
+  1. **Iran Hormuz escalation:** Tehran suspended indirect US talks, signaled potential full Strait closure → WTI +8% before partial pullback on Trump de-escalation comments
+  2. **Alphabet $80B equity raise (June 1 announcement):** $40B ATM program + $30B underwritten + $10B Berkshire Hathaway; full AI capex of $180–190B planned for 2026; GOOGL -3.8% today on dilution concerns
+  3. **NVIDIA COMPUTEX 2026 (June 2–5, Taipei):** Jensen Huang keynote; unveiled RTX Spark chip for AI-in-laptops; analyst consensus $296.81 PT (+34.9%); NVDA ex-div June 4 ($0.25/share)
+  4. **Druckenmiller sold 385K GOOGL shares ($153M)** — insider/billionaire pressure on GOOGL
+- **Sector momentum YTD:**
+  - Leading: Energy (XLE +24%), Industrials (XLI), Materials (XLB), Consumer Staples (XLP)
+  - Lagging: Technology (XLK), Communications (XLC), Consumer Discretionary (XLY), Financials (XLF)
+  - Note: XLK being re-rated higher by NVDA/AI momentum, but XLC (GOOGL) remains lagging
+- **Next earnings (open positions):** NVDA — no near-term earnings; ex-div June 4 ($0.25)
+
+### Trade Decisions
+
+1. **GOOGL — SOLD** ✂️
+   - Reason: $80B dilutive equity raise breaks thesis (massive share dilution over ATM + underwritten program)
+   - Secondary: HSBC PT cut $420 from $435; Druckenmiller sold $153M; Communications (XLC) sector lagging
+   - Entry was $384.94; position at -5.96%, approaching -7% manual cut rule ($357.99); thesis-break justifies early exit
+   - Sold: 51 shares @ $359.27; realized loss: -$1,310
+
+2. **NVDA — HOLD** ✅
+   - Thesis intact: COMPUTEX 2026 active (June 2–5); RTX Spark chip unveiled; ex-div June 4 ($0.25)
+   - Trailing stop: $204.75 (HWM $227.50, 10% trail) — stop is $20.62 below current price (9.2%)
+   - Unrealized: +$1,270 (+6.38%); no stop tightening needed until +15% ($243.64)
+
+3. **CVX — SKIP** (R:R fails)
+   - Oil surging +6%, CVX ~$187; target $216; upside $29 (15.5%) vs stop $18.7 (10%) = 1.56:1 ← below 2:1 gate
+
+4. **XOM — SKIP** (R:R fails)
+   - XOM ~$150; 52w high $176.40; upside $26.5 (17.7%) vs stop $15.0 (10%) = 1.77:1 ← below 2:1 gate
+
+5. **LMT — SKIP** (trend fails)
+   - Trend = weakening (below both 50-day $559.48 and 200-day $533.68); entry gate fails
+
+### Risk Factors
+- **Iran/Hormuz binary:** Oil could spike further if Iran follows through on Hormuz closure OR crash if talks resume; energy names therefore have high binary risk
+- **Market at 9-consecutive-week high:** S&P stretched; new entries face adverse risk/reward at elevated prices
+- **GOOGL dilution overhang:** $40B ATM program will weigh on GOOGL for rest of 2026 — correct to exit
+- **NVDA ex-div June 4:** $0.25 dividend — minor, but mechanical price adjustment; no action needed
+
+### Decision
+**TRIMMED + HOLD.** Cut GOOGL (thesis broken). Hold NVDA (Computex catalyst active). No new positions — no R:R-qualifying setups in leading sectors at current oil-spike prices. Wait for CVX/XOM pullback or fresh Industrials/Staples setup with clean 2:1+ R:R.
