@@ -712,3 +712,95 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-02 — Pre-Market Research (Day 26, Tuesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $100,480.61 |
+| Cash | $60,452.99 (60.2%) |
+| Buying Power | $160,933.60 |
+| Long Market Value | $40,027.62 |
+| Open Positions | NVDA 94sh @ $211.86 avg (+7.27%), GOOGL 51sh @ $384.94 avg (-4.92%) |
+| Open Orders | NVDA trailing stop 10% (stop $202.38, HWM $224.87); GOOGL trailing stop 10% (stop $354.49, HWM $393.88) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+**Scoreboard vs S&P 500:**
+- Day intraday: Us −0.26% ($100,480.61 vs last equity $100,737.70) vs SPY ~−0.08% (futures flat) → lagging by 0.18 pts ⚠️
+- Since launch: Us +0.48% vs SPY +3.68% (launch close $731.53 → current $758.44) → behind by 3.20 pts ⚠️
+
+### Market Context
+- **WTI / Brent:** WTI ~$94.74/bbl, Brent ~$94.58/bbl — oil jumped 4%+ at start of June as US-Iran peace talks stalled (earlier de-escalation narrative reversed); geopolitical risk keeping prices elevated near $95. Energy sector thesis intact. ([CNBC](https://www.cnbc.com/quotes/@CL.1), [OilPrice.com](https://oilprice.com/))
+- **S&P 500 Futures:** ~-0.07–0.10% premarket — markets pausing after all three major indexes closed at fresh record highs June 1; AI/semiconductor names (HPE, MRVL) leading premarket gainers. JOLTS data is the key watch at 10 AM ET. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-02-2026))
+- **VIX:** ~15.76–16.05 (June 1 close) — well below 25 threshold; options sleeve open, no stop-tightening required. ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's Catalysts:**
+  1. **GOOGL $80B equity offering (announced June 2 pre-market)** — first equity issuance since 2005; Berkshire Hathaway anchoring with $10B; capital designated for AI infrastructure buildout; stock −2.75% pre-market to ~$366. Near-term dilution headwind. Berkshire anchor is a strong vote of confidence long-term. ([GuruFocus](https://www.gurufocus.com/news/8895550/alphabet-plans-80-billion-stock-offering-to-fund-ai-infrastructure))
+  2. **JOLTS Job Openings (10 AM ET)** — primary macro event today; could shift rate-cut timeline expectations.
+  3. **Dollar General (DG) earnings BMO** — Consumer Discretionary print; watch for consumer spending health signal.
+  4. **Victoria's Secret (VSCO) earnings BMO** — beat Q1, raised full-year guidance citing lower tariff costs and stronger full-price demand; bullish consumer signal.
+  5. **SpaceX IPO roadshow** potentially starting this week; Nasdaq debut targeted ~June 12 at ~$1.25T valuation (post-xAI merger). ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-02-2026))
+  6. **HPE AI server earnings beat** — raised full-year guidance; AI spending theme confirmed by real hardware demand.
+- **Sector Momentum YTD (MAJOR UPDATE — XLK NOW LEADING):**
+  - **#1 LEADING: XLK (Tech) +32–33% YTD** ← reclassified from lagging; AI hardware demand + NVDA Vera Rubin ramp
+  - STRONG: XLE (Energy) +26–27% YTD (Iran talks stalled; thesis re-intact)
+  - SOLID: XLI (Industrials) +12% YTD
+  - MODERATE: XLP (Consumer Staples) +7% YTD
+  - LAGGING: XLF (Financials) ~-5% YTD
+  - Significance: NVDA is now in the #1 leading sector — thesis fully confirmed. ([Anna Coulling](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+
+### Ticker Research
+
+#### NVDA (current position — 94sh @ $211.86 avg)
+- **Next Earnings:** August 26, 2026 AMC — 85 days away; no event risk
+- **Dividend:** $0.25/sh, ex-date June 4 (2 days away) — 94sh × $0.25 = $23.50
+- **Pre-market price:** $227.25 (+1.29% vs $224.36 close)
+- **Signals (last close):** trend=strong_uptrend, RSI 60.4 (bullish_momentum), 52w range 88.3% (near high), ATR $7.55 (3.36%), prior volume 6,738,901 vs avg 4,555,834 (1.48×, elevated)
+- **Catalyst:** COMPUTEX 2026 keynote June 1 — Jensen Huang unveiled RTX Spark AI laptop chip, DSX AI factory playbook; Vera Rubin in full production ramp. ([Motley Fool](https://www.fool.com/investing/2026/05/31/nvda-stock-jensen-huang-keynote-computex/))
+- **Trailing stop:** HWM $224.87 → stop $202.38; will auto-update HWM during session as NVDA trades above $224.87
+
+#### GOOGL (current position — 51sh @ $384.94 avg, under pressure)
+- **Next Earnings:** ~July 28, 2026 AMC — 56 days away; no 5-day options restriction
+- **Dividend:** $0.22/sh, ex-date June 8 (6 days away) — 51sh × $0.22 = $11.22
+- **Pre-market price:** $366 (-2.75% vs $376.37 close); unrealized P&L: -$966 (-4.92%)
+- **Signals (last close):** trend=strong_uptrend (above MA50 $348.96, MA200 $300.80), RSI 49.7 (neutral), 52w range 86.9% (near high), ATR $9.20 (2.45%), prior volume 607,860 vs avg 946,843 (0.64×, below normal)
+- **Catalyst (negative):** $80B equity offering (first since 2005); $10B Berkshire Hathaway anchor; capital for AI infrastructure; dilution headwind. Prior Q1: Revenue $109.9B (+22% YoY), EPS $5.11; Cloud backlog nearly doubled to $462B. Long-term thesis intact. ([GuruFocus](https://www.gurufocus.com/news/8895550/alphabet-plans-80-billion-stock-offering-to-fund-ai-infrastructure), [StockAnalysis](https://stockanalysis.com/stocks/googl/))
+- **Manual cut level:** -7% from entry $384.94 → $357.99; current $366 is $8.01 (2.2%) above that level
+- **Stop:** $354.49 (HWM $393.88 × 90%); if stock breaks $360 at open on volume, cut manually
+- **Thesis check:** Long-term thesis (AI monetization, Cloud growth) intact. Offering funds AI infrastructure = long-term bullish. Near-term: dilution overhang + stock at neutral RSI = hold unless $360 breaks at open.
+
+### Trade Ideas
+
+1. **GOOGL — WATCH (current position, monitor at open)**
+   - Catalyst: $80B equity offering overhang; stock down 2.75% pre-market
+   - Plan: Hold unless $360 breaks at open on volume → cut manually. Do not sell into pre-market knee-jerk before price discovery. Stop at $354.49 protects downside.
+   - Gate status: Trend intact (above both MAs) ✓ | RSI trending toward oversold ⚠️ | Stop in place ✓
+
+2. **NVDA — HOLD (current position)**
+   - Catalyst: COMPUTEX positive; Vera Rubin ramp confirmed; analyst consensus $296 (+35% from current)
+   - At 21.3% of portfolio market value (slightly over 20% cost-basis cap due to appreciation) — NO add
+   - Trailing stop working; let it ride
+
+3. **HPE (Hewlett Packard Enterprise) — WATCH (new idea)**
+   - Catalyst: AI server earnings beat + raised full-year guidance; AI spending theme confirmed; pre-market gainer alongside MRVL
+   - Sector: XLK (Tech) — now the #1 leading sector YTD
+   - Action: Pull signals at market open, verify trend, RSI, next earnings, IV rank before any entry
+   - Gate items not yet verified: signals, next earnings date, ATR, IV rank — needs full check
+
+### Risk Factors
+- **GOOGL dilution overhang** — $80B offering (even with Berkshire anchor) creates weeks of selling pressure; stock could drift toward $354 stop before thesis re-establishes
+- **S&P 500 at all-time highs** — market potentially stretched; VIX ~16 reflects complacency; any negative macro shock could ripple broadly
+- **JOLTS data (10 AM)** — if job openings come in hot, rate-cut timeline pushed further out; tech multiple compression risk
+- **Iran talks stalled → oil near $95** — energy sector re-intact, but macro headwind if oil spikes above $100 again
+- **NVDA at ~21% portfolio weight** — appreciation pushed slightly over 20% cap; no add; concentration risk if AI narrative reverses
+- **SPY cash drag** — 60% cash means we're well behind SPY (+3.68% since launch vs our +0.48%); need to deploy thoughtfully into leading sector ideas
+
+### Decision
+**HOLD all existing positions; WATCH GOOGL closely at open.**
+- **GOOGL:** Hold unless $360 breaks on volume at open → manual cut. Trailing stop ($354.49) is the backstop. Do not react to pre-market print; wait for 9:30 AM price discovery.
+- **NVDA:** Hold with trailing stop. COMPUTEX positive, XLK now the leading sector — thesis fully validated.
+- **HPE (new):** Most interesting new idea (AI server beat + leading sector); verify signals, earnings date, IV rank at market open before entry decision.
+- **Default:** Patience > activity. Close the cash drag gap one position at a time with clean, gate-cleared entries.
