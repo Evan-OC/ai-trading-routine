@@ -712,3 +712,75 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-03 — Pre-Market Research (inline; no prior entry for today)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $99,377.95 |
+| Cash | $78,775.50 (79.3%) |
+| Buying Power | $178,153.45 |
+| Open Positions | 1 — NVDA: 94 shares, avg entry $211.86, current $219.22, unrealized +$692 (+3.48%) |
+| Open Orders | 1 — NVDA trailing stop GTC (10% trail, HWM $232.28, stop $209.05) |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Market Context
+- **WTI / Brent:** WTI ~$95.68/bbl — third consecutive session of gains; Iran reviewing US proposal but no contact with Washington for days; Trump says deal possible within a week; US CENTCOM struck Qeshm Island in retaliation; crude inventories fell 6.8M bbl (6th consecutive weekly draw) ([Fortune](https://fortune.com/article/price-of-oil-06-02-2026/))
+- **S&P 500 / Futures:** Dow futures sliding after Dow/S&P 500/Nasdaq all hit record highs June 2 (9 consecutive up weeks); 47% Polymarket probability of a higher June 3 open; SPY closed at $759.47 June 2 ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-03-2026))
+- **VIX:** 15.77 (well below 25 threshold; options permitted); single-stock volatility (VIXEQ) elevated at ~45 — individual names seeing outsized moves despite calm index-vol ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/52962775/sp500-june-3-open-up-or-down-polymarket-record-highs-iran-tensions))
+- **Today's catalysts:**
+  1. **AVGO Q2 FY26 earnings (AC, 5 PM ET)** — dominant event; AVGO at 52-week high heading into print; binary event; no new positions today
+  2. **MRVL aftermath:** Surged 32.52% on June 2 (closed $290.79); Jensen Huang called it "next trillion-dollar company" at Computex; NVIDIA committed $2B investment; AH extended to ~$319; do not chase ([Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/06/02/stock-market-today-june-2-marvell-technology-surges-after-nvidia-ceo-highlights-ai-infrastructure-role/))
+  3. **HPE aftermath:** Surged ~27% on June 2 on AI server earnings beat; BofA PT raised to $80 from $38; do not chase ([Benzinga](https://www.benzinga.com/markets/equities/26/06/52948596/chips-optical-networking-marvell-hpe-records-software-tumbles-markets-tuesday))
+  4. **GOOGL:** Down 2.8% on $80B equity issuance plan (dilution); our GOOGL position closed June 2 at $359.27 (loss at -7% cut)
+  5. **Iran:** US CENTCOM intercepted Iranian ballistic missiles/drones; struck Qeshm Island; Israel operations in southern Lebanon; Middle East risk elevated but oil only $95 (fear premium partially deflated)
+- **Sector momentum (current):**
+  - **Leading:** Technology / Semiconductors (XLK) — NVDA, MRVL, AVGO, HPE all leading; semis now confirmed leading tier after NVDA Q1 FY27 monster beat and Computex catalyst wave
+  - **Leading (holding):** Industrials (XLI), Consumer Staples (XLP)
+  - **Lagging / Threatened:** Energy (XLE) — WTI pulled back to $95 from $107+ peak; Iran deal progress deflating fear premium
+  - **Lagging:** Financials (XLF), Consumer Discretionary (XLY), Communications (XLC)
+
+### Trade Ideas
+
+1. **MRVL — AI Networking / Computex catalyst [WATCH — DO NOT CHASE]**
+   - Catalyst: Jensen Huang "next trillion-dollar company" at Computex; NVDA $2B investment; record Q1 rev $2.418B; custom chip revenue forecast >$10B by FY2029; Teralynx T100 AI switch launch
+   - Gate fail: Surged 32.52% June 2, AH to ~$319 (+9.6%); chasing a 30%+ gap violates entry discipline
+   - Action: **WATCH** — wait for VWAP consolidation over 2-3 sessions; need updated analyst price targets for ≥2:1 R:R check post-gap
+
+2. **AVGO (Broadcom) — AI Custom Silicon / Post-Earnings [PASS TODAY → WATCH JUNE 4]**
+   - Catalyst: AI custom chip demand; 20.9% AI chip market share growing; Q2 FY26 earnings AC tonight
+   - Gate fail today: Earnings tonight = binary event; stock at 52-week high $488.82; no position ahead of print
+   - Action: **PASS today** — reassess June 4 pre-market based on earnings outcome; if beat + raised guide, could be top entry candidate (Tech leading, specific catalyst, clear R:R)
+
+3. **HPE (Hewlett Packard Enterprise) — AI Server Infrastructure [WATCH — DO NOT CHASE]**
+   - Catalyst: Q2 beat; cloud + AI revenue +22.9% YoY; BofA PT raised $80 from $38 (+42% upside from pre-gap)
+   - Gate fail: Surged ~27% June 2; chasing gap violates discipline
+   - Action: **WATCH** — monitor for pullback to VWAP range over next 2-3 sessions
+
+4. **NVDA (existing) — Status Check**
+   - Position: 94 shares, $211.86 avg, current $219.22 (+3.48%); intraday -$338 (-1.61%)
+   - Trailing stop: ✓ GTC active at $209.05 (HWM $232.28, 10% trail); >3% gap from current price ✓; stop never moved down ✓
+   - Stop tightening: Not triggered; need HWM ≥ $243.64 (+15% entry) for 7% tighten; HWM $232.28 = +9.6% only
+   - Position size: $20,607 = 20.7% of portfolio → AT the 20% cap; do NOT add shares
+   - Next earnings: ~August 2026 (Q2 FY27); no 5-day window concern today
+   - Action: **HOLD** — trailing stop manages the position; no manual action needed
+
+### Risk Factors
+- **AVGO earnings binary (tonight):** Semi sector could move sharply either direction; NVDA trailing stop protects downside
+- **SPY RSI 73.3 (overbought):** Nine-week winning streak; mean-reversion risk; Dow futures sliding at open
+- **Single-stock volatility elevated (VIXEQ ~45):** Major individual moves (MRVL +32%, HPE +27%); entry into these names at current levels carries elevated downside risk
+- **NVDA at 20.7% position cap:** Cannot add; any further appreciation makes position sizing moot but any selloff hits hard without room to average down
+- **Iran ballistic missile intercept / Middle East escalation:** Oil at $95 (3rd consecutive up day); conflict widening risk
+
+### Decision
+**HOLD** — No new positions today.
+- MRVL: Do not chase 32% gap; wait for VWAP consolidation and analyst target updates
+- AVGO: Earnings tonight = no-fly zone for any entry today; reassess June 4
+- HPE: Do not chase 27% gap; wait for price settling
+- NVDA: Existing position properly managed; at 20% cap; trailing stop active and correctly placed
+- Market at 9-week all-time highs with SPY overbought (RSI 73.3); patience > activity
+- **Watch list for June 4:** AVGO post-earnings (top priority if beats), MRVL VWAP retest (secondary)
