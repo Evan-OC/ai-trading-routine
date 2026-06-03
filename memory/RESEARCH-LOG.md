@@ -712,3 +712,103 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-03 — Pre-Market Research (Day 20, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $99,841.84 |
+| Cash | $78,775.50 (78.9% of portfolio) |
+| Buying Power | $178,617.34 (margin) / $89,308.67 (non-marginable) |
+| Open Positions | 1 — NVDA 94 shares @ $211.86 avg; market value $21,066.34 (+5.78% unrealized) |
+| Open Orders | 1 — NVDA trailing stop GTC, 10% trail, HWM $232.28, stop $209.05 |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Market Context
+- **WTI / Brent:** WTI ~$95/bbl; Brent ~$96.89 (+0.93%) — Iran hostilities re-escalated overnight; Iranian missiles targeting Kuwait and Bahrain (intercepted / failed), US carried out self-defense strikes on Qeshm Island; Hormuz still largely closed; oil +1%+ in early trade. ([Rappler](https://www.rappler.com/world/middle-east/usa-iran-war-updates-june-3-2026/), [CNBC](https://www.cnbc.com/2026/05/28/oil-prices-us-strikes-in-iran-revive-strait-of-hormuz-turmoil-fears.html))
+- **S&P 500 futures:** ES ~-0.10% pre-market; S&P 500 closed at record 7,609.78 on June 2; AI + semiconductor boom driving the bull run; Iran re-escalation is the primary headwind; 47% Polymarket implied probability of higher open. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-03-2026), [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/52962775/sp500-june-3-open-up-or-down-polymarket-record-highs-iran-tensions))
+- **VIX:** ~15.77 (June 2 close) — calm; below 15 is "very calm," 15–20 is normal. Well below 25 threshold; no VIX-triggered restrictions. ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:**
+  1. **ADP Employment (8:15 AM ET)** — private sector jobs for May; consensus +109–110K ([X/marketsday](https://x.com/marketsday/status/2060571575104225583))
+  2. **S&P Global Services PMI Final (9:45 AM ET)** — final May read
+  3. **ISM Services PMI (10:00 AM ET)** — consensus 53.6; >50 = expansion ([Investing.com](https://www.investing.com/news/stock-market-news/adp-employment-ism-services-pmi-and-oil-inventories-due-wednesday-93CH-4722680))
+  4. **AVGO (Broadcom) earnings (AC, ~4 PM ET)** — THE market event today; Q2 FY26; consensus $22B rev / $2.39 EPS / $10.7B AI rev (+140% YoY); implied ±8% move; second most-watched AI semi read after NVDA ([HeyGoTrade](https://www.heygotrade.com/en/blog/broadcom-avgo-q2-fy26-earnings-preview/), [Benzinga](https://www.benzinga.com/insights/earnings/26/06/52964815/earnings-scheduled-for-june-3-2026))
+  5. **NVDA COMPUTEX 2026** — RTX Spark PC superchip + Vera CPU + Microsoft AI partnership announced June 1–2; Jensen Huang: "Nvidia has become an infrastructure company." ([Benzinga](https://www.benzinga.com/markets/tech/26/06/52895858/nvidia-infrastructure-company-jensen-huang-computex-2026-ai-factory), [CNBC](https://www.cnbc.com/2026/06/02/nvidias-new-pc-chips-are-ceos-bid-to-own-every-part-of-ai-stack.html))
+  6. **NVDA ex-dividend tomorrow (June 4)** — $0.25/share × 94 = $23.50 total; trivial price adjustment of ~$0.25 at tomorrow's open; trailing stop is not at risk
+  7. **Iran re-escalation** — missiles at Kuwait and Bahrain (intercepted); US Qeshm Island strikes; ceasefire "shaky stalemate" per Rappler ([Rappler](https://www.rappler.com/world/middle-east/usa-iran-war-updates-june-3-2026/))
+- **Earnings before open:** No major macro-relevant reports before open today. After close: AVGO, FIVE (Five Below), VEEV (Veeva), MDT (Medtronic), M (Macy's)
+- **Economic calendar:** ADP Employment 8:15 AM ET; S&P Global Services PMI Final 9:45 AM ET; ISM Services PMI 10:00 AM ET; Factory Orders; Business Inventories; EIA Crude Oil Inventories 10:30 AM ET
+- **Sector momentum (major update — June 2026):**
+  - **LEADING: Technology (XLK, +32–33% YTD — new #1, major re-rating driven by AI/NVDA/AVGO), Energy (XLE, +26–27% YTD), Materials (XLB, ~+22% YTD), Industrials (XLI, +12% YTD)**
+  - **LAGGING: Financials (XLF, −5% YTD), Communications (XLC), Consumer Discretionary (XLY), Healthcare (XLV — weakening)**
+  - **⚠️ KEY UPDATE: XLK Technology is now the #1 leading sector at +32–33% YTD. All prior research log entries classified XLK as "lagging" — that classification is now OBSOLETE. NVDA stock and options sector gates now PASS on sector dimension.** ([Sector ETF Review June 2026](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+
+### Current Position — NVDA
+| Field | Value |
+|-------|-------|
+| Shares | 94 |
+| Avg Entry | $211.86 |
+| Current Price | $224.11 (pre-market) |
+| Unrealized P&L | +$1,151.50 (+5.78% on cost) |
+| Cost Basis | $19,914.84 (19.9% of initial $100k equity) |
+| Market Value | $21,066.34 (21.1% of current equity — at/above 20% cap; **do not add**) |
+| Trailing Stop | GTC, 10% trail, HWM $232.28, stop $209.05 (6.7% below current) |
+| Stop Tighten? | No — +5.78% unrealized < +15% threshold ($243.64); hold 10% trail |
+| Ex-Dividend | June 4, $0.25/share = $23.50 total; stop not affected |
+| Next Earnings | Aug 26, 2026 AC (~84 days away) — no event-risk concern |
+
+**Signal data (from `signals NVDA`):**
+- Trend: strong_uptrend (above 50-day $201.26 and 200-day $188.06)
+- RSI: 58.8 (bullish_momentum)
+- 52-week range: 86.4% ($135.45–$236.54, current $222.82 prior close) → near 1-year high
+- ATR: $7.79 (3.50%) — typical daily swing
+- Prior session volume: 7.1M vs 30-day avg 4.71M → 1.51× (elevated — meaningful interest)
+
+### Trade Ideas
+
+1. **NVDA — HOLD; no additions**
+   - Position performing (+5.78%), trailing stop properly placed, ex-div tomorrow is trivial
+   - Do NOT add: position already at 21.1% of portfolio by market value (above 20% cap)
+   - Next tightening trigger: NVDA reaches $243.64 (+15% from entry) → tighten trail to 7%
+   - AVGO earnings tonight is the primary risk/catalyst for NVDA; let it ride with stop in place
+
+2. **AVGO (Broadcom) — conditional entry tomorrow if beats tonight**
+   - Catalyst: AC earnings tonight; consensus $22B rev / $2.39 EPS / $10.7B AI rev (+140% YoY); Q3 AI guide >$5.5B = strong bull catalyst for semiconductor sector; custom silicon wins for Google, Meta, ByteDance
+   - Sector: Technology (XLK) = now LEADING ✓
+   - Entry: VWAP retest post-open tomorrow; wait for gap to hold; do NOT chase first-minute spike
+   - Stop: −10% trailing GTC
+   - Target: +15–20% (AI infrastructure super-cycle thesis; AVGO trading ASIC custom silicon for hyperscalers)
+   - Gate: Catalyst ✓ | Sector = Technology ✓ (now leading) | Stop/R:R: TBD at open price | IV rank: needs overnight normalization post-earnings → verify before entry | No earnings for ~90 days (FY Q3 ~Sept 2026) ✓
+   - Risk: If AVGO misses or guides light, semis sell off and this idea is void; also would add tech concentration alongside NVDA
+   - Next earnings: ~Sept 2026 (verify exact date tomorrow)
+   - Action: **CONDITIONAL** — do NOT pre-position today; fully gate-check tomorrow morning
+
+3. **NVDA LEAPS — contingent on IV rank verification**
+   - Catalyst: COMPUTEX RTX Spark new PC AI market (massive TAM expansion), Vera CPU, Jensen "infrastructure company" framing, AI super-cycle, next earnings Aug 26 (84 days)
+   - Setup: 6–18 month LEAPS, delta 0.70–0.85 as stock replacement (capital efficiency); preferred structure per strategy rules
+   - Gate: Trend ✓ | Catalyst ✓ | Sector ✓ (XLK leading) | VIX 15.77 ✓ | No earnings within 5 days ✓ | IV rank: UNKNOWN — Alpaca signals do not provide IV rank; must verify via options chain; likely <50 given 14 days post-earnings + low VIX environment, but must confirm
+   - Position overlap risk: Already hold NVDA stock at 21.1% of portfolio; LEAPS on same ticker further concentrates; combined exposure must stay within sleeve limits
+   - Action: **RESEARCH** — defer until AVGO earnings are digested; verify IV rank via broker options chain before any entry; reassess tomorrow
+
+### Risk Factors
+- **AVGO earnings binary (AC tonight)** — implied ±8% move; miss/light guide → semiconductor sector selloff; NVDA at $224.11 is 6.7% above stop $209.05; significant semis selloff could trigger stop
+- **Iran re-escalation** — missiles at Kuwait/Bahrain; US Qeshm strikes; Hormuz still largely closed; any escalation spike adds inflation fear → equity headwind
+- **ADP jobs miss (8:15 AM ET)** — consensus +109K is already soft; further miss signals recession risk; broad selloff possible
+- **SPY RSI 75.9 (overbought) + 99.5% of 52-week range** — market technically stretched at all-time highs; mean-reversion risk elevated
+- **NVDA at 21.1% of portfolio** — above 20% cap by market value; further gains increase concentration; no additions under any scenario
+- **NVDA ex-div June 4** — $0.25 drop at open; trivial, stop not at risk
+
+### Decision
+**HOLD** — No new positions today.
+- AVGO earnings AC tonight is binary for the semiconductor sector; do not initiate new tech exposure ahead of it
+- Multiple macro data points today (ADP, ISM) could move markets intraday; patience is correct
+- NVDA: let the position ride with trailing stop in place; tighten to 7% trail when/if price reaches $243.64
+- After AVGO: beat + strong AI guide → conditional AVGO entry tomorrow at VWAP; NVDA LEAPS gate-check (IV rank <50 required)
+- After AVGO: miss / light guide → semis sell off, NVDA stop at $209.05 becomes the story
+
+**NVDA next earnings:** August 26, 2026 AC (84 days away)
+**AVGO next earnings:** ~September 2026 (verify exact date tomorrow)
