@@ -83,3 +83,19 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 4 — EOD Snapshot (Day 19, Thursday)
+**Portfolio:** $99,899 | **Cash:** $60,134 (60.2%) | **Day P&L:** +$937 (+0.95%) | **Phase P&L:** −$101 (−0.10%)
+
+> **Note:** EOD snapshots for Days 10–18 (May 21 – Jun 3) were not logged due to session gaps. NVDA entered May 27 at $211.86 avg (94 sh, 10% trailing GTC stop). AVGO entered today Jun 4 at $405.25 avg on post-earnings gap-down.
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 46 | $405.25 | $418.60 | +3.3%* | +$614 (+3.3%) | $383.83 |
+| NVDA | 94 | $211.86 | $218.18 | +1.6% | +$594 (+3.0%) | $209.05 |
+
+*AVGO day change vs our entry (bought today); stock itself −12.7% vs prior close $479.23 after earnings gap.
+
+**Notes:** Bought 46 sh AVGO at $405.25 avg on post-earnings gap-down. Broadcom Q2 FY2026 (reported AC Jun 3): EPS $2.44 beat ($2.40 est); rev $22.19B slight miss ($22.27B est); Q3 guide $29.4B +84% YoY beat expectations — but CEO Hock Tan declined to raise $100B full-year AI chip sales target, triggering ~13% open selloff. We entered at ~15% discount to prior close $479.23; closed at $418.60 (+3.3% from entry, +$614 unrealized). 10% trailing GTC stop placed at $383.83 (HWM $426.48). NVDA held at $218.18 (+1.6% today, +$594 unrealized since $211.86 entry), stop $209.05 (HWM $232.28). Day P&L +$937 (+0.95%), beating SPY +0.37%. Portfolio $99,899 = −0.10% since launch vs SPY +3.48% — behind by 3.58 points. Stock exposure 39.8% (2 of max 6 positions); cash 60.2% — room to add up to 4 more positions.
