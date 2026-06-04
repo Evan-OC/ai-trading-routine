@@ -712,3 +712,46 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-04 — Midday Scan
+
+### Portfolio State (1pm ET)
+| Field | Value |
+|-------|-------|
+| Equity | $99,449.56 |
+| Cash | $60,134 (60.5%) |
+| Day P&L | +$487.56 (+0.49%) vs yesterday $98,962 |
+| Since launch | -$550.44 (-0.55%) vs start $100,000 |
+| SPY intraday | +0.23% ($754.18 → $755.93) |
+| SPY since launch | +3.34% ($731.53 May-7 → $755.93) |
+| vs S&P intraday | Us +0.49% vs SPY +0.23% — ahead by 0.26 pts ✅ |
+| vs S&P since launch | Us -0.55% vs SPY +3.34% — behind by 3.89 pts ⚠️ |
+
+### Open Positions
+| Ticker | Shares | Entry | Current | Unrealized P&L | Stop | HWM |
+|--------|--------|-------|---------|----------------|------|-----|
+| AVGO | 46 | $405.25 | $409.83 | +$208 (+1.12%) | $373.50 (10% trail) | $415.00 |
+| NVDA | 94 | $211.86 | $217.71 | +$550 (+2.76%) | $209.05 (10% trail) | $232.28 |
+
+### AVGO — Broadcom Q2 FY2026 Earnings Thesis Check
+- **Event (AH June 3):** Revenue $22.19B (est $22.27B — slight miss); EPS $2.44 adj (beat $2.40 est); AI chip rev guidance Q3 $16B vs analyst est $17.2B (~7% guidance miss); full-year AI target $100B maintained (not raised). Stock sold off -13.8% AH. ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html))
+- **Today:** Gapped down from $479.23 (June 3 close) to ~$405 open. Position entered at open ($405.25) by market-open routine — guidance miss fully in price at entry. HWM $415 established early; stop at $373.50.
+- **Macquarie downgrade:** Outperform → Neutral; PT cut $513 → $437 (still above current $409). ([GuruFocus](https://www.gurufocus.com/news/8900763/broadcom-avgo-downgraded-to-neutral-following-q2-earnings-report))
+- **Thesis check:** Guidance miss was already reflected in the gap-down at entry. AI chip growth still +143% YoY; record revenue; record FCF. No new negative news intraday. Stock up +1.12% from entry. **Thesis intact; no intraday break.**
+- **RSI 45.7 (neutral); volume 1.97× average (elevated post-earnings selling). Trend: strong_uptrend (above MA50 $396, MA200 $355).**
+
+### NVDA — State Check
+- Entered ~May 27 at $211.86. Up +2.76% from entry. Trailing stop $209.05 (HWM $232.28). No adverse news. Trend: strong_uptrend. RSI 53.5 (bullish momentum). Volume 0.58× (light — conviction neutral). **Thesis intact.**
+
+### Midday Decisions
+- **Cuts:** None — neither position hit -7% from entry (AVGO +1.12%, NVDA +2.76%).
+- **Stop tightens:** None — neither position hit +15% from entry (need AVGO ≥$466, NVDA ≥$244).
+- **Thesis breaks:** None — AVGO guidance miss priced in at entry; NVDA stable.
+- **ClickUp:** SILENT — no actions taken per rule.
+
+### Risk Flags Into the Close
+- AVGO: watch for continued selling pressure; if sentiment deteriorates further and stock falls back below entry, re-evaluate thesis.
+- NVDA: trailing stop at $209.05 — below current $217.71 by 3.96%. No tighten warranted yet.
+- Both positions represent ~39.3% of portfolio; cash 60.5%. Book is under-deployed relative to 70–85% stock sleeve target.
