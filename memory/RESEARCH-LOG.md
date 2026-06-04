@@ -712,3 +712,72 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-04 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $98,758.02 | **Cash:** $78,775.50 (79.8% of portfolio)
+- **Buying Power:** $355,067.04 (daytrading) / $177,533.52 (RegT)
+- **Positions:** NVDA — 94 shares @ $211.86 avg, current $212.58, market value $19,982.52 (20.2%), unrealized P&L +$67.68 (+0.34%)
+- **Open Orders:** 1 — NVDA trailing stop 10% GTC, stop at $209.052, HWM $232.28
+- **Daytrade Count:** 0
+- **Phase P&L:** −$1,241.98 (−1.24% since $100,000 launch)
+
+### Market Context
+- **WTI / Brent:** WTI ~$95.17 (−0.89%), Brent ~$96.70 (−1.13%) — supported by ongoing US-Iran Hormuz disruption but drifting lower today on House vote to limit Trump's military operations ([CNBC](https://www.cnbc.com/2026/06/01/iran-us-negotiations-strait-of-hormuz.html), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-june-4-2026-nasdaq-futures-slide-amid-iran-war-concerns))
+- **S&P 500 futures:** −0.43% to −0.54% — slightly risk-off; AVGO −15% AH and CRWD −11% AH driving tech/AI sector selling; broad market holding up relatively well ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-081318519.html))
+- **VIX:** ~15.77 (June 3 close) — calm, normal range; well below 25 threshold; no VIX-triggered restrictions in effect ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Iran/Hormuz context:** Active US-Iran military conflict since Feb 26 (Operation Epic Fury); ceasefire April 7–8 collapsed June 1 — Iran stopped negotiations, threatening FULL Hormuz closure; "largest supply disruption in history" per IEA; House voted June 4 to limit Trump's military ops against Iran — potential path to de-escalation ([Britannica](https://www.britannica.com/event/2026-iran-war), [Wikipedia](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis))
+- **10-Year Treasury:** 4.45% — elevated, structural headwind to growth multiples; no rate cuts expected in 2026 ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-081318519.html))
+- **Sector momentum YTD:** Leading: Energy +22%, Materials +22%, Consumer Staples ~+14%, Industrials ~+12% | Weakening: Healthcare ~+8% | Lagging: Technology, Communications, Consumer Disc, Financials ([Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### Today's Catalysts
+- **AVGO (Broadcom) Q2 miss — MAJOR:** Revenue $22.19B vs $22.27B est; maintained (not raised) $100B 2027 AI revenue target; shares −13–15% AH; AI sector selling spilling over; direct headwind for NVDA ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html), [Gurufocus](https://www.gurufocus.com/news/8900297/broadcom-avgo-earnings-miss-expectations-amid-ai-growth))
+- **CRWD (CrowdStrike) −11% AH:** In-line guidance + rising expenses = growth concern; tech/software headwind
+- **NVDA ex-dividend today:** $0.25/share × 94 = $23.50 dividend income; Computex 2026 announcements: Vera Rubin rack-scale production ramp + RTX Spark "superchip" for agentic AI PCs ([Motley Fool](https://www.fool.com/investing/2026/06/02/massive-news-for-nvidia-stock-investors/))
+- **TSMC confirmed:** AI chip supply to fall short of demand "for years" — structural support for NVDA's AI infrastructure thesis
+- **SpaceX IPO:** Nasdaq debut expected June 12 — bullish sentiment catalyst for tech/space
+- **House resolution:** Voted to limit Trump's military ops against Iran — oil drifting lower; potential de-escalation signal
+- **BMO earnings today:** Ciena (CIEN) — Q2 EPS est $1.45, Rev est $1.5B (+32.7% YoY)
+- **Economic releases:** Q1 Nonfarm Productivity (final); Challenger May job cuts — no CPI, PPI, or FOMC
+
+### Held Position Review — NVDA
+- **Next earnings:** August 26, 2026 AMC (83 days out — well outside any options window)
+- **Signal snapshot (June 3 close):** Price $214.86; MA-50 $202.05; MA-200 $188.24; trend = strong_uptrend; RSI 51.2 (bullish_momentum); 52w range: $137.96–$236.54, pct 78.0% (near 1-year high); ATR $7.83 (3.64%)
+- **Trailing stop watch:** HWM $232.28, stop $209.052; current $212.58 — only 1.66% cushion above stop; AVGO miss increases risk of stop being tested today
+- **Action:** HOLD — let trailing stop do its job; do NOT add (XLK = lagging sector, position already at 20% cap)
+
+### Trade Ideas
+
+1. **DE (Deere) — Industrials / CONDITIONAL WATCH [#1]**
+   - **Catalyst:** Post-Q2 momentum from massive May 21 beat (EPS $6.55 vs $5.74 est, +14.1%; Rev $13.37B vs $11.5B est, +16%+); XLI = leading sector YTD; price trending higher since beat
+   - **Next earnings:** ~August 2026 Q3 FY2026 (exact date TBD; ~60+ days out)
+   - **Signal snapshot:** Price $588.61; MA-50 $573.51; MA-200 $522.38; trend = strong_uptrend; RSI 60.6 (bullish_momentum); 52w range: $433.81–$673.87, pct 64.5% (mid range); ATR $16.38 (2.78%); prior-session volume 141,909 vs 30d avg 76,461 → 1.86× normal (elevated)
+   - **Entry:** Wait for open; initiate only if DE holds above $585 VWAP on confirmed volume; do NOT buy into a risk-off gap-down
+   - **Stop:** 10% trailing GTC on fill (~$529 from $588 entry)
+   - **Target:** +15–20% = $676–$706 (toward prior ATH ~$673)
+   - **R:R:** ~10% risk / 17% target ≈ 1.7:1 (slightly below 2:1 gate — needs strong tape confirmation to justify)
+   - **Position size:** ≤20% of equity = ≤$19,752 ≈ 33 shares at $588
+   - **Action:** CONDITIONAL — reassess at open; if market remains risk-off, do NOT enter; await DE tape strength
+
+2. **COST (Costco) — Consumer Staples / WATCHLIST [#2]**
+   - **Catalyst:** XLP = leading sector; defensive name in geopolitically uncertain environment; no binary earnings imminent
+   - **Action:** WATCHLIST — no signals pulled yet; assess next session if DE entry does not materialize
+
+### Risk Factors
+- **AVGO −15% spills to NVDA:** Sector AI sentiment hit; NVDA stop at $209.05 is 1.66% below current $212.58; could trigger intraday on a down open
+- **Iran/Hormuz binary:** Full Hormuz closure = oil spike + market panic; partial de-escalation (House vote) = oil drop + energy crash; all outcomes are sharp
+- **Risk-off morning:** S&P futures −0.43%, AI/growth names getting hammered; buying into weakness violates discipline
+- **Rate headwind:** 10Y at 4.45%, no cuts in 2026; sustained multiple compression for growth names
+- **NVDA at 20% cap:** Cannot add even if thesis improves; must wait for partial exit or account growth before sizing up
+
+### Decision
+**HOLD — no new positions today at open.**
+
+- **NVDA:** Hold existing 94 shares. Stop at $209.05 is active. If triggered, accept exit — discipline over emotion.
+- **DE:** WATCH ONLY — strongest setup on board, but risk-off morning + AVGO spillover = wrong time to buy. Reassess next session or if tape shows unexpected strength at open.
+- **COST:** Add to watchlist; pull signals next session.
+- **Energy:** Avoid — Hormuz binary risk is unacceptable; Iran de-escalation = energy crash.
+- **Rationale:** Patience > activity. AVGO miss is a real sector event. Let the market absorb before deploying the remaining 80% cash. One bad entry in a down open costs weeks of P&L.
