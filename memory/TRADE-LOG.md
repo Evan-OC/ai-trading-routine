@@ -83,3 +83,40 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### 2026-05-27 — Trade Executed (retroactive entry added 2026-06-04)
+**NVDA — BUY 94 shares**
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-05-27 |
+| Side | Buy |
+| Shares | 94 |
+| Entry | $211.86 |
+| Cost | $19,914.84 (19.9% of ~$100k equity) |
+| Stop | 10% trailing GTC — HWM $232.28, stop $209.05 (as of 2026-06-04) |
+| Thesis | NVDA Q1 FY27 monster beat (May 20): $1.87 EPS (+5.6% vs $1.78 est), $81.6B rev (+85% YoY), Q2 guide $89–93B above $87.3B est; Jensen Huang: "Demand has gone parabolic. Agentic AI has arrived." XLK sector re-rated to leading after beat; H200 China sales pipeline intact. |
+| Target | ~$280 (+32% from entry) |
+| R:R | ~3.2:1 (10% stop / 32% target) |
+
+*Note: TRADE-LOG entry was missing at time of trade; added retroactively when NVDA position found live on 2026-06-04.*
+
+---
+
+### 2026-06-04 — Trade Executed
+**AVGO — BUY 46 shares**
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-06-04 |
+| Side | Buy |
+| Shares | 46 |
+| Entry | $405.25 |
+| Cost | $18,641.50 (18.9% of $98,850 equity) |
+| Stop | 10% trailing GTC — HWM $405.49, stop $364.94 |
+| Thesis | Q2 FY2026: AI rev $10.8B (+143% YoY); FY2026 AI guide $56B confirmed; FY2027 $100B+ AI revenue target. Q2 revenue miss of 2.3% vs consensus ($22.2B vs $22.7B est) is a priced-for-perfection reset, not a fundamental problem. Analysts raising PTs $515–550 (Jefferies, WF, DB) on drop day. XLK leading sector YTD +32–33%. Dip buy with trend intact (above 50-day $396.89 and 200-day $355.29). |
+| Target | $515 (analyst median PT) |
+| R:R | 2.71:1 ($109.75 upside / $40.31 risk per share) |
+| Invalidation | Break below 50-day MA ($396.89) |

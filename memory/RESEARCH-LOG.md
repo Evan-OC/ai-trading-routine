@@ -712,3 +712,49 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-04 — Pre-market Research
+
+### Account
+- Equity: $98,934.74
+- Cash: $78,775.50
+- Buying Power: $355,420.48 (4x margin, paper)
+- Daytrade count: 0
+- Open positions: 1 (NVDA — 94 shares @ $211.86 avg, market value $20,159.71)
+- Open orders: 1 (NVDA trailing stop GTC — 10% trail, HWM $232.28, stop $209.05)
+- Note: NVDA was entered between May 21–27 (no TRADE-LOG entry found; trailing stop created May 27, 2026)
+
+### Market Context
+- WTI / Brent: WTI ~$87/bbl, Brent ~$92/bbl — down ~20% from May highs; Iran-US 60-day MOU ceasefire extended but fresh military exchanges (US struck Iranian military site; Iran launched ballistic missiles toward Kuwait, intercepted); Hormuz fragile, full reopening not confirmed ([CNBC](https://www.cnbc.com/2026/05/29/oil-prices-iran-ceasefire-us-trump-strait-hormuz-energy-costs.html))
+- S&P 500: ~7,533 (-0.28%); Nasdaq and tech leading declines
+- VIX: 16.06 — low; well below 25 threshold; no VIX-triggered restrictions; options sleeve permitted
+- Today's catalysts: (1) AVGO Q2 earnings (June 3 AC): $22.187B revenue, miss of 2.3% vs $22.716B consensus; Q3 guide $29.4B (+84% YoY); AI rev $10.8B (+143% YoY) — sell-off is valuation reset not fundamental; analysts raising PTs $515-550; (2) CRWD soft Q2 guidance → cybersecurity sell-off; (3) US-Iran fresh strike exchange → ceasefire fragility; (4) XLK sector re-rated to LEADING (+32-33% YTD)
+- Sector momentum: Leading — XLK (Technology, +32-33% YTD), XLE (Energy, +26-27%), XLI (Industrials), XLB (Materials), XLP (Consumer Staples); Lagging — XLC, XLY, XLF
+- Earnings before open: None major today
+- Economic calendar: Light (no CPI, PPI, FOMC, NFP)
+- NVDA: $214.46, trailing stop active at $209.05 (HWM $232.28); RSI 50.8; strong uptrend; stop gap 2.5% — monitor AVGO contagion risk
+- Next earnings (NVDA): ~August 2026 (reported May 20; well outside 5-day window)
+- Next earnings (AVGO): ~September 2026 (just reported June 3; well outside 5-day window)
+
+### Trade Ideas
+
+1. **AVGO (Broadcom) — AI semiconductor dip buy [#1 PRIORITY]**
+   - Catalyst: AVGO Q2 miss only 2.3% below consensus; AI revenue $10.8B (+143% YoY); FY2026 AI guidance confirmed $56B; FY2027 $100B+ AI revenue target; Jefferies PT $550, Wells Fargo PT $545, Deutsche Bank PT $515 — analysts raising despite drop; sell-off is priced-for-perfection valuation reset
+   - Entry: ~$411-413 (market open dip buy)
+   - Stop: -10% trailing GTC (~$370 from entry)
+   - Target: $515 (analyst median PT)
+   - R:R: ($515 - $412) / ($412 × 0.10) = 2.5:1 ✓
+   - Gate: Catalyst ✓ | Sector = XLK (LEADING, +32-33% YTD) ✓ | Trend = strong_uptrend (above $396.89 50-day, $355.29 200-day) ✓ | RSI 46.1 (neutral, cooling from hot) ✓ | R:R 2.5:1 ✓ | No pre-earnings window ✓ | Position ≤20% ✓
+   - Action: BUY 46 shares at market
+
+### Risk Factors
+- AVGO selling pressure may continue intraday (high open volume; RSI 46.1, not yet oversold bounce signal)
+- Two tech positions (NVDA + AVGO) = concentrated XLK sector risk
+- NVDA trailing stop at $209.05 is only ~2.5% below current price — AVGO contagion could trigger stop
+- US-Iran fresh exchanges → risk-off potential if escalation accelerates
+- Oil down 20% from highs → energy thesis fully broken; no energy longs
+
+### Decision
+**TRADE — Buy AVGO 46 shares at market. Hold NVDA, monitor stop.**
