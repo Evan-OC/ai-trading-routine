@@ -83,3 +83,34 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### 2026-06-04 — Trade Entry: AVGO (Broadcom)
+*(Reconstructed from API — original pre-market entry not committed to TRADE-LOG)*
+
+**Action:** BUY 46 shares AVGO @ $405.25 avg entry
+**Cost basis:** $18,641.50 (~18.6% of $100k equity — within 20% sleeve limit)
+**Trailing stop placed:** 10% GTC, stop price $383.83 (HWM $426.48)
+**Order ID (stop):** c6807440-3e36-480f-beda-c09a00e7053e
+
+| Ticker | Shares | Entry | Close (Jun 4) | Unrealized P&L | Stop | Sector |
+|--------|--------|-------|---------------|----------------|------|--------|
+| AVGO | 46 | $405.25 | $418.91 | +$631.36 (+3.39%) | $383.83 GTC trail 10% | Technology (XLK) |
+
+**Thesis:** AVGO reported Q2 FY2026 on June 3 AC — revenue $22.2B (+48% YoY), AI semiconductor revenue $10.8B (+143% YoY), both beats. Stock dropped 12.59% on June 4 because Q3 AI chip guide ($16B) came in below analyst consensus (~$17.2B) and CEO did not raise the $100B FY2027 AI target. Thesis: guidance miss is an expectations reset on a record-quarter stock, not fundamental deterioration. AI demand from Anthropic, Meta, Google, OpenAI custom chips remains intact. Entry into the post-earnings dip targeting recovery toward prior levels.
+**Invalidation:** Thesis breaks if AI chip customers cut orders or if second major guidance reduction occurs. Hard stop: trailing stop at $383.83 (auto) or manual cut at -7% from entry (~$376.88).
+**Target:** +15–20% recovery toward prior support levels (~$465–485).
+**R:R:** ~2:1 at 10% stop / 18% target (borderline).
+**Note:** XLK (Technology) was classified as LAGGING in sector momentum table as of last RESEARCH-LOG entry (May 21). This entry assumed sector re-rating was underway given AI infrastructure momentum; confirm in next pre-market research.
+
+---
+
+### 2026-06-05 — Midday Snapshot
+**Portfolio:** $97,898.03 | **Cash:** $79,780.93 | **Day P&L:** −$2,059.86 (−2.06%) | **Phase P&L:** −$2,101.97 (−2.10%)
+
+| Ticker | Shares | Entry | Current | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|---------|---------|----------------|------|
+| AVGO | 46 | $405.25 | $393.85 | −5.98% | −$524.40 (−2.81%) | $383.83 GTC |
+
+**Notes:** Midday scan Jun 5. AVGO continuing post-earnings selloff (day 2). unrealized_plpc = −2.81% — does NOT trigger −7% manual cut. Not up ≥15% — no stop tightening. Thesis check: AI demand story intact per analyst consensus ("expectations reset, not broken business"). Trailing stop at $383.83 protects downside; gap to stop is ~$10 (2.5%). No actions taken. ClickUp silent per rule.

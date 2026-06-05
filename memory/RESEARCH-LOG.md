@@ -342,6 +342,47 @@ TRADE or HOLD (default HOLD if no edge)
 
 ---
 
+## 2026-06-05 — Midday Scan (~1:00 PM ET)
+
+*(No pre-market entry this date — midday-only record)*
+
+### Account (live)
+| Field | Value |
+|-------|-------|
+| Equity | $97,898.03 |
+| Cash | $79,780.93 |
+| Buying Power | $355,357.92 (4× margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 (AVGO) |
+| Open Orders | 1 (AVGO trailing stop GTC) |
+
+### Portfolio Scoreboard (Intraday)
+- **Day P&L:** −$2,059.86 (−2.06%) vs yesterday close equity $99,957.89
+- **Since launch:** −$2,101.97 (−2.10%) vs $100,000 starting capital
+- **SPY intraday:** −1.51% ($756.97 → $745.56) — we lag by 0.55 pts today
+- **SPY since launch:** +1.92% ($731.53 on 2026-05-07 → $745.56) — we trail by 4.02 pts overall
+
+### AVGO Thesis Check
+- **Position:** 46 shares, avg entry $405.25, current $393.85, unrealized −$524.40 (−2.81%)
+- **Trailing stop:** $383.83 GTC (10% from HWM $426.48); gap to stop ~$10 (2.5%)
+- **Why AVGO is selling off:**
+  - Reported Q2 FY2026 on June 3 AC: revenue $22.2B (+48% YoY) ✅ beat; AI semiconductor revenue $10.8B (+143% YoY) ✅ beat
+  - Q3 AI chip guidance: ~$16B vs ~$17.2B consensus ❌ miss; FY2026 AI target $56B (not raised); $100B FY2027 target reaffirmed but not raised
+  - Stock fell −12.59% on June 4 (from ~$480 to $418.91) — heaviest single-day drop in over a year; prior-session volume 3.29× the 30-day avg (2.41M vs 732K)
+  - Today (day 2 of selloff): continuing −5.98% intraday to $393.85; today's volume 0.96× avg — moderate, not panic-selling
+- **Analyst view:** "Expectations reset, not a broken business." AI demand from custom-chip customers (Anthropic, Meta, Google, OpenAI) intact. Long-term revenue trajectory ($100B+ by FY2027) still in place. ([Motley Fool](https://www.fool.com/investing/2026/06/04/will-broadcom-stock-recover-after-its-guidance-disappointment-or-should-you-cut-your-losses/), [Disruption Banking](https://www.disruptionbanking.com/2026/06/05/why-did-broadcom-crash-12-as-ai-bubble-fears-return/), [HeyGoTrade](https://www.heygotrade.com/en/blog/broadcom-avgo-stock-2026/))
+- **Technical signals:** Trend = pullback_in_uptrend (below 50-day MA $398.54, above 200-day MA $355.82). RSI 41.6 (neutral — 30–50). 52-week range 60.1% (mid range). ATR $21.80 (5.54%).
+- **Thesis verdict: INTACT.** This is an above-consensus-expectation reset on strong fundamentals, not a fundamental break. No thesis-break cut warranted.
+
+### Actions Taken: NONE
+- **Cut rule (−7%):** unrealized_plpc = −2.81% — not triggered
+- **Stop tighten (+15%/+20%):** AVGO is down from entry — not applicable
+- **Thesis break:** Thesis intact — no forced exit
+- **Trailing stop:** $383.83 in place; if stock hits this price, exits automatically (about −5.3% from entry)
+- **ClickUp:** SILENT — no actions taken this session per rule
+
+---
+
 ## 2026-05-18 — Pre-market Research
 
 ### Account
