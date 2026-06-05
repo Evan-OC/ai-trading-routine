@@ -83,3 +83,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 05 — EOD Snapshot (Day 20, Friday)
+**Portfolio:** $97,467.93 | **Cash:** $79,780.93 (81.9%) | **Day P&L:** −$2,489.96 (−2.49%) | **Phase P&L:** −$2,532.07 (−2.53%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO   | 46     | $405.25 | $384.43 | −8.23% | −$957.72 (−5.14%) | $383.83 (10% trailing) |
+
+**Notes:** Day 20 (Fri Jun 5). Semiconductor sector sold off sharply after Broadcom Q2 FY2026 earnings (reported Jun 3 AC) beat on revenue ($22.2B, +48% YoY) and EPS ($2.44 non-GAAP) but Q3 AI chip guidance of $16B missed the $17.2B analyst estimate and the full-year $100B AI forecast was not raised. Philly Semiconductor Index −5.21% on Jun 4. NVDA trailing stop triggered today — sold 94 shares @ $209.01 (entry May 27 @ $211.86, realized P&L −$267.90, −1.35%). AVGO continued lower −8.23% today; trailing stop at $383.83 is $0.60 above today's close of $384.43 — at high risk of triggering Monday open. Day P&L −2.49% vs SPY −2.58%; marginally beat the market today but we trail SPY since launch (us −2.53% vs SPY +0.81%). Trades this week (Jun 2–5): 3 — GOOGL sold Jun 2 @ $359.27 (−6.7% on position), AVGO bought Jun 4 @ $405.25, NVDA stop Jun 5 @ $209.01. **Note: TRADE-LOG gap May 21–Jun 4 not backfilled; full order history available via Alpaca API.**
