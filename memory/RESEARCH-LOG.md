@@ -712,3 +712,64 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-05 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $99,226.14 | **Cash:** $60,133.99 (60.6%) | **Buying Power:** $318,720 (day-trading margin)
+- **Positions:** AVGO 46 shares @ $409.99 (avg entry $405.25, +$218 paper gain, 19.0% of portfolio), NVDA 94 shares @ $215.24 (avg entry $211.86, +$318 paper gain, 20.4% of portfolio)
+- **Open Orders:** AVGO trailing stop 10% (stop $383.83, HWM $426.48); NVDA trailing stop 10% (stop $209.05, HWM $232.28)
+- **Daytrade Count:** 0
+
+### Market Context
+- **WTI / Brent:** WTI ~$92–96/bbl; Brent ~$95.25/bbl — elevated but off highs; fragile US-Iran ceasefire holding, Hormuz risk declining; oil retreated on ceasefire news ([OilPrice.com](https://oilprice.com/), [TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil))
+- **S&P 500 futures:** ES futures −0.61% pre-open — AVGO post-earnings selloff (−12–15%) dragging Nasdaq; May jobs report at 8:30 AM ET is the primary market mover ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-05-2026), [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/53021990/sp500-june-5-open-up-or-down-polymarket-jobs-report-fed-outlook))
+- **VIX:** ~16 — calm; well below 25 threshold; no VIX-triggered restrictions in effect ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **May Nonfarm Payrolls + Unemployment (8:30 AM ET)** — significant hiring slowdown expected; primary macro binary for the session; Fed rate-cut implications ([BLS](https://www.bls.gov/schedule/))
+  2. **AVGO Q2 FY2026 (reported June 3 AMC):** EPS $2.44 adj beat (est $2.40); Rev $22.19B vs $22.27B est (slight miss, +48% YoY); AI revenue $10.8B (doubled YoY); Q3 AI chip guide $16.0B vs analyst est $17.2B — significant $1.2B guide miss; stock fell 12–15% from pre-earnings highs ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html), [StockTitan](https://www.stocktitan.net/news/AVGO/broadcom-inc-announces-second-quarter-fiscal-year-2026-financial-if4yrbje8hq6.html))
+  3. **LULU BMO:** Lowered full-year guidance; −13% premarket; confirms consumer spending pressure ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-05-2026))
+  4. **Nvidia updates:** RTX Spark local AI chip launched; Siemens AI data center partnership announced; stock holding up (~+1.8%) despite Nasdaq pressure ([Yahoo Finance NVDA](https://finance.yahoo.com/quote/NVDA/))
+- **Sector momentum YTD:**
+  - Leading on absolute return: XLK (+33%), XLE (+26%), XLI (+12%), XLP (+7%)
+  - Rotation trend: capital moving from tech dominance toward Energy, Industrials, Materials; XLK still tops on YTD basis ([Anna Coulling Sector Review](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+
+### Held Positions — Next Earnings
+| Ticker | Next Earnings | Source |
+|--------|--------------|--------|
+| AVGO   | ~Sep 3, 2026 | [MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/AVGO/earnings/) |
+| NVDA   | Aug 26, 2026 (AMC) | [MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/NVDA/earnings/) |
+
+### Trade Ideas
+
+1. **AVGO (Broadcom) — HOLD/MONITOR at open**
+   - Context: Entered June 4 at $405.25 (post-earnings dip buy); stock pre-market $409.99 (+1.2% paper gain)
+   - Concern: Q3 AI chip guide $16.0B vs est $17.2B — meaningful guide miss weakens AI demand acceleration thesis
+   - Stop already in place at $383.83 (trailing, HWM $426.48); provides −5.3% from entry protection
+   - Action: Watch at open; if stock breaks below entry $405.25 or thesis deteriorates (sector re-rates lower on guide miss), cut manually; do not add to position
+
+2. **NVDA (Nvidia) — HOLD**
+   - Catalyst: RTX Spark laptop AI chip launch; Siemens AI data center partnership; earnings Aug 26 (82 days — no near-term risk); stock up ~+1.8% holding ground despite Nasdaq drag
+   - Stop at $209.05 (trailing, HWM $232.28); position at 20.4% (slightly above 20% cap from appreciation — no trim required, monitor)
+   - Action: Hold; trailing stop provides protection; thesis intact
+
+3. **No new entries — wait for jobs data**
+   - May nonfarm payrolls at 8:30 AM creates a binary; hiring slowdown expected; if big miss → VIX spike, defensive rotation; if beat → growth names lift
+   - No new positions until after 8:30 AM print; macro risk too binary to enter blindly
+   - Post-data opportunity: if jobs data is strong and market lifts, XLI/industrials names remain watchlist candidates
+
+### Risk Factors
+- **May jobs report binary (8:30 AM)** — hiring slowdown expected; miss could spike VIX toward 20+, pressing both positions
+- **AVGO thesis weakening** — Q3 AI guide miss; stock still near entry; if distribution continues, trailing stop or manual cut at -7% from entry ($376.88) is the backstop
+- **NVDA trailing stop proximity** — current $215.24, stop $209.05; if Nasdaq selloff accelerates, stop could approach; do not move stop down
+- **Nasdaq drag** — AVGO selloff + LULU guidance miss dragging tech; NVDA caught in crossfire despite clean news
+- **NVDA position size** — 20.4% of portfolio, slightly above 20% cap from appreciation; acceptable for now but no further additions
+
+### Decision
+**HOLD — no new positions; protect capital; monitor AVGO at open.**
+- AVGO: hold with trailing stop; watch for breakdown below $405 entry; cut if thesis broken
+- NVDA: hold; thesis intact; trailing stop governs downside
+- New entries: none until after 8:30 AM jobs data
+- Patience > activity — two open positions, 60.6% cash, jobs report in play; staying still is the right call
