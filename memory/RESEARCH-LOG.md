@@ -712,3 +712,68 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-05 — Pre-Market Research (inline, no prior entry)
+
+### Account Snapshot (live — Alpaca API confirmed working)
+| Field | Value |
+|-------|-------|
+| Equity | $98,712.14 |
+| Cash | $60,133.99 (60.9%) |
+| Buying Power | $317,692.26 (4× margin) |
+| Long Market Value | $38,578.15 |
+| Open Positions | 2 (AVGO 46 sh, NVDA 94 sh) |
+| Daytrade Count | 0 |
+| Last Equity (June 4 close) | $99,957.89 |
+| Intraday P&L | −$1,245.75 (−1.25%) |
+| Since-Launch P&L | −$1,287.86 (−1.29%) |
+
+### Open Positions Status
+| Ticker | Shares | Entry | Current | Unrealized | Trail Stop | Buffer | Status |
+|--------|--------|-------|---------|------------|------------|--------|--------|
+| AVGO | 46 | $405.25 | $402.01 | −$149 (−0.8%) | $383.83 (HWM $426.48) | 4.5% | Thesis weakened |
+| NVDA | 94 | $211.86 | $213.70 | +$173 (+0.9%) | $209.05 (HWM $232.28) | 2.2% | Thesis intact |
+
+**AVGO notes:** Dropped 12.6% on June 4 (Q2 earnings: EPS $2.44 beat, Rev $22.19B beat, but AI chip Q3 guide $16B vs $17.2B est). Down another 4% today on continued sell-off and Google-to-MediaTek custom silicon shift. Analysts (KeyBanc): "expectations reset, not a broken business." Trailing stop at $383.83 handles risk — no manual cut needed (only −0.8% from entry, well above −7% threshold of $376.88).
+
+**NVDA notes:** Down 2.27% today on AVGO contagion, not its own fundamentals. Analysts: "hands-down best-in-class." Trailing stop at $209.05 is only $4.65 (2.2%) below current price — close to triggering. Let stop work; do not interfere.
+
+### Market Context
+- **VIX:** ~15.40 (−4.1%) — well below 25; no VIX-triggered restrictions; options sleeve permitted
+- **S&P 500:** SPY $751.88, −0.67% intraday; chip sell-off offsetting gains elsewhere
+- **Oil (WTI/Brent):** Brent ~$90–97/bbl — down 20% from 2026 peak ($111); Iran ceasefire deal advancing; Hormuz risk premium deflating rapidly
+- **Sector momentum (confirmed June 2026):** Leading — XLI Industrials (+12.3% YTD), XLB Materials (+17.6%), XLE Energy (+21.5%, but thesis weakening), XLP Consumer Staples; Lagging — XLK Technology (momentum-lagging despite price gains), XLC, XLY, XLF
+- **Chip sector:** AVGO AI guidance miss triggering sector-wide sell-off; NVDA, AMD, MU all down today
+
+### Trade Ideas Evaluated
+
+1. **CAT (Caterpillar) — Industrials / AI power infrastructure [EVALUATED, SKIPPED]**
+   - Catalyst: Q1 2026 EPS $5.54 vs $4.62 est (+20% beat); Rev +22% to $17.4B; AI data center power generation catalyst (collaboration with MSFT/NVDA/Nscale for 1.35 GW West Virginia campus); Industrials = leading sector
+   - Gate check: Catalyst ✓ | Sector = XLI ✓ | Trend = strong uptrend (MA50 $835.60, MA200 $648.05) ✓ | RSI 56.9 (bullish momentum) ✓
+   - **R:R gate FAILS:** Entry ~$913; 10% stop = $821.67 (risk $91.30); need 2:1 = target $1,095.57 (+20%); stock already at 94.4% of 52-week range (high $946.83); requires >16% new ATH extension from current price — insufficient conviction given proximity to range resistance
+   - Action: **SKIP** — R:R gate fails at current price; revisit on pullback to $820–850 range (near MA50) where 2:1 becomes achievable without requiring new ATH territory
+
+2. **Energy (XLE/XOM/CVX) — PASS**
+   - Thesis: Brent oil dropped 20% from 2026 peak; Iran ceasefire deal advancing; Hormuz risk premium rapidly deflating; WTI now $90–97 vs prior $107+
+   - Action: **PASS** — underlying thesis (Hormuz disruption) is unwinding; do not initiate new energy longs
+
+3. **AVGO/NVDA (existing) — HOLD, no adds**
+   - AVGO: At −0.8% from entry, trailing stop active at $383.83; partial thesis break (AI guidance) but not a forced exit; stop handles downside
+   - NVDA: At +0.9% from entry, trailing stop active at $209.05; thesis intact; stop 2.2% away — let it work
+
+### Risk Factors
+- **AVGO thesis weakening** — AI custom silicon shift (Google → MediaTek) is structural, not cyclical; if AVGO breaks $383.83 stop, exit is automatic
+- **NVDA stop proximity** — 2.2% buffer; chip sector contagion could trigger today; not a reason to raise stop (never move a stop down)
+- **Both positions in XLK (lagging sector)** — prior entries violated sector gate; trailing stops are the exit mechanism; no new XLK entries
+- **Chip sector contagion** — AVGO guidance miss dragging NVDA, AMD, MU; broad tech sell-off possible
+- **Since-launch deficit** — We are −1.29% vs SPY +2.78%; gap of 4.07 points; prioritize leading sector entries to recover
+
+### Decision
+**HOLD — No new positions today.**
+- No trade idea clears all five gates (catalyst, sector, stop, R:R ≥ 2:1, documented)
+- CAT: Best available setup but R:R gate fails at $913 near 52-week high; revisit on pullback to $820–850
+- Energy: Thesis broken by Iran deal progress
+- Existing AVGO/NVDA positions: trailing stops active, no manual action required
+- Patience > activity; no forced entries on a chip-contagion day
