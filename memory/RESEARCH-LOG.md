@@ -712,3 +712,85 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-08 — Pre-market Research (inline — no prior entry found)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $98,056.47 |
+| Cash | $79,780.90 |
+| Buying Power | $370,295.20 (4x margin) |
+| Open Positions | 1 (AVGO — 46 shares) |
+| Open Orders | 1 (AVGO 10% trailing stop GTC) |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+> **Note:** Research log gap from 2026-05-22 through 2026-06-07 — entries not found. AVGO position opened during that window; reconstructed from live position data (see TRADE-LOG).
+
+### Market Context
+- **WTI / Brent:** Declining on Iran ceasefire progress; VIX dropping toward pre-war levels (~15)
+- **S&P 500:** Recovering from June 5 selloff (Nasdaq −4% semiconductor slide after AVGO earnings reaction); futures positive Monday open
+- **VIX:** ~15–19 — below 25 threshold; options sleeve permitted by rule
+- **Today's catalysts:**
+  1. **Apple WWDC Day 1** — keynote 1 PM PT / 4 PM ET; Gemini-powered Siri, iOS 27, macOS 27 AI integration; AAPL +0.36% premarket ($308.45)
+  2. **MRVL S&P 500 addition** (effective June 22) — MRVL +9% premarket ($287.05)
+  3. **Corning GLW / AWS fiber deal** — multibillion-dollar AWS optical-fiber agreement; GLW +9% premarket ($194.16)
+  4. **Iran ceasefire confirmed** — Iran MFA told CNBC hostilities have ceased; 60-day extension under negotiation; VIX declining, oil declining
+  5. **Semiconductor recovery** — PHLX SOX hitting records post-ceasefire; market bouncing from June 5 selloff
+- **Sector momentum YTD (as of early June 2026):**
+  - Leading: **XLK (Technology) +32–33%** ← MAJOR SHIFT; XLE (Energy) +26–27% (threatened by Iran deal); XLB (Materials) +13%; XLI (Industrials) +12%
+  - Lagging: XLF (Financials) −5%; XLV (Healthcare) −3%
+  - Technology has overtaken Energy as #1 YTD leader; NVDA, AVGO, MRVL driving semiconductors
+- **Next earnings for open positions:**
+  - AVGO: Q3 FY2026 earnings est. ~September 2026 (Q2 reported June 3, 2026)
+
+### Current Position — AVGO
+- **46 shares**, avg entry $405.25, current $397.15, unrealized −$362.94 (−1.95%)
+- Today +3.0% intraday; recovering from June 5 selloff
+- Trailing stop: $383.83 (10% trail from HWM $426.48; GTC order placed 2026-06-04)
+- Analyst consensus post-earnings: $490–$580 (Jefferies $550, JPMorgan $580, Goldman $525, Mizuho $530); zero Sell ratings among 46+ analysts
+- **Q2 FY2026 results:** AI rev $10.8B (+143% YoY, beat prior guidance); EPS $2.44 adj beat; rev $22.19B vs $22.27B est (slight miss on top line)
+- **Q3 guide:** $29.4B revenue (+84% YoY); $16B AI semiconductor revenue
+- **FY2026 AI guide maintained:** $56B; FY2027 target reiterated >$100B
+- **Thesis intact:** 6 hyperscaler customers (Google, Anthropic, OpenAI, Meta + 2 undisclosed); $30B+ in AI bookings confirmed
+
+### Trade Ideas
+
+1. **AVGO — HOLD (existing position)**
+   - Thesis very intact; analyst PTs raised post-earnings to $490–$580
+   - Stop valid at $383.83 (3.35% below current $397.15 — trailing will rise as stock recovers)
+   - R:R at current price: ($490 target − $397) / ($397 − $383.83) = $93 / $13.17 = 7.1:1
+   - Action: **HOLD** — no changes to stop; do not tighten (not at +15% profit yet)
+
+2. **MRVL — PASS (gap-open)**
+   - Catalyst: S&P 500 addition June 22; AI chip leader; XLK leading ✓
+   - +9% premarket → gap-open; cannot chase per strategy rules
+   - Action: **PASS** — watch for VWAP retest in coming sessions
+
+3. **AAPL — WATCH (keynote after close)**
+   - Catalyst: WWDC keynote today 4 PM ET; Gemini Siri, iOS 27 AI deep integration; XLK leading ✓
+   - Premarket only +0.36%; but keynote is AFTER close — entering today = pre-positioning on uncertain catalyst outcome
+   - R:R: Not yet confirmed (need analyst PT to verify ≥ 2:1 vs 10% trailing stop at $308 entry)
+   - Next earnings: Unknown; check before any options trade
+   - Action: **WATCH** — reassess tomorrow post-keynote reaction; if strong and R:R ≥ 2:1, enter on confirmed gap-hold or VWAP retest
+
+4. **GLW — PASS (gap-open)**
+   - Catalyst: AWS multibillion fiber agreement; XLK / Materials adjacent
+   - +9% premarket → gap-open; cannot chase
+   - Action: **PASS**
+
+### Risk Factors
+- **AVGO stop proximity** — stop at $383.83 is 3.35% below current $397.15; further semi weakness could trigger stop; max loss from current $613.20 (46 × $13.32)
+- **WWDC keynote (4 PM ET)** — AAPL, Google (Gemini partnership), and broader tech sentiment binary event after close
+- **Iran ceasefire fragility** — Energy thesis broken; correct to avoid energy names
+- **Semiconductor sector recovery risk** — June 5 selloff (-4% Nasdaq, AVGO −15%) not fully recovered; semis remain volatile
+
+### Decision
+**HOLD — No new positions today.**
+- MRVL and GLW gap-opens cannot be chased (+9% each)
+- AAPL keynote is after close; entering before is speculative pre-positioning; reassess tomorrow
+- AVGO thesis intact and improving; stop valid; no stop adjustments needed (not at +15% profit)
+- "Patience > activity" — wait for post-keynote clarity and VWAP entries in coming sessions
