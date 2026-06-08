@@ -83,3 +83,31 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### 2026-06-04 — AVGO Entry (backfilled 2026-06-08)
+
+**Trade:** BUY 46 shares AVGO (Broadcom Inc.) @ $405.25 avg | Cost basis: $18,641.50 | ~18.6% of portfolio | Sector: Technology (XLK)
+
+**Thesis:** Post-earnings dip buy. Broadcom Q2 FY26 (reported AC June 3): AI revenue $10.8B (+100% YoY), EPS and cash flow hit records. Market sold ~15% on June 4 because CEO Hock Tan held, not raised, the full-year $100B+ AI guidance for FY27 — a "sell the news" overreaction to a strong fundamental beat. AI demand narrative intact; custom AI accelerator and networking demand accelerating. Buy consensus (26 analysts), 12-month target ~$520 (+28% from entry).
+
+**Stop placed:** 10% trailing GTC | Order ID: c6807440-3e36-480f-beda-c09a00e7053e | HWM: $426.48 | Stop level: $383.83
+
+**Target:** +15–20% ($466–$486 range, back toward pre-earnings level)
+
+**Invalidation:** AI demand narrative breaks, or XLK enters confirmed downtrend
+
+---
+
+### 2026-06-08 — Midday Scan (positions as of ~1:00 PM ET)
+
+**Portfolio:** $98,042.44 | **Cash:** $79,780.90 (81.4%) | **Intraday P&L:** +$517.96 (+0.53%) | **Since launch:** −$1,957.56 (−1.96%)
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Stop | Status |
+|--------|--------|-------|---------|----------------|------|--------|
+| AVGO | 46 | $405.25 | $396.98 | −$380.42 (−2.04%) | $383.83 (10% trail, HWM $426.48) | HOLD |
+
+**Actions:** None. AVGO at −2.04% — above −7% cut rule. Not a winner — no stop tightening. Thesis intact: AI revenue story unchanged, post-earnings dip thesis holds. Next event: watch for any AI demand guidance updates from hyperscalers.
+
+**vs S&P 500 intraday:** Us +0.53% vs SPY +0.72% — lagged by 0.19 pts. Behind by 2.44 pts since launch (Us −1.96% vs SPY ~+0.48%), largely due to 3+ weeks of API-blocked inactivity May 13–June 3.
