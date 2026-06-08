@@ -83,3 +83,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 08 — EOD Snapshot (Day 21, Monday)
+**Portfolio:** $98,038 | **Cash:** $79,781 (81.4%) | **Day P&L:** +$514 (+0.53%) | **Phase P&L:** -$1,962 (-1.96%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 46 | $405.25 | $396.90 | +2.90% | -$384 (-2.1%) | $383.83 (10% trail, HWM $426.48) |
+
+**Notes:** Day 21 (Mon Jun 8, Week 5). API access restored; AVGO position 46 shares entered previously at $405.25 avg. AVGO gained +2.90% today (from $385.73 Fri close to $396.90), lifting portfolio by +$514 (+0.53%). AVGO is in a pullback-within-uptrend — below 50-day MA ($400.12) but above 200-day ($356.31); RSI 43.4 (neutral). Trailing stop active at $383.83 (10%, HWM $426.48). No new trades today; this is the first trading day of Week 5. Phase P&L: -$1,962 (-1.96%) vs SPY +1.05% since launch — behind benchmark. Next AVGO earnings: Sep 3, 2026 (~87 days). S&P 500 rebounded +0.24% (SPY) on Middle East news after weekend Iran-Israel exchange.
