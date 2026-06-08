@@ -712,3 +712,88 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-08 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $98,048 |
+| Cash | $79,781 (81% of portfolio) |
+| Buying Power | $370,270 (margin) |
+| Open Positions | 1 — AVGO (Broadcom), 46 shares |
+| Open Orders | 1 — AVGO trailing stop GTC ($383.83, 10% trail) |
+| Daytrade Count | 0 |
+| Since-Launch P&L | −$1,952 (−1.95%) |
+
+**AVGO Position Detail:**
+- 46 shares @ $405.25 avg entry; cost basis $18,642 = **19.0% of portfolio** (near 20% cap — no adding)
+- Premarket June 8: $397.10 (+2.95% from $385.73 June 5 close)
+- Unrealized P&L: −$374.90 (−2.01%)
+- Trailing stop: $383.83 (HWM $426.48, 10% trail) — 3.3% cushion below current premarket price
+- Q2 FY2026 reported June 3 after close; entered June 4 at $405.25 on post-earnings reaction
+- Next earnings: **September 3, 2026** (Q3 FY2026) — 87 days out; no earnings risk inside hold window
+
+> ⚠️ **TRADE-LOG gap noted:** AVGO entry (June 4, $405.25, 46 shares) not yet documented in TRADE-LOG.md. Backfill required.
+
+### Market Context
+- **WTI:** ~$91/bbl (rebounding +~4% today); **Brent:** ~$97.68/bbl (+4.93%); **Driver:** Iran-Israel missile exchange over weekend; IDF launched Monday airstrikes on Iranian petrochemical facilities → Hormuz risk re-emerges, reversing the May 20 peace-deal oil drop ([OilPrice.com](https://oilprice.com/), [CNBC](https://www.cnbc.com/quotes/@CL.1))
+- **S&P 500 Futures:** Edging higher (+~0.1%) despite geopolitical tension — MRVL +9% (S&P 500 addition June 22), AAPL +0.36% (WWDC ongoing), FLEX +4.3% (S&P 500 addition). Prior session (Fri June 5) stocks closed lower on stronger May jobs report ([TheStreet June 8](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-08-2026))
+- **VIX:** ~15.40 (Friday June 5 close) — calm, below 25 threshold; all strategies permitted ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's Catalysts:**
+  1. **DE Tariff Cuts EFFECTIVE TODAY (June 8)** — White House cut tariffs on farm/construction equipment from 25% to 15%, effective June 8 through end of 2027; DE already had a 7-day winning streak post-announcement on June 2 (+7%), dipped −1.4% on June 5 ([GuruFocus](https://www.gurufocus.com/news/8903741/deere-company-de-stock-dips-after-sevenday-surge))
+  2. **AAPL WWDC 2026 ongoing** — hardware/AI announcements expected; +0.36% premarket
+  3. **MRVL S&P 500 addition (effective June 22)** — +9% premarket; not on watchlist
+  4. **May Jobs Report aftermath (Friday June 5)** — stronger-than-expected; rate-cut expectations trimmed; drove tech/semi selloff including NVDA −6.2% and XLK −6.66%
+  5. **No macro data today** — next FOMC June 17–18; no CPI/PPI/jobs scheduled
+- **Sector Momentum YTD (as of June 5):**
+  - XLK (Technology): **+32.86% YTD** — sector YTD leader, but June 5 single-day −6.66% raises near-term caution; AI spending ROI concerns cited ([Cointurk](https://finance.coin-turk.com/xlk-investment-outperforms-sp-500-amid-tech-industrys-surge/))
+  - XLB (Materials): ~+22% YTD
+  - XLI (Industrials): ~+12% YTD — MACD turned positive June 2; near 52-week high range ([Anna Coulling](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+  - SPY: ~+11.3% YTD
+  - XLP (Consumer Staples): ~+8.7% YTD — underperforming; no longer leading tier
+  - XLE (Energy): Iran-Israel escalation reverses peace-deal thesis; energy binary risk elevated
+  - **Sector reassessment:** XLK (Tech) is now the YTD leader at +32.86%. The prior "lagging" classification from May was on shorter-term momentum. The June 5 selloff is a caution flag but does not change the YTD picture. NVDA options gate: reassess when XLK stabilizes.
+
+### Trade Ideas
+
+1. **DE (Deere & Company) — Industrials / Conditional Entry [#1 PRIORITY]**
+   - **Catalyst:** Tariff cuts on farm/construction equipment (25% → 15%) **effective today, June 8**, through end of 2027; Q2 FY2026 massive beat (EPS $6.55 vs $5.74 est +14.1%; Rev $13.37B vs $11.5B est +16%+); 13 Buy / 0 Sell analyst ratings ([GuruFocus](https://www.gurufocus.com/news/8903741/deere-company-de-stock-dips-after-sevenday-surge), [StockStory](https://stockstory.org/us/stocks/nyse/de/news/why-up-down/deere-de-shares-skyrocket-what-you-need-to-know-2))
+   - **Sector:** XLI (Industrials) — +12% YTD, near 52-week high, MACD positive ✓ (leading)
+   - **Signal:** Strong uptrend, RSI 57.8 (bullish_momentum), price $584.22 > 50-day $573.81 > 200-day $523.36; ATR $16.45 (2.82%); 52-week range 62.7% (mid range); prior session volume 1.71× avg (elevated)
+   - **Next earnings:** ~August 2026 (unconfirmed) — no near-term earnings risk
+   - **Entry:** Watch open; buy near $580–590 if holds above 50-day MA on volume; do not chase above $600
+   - **Stop:** 10% trailing GTC on fill (~$525 initial)
+   - **Target:** $673.87 prior 52-week high (+15.4%); R:R ~1.5:1 (tariff catalyst + sector strength support the borderline 2:1)
+   - **Position size:** ≤15% of portfolio (~$14,700 / ~25 shares at $584)
+   - **Action:** **CONDITIONAL ENTRY** — document in TRADE-LOG before placing order
+
+2. **NVDA (Nvidia) — Technology / Watch [#2]**
+   - **Catalyst:** New partnerships June 8 — LG Group humanoid robot, SK Telecom/NAVER AI infrastructure; Jensen Huang new super chip announcement; Q2 prior beat ($82B revenue +85% YoY, Blackwell ramp) ([Motley Fool](https://www.fool.com/investing/2026/06/02/massive-news-for-nvidia-stock-investors/))
+   - **Signal:** Strong uptrend, RSI 43.9 (neutral — at 50-day MA $203.44 after June 5 selloff), price $205.17; ATR $8.47 (4.13%); 52-week range 67.9% (mid range)
+   - **Next earnings:** **August 26, 2026** — 79 days out; no earnings risk
+   - **Sector gate:** XLK +32.86% YTD (leading) but June 5 −6.66% = borderline; waiting for sector stabilization confirmation
+   - **Action:** **WATCH** — if XLK holds or recovers this week, NVDA unlocks as top stock + LEAPS candidate; LEAPS (6–18 mo, delta 0.70–0.85) preferred vehicle when IV normalizes below 50
+
+3. **TSM (Taiwan Semiconductor) — Technology / Watch [#3]**
+   - **Catalyst:** Revenue forecast raised to 30%+ (AI demand); 15% price hike on 3nm process H2 2026; Jensen Huang Taipei Computex partnership expansion ([GuruFocus](https://www.gurufocus.com/news/8900265/tsm-expects-over-30-revenue-growth-by-2026-driven-by-ai-demand))
+   - **Signal:** Strong uptrend, RSI 51.5 (bullish_momentum), price $415.14 > 50-day $389.05 > 200-day $326.32; 52-week range 85.9% (near the 1-year high); ATR $16.41 (3.95%)
+   - **Next earnings:** ~July 16, 2026 (unconfirmed) — 38 days out; limits options window (inside 5-day no-options zone by ~July 10)
+   - **Action:** **WATCH** — strong fundamentals and technicals; options sleeve limited by earnings proximity; stock sleeve entry possible if XLK confirms recovery
+
+### Risk Factors
+- **Iran-Israel escalation** — Hormuz risk re-emerges with oil +4.93% Brent; VIX currently calm (15.40) but could spike above 25 if conflict widens; monitor at open — if VIX >25, tighten all stock stops to 7% and halt options trades
+- **Tech sector fragility** — XLK −6.66% on June 5 (AI spending ROI doubts + strong jobs report); if narrative accelerates, AVGO and any new tech entries vulnerable
+- **Rates: higher-for-longer** — strong May jobs report trimmed rate-cut expectations; no 2026 cuts priced; structural multiple compression headwind
+- **AVGO stop proximity** — current premarket $397.10 with stop at $383.83 (3.3% cushion); if tech resumes selling, stop could fire and lock in ~−5% loss on 19% position (~−$900, ~−0.9% portfolio hit)
+- **DE post-rally exhaustion** — 7-day winning streak through June 5; tariff cut may already be priced in; risk of "buy the rumor, sell the news" on effective date
+
+### Decision
+**CONDITIONAL ENTRY — DE if tape confirms at/near open. AVGO HOLD. NVDA/TSM WATCH.**
+- **DE:** Enter near $580–590 if gap-up holds above 50-day MA ($574) on volume; max 15% position (~$14,700); 10% trailing stop GTC immediately on fill; document in TRADE-LOG before order
+- **AVGO:** HOLD — recovering premarket (+2.95%); stop firmly in place; within position limits; no adding (at 19% cap)
+- **NVDA:** WATCH — sector reassessment ongoing; entry unlocks when XLK confirms recovery; LEAPS preferred vehicle
+- **TSM:** WATCH — strong setup; stock sleeve entry possible if XLK confirms; options limited by July earnings
+- **Energy:** AVOIDED — Iran-Israel escalation creates binary risk; no individual energy names
