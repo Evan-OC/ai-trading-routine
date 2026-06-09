@@ -712,3 +712,72 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-09 — Pre-market Research (inline, no prior entry found)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $98,198.84 |
+| Cash | $79,780.90 (81.2%) |
+| Buying Power | $370,693.83 (day-trading) |
+| Open Positions | 1 — AVGO 46 shares @ $405.25 avg |
+| Open Orders | 1 — AVGO trailing stop GTC $383.83 (10% trail, HWM $426.48) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$87/bbl, Brent ~$92.56 — dropped ~20% from 2026 highs; Iran ceasefire "mostly agreed" (60-day MOU pending Trump sign-off); Hormuz reopening risk elevated; Energy thesis broken — no new energy longs
+- **S&P 500 futures:** ES +0.4% premarket; chip stocks leading rebound after June 5 crash; 89% Polymarket probability of higher open ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-09-2026))
+- **VIX:** 18.56, down sharply from 18.92 prior close (−13.70% intraday) — well below 25 threshold; no VIX-triggered restrictions; options technically permitted ([Cboe](https://www.cboe.com/tradable-products/vix/))
+- **June 5 context:** NFP +172k (2× the 80-85k estimate) → 10Y Treasury above 4.5%, 30Y breached 5%; AVGO AI chip guide disappointment → Nasdaq −4.18%, SOX −10%+, worst session since April 2025. Rate-hike fear now structural headwind.
+- **Sector momentum YTD:** Leading — Energy (XLE +26-27%, but energy thesis broken by ceasefire), Materials (XLB +22%), Industrials (XLI), Consumer Staples (XLP); Lagging — Technology (XLK +32-33% absolute YTD but still in "lagging" quadrant per RRG relative momentum) ([Anna Coulling](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+- **Today's catalysts:** Chip rebound (MU +5% premarket, AVGO bid); NUVL +39% on GSK acquisition ($10.6B); TXRH +5.5%; no major macro releases today
+
+### AVGO Position Review
+- Entry: $405.25 | Current: ~$401 | Unrealized: −$227 (−1.22%)
+- HWM trailing stop: $426.48 → stop at $383.83 (4.3% below current — within bounds, >3% rule satisfied)
+- June 3 Q2 earnings: EPS $2.44 beat ($2.32 est), revenue $22.19B +48% YoY, AI revenue +143% YoY, Q3 AI guide $16B (200%+ YoY)
+- June 5 note: "AVGO failure to raise AI chip outlook" cited as partial selloff catalyst — guide disappointed vs super-bullish buy-side expectations; absolute results were strong
+- Next earnings: Sep 3, 2026 (87 days) — no pre-earnings window restriction
+- Thesis: AI semiconductor demand accelerating; guide is "only" 200%+ YoY — thesis intact but thesis strength reduced; hold with stop
+- Action: HOLD, no adjustment to stop (not yet at +15%/+20% tightening thresholds; stop within rules)
+
+### Trade Ideas Evaluated
+
+1. **ETN (Eaton) — Industrials / AI Power Infrastructure**
+   - Catalyst: AI data center orders +240% in Electrical Americas; Q1 sales $7.5B +17% YoY; FY26 guidance raised (organic growth 9-11%, EPS $13.05-13.50); Boyd Thermal acquisition March 2026
+   - Sector: Industrials (XLI) ✓ (leading)
+   - Trend: strong_uptrend (MA50 $400.10, MA200 $367.06) ✓ | RSI: 52.7 (bullish_momentum) ✓
+   - 52-week range: $311.97-$434.67, at 78.6% — near 1-year high
+   - ATR: $13.64 (3.34%) | Earnings: Aug 4, 2026 (56 days) ✓
+   - Entry: ~$408 | Stop: -10% = $367 | Target for 2:1 R:R: $489+
+   - Analyst consensus target: $450.60 avg (30 analysts) → R:R = ($42/$41) ≈ 1:1 **FAILS gate**
+   - Action: **SKIP** — R:R fails 2:1 gate at consensus target; 52-week high at $434.67 caps near-term upside
+
+2. **DE (Deere) — Industrials / Post-Q2-Beat**
+   - Catalyst: Q2 EPS $6.55 (beat $5.74, +14.1%); Rev $13.369B (beat $11.4B, +16%); Construction & Forestry +29% rev / +48% op profit; FY26 net income raised $4.5-5.0B; management says "2026 is cycle bottom"
+   - Sector: Industrials (XLI) ✓ (leading)
+   - Trend: strong_uptrend (MA50 $573.86, MA200 $524.21) ✓ | RSI: 54.2 (bullish_momentum) ✓
+   - 52-week range: $433.81-$673.87, at 59.7% — mid-range ✓ (more room to run than ETN)
+   - ATR: $16.42 (2.84%) | Earnings: Next expected ~Aug 2026 (need to confirm)
+   - Entry: ~$577 | Stop: -10% = $519 | Target for 2:1 R:R: $692+
+   - Analyst consensus target: $643.90 avg (24 analysts, S&P Global); TipRanks $669.46 → R:R = 1.2-1.6:1 **FAILS gate**
+   - Action: **SKIP** — R:R 1.2-1.6:1 at consensus targets; 2:1 requires $692+, which is 2.7% above 52-week ATH ($673.87); plausible with cycle-bottom thesis but insufficient conviction to override the gate today
+
+### Risk Factors
+- **Rate hike fear (structural):** NFP 172k + 10Y >4.5% + 30Y >5% = Warsh hawkish Fed; rate-cut odds near zero; structural equity headwind
+- **AVGO AI guide disappointment:** June 5 revealed buy-side expected more from AVGO's Q3 guide; semis remain vulnerable to any further guidance miss
+- **Iran ceasefire binary:** WTI at $87, Brent $92; if deal collapses and Hormuz reopens fully, oil would crash further; energy names excluded
+- **VIX declining rapidly (−13.7% today):** Market recovering; could be a dead-cat bounce or real resumption; wait for confirmed trend before adding risk
+- **30Y Treasury at 5%+:** Persistent compression of growth/tech multiples; AVGO exposed to this as a high-multiple AI stock
+
+### Decision
+**HOLD** — No new trades.
+- ETN and DE both fail the 2:1 R:R gate at consensus analyst targets; conviction gate not met
+- AVGO held with trailing stop in place; −1.22% from entry, far from −7% manual cut
+- No options setups — post-June-5 IV spike, rate uncertainty, XLK lagging
+- Next watchlist priority: DE revisit if price pulls back to ~$540-550 (improving R:R toward 2:1 at $640+ target); ETN revisit on any pullback to ~$380 (near MA50 level)
+- Patience > activity; one clean, gated entry beats forcing the book
