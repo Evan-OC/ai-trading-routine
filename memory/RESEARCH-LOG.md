@@ -712,3 +712,90 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-09 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $98,199.78 | **Last Equity (June 8 close):** $98,024.50 | **Intraday Chg:** +$175.28 (+0.18%)
+- **Cash:** $79,780.90 (81.2% of portfolio)
+- **Positions:** AVGO 46 shares @ $405.25 avg — current $400.41, market value $18,418.88, unrealized P&L −$222.62 (−1.19%)
+- **Open Orders:** Trailing stop on AVGO — 10% trail, HWM $426.48, stop price $383.83 (GTC)
+- **Daytrade Count:** 0
+- **Buying Power:** $370,696.47
+
+### Market Context
+- **WTI Crude Oil:** ~$91.28–$91.43/bbl (range $90.43–$95.38 today); Iran-Israel conflict sustaining geopolitical bid near Hormuz; Trump says ceasefire deal possible "in 2–3 days" which eased prices slightly ([CNBC](https://www.cnbc.com/quotes/@CL.1), [Investing.com](https://www.investing.com/commodities/crude-oil))
+- **Brent Crude:** ~$94.48–$97.15/bbl; +40.9% YoY; Iran-Israel conflict persists ([Fortune June 8](https://fortune.com/article/price-of-oil-06-08-2026/))
+- **S&P 500 Futures:** ESM26 +0.35% to +0.71% premarket; S&P 500 closed Monday at 7,405.73 (+0.30%); recovering from Friday's tech-led selloff post hot May jobs report; Polymarket 89% probability of higher open ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/53079165/sp500-june-9-open-up-or-down-polymarket-chip-stocks-iran-ceasefire), [CNBC](https://www.cnbc.com/markets/pre-markets/))
+- **VIX:** 18.56 (closed June 8, down 2.95 pts from prior 21.51, range 17.94–20.35); below 25 threshold — options sleeve fully active ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's Economic Releases:** None scheduled June 9 — clean macro day
+- **This Week's Risk Calendar:**
+  1. **May CPI — Wednesday June 10:** Expected +0.5% MoM / +4.2% YoY (energy-driven); hot print above est = risk-off, compresses tech multiples — PRIMARY risk for existing positions
+  2. **PPI — Thursday June 11**
+  3. **UMich Consumer Sentiment — Friday June 12**
+  4. **Oracle earnings — Wednesday AMC:** Chip capex data point; miss could hit broad tech
+  5. **Apple WWDC (today):** Tim Cook's final keynote; new AI-powered Siri unveiled — AI demand narrative reinforcement
+  6. **MRVL S&P 500 inclusion — effective June 22:** Index rebalancing forced buying catalyst
+
+- **Sector Momentum YTD 2026 — MAJOR UPDATE: XLK now LEADING:**
+  - XLK (Tech): ~+32–33% YTD → **LEADING** (significant upgrade from prior "lagging" classification)
+  - XLE (Energy): ~+26–27% YTD → LEADING (ceasefire risk: watch Hormuz deal progress)
+  - XLI (Industrials): ~+21% YTD → LEADING
+  - XLF (Financials): outperforming on robust bank profitability → LEADING
+  - XLB (Materials): mid-teens YTD → gaining
+  - XLP (Consumer Staples): underperforming → LAGGING
+  ([CountryETFTracker](https://countryetftracker.com/SectorIndustryETFs), [AnnaCoulling June 2026](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+
+### Held Position Review — AVGO
+- **Entry:** 46 shares @ $405.25 avg (cost basis $18,641.50 = 19.0% of portfolio)
+- **Current price:** $400.41 | **Market value:** $18,418.88 | **Unrealized P&L:** −$222.62 (−1.19%)
+- **Trailing stop:** 10% trail, HWM $426.48, stop price $383.83 (GTC active)
+- **Trend:** pullback_in_uptrend (below 50-day MA $400.12, above 200-day $356.31)
+- **RSI:** 43.4 — neutral, slight downward bias (30–50)
+- **Q2 FY2026 (reported June 3):** EPS $2.44 adj beat ($2.40 est); rev $22.19B slight miss ($22.27B est); Q3 guide $29.4B beat ($28.53B est); AI revenue $10.8B, doubled YoY; 6 ASIC customers (Anthropic, Google, Meta, OpenAI, Apple, others) ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html))
+- **Post-earnings reaction:** −15% "sell-the-news" — market disappointed Hock Tan did not raise $100B full-year AI chip target
+- **Next earnings:** September 3, 2026 (~86 days — no event risk inside hold window)
+- **Manual cut threshold:** −7% from entry = $376.88; current $400.41 = well above; no cut warranted
+- **Thesis check:** INTACT — Q3 guide beat, AI revenue accelerating, $100B target maintained (not raised but not lowered). Stock reacting to elevated expectations, not fundamental deterioration. HOLD.
+
+### Trade Ideas
+
+1. **AVGO — HOLD existing position**
+   - Thesis intact per above. Trailing stop active at $383.83. No action needed.
+   - Watch: if price breaks decisively below 50-day MA ($400.12) on elevated volume, flag for reassessment next session.
+
+2. **NVDA — WATCH: sector gate NOW PASSES, hold for post-CPI clarity**
+   - **Catalyst:** XLK classified as leading sector (+32–33% YTD — new); Q2 FY26 guide $89–93B (beat May); $80B buyback authorized; AI data center capex cycle intact; Apple WWDC AI reinforces demand narrative ([Kiplinger](https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-may-2026))
+   - **Structure:** LEAPS preferred (6–18 mo, delta 0.70–0.85) per strategy options rules
+   - **Signals:** Strong uptrend (above 50-day $204.19 and 200-day $188.73), RSI 46.7 (neutral), 52-week range 70.9%, ATR $8.24 (3.95%), prior session volume 0.80× normal (below average)
+   - **Blocking gates as of June 9:** IV rank unknown — must confirm < 50 before options entry; CPI Wednesday is primary risk event; Oracle Wednesday could add tech headwind
+   - **Next earnings:** ~August/September 2026 (confirm exact date before options entry — must be > 5 trading days out + > 21 DTE remaining)
+   - **Action:** WATCH — do NOT enter before Wednesday CPI; if CPI comes in at/below est and Oracle neutral/positive, NVDA LEAPS becomes top priority Thursday/Friday
+
+3. **MRVL — WATCH: S&P 500 inclusion catalyst, wait for pullback**
+   - **Catalyst:** Added to S&P 500 effective June 22 — index fund mandatory buying is structural demand catalyst; stock +9% Monday June 8 on news ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-09-2026))
+   - **Signals:** Strong uptrend (50-day $169.16, 200-day $104.58 — massive breakout), RSI 69.2 (bullish momentum, near overbought threshold), 52-week range 86.6% (near 1-year high), ATR $24.23 (8.39%), prior session volume 2.35× normal ⚡
+   - **Risk:** RSI approaching overbought; stock already +9% Monday; "buy the rumor, sell the news" risk post June 22 inclusion; very high ATR = volatile
+   - **Next earnings:** ~August 2026 (confirm before entry)
+   - **Action:** WATCH — do not chase. Wait for pullback to $265–$275 range. Stock must hold above 50-day MA ($169) on any pullback to maintain thesis.
+
+### Risk Factors
+- **CPI Wednesday June 10:** Expected +4.2% YoY (+0.5% MoM) driven by energy; hot print above estimates → risk-off, compresses tech multiples → negative for AVGO/NVDA/MRVL; hold all new entries until after print
+- **AVGO at 50-day support:** Current price ~$400 = right at 50-day MA $400.12; if it breaks decisively below on volume, may accelerate toward $376 (our −7% cut level); monitor closely
+- **Iran ceasefire binary:** Trump "2–3 days" away from deal; if Hormuz fully reopens, XLE selloff accelerates; our tech-heavy portfolio would benefit from risk-on, but uncertainty keeps VIX elevated
+- **MRVL "sell-the-news" risk:** S&P 500 inclusion trades often peak before effective date; chasing Monday's gap is dangerous; wait for the pullback
+- **Oracle Wednesday AMC:** If cloud/AI capex commentary disappoints, broad tech selloff possible; reinforces waiting for post-CPI/post-Oracle clarity before NVDA entry
+
+### Decision
+**HOLD — patience while CPI risk is live.**
+- **AVGO (existing):** HOLD — thesis intact, trailing stop active, well within loss thresholds, no action
+- **NVDA:** Sector gate now passes (XLK leading). Hold for post-CPI clarity Wednesday. Top priority for LEAPS entry Thursday if CPI cooperates and IV rank < 50.
+- **MRVL:** Interesting structural catalyst but too extended after +9% gap. Wait for pullback to $265–$275.
+- **Cash ($79,781 / 81%):** Dry powder ready for post-CPI deployment. No rush — patience > activity.
+
+### Earnings Dates on Record (updated June 9)
+- AVGO: September 3, 2026
+- NVDA: ~August/September 2026 (confirm before any options entry)
+- MRVL: ~August 2026 (confirm before any options entry)
