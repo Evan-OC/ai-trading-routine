@@ -83,3 +83,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 10 — EOD Snapshot (Day 23, Wednesday)
+**Portfolio:** $97,430.55 | **Cash:** $97,430.55 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** -$2,569.45 (-2.57%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 23 (Wed Jun 10). API access restored after the May 13–20 403 block. Account equity now $97,430.55 — down $2,569.45 vs $100,000 starting capital. No positions, all cash. TRADE-LOG has no entries for May 21–Jun 9 (untracked gap during IP-block period); trades in that window, if any, are unrecoverable from logs. Day P&L: $0.00 — no positions held today. SPY fell -1.56% today ($737.07 → $725.58) driven by hot CPI (+0.5% MoM, 4.2% annual), US-Iran military escalation, and tech weakness (NVDA -1.4%, AVGO -3.9%, MU -3.5%). Being all-cash meant zero market exposure — we held flat while SPY dropped. Trades today: none. Trades this week (Mon–Wed): none.
