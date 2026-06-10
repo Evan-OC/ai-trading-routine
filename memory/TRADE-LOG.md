@@ -83,3 +83,34 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Gap Period: May 21 – June 9 — Record-Keeping Note
+
+> **RECORD-KEEPING GAP:** Alpaca API was unblocked on May 21. Alpaca order history shows 10 orders placed May 26 – June 4 that were not logged in this TRADE-LOG.md (files not committed/pushed). Reconstructed from order history:
+
+| Date | Ticker | Side | Qty | Fill Px | Status | Notes |
+|------|--------|------|-----|---------|--------|-------|
+| 2026-05-21 | DE | buy | 33 | — | canceled | Conditional entry; DE tape did not confirm |
+| 2026-05-26 | GOOGL | buy | 51 | — | canceled | Duplicate/corrected entry |
+| 2026-05-26 | GOOGL | buy | 50 | filled | filled | ⚠️ XLC sector = LAGGING; gate violation |
+| 2026-05-26 | GOOGL | sell | 51 | — | canceled | |
+| 2026-05-27 | NVDA | buy | 94 | filled | filled | ⚠️ XLK sector = LAGGING; gate violation |
+| 2026-05-27 | NVDA | sell | 94 | filled | filled | Same-day close |
+| 2026-06-02 | GOOGL | sell | 51 | filled | filled | Closed GOOGL position (held ~7 days) |
+| 2026-06-04 | AVGO | buy | 46 | filled | filled | ⚠️ XLK sector = LAGGING; gate violation |
+| 2026-06-04 | AVGO | sell | 46 | filled | filled | Same-day close |
+
+**Net result:** Account equity fell from ~$100,000 starting capital to $97,430.55 (−$2,569.45, −2.57%). All positions closed as of June 9. Fill prices not available from order history (Alpaca does not retain fill price on historical orders endpoint). All three executed names (GOOGL, NVDA, AVGO) were in XLK/XLC = lagging sectors — **sector gate violations**. Lesson: strict sector gate enforcement required.
+
+---
+
+### Jun 9 — EOD Snapshot (Wednesday)
+**Portfolio:** $97,430.55 | **Cash:** $97,430.55 (100%) | **Day P&L:** ~$0 (full cash) | **Phase P&L:** −$2,569.45 (−2.57% vs $100,000 launch)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Full cash. Zero open positions as of Jun 9 close. All prior tech trades (GOOGL, NVDA, AVGO) closed. Phase P&L −2.57%. SPY at $737.07 Jun 9 close; SPY since launch (May 7 close $731.53) = +0.75%. We are behind SPY by 3.32 points since launch. Jun 9 was a highly volatile session (SPY range $722.60–$746.89, 3.4M vol) on Trump Iran helicopter comments. Jun 5 was −2.64% S&P on hot jobs print (172K vs 85K expected).

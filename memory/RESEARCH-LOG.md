@@ -712,3 +712,74 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-10 — Pre-Market Research
+
+### Account
+- Equity: $97,430.55 | Cash: $97,430.55 (100%) | Buying Power: $389,722.20 (4x paper margin)
+- Open Positions: 0 | Open Orders: 0 | Daytrade Count: 0
+- API Status: LIVE
+- Note: Orders history shows 10 historical orders (GOOGL, NVDA, AVGO trades May 26 – Jun 4) not logged in TRADE-LOG.md — record-keeping gap. Net result: account down ~$2,570 from $100,000 starting capital. All positions now closed, full cash.
+
+### Market Context
+- WTI: ~$86–91/bbl (re-escalating); Brent: ~$92 (up from recent lows); partial Iran ceasefire from May is fraying — US launched new strikes on Iran today after Iran reportedly shot down a US military helicopter
+- S&P 500: SPY $733.15, down ~$3.92 from Jun 9 close of $737.07 (−0.53% intraday); futures were lower pre-open
+- VIX: ~20–22 (UVXY proxy $31.47; Jun 9 close ~20.45) — below 25 threshold; options technically permitted but approaching limit; watch closely
+- CPI May 2026 (released today 8:30 AM ET): +4.2% YoY (energy +23.5% YoY drives headline); Core +2.9% YoY, +0.2% MoM (Core MoM slightly cooler than +0.3% expected — modest relief)
+- June 5 context: S&P −2.64%, Nasdaq −4.18% — worst day since October. Trigger: May jobs 172K vs ~85K expected; Fed rate hike odds surged; broke 9-week winning streak. Rotation into defensives/staples.
+- June 9 context: SPY range $722.60–$746.89 (3.4M vol) — massive intraday whipsaw on Trump Iran helicopter comments
+- Sector momentum (Alpaca technical signals):
+  - XLI (Industrials): strong_uptrend ✅ $173.97, RSI 52.2
+  - XLP (Consumer Staples): strong_uptrend ✅ $84.61, RSI 56.0
+  - XLE (Energy): bouncing_off_lows (above 50-day, below 200-day $66.59); YTD +29–31% = #1 sector
+  - XLF (Financials): bouncing_off_lows; RSI 57.8
+  - XLK (Technology): bouncing_off_lows; RSI 50.9; under rate/AI-capex pressure
+  - XLB (Materials): downtrend ❌
+  - XLC (Communications): downtrend ❌
+
+### Trade Ideas
+
+1. **XLE (Energy ETF) — Iran re-escalation catalyst**
+   - Catalyst: US launched new strikes on Iran today; Hormuz risk re-rising; WTI re-escalating
+   - Entry: ~$58.12 | Stop: 10% trailing ($52.31) → risk = $5.81/share
+   - Target $70 (below 52-week high $92.90): upside = $11.88; R:R = 2.04:1
+   - Gate issue: Below 200-day MA ($66.59 = overhead resistance between entry and target); binary Iran risk
+   - Next-earnings: N/A (ETF)
+   - Action: PASS — 200-day blocks clean path to 2:1 target; VIX approaching 25
+
+2. **EOG Resources — strong_uptrend, Iran catalyst**
+   - Entry: ~$139.29 | Stop: 10% trailing ($125.36) → risk = $13.93/share
+   - R:R to 52-week high ($151.74): $12.45 / $13.93 = 0.89:1 → FAILS 2:1 gate
+   - Need $167+ for 2:1 (requires new ATH, Brent $140+)
+   - Next-earnings: Q2 2026 results expected late July (no earnings risk inside 30-day window)
+   - Action: PASS — R:R fails; 52-week high closer than stop
+
+3. **KO (Coca-Cola) — Consumer Staples, strong_uptrend, defensive bid**
+   - Price $82.81, 52-week high $82.87; RSI 63.5; AT ATH
+   - Stop: 10% ($74.53) → risk $8.28; R:R: <$0.06 upside → FAILS gate
+   - Next-earnings: Q2 2026 results expected mid-July
+   - Action: PASS — at ATH, no visible upside ceiling
+
+4. **CAT (Caterpillar) — Industrials, strong_uptrend**
+   - Price $897.55, 52-week high $946.83; RSI 52.7
+   - R:R to 52-week high: $49.28 / $89.75 = 0.55:1 → FAILS gate
+   - Next-earnings: Q2 2026 results expected late July
+   - Action: PASS — near ATH, R:R fails
+
+### Risk Factors
+- **Iran binary risk** — de-escalation = energy flash-crash −10 to −20%; US strikes today could intensify or resolve quickly
+- **CPI 4.2% YoY** — hot (energy-driven); Fed rate hike probability elevated; equity headwind
+- **VIX ~20–22, approaching 25** — if VIX > 25: no new options + tighten stops to 7%; if VIX > 30: no new positions
+- **Leaders near ATH** — Industrials and Staples names (CAT, KO) near 52-week highs; poor R:R vs 10% stop
+- **Down tape today** — SPY −0.53%; risk-off entry timing not ideal
+- **Record-keeping gap** — GOOGL/NVDA/AVGO trades (May 26–Jun 4) in lagging tech sectors (gate violations) left account down $2,570; discipline on sector gate is paramount
+
+### Decision
+**HOLD — No new positions.**
+- Primary reason: No candidate clears the 2:1 R:R gate. Sector leaders near ATH with stops that dwarf near-term upside. EOG fails: 52-week high $12 above entry, stop $14 below.
+- VIX ~20–22 approaching 25 threshold; Iran escalation could push it above 25 intraday.
+- SPY −0.53% today + hot CPI = unfavorable entry tape.
+- Watchlist for next session: (1) EOG/XLE if Brent confirms ≥$110 and VIX stays below 25. (2) XLI names (CAT, DE, GE) on any pullback restoring 2:1 R:R. (3) XLP names (WMT, COST) if sector pulls back to strong support.
+- Rule reminder: VIX > 25 → no new options, tighten future stops to 7%. VIX > 30 → no new positions at all.
