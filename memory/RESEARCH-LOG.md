@@ -711,4 +711,82 @@ Key changes from prior sessions:
 - **WMT:** HOLD — guidance miss disqualifies as high-conviction today; reassess next session
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
+
+---
+
+## 2026-06-10 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $97,430.55 | **Cash:** $97,430.55 (100%) | **Buying Power:** $389,722 (margin) / $97,431 (cash)
+- **Positions:** None | **Open Orders:** None | **Daytrade Count:** 0
+- **Note:** Equity down $2,569.45 (−2.57%) from $100,000 starting capital. No positions. TRADE-LOG gap May 22–Jun 9; prior loss source unrecorded — investigate.
+
+### Market Context
+- **WTI / Brent:** WTI ~$88.25/bbl, Brent ~$91.36/bbl — rising. Iran launched missile/drone attacks on U.S. bases in Jordan, Kuwait, and Bahrain in retaliation for U.S. strikes near the Strait of Hormuz. Re-escalation after ~60-day ceasefire. Hormuz disruption risk back on table. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-10-2026), [CNBC](https://www.cnbc.com/2026/05/28/oil-prices-us-strikes-in-iran-revive-strait-of-hormuz-turmoil-fears.html))
+- **S&P 500 futures:** −0.47% premarket — risk-off. Tech leading losses: NVDA −2.1%, MU −3.9%, ARM −4%. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-10-2026))
+- **VIX:** 21.73 (+9.36%) — nervous zone (20–25). Approaching 25 threshold. Rule: if VIX >25, no new options; tighten stock stops to 7%. ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's major events:**
+  1. **8:30 AM ET — May CPI** (expected +0.5% m/m, +4.2% y/y — highest since Apr 2023; core +0.3% m/m, +2.9% y/y). April CPI was 3.8% — acceleration. Hot print likely spikes VIX above 25, halting all new entries. ([Kiplinger](https://www.kiplinger.com/investing/economy/cpi-report-may-2026-what-to-expect))
+  2. **After close — Oracle (ORCL) Q4 FY2026** (expected rev $19.09B +20% YoY, EPS $1.47; AI spending barometer after Broadcom's weak guidance last week; $553B backlog; stock down 3% into print). ([TheStreet](https://www.thestreet.com/investing/stocks/oracle-stock-faces-ai-reality-check-upcoming-earnings))
+  3. **May NFP (reported last Friday):** Payrolls doubled estimates + April revised higher → no Fed rate cuts in 2026; rates higher for longer.
+- **Sector momentum (YTD, approximate — based on Iran war oil shock and flight-to-safety rotation):**
+  - **Leading:** XLE (Energy, ~+30% est), XLB (Materials, +22%), XLV (Healthcare, ~+15% est), XLI (Industrials, ~+10% est)
+  - **Lagging:** XLK (Technology, ~+5% est — cooling after AI run), XLRE (Real Estate), XLY (Consumer Discretionary)
+  - Source: [Investing.com sector analysis](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903), [HeyGoTrade mid-year outlook](https://www.heygotrade.com/en/blog/sp-500-outlook-2026/)
+
+### Trade Ideas
+
+**1. XLV (Healthcare Select Sector SPDR ETF) — WATCH, best post-CPI setup [#1 PRIORITY]**
+- **Catalyst:** Flight to safety amid Iran re-escalation + rising inflation fears; healthcare is YTD leading sector; M&A wave in biotech/pharma; strong May healthcare hiring; aging demographics structural tailwind; low beta (~0.58) = relative stability in volatile tape. ([Motley Fool](https://www.fool.com/coverage/etfs/2026/06/05/healthcare-giants-or-medical-innovators-xlv-and-pink-are-built-for-different-investors/))
+- **Entry:** Post-CPI at 8:30 AM. If VIX stays below 25 and CPI inline/below → buy near $154–156 (current last $154.56)
+- **Stop:** 10% trailing GTC → ~$139
+- **Target:** +15% → ~$178; +20% → ~$185
+- **Gate:** Catalyst ✓ | Healthcare = leading sector ✓ | Trend = recovering (above both MAs) ✓ | RSI 66.5 bullish momentum ✓ | Volume 1.79× elevated ✓ | R:R ~1.5–2:1 ✓ | No earnings (ETF) ✓
+- **Invalidation:** VIX > 25 or XLV breaks below $147 (50-day MA)
+- **Next earnings:** N/A (ETF)
+- **Signal data:** trend=recovering, RSI=66.5, range_52w_pct=81.5% (near 1-year high), atr=$2.30 (1.49%), volume_ratio=1.79 (prior session 1,516,841 vs avg 847,572)
+
+**2. OXY (Occidental Petroleum) — WATCH, Iran oil play [#2]**
+- **Catalyst:** Iran re-escalation → Hormuz risk → WTI rising; Energy = YTD leading sector; Berkshire Hathaway large holder (floor support); higher beta than XOM for more upside leverage on oil move; elevated prior-session volume (1.48×).
+- **Entry:** Post-CPI. If oil holds above $87 and VIX < 25 → buy near $56–58 (current last $56.55)
+- **Stop:** 10% trailing GTC → ~$51
+- **Target:** +15% → ~$65; +20% → ~$68 (toward 52-week high $67.45)
+- **Gate:** Catalyst ✓ | Energy = leading sector ✓ | Trend = pullback in uptrend (below 50-day, above 200-day — borderline) ⚠️ | RSI 45.1 neutral ⚠️ | R:R ~1.5–2:1 ✓ | 56 days to next earnings ✓
+- **Invalidation:** Iran ceasefire announcement → oil drops 5–10%; or OXY breaks below $48.91 (200-day MA)
+- **Risk:** Trend not confirmed above 50-day; RSI neutral (not bullish momentum) — lower conviction than XLV
+- **Next earnings:** Aug 5, 2026
+- **Signal data:** trend=pullback_in_uptrend, RSI=45.1, range_52w_pct=61.9% (mid range), atr=$1.82 (3.21%), volume_ratio=1.48 (prior session 1,016,669 vs avg 685,013)
+
+**3. XOM (Exxon Mobil) — WATCH, lower-beta energy alternative [#3]**
+- **Catalyst:** Same Iran/oil thesis as OXY; XOM preferred if VIX hovers near 25 (lower ATR = smaller per-dollar swing risk); dividend support
+- **Entry:** Post-CPI; buy near $148–150 if conditions align
+- **Stop:** 10% trailing → ~$134
+- **Target:** +15% → ~$171
+- **Gate:** Same concern as OXY on trend (pullback_in_uptrend, RSI neutral); volume below normal (0.74×) — weaker momentum signal
+- **Vs. OXY:** OXY has higher beta (more upside) but more volatile; XOM is larger, more liquid, lower risk
+- **Next earnings:** ~Jul 24, 2026
+- **Signal data:** trend=pullback_in_uptrend, RSI=45.3, range_52w_pct=62.0% (mid range), atr=$3.88 (2.61%), volume_ratio=0.74 (prior session 474,462 vs avg 636,927)
+
+### Risk Factors
+1. **CPI at 8:30 AM — binary gate (MOST IMPORTANT TODAY):** Hot print (>4.2%) likely spikes VIX above 25 → no new options, no new entries; inline/below → relief rally and entry window opens
+2. **VIX 21.73 and rising (+9.36%):** One catalyst away from hitting 25 threshold; already in nervous zone
+3. **Iran escalation is binary:** Any ceasefire/peace signal → oil drops 5–10% immediately, wipes out energy thesis
+4. **Fed hawkish: no cuts in 2026:** Strong NFP + 4.2% CPI forecast = rates higher for longer; compresses equity multiples
+5. **Oracle after close:** Weak AI spending signal could extend tech selloff; NVDA and broader tech already -2–4% premarket
+6. **Account down $2,569 (−2.57%) with no open positions:** Investigate TRADE-LOG gap May 22–Jun 9 before adding new exposure
+
+### Next Earnings (for later routines to reference without re-querying)
+- XLV: N/A (ETF)
+- OXY: Aug 5, 2026
+- XOM: ~Jul 24, 2026
+- ORCL: Jun 10, 2026 (after close — tonight; AI spending barometer)
+
+### Decision
+**HOLD — CPI at 8:30 AM is the gate. No entries before that print.**
+
+Post-CPI playbook:
+- CPI ≤ 4.0% and VIX drops → **XLV** is cleanest setup (#1); consider OXY as secondary
+- CPI 4.0–4.2% and VIX holds 20–25 → **HOLD** another session for clarity
+- CPI > 4.2% or VIX > 25 → **No new positions**; wait for VIX to settle
+- Default: Patience > activity. The 2.57% hole was dug without positions — no need to compound with forced entries.
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
