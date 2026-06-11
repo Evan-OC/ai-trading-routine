@@ -712,3 +712,99 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-11 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $97,430.55 | **Cash:** $97,430.55 (100%) | **Buying Power:** $194,861.10 (reg-T)
+- **Positions:** None | **Open Orders:** None | **Daytrade Count:** 0
+- **Day Change:** $0 (+0.0%, no positions) | **Since Launch:** −$2,569.45 (−2.6%)
+- **Note:** Equity below $100k launch baseline; full trading history from late May–early June not captured in TRADE-LOG (sessions ran but memory commits may not have pushed).
+
+### Market Context
+- **WTI crude:** ~$88.93/bbl (−1.23%); US strikes on Iran "completed" overnight — geopolitical risk partially resolved but oil still elevated; Hormuz binary risk remains ([FX Daily Report](https://fxdailyreport.com/wti-crude-oil-price-analysis-for-june-11-2026/), [Trading Economics](https://tradingeconomics.com/commodity/crude-oil))
+- **S&P 500 futures:** +0.78% (~7,321.50 vs 7,266.99 prior close); bouncing from Wednesday's −1.62% Iran selloff; Polymarket 95% odds of higher open ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/53134435/sp500-june-11-open-up-or-down-polymarket-iran-strikes-ppi-inflation))
+- **VIX:** ~22.22 (June 10 close, +11.83% day-over-day) — nervous zone (20–25); below 25 threshold so options technically allowed, but caution warranted ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-10-2026))
+- **SPY June MTD:** −4.32% (June 1 close $758.44 → June 10 close $725.58)
+- **Today's catalysts:**
+  1. **May PPI (8:30 AM ET):** Primary data event; CPI May hit 4.2% YoY Wednesday (matched estimates)
+  2. **Adobe (ADBE) earnings after close:** Tech catalyst; 5-day pre-earnings options restriction applies to ADBE
+  3. **Iran:** US strikes "completed" but binary risk remains; WTI $88.93
+  4. **Oracle (ORCL) −9.4% premarket:** $40B AI infrastructure spending surprise after-close Wednesday — potential tech sentiment drag ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-11-2026))
+  5. **ECB rate decision today**
+- **Sector momentum:**
+  - LEADING: XLK (Tech, +19.8% past month, +52.77% past year) — newly confirmed leading tier
+  - BULLISH SIGNAL: XLI (Industrials, MACD crossover positive June 2, 2026)
+  - RALLYING: XLE (Energy, Iran risk premium)
+  - DEFENSIVE/LAGGING: XLP (Consumer Staples — outperforms on down days but 2nd-worst YTD overall)
+  - WORST: XLF (Financials, worst YTD sector)
+
+### Ticker Watch (Signals + Earnings)
+
+**NVDA**
+- Price: $200.41 | MA50: $205.71 | MA200: $189.01 | Trend: pullback_in_uptrend (below 50-day, above 200-day)
+- RSI: 41.0 (neutral, 30–50) | ATR: $8.49 (4.24%) | Volume: 1.01× (about-normal)
+- 52-week range: $140.86–$236.54, 62.2% — mid range
+- **Next earnings: August 26, 2026** (~76 days) — no event risk restriction ([MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/NVDA/earnings/))
+- Gate: XLK now LEADING ✓ | Price ($200.41) < MA50 ($205.71) → entry gate fails until reclaim
+- Action: WATCH — buy trigger = price reclaims $205+ with volume ≥ 1.5×
+
+**DE (Deere)**
+- Price: $560.10 | MA50: $573.96 | MA200: $524.54 | Trend: pullback_in_uptrend (below 50-day, above 200-day)
+- RSI: 47.0 (neutral) | ATR: $16.84 (3.01%) | Volume: 0.80× (below-normal)
+- 52-week range: $433.81–$673.87, 52.6% — mid range
+- **Next earnings: ~August 2026** (Q3 FY2026, date unconfirmed)
+- May 21 beat: EPS $6.55 vs $5.74 (+14.1%), Rev $13.37B vs $11.56B (+15.7%); stock dropped ~7% post-earnings on tariff concerns; recovered from ~$531 low to $560
+- Gate: XLI MACD crossover ✓ | Price ($560.10) < MA50 ($573.96); volume 0.80× below-normal — weak conviction
+- Action: WATCH — buy trigger = price reclaims $574+ with above-normal volume
+
+**WMT (Walmart)**
+- Price: $120.56 | MA50: $125.75 | MA200: $115.77 | Trend: pullback_in_uptrend (below 50-day, above 200-day)
+- RSI: 46.0 (neutral) | ATR: $2.97 (2.46%) | Volume: 1.61× (elevated — meaningful interest)
+- 52-week range: $93.47–$135.14, 65.0% — mid range
+- **Next earnings: August 20, 2026** (~70 days) — no event risk restriction ([MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/WMT/earnings/))
+- Recent: World Cup merch partnership, drone delivery expansion (Alphabet Wing), Walmart+ Canada
+- Gate: Price ($120.56) < MA50 ($125.75); XLP 2nd-worst YTD — sector leadership unclear
+- Action: HOLD
+
+### Trade Ideas
+
+1. **NVDA — WATCH [#1 Priority]**
+   - Catalyst: XLK re-rated to LEADING (+19.8% past month); $80B buyback; AI infra acceleration; WWDC 2026 tailwind; no earnings for 76 days
+   - Gate: XLK leading ✓ | Below MA50 → entry gate fails until $205+ reclaim
+   - Entry trigger: Stock reclaims $205+ with volume ≥ 1.5×; initiate ≤20% (~$19,500) stock position; 10% trailing GTC stop (~$185)
+   - Target: $220–$236 (+10–18%); R:R ~1.8–2:1
+   - Action: **WATCH** — do not buy below MA50
+
+2. **DE — WATCH [#2]**
+   - Catalyst: May earnings monster beat; XLI MACD bullish crossover June 2; Citi tariff upside note
+   - Gate: Below MA50 ($574); volume 0.80× (below-normal) — weak conviction
+   - Entry trigger: Price reclaims $574+ with above-normal volume; 10% trailing stop (~$516); target ~$673 (prior ATH, +20%)
+   - Action: **WATCH** — wait for MA50 reclaim and volume confirmation
+
+3. **WMT — HOLD [#3]**
+   - Catalyst: Minor (World Cup merch, drone delivery) — not a named primary catalyst
+   - Gate: Below MA50; XLP sector leadership unclear
+   - Action: **HOLD**
+
+### Risk Factors
+- **VIX 22.22 and elevated** — further Iran escalation could push above 25, triggering options restriction + 7% stop tightening
+- **May PPI today (8:30 AM)** — hot print could spark another leg down; tame = potential bounce catalyst
+- **Oracle AI spending shock** — ORCL −9.4% premarket; "AI capex too high" narrative may weigh on tech multiples
+- **Iran binary** — strikes "completed" but not resolved; oil/VIX could spike if situation deteriorates
+- **ADBE earnings after close** — avoid new options on any tech name today
+- **All 3 candidates below MA50** — no confirmed uptrend entry per strategy rules
+- **SPY June pullback −4.32%** — market in short-term correction; patience appropriate
+
+### Decision
+**HOLD** — No entries today. NVDA, DE, and WMT all trade below their 50-day moving averages. VIX at 22.22 is elevated with PPI data and Iran uncertainty adding risk. Price > MA50 is required for a confirmed uptrend entry. Patience > activity.
+
+Watch triggers for next session:
+- **NVDA (#1):** Buy at $205+ with volume ≥ 1.5×; LEAPS viable once price reclaims MA50
+- **DE (#2):** Buy at $574+ with above-normal volume; XLI MACD supports
+- **WMT (#3):** Monitor for MA50 reclaim ($125.75)
+
+Next earnings on watchlist:
+- NVDA: August 26, 2026 | WMT: August 20, 2026 | DE: ~August 2026 (Q3 FY2026, unconfirmed)
