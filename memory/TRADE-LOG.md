@@ -83,3 +83,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 11 — EOD Snapshot (Day 24, Thursday)
+**Portfolio:** $97,733.82 | **Cash:** $78,054.87 (79.9%) | **Day P&L:** +$303.27 (+0.31%) | **Phase P&L:** −$2,266.18 (−2.27%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 96 | $201.83 | $204.99 | +2.28% | +$303.27 (+1.57%) | $185.09 (10% trail GTC) |
+
+**Notes:** Day 24 (Thu Jun 11). NVDA opened today — bought 96 shares at $201.83 ($19,376 cost, 19.8% of portfolio). Trailing stop 10% GTC placed at $185.09 (HWM $205.66). Thesis: NVIDIA announced 25× dividend increase ($0.01 → $0.25/qtr) today with Jensen Huang committing 50%+ FCF return to shareholders; new South Korea AI infrastructure alliances; stock in pullback-in-uptrend below 50-day MA ($206.32) but above 200-day ($189.14) after massive Q1 FY27 beat ($81.6B rev, $89–93B Q2 guide). Day P&L +$303.27 (+0.31%); SPY closed +1.67% (bar data: $725.58 → $737.67) — lagged by 1.36 pts. Phase P&L −$2,266.18 (−2.27% vs $100K start). TRADE-LOG gap: May 21 – Jun 10 (15 trading days unlogged); Alpaca last_equity shows $97,430.55 on Jun 10, implying ~$2,570 in net realized losses over the unlogged period. Next earnings: Aug 26, 2026 (76 days).
