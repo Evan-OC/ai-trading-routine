@@ -83,3 +83,21 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### 2026-06-11 — Trade Entry (pre-order log)
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-06-11 |
+| Ticker | NVDA |
+| Side | BUY |
+| Shares | 96 |
+| Entry Price | $201.83 (filled 2026-06-11 ~9:44 AM ET) |
+| Stop Level | $181.86 (10% trailing stop GTC, order ID: 6118ee02-6737-406f-ab3d-6f5e5deecc0d, HWM $202.07) |
+| Thesis | Post-earnings dip buy: Q1 FY27 beat ($81.6B rev, +85% YoY; EPS $1.87); agentic AI demand confirmed; XLK re-rated to leading sector (+22–33% YTD); Iran ceasefire = risk-on; chips bouncing today (INTC +4.8%, AMAT +4.6%). Entry on pullback from $225 post-earnings high. |
+| Target | $245 conservative (analyst consensus $298–305) |
+| R:R | 2.15:1 at $245; 4.8:1 at consensus |
+| Position Size | ~$19,362 (19.9% of equity — within 20% cap) |
+| Next Earnings | August 26, 2026 (76 days — outside blackout) |

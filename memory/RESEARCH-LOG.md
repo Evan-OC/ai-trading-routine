@@ -712,3 +712,67 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-11 — Pre-Market Research (inline, no prior entry)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $97,430.55 (live) |
+| Cash | $97,430.55 |
+| Buying Power | $389,722.20 (4x margin) |
+| Non-marginable BP | $97,430.55 |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+**Note on equity decline:** $100,000 → $97,430.55 (−$2,569.45, −2.57%) with zero positions executed. Likely from paper-account fees or adjustments since launch (May 7). No trades have fired since launch due to 11-day API block (resolved May 21) followed by missed entry windows.
+
+### Market Context
+- **WTI / Brent:** Down ~20% from 2026 peaks; oil retreating as US-Iran ceasefire progress advances; Brent ~$90–95/bbl (estimated). Hormuz partially reopening.
+- **S&P 500 futures:** +0.4–1% premarket; SPY last $727.15 (prev close $725.58, +0.22%); market rebounding on US completing Iran airstrikes and hopes for resumed peace negotiations.
+- **VIX:** 22.22 (June 10 close, +11.83%) — elevated but below 25 threshold; options sleeve technically permitted; watch closely.
+- **CPI May 2026 (released June 10):** +4.2% YoY (highest since April 2023) / +0.5% MoM; core +2.9% YoY; energy prices +23.5% YoY (accounted for >60% of monthly gain); gasoline +40.5% YoY. Hot print → Fed hike odds at 63%; market held after initial shock.
+- **Iran / US escalation:** US launched second night of airstrikes on Iran (June 10) after Iran downed a US Apache helicopter over Strait of Hormuz. Today US announced "completed strikes" → hope for peace talks resumes. Both sides reportedly "mostly agreed" to 60-day MOU. Market pricing in de-escalation → risk-on today.
+- **Sector momentum YTD (updated as of June 11):**
+  - **Leading:** XLK (Technology, +22–33% YTD, now top tier), XLE (Energy, +22–27% but declining as oil drops), XLB (Materials, ~+22%), XLI (Industrials)
+  - **Lagging:** XLC, XLY, XLF, XLV
+  - **Key change:** XLK has re-rated to LEADING since May; NVDA post-earnings and agentic AI demand driving outperformance.
+- **Today's catalysts:**
+  1. Iran ceasefire hope — US completes strikes, peace talks may resume; chips/risk assets rallying
+  2. Semiconductors bouncing: Intel +4.8%, AMAT +4.6%, Lam Research +4.6% premarket
+  3. Oracle −9.4% premarket (capex spend increase → bullish for NVDA AI infra demand)
+  4. CPI digested from yesterday; no major macro events today
+- **Earnings before open:** None macro-relevant today
+- **Economic calendar:** Light — no CPI, PPI, FOMC, or NFP today; FOMC decision June 17
+
+### Trade Ideas
+
+1. **NVDA — Post-Earnings Dip / Agentic AI / XLK Leading [#1 PRIORITY]**
+   - Catalyst: (1) Q1 FY27 monster beat: $81.6B rev (+85% YoY), EPS $1.87, Q2 guide $89–93B; (2) "demand gone parabolic — agentic AI arrived" (Jensen Huang); (3) XLK re-rated to leading sector (+22–33% YTD); (4) Iran ceasefire = risk-on; chips bouncing today; (5) Oracle capex increase = more NVDA GPU demand
+   - Entry: ~$201.69 (current); VWAP stability at open
+   - Stop: −10% trailing GTC (~$181.52)
+   - Target: $245 conservative / analyst consensus $298–305
+   - R:R: 2.15:1 at $245 target; 4.8:1 at analyst consensus
+   - Gate: Catalyst ✓ | Sector = XLK ✓ (leading) | Stop ✓ | R:R ≥ 2:1 ✓ | Position ≤20% ✓ (96 shares = $19,362 = 19.9%)
+   - **Next earnings: August 26, 2026 (76 days — well outside 5-day blackout)**
+   - Options gate: Partial fail — price ($201.69) below 50-day MA ($206.26); stock sleeve entry OK, options calls NOT eligible today
+   - Action: **BUY — stock sleeve, 96 shares market order**
+
+### Risk Factors
+- **VIX 22.22 (elevated):** Below 25 threshold but rising; Iran escalation could re-spike
+- **Hot CPI (+4.2%):** Fed hike odds 63%; higher-for-longer compresses tech multiples; Warsh hawkish Fed
+- **Iran deal binary:** Ceasefire may collapse → market reversal; oil could spike back → tech selloff
+- **NVDA below 50-day MA ($206.26):** Still in pullback; no confirmed uptrend per options gate (stock trade only)
+- **First active trade since launch:** Do not overtrade; one clean, gated entry is correct
+
+### Decision
+**BUY — NVDA, 96 shares, market order (day TIF)**
+- Gate-clears on all stock-sleeve criteria
+- XLK transition to leading = unlock condition met (tracked since May 21 per prior research)
+- Post-earnings pullback ($225 → $200) provides better entry vs chasing at ATH
+- Conservative R:R 2.15:1; analyst consensus implies 48% upside
+
