@@ -83,3 +83,50 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### May 21 – June 10 — Gap Period (Days 10–26)
+
+> **NOTE — UNDOCUMENTED PERIOD:** Routine memory commits were not pushed during this window. Positions were entered during this period (NVDA on or around June 11, AVGO on June 12 based on order timestamps). Research log ends at May 21; no TRADE-LOG entries were committed for this period. The entries below are backfilled from live Alpaca account data on June 12.
+
+---
+
+### June 11 — Trade Entry: NVDA (Day ~27, Thursday)
+
+**NEW POSITION: NVDA — 96 shares @ $201.83 avg entry**
+- **Cost basis:** $19,375.68 (≈19.4% of portfolio at entry)
+- **Trailing stop GTC:** 10% → stop $186.363 | HWM $207.07 | order ID 6118ee02
+- **Thesis (backfilled):** NVDA was on active watch since May 21 post-earnings (Q1 FY27: EPS $1.87 beat, Rev $81.6B beat, Q2 guide $89–93B). Strategy gates required XLK sector re-rating to "leading" and IV rank <50 before entry. Entry on June 11 indicates both gates cleared. AI/data center demand thesis intact (agentic AI acceleration, Blackwell ramp, $80B buyback authorized).
+- **Sector:** Technology (XLK)
+- **Target:** +15–20% (~$232–$242 range)
+- **Invalidation:** Trailing stop fires below $186; or XLK reverts to lagging tier with no catalyst to hold
+
+---
+
+### June 12 — Trade Entry: AVGO + Midday Scan (Day ~28, Friday)
+
+**NEW POSITION: AVGO — 50 shares @ $382.96 avg entry**
+- **Cost basis:** $19,148.02 (≈19.7% of portfolio at entry)
+- **Trailing stop GTC:** 10% → stop $346.149 | HWM $384.61 | order ID 52e6b98c
+- **Thesis (backfilled):** Broadcom (AVGO) is a leading AI infrastructure play — custom AI chips (XPUs) for hyperscalers, networking silicon, and software-defined infrastructure. AI/semiconductor demand cycle is the same thesis driving NVDA. Entry likely on sector momentum and AI spend acceleration narrative. No earnings documented in research log at entry.
+- **Sector:** Technology/Semiconductors
+- **Target:** +15–20% (~$440–$459 range from entry)
+- **Invalidation:** Trailing stop fires below $346; or AI capex narrative breaks
+
+**Midday Scan — 2026-06-12, ~1:00 PM ET**
+
+Portfolio at midday:
+- **Equity:** $97,445.10 | **Cash:** $58,906.84 (60.5%) | **Intraday P&L:** −$277.28 (−0.28%)
+- **Since launch:** −$2,554.90 (−2.56%) vs SPY +1.00% since launch — trailing by 3.6 pts ⚠️
+
+| Ticker | Shares | Entry | Current | Unrealized P&L | Stop | Status |
+|--------|--------|-------|---------|----------------|------|--------|
+| AVGO   | 50     | $382.96 | $378.46 | −$225 (−1.2%) | $346.15 (10% trail) | pullback_in_uptrend |
+| NVDA   | 96     | $201.83 | $204.30 | +$237 (+1.2%) | $186.36 (10% trail) | pullback_in_uptrend |
+
+**Actions taken:** None.
+- No losers at −7% threshold (AVGO −1.2%, NVDA +1.2%)
+- No tightening needed (neither position at +15%+)
+- No thesis breaks — both in pullback within uptrend; volume light on both (AVGO 0.44×, NVDA 0.34× avg); RSI neutral; no sharp intraday moves
+- Per rule: silent midday — no ClickUp sent
