@@ -712,3 +712,77 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-12 — Pre-Market Research (Week 6, Friday)
+
+### Account Snapshot
+- **Equity:** $97,837.58 | **Cash:** $78,054.86 (79.8%) | **Buying Power:** $367,611.06 (margin) | **Daytrade count:** 0
+- **Open Positions:**
+  - NVDA: 96 shares @ avg $201.83, current $206.07, MV $19,782.72, unrealized P&L +$407.04 (+2.1%), intraday +$115.20 (+0.59%)
+  - At 20.2% of portfolio — at max; do not add
+- **Open Orders:**
+  - NVDA trailing stop 10% GTC: stop $185.094, HWM $205.66, qty 96 (placed 2026-06-11)
+- **Note:** TRADE-LOG gap May 22–June 11; NVDA established in that window at $201.83 avg; trailing stop placed 2026-06-11
+
+### Market Context
+- **WTI / Brent:** WTI ~$84/bbl (-3.97%); Brent ~$87/bbl (-3.84%) — Iran-US peace deal "as early as this weekend"; Hormuz reopens within 30 days per draft agreement; oil at 2-month lows ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-12-2026))
+- **S&P 500 futures:** ES +0.41% premarket — risk-on; Iran deal optimism + SpaceX IPO debut ([Investing.com](https://www.investing.com/indices/us-spx-500-futures))
+- **VIX:** ~19.4–20.1 — borderline normal/nervous; below 25 threshold; all strategy rules apply ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **Iran-US peace deal** — Trump: deal "as early as this weekend"; US lifts oil sanctions, Iran reopens Hormuz within 30 days; WTI -4% today; XLE flash-crash risk if signed ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-12-2026))
+  2. **SpaceX (SPCX) IPO** — Nasdaq debut at $135/share, ~$1.77T valuation, raising ~$75B; largest IPO in history; skip per strategy (no history, first-day risk)
+  3. **Nasdaq-100 additions effective June 22** — RKLB +9.3% premarket (~$125); CRWV +7%; NBIS +8%; forced index-fund buying over next 10 days ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-12-2026))
+  4. **NVDA** — +0.62% premarket; Vera CPU China push (orders begin August); Washington lobbyist hire for chip-export navigation ([Yahoo Finance](https://finance.yahoo.com/quote/NVDA/news/))
+  5. **UMich Consumer Sentiment** — preliminary June reading, 10am ET; only major macro release today
+- **Earnings before open:** Light Friday slate; no major names pre-open ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260612/3))
+- **Economic calendar:** UMich Consumer Sentiment (10am ET) only; no CPI, PPI, FOMC, or NFP
+- **Sector momentum YTD:**
+  - Leading: XLK Technology +20.6% (PROMOTED — was lagging; now #2 YTD), XLB Materials ~+13%, XLI Industrials ~+12%
+  - Caution: XLE Energy +24.3% YTD but oil crashing today on Iran deal — do not initiate new energy longs
+  - Lagging: XLC, XLY, XLV, XLF (~-5%)
+  - Sources: [TrendSpider](https://www.facebook.com/trendspider/posts/performance-across-sectors-ytd-energy-xle-243-technology-xlk-206-materials-xlb-1/1574007231391947/), [Anna Coulling June 2026](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/)
+  - XLK technical (signals): bouncing_off_lows — above 50-day ($167) but below 200-day ($198); sector is recovering but not a confirmed strong_uptrend technically
+
+### Trade Ideas
+
+1. **RKLB (Rocket Lab) — CONDITIONAL / NDX Add Play [#1]**
+   - Catalyst: Nasdaq-100 inclusion effective June 22 → forced index-fund buying over next 10 days; +9.3% premarket to ~$125; XLI (Industrials) = leading sector
+   - Signals: strong_uptrend (above 50-day $99.99 and 200-day $72.33); RSI 50 (neutral); 71.1% of 52-week range; ATR $10.88/9.49% — HIGH VOLATILITY WARNING
+   - Entry: ONLY if price pulls back to $114-120 VWAP at open; do NOT chase $125 pre-market gap
+   - Stop: -10% trailing GTC immediately on fill
+   - Target: $138-150 (+20-25% toward 52-week high $150.96)
+   - R:R: ~2:1 at VWAP entry; drops below threshold if chasing at $125
+   - Size: max 12-15% of portfolio ($11,700-$14,700) given 9.49% ATR — cannot size full 20%
+   - Next earnings: Estimated August 2026 (Q2 report) — verify at open
+   - Gate: Catalyst ✓ | Sector = XLI leading ✓ | Trend = strong_uptrend ✓ | R:R ~2:1 at VWAP ✓ | ATR risk ⚠️
+   - Action: **CONDITIONAL** — VWAP pullback + volume confirmation required; skip if no pullback
+
+2. **CRWV (CoreWeave) — SKIP**
+   - NDX addition but trend = weakening (below 50-day $108.54 and 200-day $100.04)
+   - RSI 40.7, volume 0.57× normal; fails stock sleeve entry gate
+   - Action: **SKIP**
+
+3. **NVDA — HOLD Existing [STATUS CHECK]**
+   - Current: 96 shares @ $201.83, current $206.07, +2.1% unrealized; at 20.2% of portfolio (at max)
+   - Positive catalyst: Vera CPU China push (August orders); earnings Aug 26 (75 days, safe window)
+   - Signal: pullback_in_uptrend; RSI 44.9 neutral; below 50-day $206.32 (watch for reclaim)
+   - Trailing stop: 10% GTC at $185.094 (HWM $205.66). Do not adjust today.
+   - Action: **HOLD** — let stop work; next bullish signal = close above 50-day MA $206.32
+
+### Risk Factors
+- **Iran deal weekend binary** — if signed, XLE flash-crash 15%+ (no energy longs = correct); broader risk-on rally possible
+- **RKLB high ATR (9.49%)** — a 10% trailing stop can be hit in a single normal trading day; position sizing discipline critical
+- **NDX addition "buy the rumor"** — RKLB already +9.3%; could be "sell the event" on June 22
+- **VIX ~20 rising** — watch for VIX approaching 25; would require tightening all stops to 7%
+- **NVDA below 50-day MA** — pullback within uptrend, not a breakdown; needs to reclaim $206.32 to confirm trend intact
+- **SpaceX IPO noise** — massive media attention may suppress activity in smaller names
+
+### Decision
+**CONDITIONAL (RKLB at VWAP pullback only); HOLD all else.**
+- RKLB: Enter $114-120 only; max $14,700 (15%); 10% trailing stop GTC immediately; if no pullback, SKIP
+- NVDA: HOLD; at max; trailing stop protecting position
+- CRWV: SKIP
+- SPCX: SKIP — first-day IPO, no signal data
+- Nothing else clears the gate today
