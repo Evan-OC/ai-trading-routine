@@ -83,3 +83,39 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### NVDA — Open Position (retroactive log; entry date unconfirmed, stop created 2026-06-11)
+> **Note:** NVDA position opened between 2026-05-21 and 2026-06-11. RESEARCH-LOG entries for that window were not written; trade log was not updated at time of entry due to session gap. Logged retroactively on 2026-06-12 based on live position data.
+
+| Field | Value |
+|-------|-------|
+| Ticker | NVDA |
+| Side | Buy |
+| Shares | 96 |
+| Avg Entry | $201.83 |
+| Entry Cost | $19,375.68 (19.8% of ~$97,717 equity) |
+| Stop | 10% trailing GTC — HWM $206.24, stop $185.62 (as of 2026-06-12 open) |
+| Thesis | XLK Technology sector re-rated to LEADING; NVDA AI GPU demand parabolic (Jensen Huang GTC: "$1T AI chip opportunity through 2027"); Blackwell ramp, Data Center $75.2B Q1 FY27, Q2 guide $89–93B above est; 85-92% AI accelerator market share |
+| Target | ~$280–298 (analyst avg PT $298; +45–48% from entry) |
+| R:R | ~4:1 (10% stop / 45%+ target) |
+| Trailing Stop | Active — tighten to 7% at +15% gain ($232.10); tighten to 5% at +20% ($242.20) |
+
+---
+
+### 2026-06-12 — Trade: AVGO Buy (Day 27, Friday)
+
+| Field | Value |
+|-------|-------|
+| Ticker | AVGO (Broadcom) |
+| Side | Buy |
+| Shares | 50 |
+| Entry Price | $382.96 (market fill) |
+| Entry Cost | $19,148.02 (19.6% of $97,717 equity) |
+| Stop | 10% trailing GTC — HWM $382.93, stop $344.64 (placed immediately post-fill) |
+| Thesis | AI custom chip demand: Broadcom makes custom ASICs (TPUs) for Google/Meta/hyperscalers as alternative to NVDA GPUs; AI capex accelerating to $3–4T by 2030; XLK Technology now LEADING (+32-33% YTD); pullback-in-uptrend dip buy from ATH $495 to $383 (−22%); 50-day $406 > 200-day $358 (broader uptrend intact); SpaceX IPO today validates AI/space infra narrative; next earnings Sep 3, 2026 (83 days) |
+| Catalyst | AI infrastructure hyperscaler ASIC demand (ongoing); SpaceX IPO driving AI/tech sentiment (2026-06-12) |
+| Target | $495 (52-week high / prior ATH resistance) = +29% |
+| R:R | 2.9:1 ($112 upside / $38.30 risk) |
+| Invalidation | Price closes below 200-day MA ($358); AI capex narrative reverses |

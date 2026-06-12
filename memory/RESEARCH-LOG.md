@@ -712,3 +712,86 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-12 — Pre-Market Research (Day 27, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $97,717.46 (LIVE) |
+| Cash | $78,054.86 |
+| Buying Power | $367,274.73 (daytrading BP) |
+| Open Positions | 1 — NVDA 96 shares @ $201.83 avg |
+| Open Orders | 1 — NVDA trailing stop GTC 10% trail, HWM $205.66, stop $185.09 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** Brent ~$86.5/bbl (−4%+ today, near 3-month low); WTI sub-$86; Trump said Iran peace deal could be signed "this weekend in Europe" with Hormuz reopening as part of deal; oil at lowest since early March — energy thesis broken ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-12-2026))
+- **S&P 500 futures:** ES +0.6% premarket (Polymarket 83% probability of higher open); fueled by Iran deal progress + SpaceX IPO sentiment; yesterday S&P closed +1.75% at 7,394.30 after Trump ceasefire signal ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/53160378/sp500-june-12-open-up-or-down-polymarket-spacex-ipo-iran-deal), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-12-2026))
+- **VIX:** ~19.44 (June 11 close, −12.51% yesterday); declining sharply; well below 25 threshold; options sleeve technically permitted ([StreetStats](https://streetstats.finance/markets/volatility))
+- **SpaceX IPO (SPCX):** Debut today on Nasdaq at $135/share; raising $75B at $1.77T valuation — largest IPO in history; drives AI/tech/space sentiment broadly ([CNBC](https://www.cnbc.com/2026/06/03/spacex-ipo-stock-price-roadshow-musk.html))
+- **Adobe (ADBE) Q2 FY26 (BMO — yesterday AC):** Record revenue $6.62B, EPS $5.96 (+18% YoY), AI-first ARR tripled to $500M+, raised full-year guidance. Stock at $199.08 — near 52-week low ($197); in confirmed downtrend (below both 50-day $244.78 and 200-day $298.30). Market not rewarding the beat — PASS ([StockTitan](https://www.stocktitan.net/news/ADBE/adobe-reports-record-q2-rfj218egg8hi.html))
+- **Sector momentum (June 2026 YTD):** Technology (XLK) now LEADING at ~+32-33% YTD; Energy (XLE) was +26-27% YTD but now facing sharp reversal on Iran deal/oil collapse; Industrials, Materials, Consumer Staples still solid; XLK transition to leading tier confirmed ([Anna Coulling sector review](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+- **Economic calendar:** No major releases today (Friday); next week watch for Fed speakers and inflation data
+- **Earnings before open:** No major macro-relevant prints today; ADBE was the marquee report (AC June 11, reviewed above)
+
+### Open Position Review — NVDA
+- 96 shares @ $201.83 avg, current ~$205.49 (ask), unrealized gain +$351 (+1.8%)
+- Trailing stop: GTC 10% trail, HWM $205.66, stop at $185.09 — in place and correct
+- At +15% gain ($232.10), tighten trail to 7%. Not there yet.
+- Next earnings: ~August 2026 (Q2 FY27). No earnings risk in near term.
+- Action: HOLD, no changes.
+
+### Trade Ideas
+
+1. **AVGO (Broadcom) — Technology / AI Custom Chip Dip Buy [#1 PRIORITY — EXECUTE]**
+   - Catalyst: (a) AI infrastructure build-out driving demand for Broadcom's custom ASICs (Google TPUs, Meta custom silicon); hyperscaler AI capex accelerating to $3-4T by 2030; (b) SpaceX IPO today validates AI/space infrastructure narrative; (c) NVDA $1T AI revenue forecast through 2027 confirms the ecosystem AVGO serves; (d) AVGO AI custom-chip revenue surging alongside NVDA ecosystem
+   - Price: ~$383–384 (bid $383.35 / ask $384.01 as of 9:40am)
+   - Entry: Market order at open — pullback from ATH $495 to $383 (−22.6%) in Technology leading sector; dip-buy in established uptrend
+   - Stop: −10% trailing GTC (~$345 from entry)
+   - Target: $495 (52-week high / prior resistance); +29% upside
+   - R:R: $112 / $38.40 = **2.9:1 ✓**
+   - Position size: 50 shares × $384 = $19,200 = **19.6% of portfolio ✓** (cap 20%)
+   - Next earnings: **Sep 3, 2026 AC** — 83 days away, well outside any hold-window concern ✓
+   - Gate check:
+     - Catalyst ✓ (AI custom chip demand, SpaceX IPO narrative, hyperscaler capex)
+     - Sector = XLK Technology ✓ (now LEADING at +32-33% YTD)
+     - Trend = pullback_in_uptrend ✓ (50-day $406 > 200-day $358; stock $383 between them — dip buy)
+     - Stop identified ✓ | R:R ≥ 2:1 ✓ | Position ≤ 20% ✓
+     - Daytrade count 0 ✓ | Total positions after: 2 of 6 ✓
+     - Earnings outside window ✓ (83 days)
+     - Options: skipping today — focus on stock sleeve; IV rank not checked (low priority when stock gate is clean)
+   - Action: **EXECUTE — buy 50 shares AVGO market order, then immediately place 10% trailing stop GTC**
+
+2. **AMD — Technology / Strong Uptrend [PASS — R:R fails]**
+   - Price: $503.86; strong uptrend; RSI 59.3 (bullish momentum); 52-week range 90.2% (near ATH $546)
+   - R:R: Target ATH $546 (+8.4%); stop −10%; R:R = 0.84:1 — does NOT qualify (need ≥ 2:1)
+   - Action: PASS
+
+3. **ADBE — Technology / Post-Earnings Beat [PASS — downtrend gate fails]**
+   - Q2 beat: record $6.62B rev, EPS $5.96, AI ARR ×3; raised guidance
+   - BUT price $199.08: confirmed downtrend (price < 50-day $244.78 < 200-day $298.30); RSI 28 (oversold); near 52-week low $197
+   - Strategy requires stocks in uptrend; ADBE is a broken-trend name — PASS
+
+4. **SPCX (SpaceX) — IPO Day 1 [PASS — no technical setup]**
+   - IPO at $135; first day of trading; no MA data, no trend, no historical range
+   - Day 1 IPOs: wild spreads, no VWAP history, binary open pop/drop
+   - Strategy requires confirmed trend; PASS
+
+### Risk Factors
+- **Iran deal closing risk:** If Hormuz fully reopens, energy sector (XLE) flash-crashes 10-15%; no energy longs on watch (correct)
+- **AVGO below 50-day MA:** Pullback still unresolved; 50-day at $406 is overhead resistance; if AI narrative fades, could test 200-day ($358) before recovering
+- **SpaceX IPO overhang:** $75B capital raise could suck liquidity from other tech names intraday
+- **VIX declining but still 19+:** Below 25 threshold, no restrictions; but any geopolitical reversal could spike back to 22-25 quickly
+- **NVDA at 20% cap:** No room to add; concentrated in one position; AVGO adds diversification within XLK
+- **Friday tape:** Lighter volume, wider spreads; set limit-stop rather than chasing; use 10% trail not a tight stop
+
+### Decision
+**EXECUTE AVGO — 50 shares market order at open; hold NVDA unchanged.**
+
+- AVGO: All gates pass; pullback-in-uptrend in leading sector; R:R 2.9:1; execute now
+- NVDA: Hold, trailing stop active, no changes
+- All others: PASS per analysis above
