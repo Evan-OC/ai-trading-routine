@@ -83,3 +83,19 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+> **LOG GAP — May 21 through Jun 12 (Days 10–25):** EOD snapshots were not captured during this period. API access was resolved after May 20. Positions were established: NVDA (96 sh) entered Jun 11 at $201.83 avg; AVGO (50 sh) entered Jun 12 at $382.96 avg. Trailing 10% GTC stops placed on each at time of entry. No snapshot data available for the intervening 15 trading days.
+
+---
+
+### Jun 15 — EOD Snapshot (Day 26, Monday)
+**Portfolio:** $99,029 | **Cash:** $58,907 (59.5%) | **Day P&L:** +$1,321 (+1.35%) | **Phase P&L:** −$971 (−0.97%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 50 | $382.96 | $394.75 | +3.32% | +$589 (+3.08%) | $356.18 (10% trail) |
+| NVDA | 96 | $201.83 | $212.34 | +3.49% | +$1,009 (+5.21%) | $191.44 (10% trail) |
+
+**Notes:** Day 26 (Mon Jun 15). No trades today. Markets rallied +1.76% (SPY) on formal confirmation of the US-Iran peace deal and Strait of Hormuz reopening announcement — oil fell sharply and risk assets surged broadly. Both positions contributed strong gains. NVDA closed at $212.34 (+3.49% today, +5.21% unrealized from $201.83 entry); AVGO closed at $394.75 (+3.32% today, +3.08% unrealized from $382.96 entry). All stops are live GTC trailing orders: AVGO at $356.18 (HWM $395.76), NVDA at $191.44 (HWM $212.71). Portfolio remains −0.97% since launch vs SPY +3.17% — a 4.14-point deficit primarily from the API block during Days 0–9. Cash at 59.5% ($58,907) — capacity for one more position if a high-conviction setup emerges. Trades today: none. Trades this week (Mon): 0.
