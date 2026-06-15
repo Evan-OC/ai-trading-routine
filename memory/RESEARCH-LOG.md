@@ -712,3 +712,118 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-15 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $98,647.95 | **Cash:** $58,906.83 (59.7%) | **Buying Power:** $346,902.46 (4× margin) | **Daytrade count:** 0
+- **Long market value:** $39,741.12 (AVGO + NVDA pre-market, 40.3% of equity)
+- **Open positions:**
+
+| Ticker | Shares | Entry | Fri Close | Pre-Mkt | Unrealized P&L | Stop |
+|--------|--------|-------|-----------|---------|----------------|------|
+| AVGO | 50 | $382.96 | $382.07 | $393.60 | +$531.98 (+2.78%) | $346.15 (10% trail, HWM $384.61) |
+| NVDA | 96 | $201.83 | $205.19 | $208.94 | +$682.56 (+3.52%) | $186.36 (10% trail, HWM $207.07) |
+
+- **Total unrealized P&L:** +$1,214.54; trailing stops will ratchet up when market opens today
+- **Position sizing (cost basis):** AVGO $19,148.02 = 19.4% of equity ✓ | NVDA $19,375.68 = 19.6% ✓
+
+### Market Context
+- **WTI:** $80.14 (−5.59%) | **Brent:** ~$87.33 (down from $90.38 close) — US-Iran 107-day war ended overnight; Strait of Hormuz tension resolved; oil prices in freefall ([Investing.com](https://www.investing.com/commodities/crude-oil))
+- **S&P 500 futures:** Up sharply, 59% probability positive close; Asia surged (Kospi +6%, Nikkei +5%) on peace deal news ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-15-2026), [Schwab](https://www.schwab.com/learn/story/stock-market-update-open))
+- **VIX:** Prior close 17.68, opening ~19.51 — normal range (15–20), edging toward nervous zone pre-FOMC; options permitted (below 25 threshold) ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **US-Iran Peace Deal (DOMINANT):** 107-day conflict ended; Hormuz reopening; oil −5.6%; global equities in risk-on rally; Basic Materials, Energy sectors moving sharply ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-15-2026))
+  2. **FOMC June 16–17 meeting:** Kevin Warsh's FIRST meeting as Fed Chair; 99.6% probability HOLD (no rate change per CME FedWatch); rate decision + SEP Wednesday June 17 ~2 PM ET — dominant risk event for the week ([Fed calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm), [coingape.com](https://coingape.com/trending/when-is-the-next-fomc-meeting-full-2026-schedule/))
+  3. **Today's econ releases:** Empire State Manufacturing Index (8:30 AM ET), Industrial Production/Capacity Utilization (9:15 AM ET), NAHB Housing Index (10:00 AM ET) — secondary to peace deal/FOMC
+  4. **Fox acquiring Roku:** $22B deal ($160/share: $96 cash + 0.9693 FOX shares); synergies $400M; close H1 2027 — media consolidation, not directly relevant to our book ([Hollywood Reporter](https://www.hollywoodreporter.com/business/business-news/fox-acquires-roku-streaming-tech-deal-lachlan-murdoch-1236621853/))
+- **Sector momentum YTD (June 2026):**
+  - Leading (YTD): XLK (Tech) +32–33%, XLC (Comms) +28.1%, XLE (Energy) +26–27% (pre-today drop), XLI (Industrials) +20%+
+  - S&P 500 overall: +9.08%
+  - Note: XLK has reclaimed YTD leadership despite June 5 semiconductor selloff (−10% sector in one session); validates AVGO/NVDA sector gate
+  - Source: [Investing.com sector analysis](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903), [AnnaCoulling.com](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/)
+
+### Held Ticker Signal Cards
+
+**AVGO (Broadcom) — 50 shares, +$531.98 unrealized**
+- Q2 earnings (June 3): Rev $22.19B (+48% YoY) vs $22.27B est; beat on revenue but maintained "more than $100B" AI FY2027 guide (not raised) → stock fell 14–15% from ATH; our entry was post-drop ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html))
+- Analyst consensus: Buy; PT $501.58 ([Public.com](https://public.com/stocks/avgo/forecast-price-target))
+- Pre-market today: $393.60 (+3.1% from Fri close $382.07 — peace deal lift)
+- **Trend:** ↩️ Pullback within an uptrend — below 50-day ($406.41), still above 200-day ($358.09)
+- **RSI:** 41.4 — neutral, slight downward bias (30–50)
+- **52-week range:** $244.29–$495; at 54.9% — mid range
+- **Typical daily move:** ±$21.54 (5.64%)
+- **Next earnings: September 3, 2026** (79 trading days — well clear of options window)
+- **Position size:** $19,148.02 cost basis = 19.4% of portfolio (cap is 20%) ✓
+- **Volume (prior session vs 30d avg):**
+  ```
+  Prior session  ██████████  0.69M
+  Average        ████████████ 0.83M
+  ```
+  **0.82× normal** — below-normal volume — weaker conviction
+- Stop ratchet today: HWM $384.61 → if opens at $393.60, stop moves from $346.15 → ~$354.24
+
+**NVDA (Nvidia) — 96 shares, +$682.56 unrealized**
+- Q1 FY27 (May 20): Rev $81.6B (+85% YoY) beat; $80B buyback; strong guide; Blackwell ramp intact
+- June 5: semiconductor sector −10% in one day on AVGO guidance — our entry $201.83 was near the bottom of that sell-off
+- Pre-market today: $208.94 (+1.8% from Fri close $205.19 — peace deal lift)
+- **Trend:** ↩️ Pullback within an uptrend — below 50-day ($206.91), above 200-day ($189.26); testing 50-day resistance pre-market
+- **RSI:** 45.2 — neutral, slight downward bias (30–50)
+- **52-week range:** $140.86–$236.54; at 67.2% — mid range
+- **Typical daily move:** ±$7.98 (3.89%)
+- **Next earnings: August 26, 2026** (72 trading days — well clear of options window)
+- **Position size:** $19,375.68 cost basis = 19.6% of portfolio (cap is 20%) ✓
+- **Volume (prior session vs 30d avg):**
+  ```
+  Prior session  ██████████  3.92M
+  Average        ████████████ 4.83M
+  ```
+  **0.81× normal** — below-normal volume — weaker conviction
+- Stop ratchet today: HWM $207.07 → if opens at $208.94, stop moves from $186.36 → ~$188.05
+- Key technical: NVDA testing 50-day MA ($206.91) in pre-market; breakout above = bullish confirmation
+
+### Trade Ideas
+
+1. **AVGO — HOLD current position (50 shares @ $382.96)**
+   - Catalyst: XLK is YTD leader (+32–33%); analyst PT $501 (+27% upside); post-guidance-drop entry gives better R:R than ATH; peace deal lifting all semis today; next earnings Sep 3 is 79 days out
+   - Entry: Already in
+   - Stop: 10% trailing GTC (ratcheting up automatically as price rises)
+   - Target: Analyst PT $501 (+27% from $393.60 pre-market)
+   - Gate: Sector ✓ (XLK leading) | Catalyst ✓ (AI infra + peace deal) | Trend ✓ | Stop ✓ | R:R ✓ (10% stop / 27% target = 2.7:1)
+
+2. **NVDA — HOLD current position (96 shares @ $201.83)**
+   - Catalyst: Blackwell ramp intact; XLK leading ✓; entry was post-June-5 selloff bottom; testing 50-day MA breakout pre-market today; peace deal lift
+   - Entry: Already in
+   - Stop: 10% trailing GTC
+   - Target: Prior ATH ~$236 (+13% from $208.94 pre-market)
+   - Gate: Sector ✓ | Catalyst ✓ | Trend ✓ | Stop ✓ | R:R ✓ (10% stop / 13% target = 1.3:1 — below 2:1 preferred, but improving as price rises toward ATH; monitor)
+
+3. **DAL (Delta Air Lines) — WATCHLIST for post-FOMC entry**
+   - Catalyst: Oil −5.6% today = jet fuel cost collapse → direct margin expansion; Hormuz open = more international routes; strong uptrend + bullish momentum
+   - Signal: strong_uptrend (above both MAs: 50-day $72.90, 200-day $66.25); RSI 62.7 = bullish_momentum; 52-week range 98% (near ATH $83.81)
+   - Entry target: Wait for FOMC clarity (Wednesday); if FOMC is neutral/holds and DAL consolidates, bid on pullback to ~$80–81; do NOT chase pre-market gap
+   - Stop: −10% trail (~$73–74 on $80–81 entry)
+   - Target: $95–100 (post-peace-deal / full oil-drop thesis, +18–25% from entry)
+   - R:R: ~2:1 (10% stop / 20%+ target) ✓ if entry at ~$80; needs to come off the ATH
+   - Constraint: FOMC Wednesday is binary; new entries ahead of it are poorly timed
+   - Next earnings: ~mid-July 2026 (Q2 earnings season; approximately 30 days — need to confirm before entry to check option window)
+   - Action: **WATCHLIST** — no entry today; reassess Wednesday after FOMC decision
+
+### Risk Factors
+- **FOMC June 17 (Wednesday):** Kevin Warsh's hawkish track record + CPI at 4.2% (still hot) = risk of hawkish statement or SEP dot-plot revision; tech multiples compress on higher-for-longer signal; primary risk for AVGO/NVDA
+- **Peace deal "priced in" gap risk:** Markets surging pre-market on overnight news; if geopolitical tensions re-escalate (fragile Middle East), oil spikes back and risk-off returns sharply; AVGO/NVDA would pull back
+- **VIX at 19.51 opening:** Elevated vs prior close 17.68; FOMC jitters making options expensive; buying new premium today is poorly timed
+- **AVGO testing $393 support:** Needs to hold $393+ to confirm gap-up thesis; below that, $370s are the next support zone (above cost basis of $382.96, stop at $346)
+- **NVDA 50-day MA resistance ($206.91):** Testing this level pre-market at $208.94; rejection here = another pullback leg; breakout above = bullish signal for the position
+
+### Decision
+**HOLD** — No new entries today.
+- FOMC Wednesday is the week's binary event; 99.6% hold probability but Warsh's first meeting = unknown tone risk
+- Both existing positions are healthy and moving in our favor pre-market; let the trailing stops do their work
+- DAL is the most compelling new idea (oil drop + strong trend) but near ATH + FOMC timing = poor entry; wait for Wednesday post-FOMC
+- Sector gate is now confirmed: XLK is the YTD leader at +32–33%; AVGO and NVDA are in the right sector
+- Portfolio at −1.35% since launch vs SPY +1.39%; gap is 2.74 pts; need sustained AVGO/NVDA moves to close it — they are moving the right direction
+- Monitor: NVDA 50-day MA breakout at open (bullish if holds above $206.91); AVGO hold above $393; FOMC statement Wednesday 2 PM ET
+
