@@ -712,3 +712,70 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-15 — Pre-Market Research (Day ~25, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $98,788.67 ✅ LIVE |
+| Cash | $58,906.83 (59.6%) |
+| Buying Power | $347,296.47 (day trade) / $157,695.50 (reg T) |
+| Open Positions | 2 — AVGO (50 sh @ $382.96 avg), NVDA (96 sh @ $201.83 avg) |
+| Open Orders | 2 — AVGO 10% trailing stop GTC ($356.18, HWM $395.76); NVDA 10% trailing stop GTC ($189.89, HWM $210.99) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** Oil falling sharply — Trump declared "Ships of the World, start your engines"; US-Iran peace deal in progress and Strait of Hormuz reopening; WTI below $100; energy thesis from prior months now broken
+- **S&P 500 / SPY:** SPY $753.12 (+1.54% intraday vs June 12 close $741.67); futures up ~0.5–1.5% on Iran peace deal relief; broad risk-on tone
+- **VIX:** ~16.60–17.68 — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **FOMC June 16–17:** Kevin Warsh's first meeting as Fed Chair; 99.6% probability of no rate change, but possible hawkish bias shift from neutral to tightening language; rate decision Wednesday 2 PM ET — biggest near-term risk event
+- **Economic calendar today:** Empire State Manufacturing, Capacity Utilization, Industrial Production, NAHB Housing Market Index — secondary events vs FOMC
+- **Earnings today:** No major macro-relevant names before open
+- **Sector momentum (as of June 2026):**
+  - Leading: XLK (Technology) +28–33% YTD — now the #1 sector (major reversal from our May "lagging" classification); semis specifically outperforming
+  - XLE (Energy) — weakening fast as Hormuz reopens; oil falling; exit energy thesis confirmed
+  - XLI (Industrials), XLB (Materials) — unclear momentum; search results inconclusive
+  - XLP (Consumer Staples) — trailing S&P 500 per recent data
+- **NVDA next earnings:** August 26, 2026 after close (~10 weeks; no pre-earnings concern)
+- **AVGO next earnings:** September 3, 2026 (~11 weeks; no pre-earnings concern)
+
+### Position Monitor
+1. **AVGO $393.26** (avg entry $382.96, +2.7% paper gain, +$545)
+   - Trend: pullback_in_uptrend (below 50-day MA $407.99; above 200-day MA $358.56)
+   - RSI: 45.1 — neutral; slight downward bias
+   - Trailing stop: $356.18 (HWM $395.76) — properly set; no tightening trigger (need +15% for 7% tighten)
+   - Context: AVGO had early-June selloff on below-expectations Q3 AI outlook ($16B vs $17.2B est); recovering; thesis intact as AI networking leader
+   - Action: HOLD; stop in place
+
+2. **NVDA $210.12** (avg entry $201.83, +4.1% paper gain, +$811)
+   - Trend: strong_uptrend (above both 50-day $207.56 and 200-day $189.40)
+   - RSI: 49.5 — neutral; near support
+   - Trailing stop: $189.89 (HWM $210.99) — properly set; no tightening trigger
+   - Context: Strong post-earnings uptrend; AI demand remains parabolic per Jensen Huang; $80B buyback authorized
+   - Action: HOLD; stop in place
+
+### Trade Ideas
+
+1. **No new positions — FOMC risk event tomorrow [HOLD]**
+   - FOMC June 16–17 is a binary risk: even at 99.6% no-change probability, Warsh's first meeting language could shift from neutral to hawkish, pressuring growth/tech multiples
+   - Both AVGO and NVDA already in XLK (now leading sector); adding a third XLK name creates unnecessary concentration
+   - Today's market is gap-up on peace deal (+1.5%); chasing gap-up entries violates discipline
+   - Cash $58,907 (59.6%) = full firepower preserved for post-FOMC entry
+
+### Risk Factors
+- **FOMC June 16–17 (primary):** Warsh hawkish bias shift possible; any tightening language compresses tech/growth multiples hard; do not initiate new positions ahead of it
+- **AVGO pullback_in_uptrend:** Below 50-day MA; if XLK softens into FOMC, AVGO trailing stop at $356.18 could be tested ($392+ → below the 50-day support)
+- **Oil flash-crash risk:** Hormuz reopening is ongoing; any reversal (Iran walks away) would spike oil and risk-off — but our energy exposure is zero, so this is indirect risk only
+- **Concentration risk:** Both open positions in XLK; any tech-sector specific shock (chip export controls reversal, AI demand miss) would hurt both positions simultaneously
+
+### Decision
+**HOLD — No new positions.**
+- FOMC risk event June 16–17 is the gate; entering into binary language risk today is poor timing
+- Both current positions profitable with proper trailing stops in place
+- Market gap-up on Iran peace deal is not a catalyst for new entry — we don't chase gap-opens
+- Post-FOMC resolution Wednesday: reassess for new XLI, XLB, or additional XLK entries if sector momentum confirms and conviction gate clears
+- Watchlist for post-FOMC: (1) Tech names in strong_uptrend with RSI not overbought; (2) Industrials if XLI confirms leadership; (3) No energy longs
