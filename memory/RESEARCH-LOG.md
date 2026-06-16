@@ -712,3 +712,96 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-16 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $98,979.75 |
+| Cash | $58,906.83 (59.5%) |
+| Buying Power | $347,831 (margin) / $78,943 (non-marginable) |
+| Long Market Value | $40,072.92 |
+| Intraday P&L | −$19.28 (−0.02%) |
+| Since-Launch P&L | −$1,020.25 (−1.02%) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+**Open Positions:**
+| Ticker | Shares | Avg Entry | Current | MV | Unrealized P&L | Stop | Stop $ |
+|--------|--------|-----------|---------|-----|----------------|------|--------|
+| AVGO | 50 | $382.96 | $393.97 | $19,719 | +$571 (+2.98%) | 10% trail GTC | $356.18 (HWM $395.76) |
+| NVDA | 96 | $201.83 | $212.46 | $20,354 | +$978 (+5.05%) | 10% trail GTC | $191.44 (HWM $212.71) |
+
+⚠️ **NVDA market value = 20.6% of equity** — slightly above 20% cap due to price appreciation since entry; do not add shares; monitor only.
+⚠️ **TRADE-LOG gap:** AVGO (entered ~June 12) and NVDA (entered ~June 11) have no formal entry records in TRADE-LOG.md. Reconstruct from Alpaca orders at next opportunity.
+
+**SPY Since-Launch Reference:** May 7, 2026 close = $731.53 → June 15, 2026 close = $754.75 → SPY since launch = +3.17%
+
+### Market Context
+- **WTI Crude:** $80.47/bbl (−0.35%) | **Brent:** $83.14 (prior close $87.33; −4.8%) — Iran peace deal "final stages" cutting the Hormuz fear premium; 2nd consecutive session of oil declines ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [OilPrice.com](https://oilprice.com/))
+- **S&P 500 Futures:** ESM26 +1.22%, NQM26 +1.99% — risk-on; Monday S&P closed +1.65% on Middle East easing ([StockTwits/Benzinga](https://stocktwits.com/news-articles/markets/equity/nasdaq-sp500-futures-breather-ahead-of-first-warsh-led-fed-decision-why-spcx-tsla-rklb-baba-nvo-sti-in-focus/cZKWkRXR7Ek))
+- **VIX:** ~16.20 (range 15.98–16.85) — calm, normal range; no VIX-triggered restrictions ([Investing.com](https://www.investing.com/indices/volatility-s-p-500))
+- **FOMC:** ⚠️ **Day 1 of Warsh's first 2-day meeting (June 16–17).** Rate decision, dot plot, and press conference TOMORROW June 17 at 2:30 PM ET. Hold at 3.50–3.75% expected. Market pricing 80% chance of a hike by year-end. No new positions until after tomorrow's announcement. ([FXStreet](https://www.fxstreet.com/analysis/kevin-warsh-opens-first-fed-meeting-june-16-with-rate-hold-expected-202606151326), [Chase](https://www.chase.com/personal/investments/learning-and-insights/article/kevin-warsh-first-federal-reserve-meeting-as-chair-june-2026))
+- **Economic data today:** Building Permits, Housing Starts, Export/Import Prices (8:30 AM ET) — secondary, not market-moving
+- **Earnings today:** WLY (John Wiley), LZB (La-Z-Boy) — small names, no sector impact
+- **Sector momentum YTD (as of June 12):**
+  - LEADING: XLB (Materials) +22% ✅ | XLI (Industrials) ~+15% ✅ | XLP (Consumer Staples) ~+12% ✅
+  - LAGGING: XLK (Technology), XLC, XLY, XLF
+  - S&P 500: +9.08%
+  - Sources: [Investing.com sector rotation](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903), [Wespath Weekly](https://extranet.wespath.org/express/WII-Weekly/Weekly-Newsletter-Master.pdf)
+
+### Held Ticker Research
+
+**NVDA (96 shares, avg entry $201.83)**
+- Signal (June 16): Price $212.46 | Trend: strong_uptrend | MA50 $207.61 ✅ | MA200 $189.41 ✅ | RSI 51.3 (bullish_momentum) | 52w range 74.8% | ATR $7.95 (3.74%) | Volume: prior 4.59M (0.94× avg)
+- **Next earnings: Aug 26, 2026 (71 days) — no event risk in hold window**
+- News: Stock ~$211–212, near 52-week high; first bond issuance in 5 years ($1.4B in debt); Strong Buy consensus 38 analysts; catalysts = Blackwell ramp + agentic AI demand ([Yahoo Finance](https://finance.yahoo.com/quote/NVDA/))
+
+**AVGO (50 shares, avg entry $382.96)**
+- Signal (June 16): Price $393.97 | Trend: pullback_in_uptrend | MA50 $408 ❌ below | MA200 $358.56 ✅ | RSI 45.3 (neutral) | 52w range 59.7% | ATR $20.99 (5.33%) | Volume: prior 847K (1.0× avg — normal)
+- **Next earnings: Sep 3, 2026 (79 days) — no event risk in hold window**
+- News: Dropped sharply post-June earnings despite record Q2 beat; AI XPV Platform ($35B); recovering from earnings trough; currently 7% below 50-day MA ([HeyGoTrade](https://www.heygotrade.com/en/blog/broadcom-avgo-stock-2026/))
+
+### Trade Ideas (Post-FOMC watchlist — HOLD today)
+
+1. **LIN (Linde) — Materials (XLB LEADING) [#1 PRIORITY for post-FOMC]**
+   - Catalyst: #1 sector (XLB +22% YTD); Linde is the world's largest industrial gas company; near 52-week high ($525.77) with elevated prior-session volume (1.25×); Q1 FY26 EPS $4.33 beat; leveraged to AI data-center and semiconductor fab demand
+   - Signal: Price $521.52 | Trend: strong_uptrend (MA50 $504.89 ✅, MA200 $466.92 ✅) | RSI 59.8 (bullish_momentum) | 52w range 96.9% (near high) | ATR $10.08 (1.93%) | Volume: prior 113K (1.25× avg — elevated)
+   - **Next earnings: Jul 31, 2026 (45 days) — no immediate event risk**
+   - Entry: $518–522 post-FOMC (June 17 after 2:30 PM ET announcement)
+   - Stop: 10% trailing GTC on fill (~$47–50 worst-case loss)
+   - Target: +15–20% → $597–626 (XLB sector trend intact)
+   - R:R: ~1.5–2:1 (borderline; size at ≤15% ≈ $14,800 until confirmed post-FOMC)
+   - Gate: Catalyst ✓ | Sector XLB ✓ (leading) | Trend ✓ | Volume elevated ✓ | Stop level ✓ | Earnings OK ✓
+   - **Action: WATCH — all gates pass; entry pending FOMC clarity**
+
+2. **DE (Deere) — Industrials (XLI LEADING) [#2]**
+   - Catalyst: May 21 massive earnings beat (EPS +14.1%, Rev +16% surprise); XLI leading sector; stock grinding higher post-beat
+   - Signal: Price $575.51 | Trend: strong_uptrend (MA50 $574.21 ✅, MA200 $525.80 ✅) | RSI 53.1 (bullish_momentum) | 52w range 59.0% (mid-range, room to run) | ATR $16.40 (2.85%) | Volume: prior 69K (0.88× avg — below normal ⚠️)
+   - **Next earnings: ~Aug 2026 — no event risk in near-term hold window**
+   - Entry: $570–578 post-FOMC on volume confirmation
+   - Stop: 10% trailing GTC (~$517–520)
+   - Target: +15–20% → $660–690 (approaching 52-week high $673.87)
+   - R:R: ~1.5–2:1
+   - Gate: Catalyst ✓ | Sector XLI ✓ | Trend ✓ | Below-normal volume ⚠️ (wait for post-FOMC pickup) | Earnings OK ✓
+   - **Action: WATCH — secondary to LIN; volume weakness is a caution**
+
+3. **WMT (Walmart) — Consumer Staples (XLP LEADING) [#3 / monitor]**
+   - Note from May research: Dipped on guidance miss post-earnings. Signals not pulled today. Add to next session's watchlist for re-evaluation.
+   - **Action: WATCH — need fresh signals before considering entry**
+
+### Risk Factors
+- **FOMC binary (tomorrow June 17):** Warsh dot plot + press conference. Hawkish surprise (2026 rate hike in dots) = pressure on all equities, hardest on growth/tech (NVDA/AVGO at risk). 80% market odds of hike by year-end — likely baked in, but tone matters.
+- **NVDA/AVGO both in XLK (lagging sector):** Relative underperformance vs XLB/XLI expected to continue until XLK re-rates. Trailing stops protect downside.
+- **AVGO below 50-day MA ($408):** At $393.97 — hawkish Fed could push toward 200-day ($358.56); trailing stop at $356.18 would fire.
+- **Iran peace deal:** Oil dropped ~$7 since start of week. Further drop deflates energy sector. No energy longs (correct). Tail risk: deal collapse → oil spike → risk-off.
+- **30Y Treasuries at elevated levels:** Warsh hawkish, no rate cuts in 2026 base case; compresses P/E multiples across equities.
+
+### Decision
+**HOLD** — FOMC Day 1 today. Warsh's first rate decision, dot plot, and press conference are tomorrow June 17. No new positions until after that announcement. LIN is the #1 post-FOMC entry candidate; DE is #2. Both are ready; waiting for Fed clarity eliminates the binary event risk on entry.
+
+Current stops active and correctly set. NVDA tightening check: +5.05% open P&L — stop tighten triggers at +15%; no action needed yet.
+
