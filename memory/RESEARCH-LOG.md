@@ -712,3 +712,59 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-16 — Pre-market Research
+
+> **NOTE:** Research-log entries for May 22 – Jun 15 not committed from prior sessions. NVDA entered Jun 11, AVGO entered Jun 12 — see TRADE-LOG backfill entries. This entry resumes the audit trail.
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $98,440.75 (live) |
+| Cash | $58,906.83 (59.8% of portfolio) |
+| Buying Power | $346,322.30 (daytrading, 4× margin) |
+| Open Positions | 2 — AVGO (50 sh), NVDA (96 sh) |
+| Open Orders | 2 trailing stops (AVGO GTC at $356.18; NVDA GTC at $191.44) |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Market Context
+- **S&P 500:** +0.21% intraday; Dow +0.05%; Nasdaq 100 +0.43% — mild positive tone ahead of Fed
+- **VIX:** ~16.20 — low volatility; well below 25 threshold; all sleeves technically permitted
+- **FOMC meeting Jun 16–17:** Rates expected to hold at 3.5–3.75% (99.6% no-change probability); inflation 4.2% + strong labor = possible hawkish bias shift from easing to neutral/tightening; decision **Wednesday Jun 17** — binary risk event
+- **SPY:** $755.21 today vs $754.75 yesterday close (+0.06% intraday, very thin early bar); vs May 7 launch close $731.53 = +3.24% since launch
+- **Sector momentum — Leading:** XLP (Consumer Staples, best weekly performer Jun 8–12 +2.88%), XLI (Industrials +12% YTD), XLB (Materials +13% YTD), XLE (Energy +26-27% YTD)
+- **Sector momentum — Lagging:** XLK (Technology — +32% YTD but in lagging rotation quadrant per momentum model), XLC, XLY, XLF
+
+### Current Positions
+| Ticker | Shares | Avg Entry | Current | Cost Basis | % Portfolio | Unrealized P&L | Stop | HWM |
+|--------|--------|-----------|---------|------------|-------------|----------------|------|-----|
+| AVGO | 50 | $382.96 | $389.00 | $19,148.02 | 19.4% | +$301.98 (+1.58%) | $356.18 (10% trail GTC) | $395.76 |
+| NVDA | 96 | $201.83 | $209.25 | $19,375.68 | 19.7% | +$712.32 (+3.68%) | $191.44 (10% trail GTC) | $212.71 |
+
+### Position Notes
+- **AVGO:** Pullback in uptrend (below 50d MA $409.50, above 200d $358.96). RSI 44 (neutral). Fell 12.59% on Jun 4 post-earnings (light revenue vs estimates; 2027 AI guidance maintained not raised). Recovering. Director insider buy Jun 15 (Harry You, 1,000 sh, ~$373K). AI XPV Platform ($35B with Apollo/Blackstone) launched Jun 9. No management action needed — well above stop, within normal range.
+- **NVDA:** Strong uptrend (above both MAs: 50d $208.25, 200d $189.56). RSI 48.8 (neutral). +3.5% on Jun 15 after $25B high-grade bond offering. Analyst consensus PT $298.93 (Strong Buy, 38 analysts). Position profitable, stop intact, no tightening needed (open P&L +3.68%, threshold for 7% trail is +15%).
+- Neither position triggers stop-tightening rule (+15% not yet reached).
+- Neither position triggers -7% manual cut (both positive from entry).
+
+### Trade Ideas
+- None identified today. FOMC binary event Jun 17 requires patience per strategy rule: "VIX could spike on hawkish surprise; do not initiate ahead of binary policy events."
+- **XLP post-FOMC watch:** Consumer Staples strongest sector week of Jun 8–12 (+2.88%); research specific names (WMT, COST, PG) for Jun 17 entry if FOMC is benign.
+- **XLI post-FOMC watch:** Industrials +12% YTD; monitor for breakout in defense/aerospace or infrastructure names post-FOMC clarity.
+- No energy positions (Iran deal/Hormuz risk remains; Energy thesis fragile per May analysis).
+
+### Risk Factors
+- **FOMC Jun 17 decision** — Hawkish bias shift (easing → neutral/tightening) would pressure growth stocks; NVDA and AVGO most exposed
+- **Portfolio lagging SPY** — Down −1.56% since launch (May 7) vs SPY +3.24%; 4.8 points behind; both positions in XLK (lagging sector per momentum model)
+- **AVGO below 50-day MA** — Recovery not yet confirmed; needs reclaim of $409.50 before uptrend fully reestablishes
+- **VIX 16.20 (complacency)** — Low vol into FOMC binary; any hawkish surprise could spike VIX 20%+, driving stop hits
+
+### Decision
+**HOLD — No new positions today.**
+- FOMC decision Jun 17 is a binary policy event; initiating into it violates "Patience > activity" principle
+- Both existing positions profitable with stops intact; zero management actions required
+- No high-conviction catalyst-backed setups identified in leading sectors (XLI/XLP/XLB/XLE)
+- Revisit Jun 17 post-FOMC announcement and Jun 18 pre-market for new entry candidates; priority: XLP names (WMT, COST, PG) and XLI breakouts
