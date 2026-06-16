@@ -83,3 +83,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 16 — EOD Snapshot (Day 27, Tuesday)
+**Portfolio:** $97,653 | **Cash:** $58,907 (60.3%) | **Day P&L:** −$1,346 (−1.36%) | **Phase P&L:** −$2,347 (−2.35%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 50 | $382.96 | $376.71 | −4.37% | −$313 (−1.63%) | $356.18 (10% trail, HWM $395.76) |
+| NVDA | 96 | $201.83 | $207.31 | −2.42% | +$526 (+2.72%) | $191.44 (10% trail, HWM $212.71) |
+
+**Notes:** Day 27 (Tue Jun 16, Week 7). No trades today. Both positions declined: AVGO −4.37% on continued post-earnings selling (Q2 FY2026 AI guidance disappointment) and NVDA −2.42% on broad tech weakness. Portfolio underperformed SPY today (Us −1.36% vs SPY −0.55%). AVGO is below entry ($376.71 vs $382.96 avg) but above the −7% manual cut threshold (~$356); trailing stop at $356.18 intact. NVDA holds a +2.72% paper gain with stop at $191.44. VIX 15.77 — no restrictions triggered. Cash 60.3%. **Log gap (Day 10–26, May 21–Jun 15):** Routine logging failures caused an 18-trading-day gap. During this period two positions were established: NVDA 96 sh @ $201.83 avg (order placed Jun 11) and AVGO 50 sh @ $382.96 avg (order placed Jun 12); 10% trailing GTC stops placed at entry on both.
