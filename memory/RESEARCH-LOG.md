@@ -712,3 +712,98 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-17 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $98,045.65 | **Cash:** $58,906.83 (60.1%) | **Buying Power:** $345,216.02 (margin)
+- **Daytrade Count:** 0 | **API Status:** LIVE
+- **Yesterday EOD equity:** $97,653.69 | **Intraday change:** +$391.96 (+0.40%)
+- **Since launch (from $100,000):** −$1,954.35 (−1.95%)
+
+**Open Positions:**
+| Ticker | Shares | Avg Entry | Pre-Mkt Price | Unrealized P&L | Stop | Stop Level | HWM |
+|--------|--------|-----------|---------------|----------------|------|------------|-----|
+| AVGO   | 50     | $382.96   | $383.55       | +$29.48 (+0.15%) | 10% trail GTC | $356.18 | $395.76 |
+| NVDA   | 96     | $201.83   | $207.92       | +$584.64 (+3.02%) | 10% trail GTC | $191.44 | $212.71 |
+
+### Market Context
+- **WTI Crude:** ~$79.45/bbl (+0.63%) — 3-month lows; Iran-US MOU signed June 14–15; Hormuz reopening underway; 60-day nuclear negotiation window begun ([NBC News](https://www.nbcnews.com/news/us-news/deal-reached-united-states-iran-war-rcna350039), [Bloomberg](https://www.bloomberg.com/news/articles/2026-06-15/strait-of-hormuz-what-the-us-iran-interim-peace-deal-means-for-oil-and-shipping))
+- **S&P 500 Futures (pre-market):** +0.28%; S&P 500 closed at 7,511.35 (−0.57%) on June 16; market digesting FOMC event risk today ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-17-2026))
+- **VIX:** ~15.77–16.19 — normal range; no VIX-triggered restrictions in effect ([TradingEconomics](https://tradingeconomics.com/united-states/cboe-volatility-index-vix-fed-data.html))
+- **SPY:** $750.58 (June 16 close); pre-market implied ~$752.68 (+0.28%); SPY since-launch May 7 close unavailable from 30-bar window — best proxy is May 18 bar ($738.40); since-launch SPY approx. +4.2% (estimated from ~$720 May 7 level)
+- **KEY EVENT TODAY — FOMC Rate Decision (2pm ET):** Kevin Warsh's first FOMC meeting as Chair (sworn in May 22). Rates expected to hold at 3.50%–3.75% (97% probability per CME FedWatch). Market watching for: (1) dot plot shift — easing bias likely removed, possible hike risk from 3+ members; (2) Warsh press conference tone at 2:30pm ET. Risk: hawkish surprise → 2–5% tech selloff ([StockTitan](https://www.stocktitan.net/articles/fed-rate-decision-june-17-2026), [CBS News](https://www.cbsnews.com/news/federal-reserve-interest-rates-kevin-warsh-june-2026/))
+- **Iran-US Deal (signed June 14–15):** Trump + Vance virtually signed MOU to end conflict, reopen Hormuz, begin 60-day nuclear talks. Full Hormuz reopening = structural oil price headwind; Energy sector (XLE) under pressure. Demining logistics still unclear — uncertainty remains ([PBS](https://www.pbs.org/newshour/world/iran-and-u-s-reach-an-initial-deal-to-extend-the-strait-of-hormuz-but-challenges-remain))
+
+**Today's Economic Calendar:**
+- **2:00pm ET — FOMC rate decision** ⚠️ (highest risk event of the week)
+- **2:30pm ET — Kevin Warsh press conference** ⚠️
+- No CPI, PPI, or jobs data today
+
+**No major BMO earnings** affecting held positions.
+
+**Sector Momentum YTD (June 2026):**
+- **Leading:** XLP (Consumer Staples, +7% YTD), XLI (Industrials, +12% YTD), XLE (Energy, +26–27% YTD — under pressure from Iran deal)
+- **Recovering/re-rating:** XLK (Technology, +33% YTD by raw return — re-rating upward per AI spending surge, but not yet confirmed in momentum quadrant; ambiguous)
+- **Lagging:** XLC, XLY, XLF
+- Source: [Investing.com sector rotation](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903)
+
+### Held Ticker Research
+
+**AVGO — Broadcom (held: 50 shares @ $382.96)**
+- Q2 FY26 results (reported June 3, 2026): Revenue $22.187B (+48% YoY) BEAT; Non-GAAP EPS $2.44; EBITDA 69% margin; FCF $10.262B
+- Q3 FY26 guidance: ~$29.4B (+84% YoY) — extraordinarily strong AI infrastructure demand
+- Management maintained "$100B+ AI revenue in FY2027" outlook ([PR Newswire](https://www.prnewswire.com/news-releases/broadcom-inc-announces-second-quarter-fiscal-year-2026-financial-results-and-quarterly-dividend-302790698.html))
+- **Next earnings: September 3, 2026 (Q3 FY26 AMC)** — 78 days away
+- Post-earnings high $395.76 (HWM), currently pulling back to $376–384 range; below 50-day MA ($409.24) but above 200-day ($358.90)
+- AI chip thesis: Broadcom is #2 AI semiconductor company; custom AI ASICs + network silicon demand driving 84% YoY revenue guide
+- Signals: trend=pullback_in_uptrend, RSI 41 (neutral), 52wk range 52.7%, ATR $20.73 (5.51%)
+
+**NVDA — Nvidia (held: 96 shares @ $201.83)**
+- Recent news: $25B bond offering announced June 15, +3.5% that day — signals massive AI expansion confidence ([CNBC](https://www.cnbc.com/quotes/NVDA))
+- Stock at $207.92 pre-market; just below 50-day MA ($208.21); RSI 47 (neutral)
+- Analyst consensus: Strong Buy; 38 analysts, avg PT $298.87 — 44% upside from current
+- **Next earnings: August 26, 2026 AMC** — 70 days away; no earnings risk within option window
+- Signals: trend=pullback_in_uptrend, RSI 47.3 (neutral), 52wk range 69.1%, ATR $7.75 (3.74%)
+
+### Trade Ideas
+
+1. **AVGO — HOLD current position [#1 — EXISTING]**
+   - Catalyst: Q2 FY26 monster beat + Q3 guide $29.4B (+84%) = AI infrastructure demand structural, not cyclical; thesis confirmed
+   - Current: $383.55 pre-market (+0.15% unrealized); stop at $356.18 (HWM $395.76) — 7.2% below HWM, well protected
+   - Post-FOMC watch: If Warsh is benign, AVGO could re-test $395 HWM and break out toward $420+ (50-day MA recovery)
+   - Action: **HOLD**; re-evaluate adding at $370–376 zone post-FOMC if market is constructive
+
+2. **NVDA — HOLD current position [#2 — EXISTING]**
+   - Catalyst: $25B bond issuance = strong confidence signal; AI demand from hyperscalers intact; Aug 26 earnings are next catalytic event
+   - Current: $207.92 pre-market (+3.02% unrealized); stop $191.44 — 7.9% below HWM, protected
+   - Action: **HOLD**; monitor for 50-day MA ($208.21) reclaim as confirmation of re-rating
+
+3. **COST (Costco) — WATCH, potential new XLP entry post-FOMC [#3]**
+   - Catalyst: Consumer Staples (XLP) = confirmed LEADING sector; Iran deal → lower oil → consumer cost relief; FOMC hold = no rate shock to consumer spending
+   - Entry: ONLY after 3pm ET when FOMC reaction is clear; buy dip to $975–980 zone on benign Warsh presser
+   - Stop: −10% trailing GTC (~$886)
+   - Target: +15–20% (~$1,138–$1,183)
+   - Gate: Sector ✓ (XLP leading) | Catalyst ✓ (Iran + FOMC) | Stop ✓ | R:R ~1.8–2:1 ✓ | Position size: ~$19,700 (20 shares) ≤20% ✓
+   - **Signals:** trend=pullback_in_uptrend, RSI 48.1 (neutral), 52wk range 56.4%, ATR $20.28 (2.06%)
+   - **Warning:** Prior session volume 31,996 vs avg 72,925 = 0.44x (very light — skeptical signal); FOMC event risk adds uncertainty
+   - **Next earnings: September 24, 2026 (AMC)** — 99 days away; no earnings risk
+   - Action: **WATCHLIST** — conditional post-FOMC entry; skip if Warsh is hawkish or market sells off
+
+### Risk Factors
+- **FOMC hawkish surprise (highest risk):** Warsh removes easing bias + dot plot shows hike risk → growth/tech selloff 2–5%; AVGO and NVDA most exposed; stops at $356.18 and $191.44 protect us
+- **AVGO below 50-day MA:** Further technical weakness possible if FOMC disappoints; $360–370 next support zone; stop at $356.18 is the hard floor
+- **NVDA near 50-day MA ($208.21):** Any hawkish shock could push below; stop at $191.44 remains valid and well-positioned
+- **Iran deal logistics uncertainty:** Demining process could stall Hormuz reopening; if deal breaks, oil spikes and broad selloff likely
+- **Long rates elevated (30Y near 5.2%):** Dot plot signaling longer-for-higher compresses multiples, especially tech (AVGO P/E 63, NVDA elevated)
+- **COST volume warning:** 0.44x normal volume on June 16 suggests distribution or disinterest; do not enter COST in weak-volume/hawkish-FOMC environment
+
+### Decision
+**HOLD — No new positions before FOMC. Monitor post-2:30pm for COST entry if Warsh benign.**
+
+- AVGO: Hold; thesis confirmed by earnings beat; stop intact; re-evaluate add at $370–376 post-FOMC
+- NVDA: Hold; AI thesis intact; $25B bond = conviction signal; stop intact
+- COST: Watchlist only pre-FOMC; conditional entry at $975–980 after 3pm IF Warsh press conference does not signal rate hikes
+- All others: No action. Patience > activity.
