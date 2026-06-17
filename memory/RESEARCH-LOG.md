@@ -712,3 +712,45 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-17 — Midday Scan (Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $98,668.24 |
+| Cash | $58,906.83 (59.7% of portfolio) |
+| Long Market Value | $39,761.41 |
+| Intraday P&L | +$1,014.55 (+1.04%) |
+| Since Launch | −$1,331.76 (−1.33%) |
+
+### Portfolio Scoreboard
+- **Us intraday:** +1.04% vs **SPY intraday:** +0.03% → beating by 1.01 points ✅
+- **Us since launch:** −1.33% vs **SPY since launch:** +2.64% (SPY May 7 close $731.53 → today $750.82) → behind by 3.97 points ⚠️
+
+### Open Positions
+| Ticker | Entry | Current | Unrealized P&L | Stop | Status |
+|--------|-------|---------|----------------|------|--------|
+| AVGO | $382.96 | $398.27 | +$765 (+4.0%) | $359.89 (10% trail, HWM $399.88) | 📈 |
+| NVDA | $201.83 | $206.60 | +$458 (+2.4%) | $191.44 (10% trail, HWM $212.71) | 📈 |
+
+### Midday Actions
+**None.** No -7% cuts triggered. No positions at +15%/+20% threshold for stop tightening. No thesis breaks identified.
+
+### Intraday Research — AVGO Sharp Move
+
+**AVGO up +5.72% intraday** (from yesterday's close $376.71 to ~$398.27). Investigated cause:
+
+- **Driver:** Wolfe Research analyst note projecting Broadcom's XPU (custom AI accelerator) revenue could reach $250–300B in fiscal 2028, with Anthropic and OpenAI XPU volumes potentially tripling to 15 gigawatts. Note highlights AVGO as primary custom silicon beneficiary.
+- **Earnings context:** AVGO Q2 FY2026 earnings were reported June 3, 2026 (pre-entry on June 12). Q2 revenue +48% YoY to $22.2B; AI semiconductor revenue +143% YoY to $10.8B. Q3 guide $29.4B (+84% YoY). Entry was post-earnings — no IV-crush or options blackout concern.
+- **Thesis status: INTACT ✅** — analyst note reinforces the AI XPU infrastructure thesis underpinning the AVGO position. Today's surge is a catalyst confirmation, not a break.
+- **Signals at midday:** trend=pullback_in_uptrend (above 200-day $359.40, below 50-day $410.54); RSI 47.8 (neutral); 52-week range 61.6% (mid range); ATR $20.92 (5.25%); volume 771K vs 871K avg (0.89× — about-normal for a midday snapshot).
+- **Next earnings:** AVGO Q3 FY2026 expected ~early September 2026. No event risk inside current hold window.
+
+### NVDA Check
+- Down −0.39% intraday. trend=pullback_in_uptrend; RSI 46.8 (neutral). Volume 2.06M vs 4.88M avg (0.42× — light). No news. Thesis intact.
+
+### Decision
+**HOLD both positions.** No rule-triggered action. Trailing stops active. Monitor AVGO into close — if it recaptures 50-day MA ($410.54) on volume, thesis strength upgrades to strong. Next check: daily summary at 4pm.
