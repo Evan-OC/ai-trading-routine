@@ -712,3 +712,65 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-17 — Pre-market Research (inline, Day 29)
+
+### Account
+- **Equity:** $98,147.00 | **Yesterday close equity:** $97,653.69
+- **Cash:** $58,906.83 (60.0% of portfolio)
+- **Buying Power:** $345,499.80 (day-trading); $78,526.91 non-marginable
+- **Open Positions:** 2 (AVGO, NVDA)
+- **Open Orders:** 2 trailing stop GTC orders (one per position)
+- **Daytrade Count:** 0
+- **API Status:** LIVE ✅
+
+### Market Context
+- **SPY intraday:** $750.89 (+$0.31, +0.04% vs yesterday close $750.58); premarket ~$751.72 (+0.19%)
+- **VIX:** ~16.19–16.20 — very low, well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **S&P 500 futures:** Mixed — Dow slightly down, S&P 500 and Nasdaq modestly higher
+- **FOMC decision today (afternoon):** 99.6% probability of no rate change per CME FedWatch; but tone/language is a wildcard — market will react to forward guidance; this is the dominant catalyst today
+- **Sector momentum (week of June 12):** Leading — Materials (+3.2%), Consumer Staples (+2.7%), Financials (+2.2%), Real Estate (+1.8%); Lagging — Communications (−1.8%), Energy (−0.1%); Technology: +0.7% (neutral/improving but not yet in leading tier)
+- **AVGO (June 16):** Dropped −4.37% in broad AI/tech selloff; Q2 FY2026 earnings reported June 3 (past, next Sept 3); AI chip revenue more than doubled; stock in pullback from recent highs
+- **NVDA (June 16):** Dropped −2.37% in same selloff; next earnings Aug 26, 2026 (70 days away, well outside pre-earnings window); trading below 50-day MA in pullback
+
+### Open Positions Status
+| Ticker | Shares | Entry | Current | Unrealized | Stop | HWM | DTE to Earnings |
+|--------|--------|-------|---------|------------|------|-----|-----------------|
+| AVGO | 50 | $382.96 | $385.29 | +$116 (+0.61%) | $356.18 (10% trail) | $395.76 | ~78d (Sept 3) |
+| NVDA | 96 | $201.83 | $208.10 | +$602 (+3.11%) | $191.44 (10% trail) | $212.71 | ~70d (Aug 26) |
+
+- Neither position requires stop tightening (need +15% for 7% tighten; both well below that)
+- Neither position requires manual cut (−7% levels: AVGO $356.15, NVDA $187.70; both well above)
+- Both stops are live GTC orders confirmed in Alpaca
+
+### Trade Ideas
+No new entries warranted today. FOMC this afternoon creates binary risk.
+
+1. **Post-FOMC Materials play (watch for midday/tomorrow)**
+   - If FOMC tone neutral/dovish: sector rotation could continue into Materials (XLB top names: LIN, NEM, FCX, SHW)
+   - FCX (Freeport-McMoRan): Materials #1 YTD, copper demand from AI + infrastructure; previously identified at R:R 2.5:1 in May
+   - Gate check: Need live signals + confirmed sector leadership post-FOMC before initiating
+
+2. **Consumer Staples (XLP) — watch for midday/tomorrow**
+   - XLP +8.7% YTD, leading sector; top names: WMT, COST, PG, KO, PM; Zacks picks include ADM, TSN
+   - No high-conviction entry with specific near-term catalyst identified before FOMC
+
+3. **NVDA/AVGO add-on watch (post-FOMC)**
+   - If Tech sector re-rates toward leading tier after FOMC + rally, could add to existing positions on pullback to cost basis
+   - Not actionable before FOMC decision
+
+### Risk Factors
+- **FOMC this afternoon** — rates unchanged expected but hawkish language would compress multiples; dovish = tech/risk-on rally; binary event, do not initiate before announcement
+- **Tech sector still mixed** — NVDA and AVGO in pullback (both below 50-day MA); existing positions manageable with stops but no new tech entries
+- **AVGO −4.37% yesterday** — broad AI selloff; stop at $356.18 still provides ~7.5% cushion from current price; no cut needed
+- **Portfolio behind SPY since launch by 4.5 pts** — 12-day API outage (May 7–21) cost us the early rally; current goal: close gap by holding quality names through catalysts
+- **No pre-market research was run** — this entry is inline from market-open routine; reflects data as of 9:30 AM ET
+
+### Decision
+**HOLD — No new positions today.**
+- FOMC binary event this afternoon overrides any new entry desire; patience is correct
+- Existing AVGO and NVDA positions healthy; stops in place; no action required
+- Post-FOMC: Assess Materials (FCX, LIN) and Consumer Staples (ADM, TSN) for confirmed entries tomorrow pre-market if tone is neutral/dovish
+- Revisit XLK sector classification: if Tech moves into leading tier after today's FOMC+tape, NVDA/AVGO add-on or new tech name becomes viable
