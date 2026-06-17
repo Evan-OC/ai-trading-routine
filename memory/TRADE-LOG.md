@@ -83,3 +83,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 17 — EOD Snapshot (Day 28, Tuesday)
+**Portfolio:** $98,238.51 | **Cash:** $58,906.83 (60.0%) | **Day P&L:** +$584.82 (+0.60%) | **Phase P&L:** −$1,761.49 (−1.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 50 | $382.96 | $393.84 | +4.55% | +$543.98 (+2.84%) | $360.59 (10% trail, HWM $400.65) |
+| NVDA | 96 | $201.83 | $204.58 | −1.36% | +$264.00 (+1.36%) | $191.44 (10% trail, HWM $212.71) |
+
+**Notes:** Day 28 (Tue Jun 17). No trades today. Portfolio +$584.82 (+0.60%) on a day when SPY fell −1.27%, driven by hawkish Fed signals from Chair Warsh hinting at a late-2026 rate hike. AVGO surged +4.55% on elevated volume (1.59× normal) as chip stocks rebounded and AI demand narrative held strong; bought Jun 12 as a post-earnings dip play after AVGO's Q2 FY2026 report on Jun 3 showed record AI sales. NVDA dipped −1.36% on below-normal volume (0.76×) — low conviction in the selling. Since-launch P&L is −1.76% vs SPY +1.30% (trailing the index by 3.06 points), largely reflecting the API-block period (Days 1–10) when the account sat in cash while the market rallied. Trailing stops in place at $360.59 (AVGO, 10% trail) and $191.44 (NVDA, 10% trail). No rules violations. Next earnings: AVGO Sep 3, NVDA Aug 26 — no event risk inside hold window.
