@@ -712,3 +712,90 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-18 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $98,967.49 | **Cash:** $58,906.83 (59.5%) | **Buying Power:** $347,797 (margin)
+- **Long market value:** $40,060.66 (40.5% of equity)
+- **Positions:** AVGO (50 shares @ $382.96 avg), NVDA (96 shares @ $201.83 avg)
+- **Open GTC orders:** AVGO 10% trailing stop (stop $360.59, HWM $400.65→$403.85); NVDA 10% trailing stop (stop $191.44, HWM $212.71)
+- **Daytrade count:** 0 | **Phase P&L:** −$1,032.51 (−1.03% vs $100k start)
+
+**Note:** TRADE-LOG has a gap — entries for June 11–17 (when NVDA and AVGO were bought) are missing. NVDA trailing stop created 2026-06-11, AVGO trailing stop created 2026-06-12. Positions are live and confirmed by API.
+
+### Open Positions
+| Ticker | Shares | Entry | Current | P&L | Stop | HWM |
+|--------|--------|-------|---------|-----|------|-----|
+| AVGO   | 50     | $382.96 | $403.85 | +$1,044 (+5.5%) | $360.59 (10%) | $400.65 → updating |
+| NVDA   | 96     | $201.83 | $206.96 | +$492 (+2.5%) | $191.44 (10%) | $212.71 |
+
+### Market Context
+- **WTI:** $74.56 (−2.91%) | **Brent:** $77.22 — US-Iran peace deal SIGNED at Versailles; Iranian exports resuming; Hormuz reopening ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-18-2026))
+- **S&P 500 futures:** +0.87% | **Nasdaq futures:** +1.32% — risk-on; market digesting hawkish Fed + peace deal ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/53268883/sp500-june-18-open-up-or-down-polymarket-fed-warsh-rate-hike-outlook))
+- **VIX:** 17.38 — calm; below 25 threshold; no VIX-triggered restrictions; options sleeve permitted ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Fed (June 17 decision):** Held rates unchanged; hawkish dot plot revised to 3.8% year-end (from 3.4% in March); "slower growth, higher inflation"; US CPI 4.2% as of June 10
+- **Today's events:** No CPI/PPI/FOMC/NFP. Earnings: ACN Q3 (EPS beat $3.80 vs $3.75 est; revenue miss $18.7B vs $18.93B est); KR Q1 (EPS $1.46 vs $1.16 est — massive beat; identical sales +1%; e-commerce +19%); HOOD, KMX, MRNA, CVNA, AAL also reporting
+- **Sector momentum YTD:** XLK Technology +29.21% — now LEADING; other sectors unconfirmed at this time ([StockAnalysis](https://stockanalysis.com/etf/xlk/))
+
+### Ticker Notes
+
+**AVGO (held, 50 shares @ $382.96):**
+- **Next earnings:** ~Sept 3, 2026 (77 days) — no pre-earnings window concern ([MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/AVGO/earnings/))
+- Q2 FY2026 (June 3): EPS beat; revenue light; stock fell 14% AH; recovering. AI revenue $10.8B (2× YoY); Q3 AI guide $16B; FY2026 AI target $100B maintained. $2.5B Senior Notes Tender launched June 11 ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html))
+- **Dividend:** $0.65/share ex-date June 22 (4 days) — capture if held
+- Analyst consensus: Buy, 12-mo target $522.06 (26 analysts); +29% upside from current
+- Signals: trend=pullback_in_uptrend, RSI=46.2 (neutral), 52w range 59.3% (mid), ATR $20.97/5.34%
+
+**NVDA (held, 96 shares @ $201.83):**
+- **Next earnings:** ~Aug 26, 2026 (69 days) — no pre-earnings window concern ([WallStreetHorizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar))
+- $25B bond issuance announced June 15 for AI chip capex; Vultr selected NVDA + HPE for AI infrastructure build-out
+- Analyst consensus: Strong Buy, 12-mo target $298.87 (38 analysts); +44% upside from current
+- Signals: trend=pullback_in_uptrend, RSI=45.4 (neutral), 52w range 66.3% (mid), ATR $7.61/3.72%; prior volume 3.70M vs avg 4.87M (0.76× — below normal)
+
+**KR (earnings today — watched, not held):**
+- EPS $1.46 vs $1.16 est (+25.9% beat); identical sales +1%; e-commerce +19%
+- Signals: trend=**downtrend** (below both MAs), RSI=38.6, 52w range 17.8% (near lows)
+- **Gate fails: downtrend — no entry. Do not chase the earnings beat.**
+- Next earnings: ~mid-August 2026 (est; not officially announced)
+
+**ACN (earnings today — watched, not held):**
+- EPS $3.80 vs $3.75 est (small beat); revenue miss $18.7B vs $18.93B est; guidance lowered
+- Signals: trend=**downtrend**, last price $156.12 (near 52-week low $155.88), RSI=32.3
+- **Gate fails: downtrend, near 52w low, revenue miss — no entry.**
+
+### Trade Ideas
+
+1. **AVGO — HOLD existing position**
+   - Action: HOLD through June 22 ex-dividend ($0.65/share × 50 = $32.50 dividend captured)
+   - Position at max weight (20.4% of equity); no add
+   - Stop auto-adjusts as HWM updates above $403.85; new stop ~$363.47 once updated
+   - Tighten trail to 7% if/when entry +15% ($382.96 → $440.40 target); not triggered yet
+
+2. **NVDA — HOLD existing position**
+   - Action: HOLD; AI capex cycle intact; Nasdaq futures +1.32%; $25B bond issuance confirms demand intensity
+   - Stop: 10% trail, HWM $212.71, stop $191.44 (current $206.96 < HWM — stop unchanged)
+   - Tighten trail to 7% at entry +15% ($201.83 → $232.11); not triggered yet
+
+3. **New position — WATCH for open, default HOLD**
+   - Portfolio 59.5% cash vs 70–85% deployment target; room for 2–4 more positions
+   - XLK leading sector; Nasdaq +1.32% pre-market = tech tailwind
+   - All screened names today fail gates: KR (downtrend), ACN (downtrend + rev miss)
+   - Action: HOLD pre-market; reassess tape at 9:30 AM; if a confirmed-uptrend XLK name with specific catalyst appears intraday, bring to midday review
+
+### Risk Factors
+- **Hawkish Fed** — 3.8% year-end rate target (up from 3.4%); higher-for-longer compresses multiples for growth/tech; both held names already in pullback_in_uptrend (below 50 MA)
+- **Oil collapse speed** — Iran deal signed today, WTI −2.91%; rapid reversal possible if deal implementation stalls; macro narrative could shift quickly
+- **Both positions in pullback_in_uptrend** — RSI 45–46 range (neutral); individual stock momentum middling despite strong XLK sector; stops provide downside protection but both names need to reclaim 50-day MAs for full conviction
+- **Tech sector concentration** — 100% of deployed capital in AVGO + NVDA (both semiconductors/AI); correlated drawdown risk if AI sentiment flips
+- **AVGO near 20% cap** — cannot add shares; any gap-down through stop = concentrated exit
+
+### Decision
+**HOLD all positions. No new entries pre-market.**
+
+- **AVGO:** Hold; ex-dividend June 22; trailing stop will auto-tighten today as HWM passes $403.85
+- **NVDA:** Hold; AI infrastructure demand intact; stop at $191.44 protects position
+- **New positions:** Default HOLD — no pre-market candidate clears all gates; reassess at open if tape confirms XLK breakout
+- **Patience > activity** — two profitable positions running; let them work
