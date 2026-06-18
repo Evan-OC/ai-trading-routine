@@ -712,3 +712,56 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-18 — Market-Open Research (inline pre-market)
+
+### Account
+- Equity: $99,202.89 | Cash: $58,906.83 | Buying Power: $348,456.29 (4x margin)
+- Daytrade count: 0
+- Open positions: 2 — AVGO (50 sh), NVDA (96 sh)
+- Open orders: 2 trailing stops (AVGO 10%, NVDA 10%)
+
+### Open Positions
+| Ticker | Shares | Avg Entry | Current | Unrealized | % of Portfolio | Stop (HWM) |
+|--------|--------|-----------|---------|------------|----------------|------------|
+| AVGO   | 50     | $382.96   | $409.93 | +$1,277 (+6.67%) | 20.6% | $371.22 (HWM $412.47) |
+| NVDA   | 96     | $201.83   | $206.82 | +$491 (+2.53%)   | 20.0% | $191.44 (HWM $212.71) |
+
+### Market Context
+- WTI: ~$75/bbl (−30% from May highs) — US-Iran interim peace agreement digitally signed; Hormuz disruption thesis **broken**
+- S&P 500: recovering +0.6% today (SPY $745.38 from $741.02); yesterday fell −1.28% on hawkish FOMC
+- VIX: 17.38 — below 25 threshold; no VIX-triggered restrictions
+- FOMC June 16–17 (Warsh first meeting): rates held 3.50–3.75%; easing bias **removed**; median dot 3.8% by year-end (up from 3.4%); 9 of 18 officials see ≥1 hike in 2026; inflation outlook raised to 3.6% headline / 3.3% core; → hawkish structural headwind for equities
+- Import prices May: +1.9% (fuel +12.5%) — additional inflation pressure
+- AVGO intraday: +3.97% to $409.93 — JPMorgan "aggressive buyers" call; ex-div June 22 ($0.65); next earnings Sept 3
+- NVDA intraday: +1.12% to $206.82 — AI infrastructure thesis intact; recovery from yesterday sell-off
+- Sector momentum update: Energy (XLE) now **broken** (WTI $75, Iran deal); XLB MACD negative since June 8; XLI "crumbling investor sentiment"; Consumer Staples (XLP) most stable leading sector; Technology (XLK) still lagging YTD
+
+### Trade Ideas
+1. **AVGO — no add; at 20.6% cap**
+   - Thesis intact; JPMorgan "aggressive buyers"; AI custom silicon (Google, Meta) tailwind; ex-div June 22 ($0.65 — trivial vs $37 stop cushion; no stop adjustment needed)
+2. **NVDA — no add; at 20.0% cap**
+   - AI demand thesis intact; $80B buyback; Q2 guide $89–93B beats; next earnings ~Aug 2026 (outside 5-day window)
+3. **Consumer Staples (XLP) — no entry today**
+   - KO/CL rotated defensively post-FOMC (not a catalyst buy); no specific earnings beat or named catalyst today; defensive rotation ≠ conviction
+4. **Energy (XLE/CVX/XOM) — PASS; thesis broken**
+   - Iran deal destroyed Hormuz disruption thesis; WTI $75 vs $107 peak; do not initiate energy longs
+
+### Risk Factors
+- **FOMC hawkish pivot:** 30–40% probability of rate hike by Oct 2026; 30Y Treasury near multi-year highs; structural multiple-compression headwind
+- **Iran deal / oil crash:** WTI $75; no energy longs (correct positioning); watch for knock-on effects on Materials/Industrials
+- **AVGO ex-div June 22:** $0.65 dividend — price drops ~$0.65 at open; trailing stop at $371.22 is $38+ away; no adjustment needed
+- **Both positions near 20% cap:** acceptable at entry; no adds
+- **XLK sector lagging:** existing positions entered with valid catalysts; no new Tech buys
+
+### Decision
+**HOLD — No new positions.**
+- Both existing positions at the 20% allocation cap; no room to add
+- No catalyst-verified setups in leading sectors; Consumer Staples rotation is reactive/defensive, not proactive conviction
+- FOMC removed easing bias; rate-hike risk headwind for new entries
+- Energy thesis broken (WTI $75); sector removed from watchlist
+- Trailing stops protecting both positions (AVGO $371.22, NVDA $191.44)
+- Next earnings risk: AVGO Sept 3; NVDA ~Aug 2026 (both outside pre-earnings window)
+- Revisit pre-market tomorrow: fresh sector catalyst scan; XLP names (WMT, KO, PG) as candidates if FOMC dust settles
