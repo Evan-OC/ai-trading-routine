@@ -83,3 +83,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 19 — EOD Snapshot (Day 30, Friday — Juneteenth, market closed)
+**Portfolio:** $99,700.57 | **Cash:** $58,906.83 (59.1%) | **Day P&L:** $0 (+0.0%) — Juneteenth holiday | **Phase P&L:** −$299.43 (−0.30%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 50 | $382.96 | $411.35 | 0.0% | +$1,419.48 (+7.4%) | $371.41 (10% trail, HWM $412.68) |
+| NVDA | 96 | $201.83 | $210.69 | 0.0% | +$850.56 (+4.4%) | $191.44 (10% trail, HWM $212.71) |
+
+**Notes:** Juneteenth (Jun 19) — US equity markets closed; no trading activity today. Last active session was Thu Jun 18 when portfolio closed at $99,700.57. TRADE-LOG gap (Day 10–29, May 21–Jun 18) reflects period when log writes were not committed: NVDA entered Jun 11 @ $201.83 (96 sh, $19,376 cost, 19.4% of equity); AVGO entered Jun 12 @ $382.96 (50 sh, $19,148 cost, 19.2% of equity). Both carry 10% GTC trailing stops set at entry. Total deployed: $38,524 (38.6%); remaining cash: $58,907 (59.1%). Since-launch P&L: −$299.43 (−0.30%) vs SPY +2.08% since May 7 — trailing the index by 2.38 percentage points, driven primarily by 24 days in cash while market rallied. No trades this week (Jun 15–19). Next trading session: Mon Jun 22.
