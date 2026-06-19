@@ -712,3 +712,59 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-19 — Market-Open (Juneteenth — Market Closed)
+
+### Account (as of 2026-06-18 close)
+| Field | Value |
+|-------|-------|
+| Equity | $99,700.57 |
+| Cash | $58,906.83 (59.1%) |
+| Long Market Value | $40,793.74 |
+| Daytrade Count | 0 |
+| Open Positions | 2 (AVGO, NVDA) |
+| Open Orders | 2 (trailing stops on both positions) |
+
+### Market Context
+- **Market Status:** CLOSED — Juneteenth National Independence Day (federal holiday). Reopens Monday June 22.
+- **VIX:** ~16.41 (June 16 close, per GuruFocus/Cboe data) — below 25 threshold; no VIX-triggered restrictions apply. Well off the March high of ~31.
+- **SPY (June 18 close):** $746.75 | Since launch (May 7, $731.53): +2.08%
+- **Sector momentum (as of June 17):** XLK (Technology) re-rated to leading YTD (~+32–33%); recent weakness on June 5 (SOX −10% on AVGO guidance miss) and June 17 (XLK −2.8%). Energy, Materials, Industrials sector leadership from earlier in the challenge has faded relative to tech's YTD performance.
+- **Key recent events:**
+  - June 3–4: AVGO Q2 FY2026 earnings — record rev, AI chips +143% YoY, but Q3 AI guidance $16B vs $17.2B expected. Stock −14% after hours. SOX −10% on June 5.
+  - June 11–12: Bot re-entered NVDA and AVGO at post-selloff support prices.
+  - June 17: XLK sold off again (−2.8%); AVGO −4.4%, AVGO recovered partially into June 18 close at $411.35.
+
+### Open Positions Status
+| Ticker | Entry | Current (Jun 18) | Unrealized P&L | Stop | HWM | Next Earnings |
+|--------|-------|------------------|----------------|------|-----|---------------|
+| AVGO | $382.96 | $411.35 | +$1,419 (+7.4%) | $371.41 (10% trail) | $412.68 | Sep 3, 2026 |
+| NVDA | $201.83 | $210.69 | +$851 (+4.4%) | $191.44 (10% trail) | $212.71 | Aug 26, 2026 |
+
+- Neither position at +15% yet (no stop tightening needed)
+- Both stops at 10% — no "within 3% of price" rule violations
+- Earnings for both positions well outside 5-day pre-earnings window (AVGO: 76 days, NVDA: 68 days)
+
+### Trade Ideas
+- **No trades today** — market closed (Juneteenth)
+- **Monday June 22 priorities:**
+  1. Re-check sector momentum and VIX at open
+  2. Assess AVGO and NVDA tape after June 17 tech selloff — if thesis intact, hold; if sector continues deteriorating, evaluate cut at -7%
+  3. Cash at $58,907 (59.1%) — capacity for 4 more positions; look for high-conviction setup in leading sector with documented catalyst
+
+### Risk Factors
+- XLK / semiconductor volatility: Two sharp selloff days (June 5, June 17) suggest institutional rotation risk
+- AVGO guidance disappointment: Q3 AI revenue guide $16B vs $17.2B expected is a ceiling concern; analyst target $522 still implies 27% upside
+- NVDA strong uptrend but still within 5% of trailing stop HWM
+- 30Y Treasury yield remains elevated (~5%+): structural valuation headwind for growth/tech
+- Iran peace deal progress (ongoing): Energy sector no longer a primary focus
+
+### Decision
+**HOLD — market closed. No action possible.**
+- AVGO stop at $371.41: protected. Thesis (AI chip demand + analyst $522 PT) intact despite guidance miss.
+- NVDA stop at $191.44: protected. Strong uptrend (above both MAs), RSI 50, healthy positioning.
+- Reassess both positions Monday pre-market after reviewing weekend news.
+
+---
