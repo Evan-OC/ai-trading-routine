@@ -712,3 +712,85 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-19 — Pre-Market Research (Day 30, Friday — Juneteenth Holiday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | **$99,700.57** (live, as of June 18 close) |
+| Cash | $58,906.83 (59.1%) |
+| Buying Power | $349,849.79 (4× margin) |
+| Long Market Value | $40,793.74 |
+| Open Positions | 2 (AVGO, NVDA) |
+| Open Orders | 2 (trailing stops) |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+| Market Status | **CLOSED — Juneteenth federal holiday** |
+
+### Positions
+| Ticker | Shares | Avg Entry | Last Price | Mkt Value | Unrealized P&L | Stop | Stop HWM |
+|--------|--------|-----------|-----------|-----------|----------------|------|----------|
+| AVGO | 50 | $382.96 | $411.35 | $20,567.50 | +$1,419.48 (+7.4%) | $371.41 (10% trail) | $412.68 |
+| NVDA | 96 | $201.83 | $210.69 | $20,226.24 | +$850.56 (+4.4%) | $191.44 (10% trail) | $212.71 |
+
+### Market Context
+- **WTI / Brent:** WTI ~$77/bbl, Brent ~$79.95/bbl — dramatically lower than May peak ($100–110); US-Iran peace deal now implemented, Strait of Hormuz reopening; energy thesis is DEAD ([OilPrice.com](https://oilprice.com/), [TradingEconomics](https://tradingeconomics.com/commodity/crude-oil))
+- **S&P 500 / SPY:** Markets CLOSED today (Juneteenth). Last close June 18: SPY $746.75 (+0.77% from June 17 $741.02) — partial recovery from FOMC selloff. S&P 500 up 9.2% YTD as of June 12 ([CNBC](https://www.cnbc.com/2026/05/31/stock-market-today-live-updates.html), [Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+- **VIX:** ~15.77–16.41 (June data) — calm, well below 25 threshold; options sleeve permitted ([GuruFocus](https://www.gurufocus.com/economic_indicators/234/vix), [StreetStats](https://streetstats.finance/markets/volatility))
+- **FOMC June 17:** Kevin Warsh's first meeting. Held rates 3.50–3.75% (unanimous 12-0). Dot plot FLIPPED: median now projects one HIKE by end-2026 (rate to 3.8% vs 3.4% in March). Market sold off June 17; October hike now priced by traders ([CNBC](https://www.cnbc.com/2026/06/17/fed-interest-rate-decision-june-2026.html), [StockTitan](https://www.stocktitan.net/articles/fed-rate-decision-june-17-2026))
+- **Today's catalysts:** None — US markets closed for Juneteenth
+- **Earnings today:** None (holiday)
+- **Economic calendar:** No US releases today; PCE inflation due Thursday June 26 (Wells Fargo expects 4.1% annual, 3.4% core); Micron (MU) earnings Wednesday June 24 AC; Q1 GDP revision also June 26 week
+- **Sector momentum YTD:** Leading — XLB (Materials +22%), XLI (Industrials), XLP (Consumer Staples); **XLE (Energy) DEMOTED** — oil crashed to $77 from $100+ on Iran peace deal; Lagging — XLK (Technology), XLC, XLY, XLF; XLRE/XLU improving ([S&P Global sector dashboard](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### AVGO News
+- **Q2 FY26 (June 3):** Revenue +48% YoY (record), FCF >$10B (record first-time), AI chip growth +143% YoY, Q3 guide $29.4B. Stock fell -13.78% after hours — investors expected more aggressive 2027 AI revenue guidance ("more than $100B" maintained but not raised). Since recovered. 48 analysts avg PT $522 (+27% from current). Next earnings: **Sep 3, 2026** (76 days — no event risk inside typical hold window). ([IndMoney](https://www.indmoney.com/blog/us-stocks/why-avgo-stock-is-falling-after-broadcom-q2-fy2026-earnings), [HeyGoTrade](https://www.heygotrade.com/en/blog/broadcom-avgo-stock-2026/))
+- Signal: trend = pullback_in_uptrend (just barely below 50-day MA $411.63 at $411.35); RSI 51.3 (bullish momentum); 52w range 66.5%; ATR $20.88 (5.08%); prior session volume 632,751 (0.70× avg — below normal)
+
+### NVDA News
+- **Post-Q1 FY27 (May 20 beat):** Partnerships announced with SK hynix, SK Telecom, NAVER, Foxconn, TSMC for AI infra buildout. Completed $25B multi-tranche debt offering June 18. NVDA stockholder meeting June 24. Stock hit ~$200 in early June during chip sector selloff (PHLX -10% on June 5, worst since March 2020), now recovered to $210.69. Next earnings: **Aug 26, 2026** (68 days — no event risk inside hold window). ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/3-semiconductor-stocks-buy-while-143037327.html), [CNBC](https://www.cnbc.com/quotes/NVDA))
+- Signal: trend = strong_uptrend (above 50-day $209.30 and 200-day $189.90); RSI 50.1 (bullish momentum); 52w range 72.3%; ATR $7.54 (3.59%); prior session volume 4,026,083 (0.84× avg — about normal)
+
+### Trade Ideas
+
+1. **MU (Micron Technology) — WATCH for post-earnings entry [June 25+]**
+   - Catalyst: AI memory (HBM3E) demand acceleration; Q3 guide was record $33.5B ±$0.75B at ~81% gross margin; driven by NVDA Blackwell chip adoption; CapEx above $25B FY26
+   - Gate: Earnings June 24 AC — **pre-earnings blackout starts today (June 19) through June 24**; options forbidden during this window; stock entry high-risk pre-print on elevated expectations
+   - Sector: XLK (Technology) still classified as LAGGING — stock sleeve gate technically fails; but a strong MU print + sustained chip rally could re-rate XLK to leading tier
+   - Action: **WATCH ONLY** — do NOT enter before June 24 print; assess post-print tape June 25 morning
+   - Next earnings: Jun 24, 2026 (AC)
+
+2. **Industrials or Materials name — scan Monday for entry [SECTOR ALIGNED]**
+   - Leading sectors (XLB, XLI) remain strong; $58,907 in cash supports 2 more positions at ~$20k each
+   - Candidates to gate-check Monday: CAT (Caterpillar), GE (GE Aerospace), NUE (Nucor), FCX (Freeport-McMoRan — was above our entry in May, needs re-check)
+   - Gate check required: signal data, IV rank (if options considered), specific catalyst, R:R ≥ 2:1, stop placement
+   - Action: **SCAN MONDAY** — full gate check at market open; no entry today
+
+3. **Hold AVGO & NVDA — both profitable, stops active**
+   - AVGO: +7.4% paper gain; at 50-day support ($411.63 ≈ $411.35 price); trailing stop $371.41 (10% from HWM $412.68)
+   - NVDA: +4.4% paper gain; strong uptrend intact; trailing stop $191.44 (10% from HWM $212.71)
+   - Stop tightening check: AVGO at +7.4% (need +15% to tighten to 7%); NVDA at +4.4% (same) — neither qualifies yet
+
+### Risk Factors
+- **FOMC dot plot flip to hike:** First hike signal since tightening era; October hike priced; structural compression of growth/tech multiples; headwind for AVGO and NVDA
+- **MU earnings binary (June 24 AC):** Expectations elevated; any miss or conservative guide could reprise June 5 chip selloff (-10% PHLX); AVGO and NVDA both vulnerable
+- **PCE June 26:** Wells Fargo projects 4.1% annual — hot print reinforces hike narrative; second equity selloff risk within one week
+- **AVGO at 50-day support:** Barely below the 50-day ($411.35 vs $411.63); any Monday weakness through this level shifts trend to "weakening"; watch closely
+- **Iran MOU fragility:** New deal, not a treaty; any re-escalation spikes oil and risk-off; no energy exposure in portfolio (correct)
+- **SPY near 52-week high:** SPY $746.75 vs 52w high $760.40 (1.8% below); elevated levels entering potential hike cycle reduces upside buffer
+
+### Decision
+**HOLD** — Market closed (Juneteenth). No trades today; no stop tightening warranted.
+- AVGO: Hold. Monitor 50-day MA on Monday open. Stop at $371.41.
+- NVDA: Hold. Strong uptrend intact. Stop at $191.44.
+- MU: Watch; pre-earnings blackout active through June 24. Post-print assessment June 25.
+- Monday priority: full sector scan, gate-check Industrials/Materials names for fresh entry.
+- PCE Thursday and MU earnings Wednesday are the week's volatility gates — hold dry powder until both clear.
+
+**Next earnings recorded:**
+- AVGO: Sep 3, 2026
+- NVDA: Aug 26, 2026
+- MU: Jun 24, 2026 (AC — pre-earnings window active NOW)
