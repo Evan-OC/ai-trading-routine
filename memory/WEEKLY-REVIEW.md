@@ -101,3 +101,77 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+> **Note:** Weeks ending May 22, May 29, Jun 5, and Jun 13 had no formal weekly reviews filed. Trading activity for those weeks is reconstructed from order history: GOOGL bought May 26 / sold Jun 2 at a loss; NVDA round 1 bought May 27 / stopped Jun 5; AVGO round 1 bought Jun 4 / stopped Jun 9; NVDA round 2 entered Jun 11; AVGO round 2 entered Jun 12. Research-log entries for those weeks were not preserved.
+
+---
+
+## Week ending 2026-06-19
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $97,700.65 (est. — Jun 12 close: cash $58,906.83 + AVGO 50sh×$381.95 + NVDA 96sh×$205.17) |
+| Ending portfolio | $99,700.57 |
+| Week return | +$1,999.92 (+2.05%) |
+| S&P 500 week | +0.69% (SPY $741.67 → $746.75; 4 trading days, Juneteenth holiday Fri Jun 19) |
+| Bot vs S&P | +1.36 pts ✅ |
+| Trades | 0 this week (W:0 / L:0 / open:2) |
+| Win rate | N/A (no closes this week) |
+| Best performer | AVGO +7.6% (open; $381.95 → $411.07) |
+| Worst performer | NVDA +2.5% (open; $205.17 → $210.38) |
+| Profit factor | N/A |
+
+**Since-launch context (May 7 baseline):**
+| Metric | Value |
+|--------|-------|
+| Us since launch | -0.30% ($100,000 → $99,700.57) |
+| SPY since launch | +2.08% ($731.53 May 7 → $746.75 Jun 18) |
+| Bot vs SPY since launch | -2.38 pts ⚠️ |
+
+### Closed Trades (all-time — for context)
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| GOOGL | ~$385.14 avg (May 26) | $359.27 (Jun 2) | -$1,310 (-3.4%) | Market sell; Communications sector = lagging (possible gate violation) |
+| NVDA | $211.86 (May 27) | $209.01 (Jun 5) | -$268 (-1.3%) | Trailing stop; stop correct (stock fell further to $200) |
+| AVGO | $405.25 (Jun 4) | $383.69 (Jun 9) | -$992 (-5.3%) | Trailing stop; stop correct (stock fell further to $371) |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| NVDA | $201.83 (Jun 11) | $210.69 | +$850.56 (+4.4%) | GTC 10% trail (~$191 effective) |
+| AVGO | $382.96 (Jun 12) | $411.35 | +$1,419.48 (+7.4%) | GTC 10% trail (~$371 effective) |
+
+### What Worked
+- Bought AVGO near the post-earnings washout bottom (Jun 12 @ $382.96) after a 14% post-Q2 earnings drop — thesis vindicated with +7.6% recovery this week
+- NVDA entry on Jun 11 @ $201.83 captured AI sector bounce at a favorable re-entry point after round 1 stop-out
+- Held through mid-week FOMC-driven volatility (AVGO swung $17, NVDA swung $8 intraday) without panic-selling either position
+- No new positions chased when conviction gate not fully met; patience held correctly
+- Trailing stops on round 1 positions (NVDA @ -1.3%, AVGO @ -5.3%) correctly prevented worse losses — both stocks fell further after the stops fired
+
+### What Didn't Work
+- 0 for 3 on closed trades since launch (GOOGL, NVDA round 1, AVGO round 1) — all closed via stops; no winning closed trades yet
+- 59% cash at week end ($58,906) — far above the 15% dry powder target; 2-4 positions still unfilled across the 4-6 stock sleeve
+- Research-log and trade-log maintenance broken for 5 consecutive weeks (May 22 – Jun 13); running blind on trade context for that period
+- GOOGL trade (Communications = lagging sector) appears to have violated the sector gate — no research log to confirm
+- We're -2.38 pts behind SPY since launch despite beating this week by +1.36 pts; the API-blocked early weeks and early stop-outs have created a meaningful deficit
+
+### Key Lessons
+- **Buy quality after the washout.** AVGO entered at the post-earnings panic low; that setup offered both conviction (AI chips +143% YoY, guidance maintained) and margin of safety. Replicate this playbook.
+- **Trailing stops work as designed.** Round 1 NVDA and AVGO stops fired correctly — both stocks continued lower. The frustration is reentry higher, not the stops themselves.
+- **Cash drag is a silent killer.** 59% in cash while SPY is up 2.08% since launch is the primary source of our since-launch underperformance. Must deploy into high-conviction names.
+- **Research and trade logs must be maintained.** Five weeks of missing entries means we're trading without an audit trail; this violates the bot's core function as a disciplined, documented system.
+
+### Adjustments for Next Week
+- Deploy cash into 2-3 new positions to bring stock sleeve to 70-85% deployed; target sectors now include Technology (XLK re-rating underway driven by AVGO/NVDA)
+- AVGO at 19.2% and NVDA at 19.4% — both at position-size cap; do not add to either
+- AVGO at +7.4% unrealized — not yet at +15% for stop tightening; keep 10% trail; revisit at $439
+- NVDA at +4.4% unrealized — same; keep 10% trail; revisit at $232 (the +15% threshold)
+- Watch NVDA earnings Aug 26 and AVGO earnings Sep 3 — no options within 5 trading days prior
+- Restore daily research-log entries for every session going forward
+- Check if XLK sector has officially transitioned to leading tier — if yes, open options sleeve screen
+
+### Overall Grade: B
+*Beat the market this week by 1.36 points with clean position management and no rule violations. Open positions running in our favor. Grade held at B (not A) due to cumulative underperformance since launch (-2.38 pts vs SPY), zero closed-trade wins all-time, chronic cash underdeployment (59%), and a five-week documentation blackout. The playbook when followed is working — the discipline gap is the problem.*
