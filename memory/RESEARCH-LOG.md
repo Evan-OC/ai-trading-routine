@@ -712,3 +712,31 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-22 — Midday Scan Addendum
+
+### Account Snapshot
+- **Equity:** $98,813.97 | **Cash:** $58,906.83 | **Intraday P&L:** −$886.60 (−0.89%)
+- **Positions:** AVGO (50 shares), NVDA (96 shares)
+- **Since-launch:** −$1,186.03 (−1.19%) vs SPY +1.78% — trailing by ~3 points
+
+### Price Action Notes
+
+**AVGO — down −3.7% today ($411.35 → ~$396.71)**
+- **Ex-dividend date: June 22, 2026** — $0.65/share dividend goes ex today; creates automatic price adjustment
+- Broader pullback from June 2 ATH of $481.57 (post-Q2 earnings "sell the news" pattern)
+- Stock is below 50-day MA ($412.47) but well above 200-day MA ($360.41) — pullback in uptrend
+- Very light volume today (0.41× normal) — not a panic/distribution event
+- Trailing stop at $373.17 (HWM $414.63 × 90%); current $396.71 is $23.5 above stop — no action triggered
+- **Thesis intact**: AI custom chip leader, six major customers (Google, Meta, Anthropic, OpenAI), strong analyst conviction (Strong Buy avg)
+
+**NVDA — down −0.65% today ($210.69 → ~$209.46)**
+- Essentially flat; intraday noise
+- Positive news: announced "Halos for Robotics" + 35 AI HPC supercomputers across Europe on June 22
+- Trailing stop at $192.59 (HWM $213.99 × 90%); current $209.46 is well above stop
+- **Thesis intact**: AI GPU leader, global infrastructure expansion continues
+
+### Midday Decision
+**No action taken.** Neither position hit −7% cut rule. Neither at +15%/+20% to warrant stop tightening. Theses intact. Routine is silent per protocol.
