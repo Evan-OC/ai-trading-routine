@@ -712,3 +712,61 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-22 — Pre-Market Research (inline, no prior entry found)
+
+### Account
+- Equity: $99,546.15
+- Cash: $58,906.83
+- Buying power: $349,417.42 (4x margin)
+- Daytrade count: 0
+- Open positions: 2 (AVGO 50 shares, NVDA 96 shares)
+- Open orders: 2 trailing stops (AVGO 10%, NVDA 10%)
+
+### Market Context
+- WTI / Brent: Moderate; Iran peace talks advancing (60-day roadmap to final deal agreed) — oil fear-premium deflating; Energy thesis weakening
+- S&P 500: SPY $749.08 (+0.31% intraday vs Jun 18 close $746.75); near 52-week high ($760.40); S&P +0.23% premarket, Dow +0.30%, Nasdaq flat/wavering
+- VIX: 16.86 (+0.48%) — well below 25 threshold; options sleeve technically permitted; no VIX-triggered restrictions
+- Today's catalysts: (1) U.S.-Iran peace talks — "encouraging progress," 60-day roadmap agreed; (2) Fed Governor Waller speaking on U.S. dollar's international role; (3) PCE inflation data June 25 — major event approaching; (4) NVDA shareholder meeting June 24 — Blackwell & Vera production ramp announcements expected; (5) Fed bank stress tests June 24 at 4 PM ET
+- Earnings before open: No major macro-relevant names today
+- Economic calendar: Light — Waller speech today; PCE May Thursday June 25; Fed stress tests Wednesday June 24
+- Sector momentum (YTD as of June 2026): Leading — Energy (though peace-deal tail risk), Industrials (AI/power infrastructure capex), Materials (copper/renewables); Mixed — Technology (NVDA strong but XLK broad still mixed); Lagging — Communications, Consumer Discretionary, Financials, Defensive Staples
+
+### Existing Positions
+| Ticker | Shares | Entry | Current | Unrealized P&L | Stop | Trend |
+|--------|--------|-------|---------|----------------|------|-------|
+| AVGO | 50 | $382.96 | $403.03 | +$1,003 (+5.24%) | $373.17 (10% trail, HWM $414.63) | pullback_in_uptrend |
+| NVDA | 96 | $201.83 | $213.375 | +$1,108 (+5.72%) | $192.59 (10% trail, HWM $213.99) | strong_uptrend |
+
+### Stop Tightening Check
+- AVGO at +15% = $440.41 → not there ($403); no tightening
+- NVDA at +15% = $232.10 → not there ($213.375); no tightening
+- Neither position at -7% cut level (AVGO cut = $356.15, NVDA cut = $187.70) — both fine
+
+### AVGO Next Earnings: look up — estimate Q3 FY2026 report approximately September 2026
+### NVDA Next Earnings: Q2 FY2027 approximately August 2026
+
+### Trade Ideas
+1. No new entries with sufficient conviction today.
+   - Industrials (CAT, DE): AI/power infrastructure thesis intact; no specific entry level confirmed; watching
+   - Materials (FCX, copper plays): AI datacenter buildout demand; no entry signal today
+   - Technology: AVGO and NVDA already held; no capacity for another Tech name under sector-concentration view
+
+### Risk Factors
+- **PCE June 25** — hot print (expected +4.1% YoY Core +3.4%) could trigger selloff; avoid adding new exposure before print
+- **NVDA shareholder meeting June 24** — binary event; Blackwell/Vera ramp confirmation = bullish for NVDA; existing long 96 shares
+- **Iran peace deal (60-day roadmap)** — if deal closes, Energy flash-crashes; no energy longs (correct positioning); broader risk-on tailwind for equities
+- **Fed bank stress tests June 24** — could move Financials; not in portfolio
+- **Market near 52-week high** — SPY $749 vs high $760.40; compressed upside R:R on new longs; patience is correct
+- **AVGO below 50-day MA ($412.60)** — in pullback; today -2.02% intraday; thesis intact but monitoring for -7% cut signal
+
+### Decision
+**HOLD** — No new positions.
+- No new entry candidate clears full conviction gate (catalyst + leading sector + R:R ≥ 2:1 + stop defined)
+- PCE June 25 event risk argues for waiting before adding exposure
+- NVDA meeting June 24 is a near-term catalyst for existing position — already long
+- Existing positions healthy: AVGO +5.24%, NVDA +5.72%; both have trailing stops in place
+- AVGO: below 50-day MA, monitoring; no cut signal; stop at $373.17 protects most gains
+- NVDA: strong uptrend, RSI 52.6 bullish; June 24 meeting could add momentum
