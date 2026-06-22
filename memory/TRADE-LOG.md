@@ -83,3 +83,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 22 — EOD Snapshot (Day 30, Monday)
+**Portfolio:** $98,560.55 | **Cash:** $58,906.83 (59.8%) | **Day P&L:** -$1,140.02 (-1.14%) | **Phase P&L:** -$1,439.45 (-1.44%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO   | 50     | $382.96 | $393.10 | -4.44% | +$506.98 (+2.65%) | $373.17 |
+| NVDA   | 96     | $201.83 | $208.32 | -1.13% | +$623.04 (+3.22%) | $192.59 |
+
+**Notes:** API resumed after a prolonged 403 block (Days 10–29 unlogged). Two positions open: NVDA 96 sh entered June 11 at $201.83, AVGO 50 sh entered June 12 at $382.96. Both carry 10% GTC trailing stops. Today tech sold off broadly — Nasdaq -1.32%, Alphabet -5%, Amazon -4.8%, on AI valuation concerns and quarterly Nasdaq-100 rebalancing (SpaceX/Rocket Lab added). AVGO fell -4.44% in the rout; trailing stop at $373.17 is ~5.1% below today's close and intact. NVDA slipped -1.13%, holding above entry with stop at $192.59. Neither position has crossed the +15% threshold for stop tightening. No trades today. Trades this week: 0. Portfolio -1.44% since launch vs SPY +1.74% — behind by 3.18 points.
