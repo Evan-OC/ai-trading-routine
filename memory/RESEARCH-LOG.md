@@ -712,3 +712,99 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-22 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $99,473.87 | **Cash:** $58,906.83 (59.2%) | **Buying Power:** $349,215 (margin) / $79,190 (non-marginable)
+- **Positions:** AVGO 50 sh @ $382.9604 avg ($19,148.02 cost) | NVDA 96 sh @ $201.83 avg ($19,375.68 cost)
+- **Unrealized P&L:** AVGO +$1,256.98 (+6.6%) | NVDA +$786.28 (+4.1%) | Combined: +$2,043.26
+- **Pre-market change:** AVGO −0.79% (inc. ex-div adj.) | NVDA −0.32% | Intraday equity: −$226.70 (−0.23%)
+- **Stops (GTC trailing):** AVGO stop $371.41 (HWM $412.68, 10% trail) | NVDA stop $191.44 (HWM $212.71, 10% trail)
+- **Daytrade Count:** 0
+
+### Scoreboard
+- **Us intraday:** −0.23% ($99,473.87 vs last close $99,700.57)
+- **SPY intraday:** ~−0.10% (futures) → lagging by ~0.13 pts today ⚠️
+- **Us since launch:** −0.53% ($99,473.87 vs $100,000 start)
+- **SPY since launch:** +2.08% (close $746.75 Jun 18 vs May 7 close $731.53) → behind by 2.61 pts ⚠️
+
+### Market Context
+- **WTI Crude:** ~$77.54/bbl (+0.27% Mon; −17.4% past month; Iran nuclear deal 60-day roadmap agreed — supply fears easing) [[TradingEconomics](https://tradingeconomics.com/commodity/crude-oil)]
+- **Brent:** ~$80/bbl (−1.6% early June 22) [[CNBC](https://www.cnbc.com/2026/06/21/stock-market-today-live-updates.html)]
+- **S&P 500 futures:** −0.10% (little changed; markets in wait-and-see mode on Iran deal) [[CNBC](https://www.cnbc.com/2026/06/21/stock-market-today-live-updates.html)]
+- **VIX:** ~16.8 (last confirmed June 19; well below 25 — calm; no VIX restrictions in effect) [[StreetStats](https://streetstats.finance/markets/volatility)]
+- **Today's catalysts (June 22):**
+  - No material earnings before open; quiet Monday (23 total reports, none market-moving)
+  - Iran nuclear deal: US + Iran agreed 60-day roadmap (Qatar/Pakistan mediating) → WTI fell on easing Hormuz supply fears
+  - Memory chip rally: SK Hynix +5.6% (overtook Samsung, $1.35T market cap), MU +3%, WDC +5.2%, SGT +4% pre-market — AI/HBM demand signal ahead of MU earnings Wed
+  - SpaceX IPO correction: −3%+ pre-market (post-June 12 IPO selloff)
+  - **AVGO ex-dividend today: $0.65/share → $32.50 credit to account (50 shares)**
+- **Key week ahead:**
+  - FDX Q4 FY2026 earnings: Tuesday June 23 after close (XLI — leading sector; lower oil = fuel cost tailwind)
+  - MU Q3 FY2026 earnings: Wednesday June 24 after close (XLK — lagging; EPS est. $19.95 vs $1.91 prior = +942% YoY; AI/HBM demand)
+  - PCE (May) inflation data: Thursday June 26 — Fed's preferred gauge; key macro risk for rate path
+- **Sector momentum (YTD):**
+  - Leading: XLI (Industrials), XLP (Consumer Staples), XLB (Materials), XLE (Energy — under pressure from Iran deal oil drop)
+  - Lagging: XLK (Tech, ~+32% absolute YTD but decelerating momentum), XLC, XLY, XLF
+  - Our exposure: 100% of deployed capital in XLK (lagging) — structural headwind vs. strategy rules
+
+### Held Positions — Signals
+
+**AVGO (Broadcom) — pullback_in_uptrend**
+- Price $408.10 | 50-day MA $411.63 (below) | 200-day MA $359.94 (above)
+- RSI 51.3 (bullish_momentum) | 52w range 66.5% (mid) | ATR $20.88 (5.1%) | vol ratio 0.70× (below normal, prior 632K vs avg 898K)
+- Next earnings: **September 3, 2026** (confirmed, after close) — 73 days; no earnings window risk
+- Q2 FY2026 reported June 3: AI chip rev $10.8B (+143% YoY) — above $10.7B own forecast; CEO Hock Tan did NOT raise $100B FY2027 AI guidance → stock fell ~15%; has partially recovered
+- Ex-div today: $0.65/share ($32.50 to account) — stock adjusts lower by dividend amount (normal)
+
+**NVDA (Nvidia) — strong_uptrend**
+- Price $210.02 | 50-day MA $209.30 (above) | 200-day MA $189.90 (above)
+- RSI 50.1 (bullish_momentum) | 52w range 72.3% (mid) | ATR $7.54 (3.6%) | vol ratio 0.84× (about normal, prior 4.03M vs avg 4.79M)
+- Next earnings: **August 26, 2026** (confirmed, Q2 FY2027, after close) — 65 days; no earnings window risk
+- Q1 FY2027 beat (May 2026): EPS $1.87, revenue beat, Q2 guide $89-93B; strong buy consensus (38 analysts, avg PT $298.93)
+
+### Trade Ideas
+
+1. **AVGO — HOLD current position**
+   - Entry: 50 shares @ $382.9604 avg, current $408.10, open P&L +$1,257 (+6.6%)
+   - Stop in place: $371.41 (10% trail, HWM $412.68); at current price, stop is 9.0% below — within rules (>3% below price ✓)
+   - Gate check: trend = pullback (below 50-day); XLK = lagging sector (headwind); earnings Sept 3 (73 days clear ✓); stop placed ✓
+   - Action: HOLD; no additional shares; monitor recovery above 50-day MA ($411.63) this week
+
+2. **NVDA — HOLD current position**
+   - Entry: 96 shares @ $201.83 avg, current $210.02, open P&L +$786 (+4.1%)
+   - Stop in place: $191.44 (10% trail, HWM $212.71); at current price, stop is 8.8% below — within rules (>3% below price ✓)
+   - Stop tightening check: need +15% open P&L for 7% trail ($201.83 × 1.15 = $232.10) — not yet reached; current 10% trail correct
+   - Gate check: trend = strong_uptrend ✓; RSI healthy ✓; XLK = lagging sector (headwind); earnings Aug 26 (65 days clear ✓)
+   - Action: HOLD; strong uptrend intact; no changes to stop
+
+3. **FDX (FedEx) — WATCH for post-earnings entry [XLI leading sector]**
+   - Catalyst: Q4 FY2026 earnings Tuesday June 23 after close; lower oil = lower fuel costs = direct margin tailwind; FedEx Freight separation completed June 1 = cleaner story; Q3 raised guidance to $16.05–$16.85 EPS
+   - Gate: XLI = leading sector ✓; catalyst ✓; but earnings tomorrow = entering 1 day before binary event → skip today
+   - Action: WATCH; if FDX beats Tuesday, assess gap-up/VWAP retest entry Wednesday; XLI leading sector play
+
+4. **MU (Micron) — NO ENTRY (sector gate + earnings window block)**
+   - Catalyst: Q3 FY2026 earnings Wed June 24 after close; SK Hynix +5.6% today signals AI/HBM demand boom; EPS est. $19.95 vs $1.91 prior = +942% YoY; HBM3E demand from AI data centers
+   - Gate FAILS: XLK = lagging sector → stock sleeve sector gate fails; options = within 5 trading days of earnings → options blackout
+   - Next earnings: June 24, 2026 (2 trading days)
+   - Action: NO ENTRY; monitor post-earnings for possible entry if MU beats and XLK re-rates to leading tier
+
+### Risk Factors
+- **PCE Thursday (May data):** Hot inflation print → bond selloff → growth stocks (AVGO, NVDA) compress; largest macro risk to current positions this week
+- **Iran deal completion:** Oil continues lower → XLE headwind; neutral-to-positive for tech multiples (lower inflation = lower rate pressure)
+- **AVGO below 50-day MA:** Vulnerability if tech sells off further; no guide raise overhang still weighing; has not reclaimed $411.63 since June 3 earnings dip
+- **XLK sector concentration:** 100% of deployed capital in lagging sector; $58.9k cash idle while XLI, XLP run; opportunity cost compounding
+- **FDX/MU earnings binary mid-week:** Market may be volatile; miss scenario = sector reset
+- **Greenspan death (June 22):** No market impact expected; context only
+
+### Decision
+**HOLD — no new positions today. $58,907 cash (59%) ready to deploy post-earnings this week.**
+- AVGO: hold with $371.41 trailing stop; watch for 50-day MA reclaim ($411.63)
+- NVDA: hold with $191.44 trailing stop; strong uptrend intact
+- FDX: WATCH — post-earnings entry Wednesday if beat (XLI leading sector)
+- MU: BLOCKED — XLK lagging + earnings window; reassess post-print if sector re-rates
+- PCE Thursday is primary risk to monitor; hot print may prompt reassessment of tech holdings
+- Patience > activity; best setups emerge after this week's binary events clear
