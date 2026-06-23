@@ -712,3 +712,34 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-23 — Midday Scan Addendum
+
+### Account Snapshot (as of ~1:00 PM ET)
+- **Equity:** $97,390.18 | **Cash:** $58,906.83 (60.5% of portfolio)
+- **Positions:** AVGO (50 shares), NVDA (96 shares) | **Long market value:** $38,483.35
+- **Intraday P&L:** −$1,153.55 (−1.17%) | **Since-launch P&L:** −$2,609.82 (−2.61%)
+- **SPY intraday:** −1.07% (prev close $744.27 → $736.35) | **SPY since launch:** +0.66% ($731.53 → $736.35)
+
+### Open Positions Status
+| Ticker | Shares | Entry | Now | From Entry | Intraday | Trail Stop | HWM | Action |
+|--------|--------|-------|-----|-----------|---------|-----------|-----|--------|
+| NVDA | 96 | $201.83 | $202.26 | +0.21% | −3.06% | $192.59 (10%) | $213.99 | HOLD |
+| AVGO | 50 | $382.96 | $381.40 | −0.41% | −2.74% | $373.17 (10%) | $414.63 | HOLD |
+
+### Midday Research — AI Sector Sell-off
+Both positions down sharply intraday; cause identified: **global AI chip sector sell-off** (NVDA, AMD, Micron all sliding together). Volume on both names below normal (AVGO 0.46×, NVDA 0.47× 30-day avg) — not heavy institutional distribution.
+
+**NVDA:** Broader sector move, not company-specific. Bernstein maintained Buy. Average analyst target $298.93 (59 buys, 1 sell). Halos for Robotics announcement (full-stack physical AI safety system). Thesis intact — agentic AI demand acceleration thesis still valid.
+
+**AVGO:** No negative company-specific news. 143% YoY AI revenue growth, $100B+ FY2027 AI revenue outlook maintained. JPMorgan "aggressive buyers." Analyst consensus Buy, avg target $501.58. $2.5B debt tender offer June 18 (normal balance-sheet mgmt). Thesis intact.
+
+### Actions Taken
+**None.** Neither position hit −7% cut threshold. Neither position at +15%/+20% for stop tighten. No thesis breaks — sell-off is sector-wide on below-normal volume, not company-specific deterioration. ClickUp notification suppressed (no action = silent per midday rules).
+
+### Risk Flags Going Into Close
+- Watch VIX for spike if AI sell-off accelerates; VIX >25 triggers no new options + stop tighten to 7% on stocks
+- AVGO stop ($373.17) is now ~2.1% below current price ($381.40) — trailing stop is live and tight; a further −2% intraday move could trigger it
+- NVDA stop ($192.59) is ~4.8% below current price ($202.26) — adequate cushion
