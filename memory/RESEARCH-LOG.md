@@ -712,3 +712,101 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-23 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $97,347.37 (June 22 close) |
+| Cash | $58,906.83 (60.5% of portfolio) |
+| Buying Power | $343,260.83 (4× margin) |
+| Long Market Value | $38,440.54 |
+| Open Positions | 2 (AVGO, NVDA) |
+| Open Orders | 2 GTC trailing stops (AVGO, NVDA) |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+**Prior session equity (June 18):** $98,543.73 — day P&L June 22: −$1,196.36 (−1.21%)
+**Since launch (vs $100,000):** −$2,652.63 (−2.65%)
+
+### Open Positions
+| Ticker | Shares | Avg Entry | Last Close | Unrealized P&L | Stop Price | HWM | Days to Earnings |
+|--------|--------|-----------|------------|----------------|------------|-----|-----------------|
+| AVGO | 50 | $382.96 | $377.15 | −$290.52 (−1.52%) | $373.17 (10% trail) | $414.63 | Sep 3, 2026 (72d) |
+| NVDA | 96 | $201.83 | $203.99 | +$207.36 (+1.07%) | $192.59 (10% trail) | $213.99 | Aug 26, 2026 (64d) |
+
+⚠️ **AVGO critical:** Stop at $373.17 is only 1.06% below the June 22 close of $377.15. With S&P futures −1.43% premarket and a global semiconductor rout underway, the AVGO trailing stop will likely trigger at today's open.
+⚠️ **NVDA size:** $19,583.04 / $97,347.37 = 20.1% — marginally over the 20% sleeve cap due to equity drawdown. Within noise but note.
+
+### Market Context
+- **WTI / Brent:** WTI $73.67 (−0.26%), Brent $76.68 — US-Iran 60-day peace MoU signed June 18; Hormuz reopening; US Treasury authorizing Iranian oil production/sale for 60 days. Oil down ~26% from $100+ wartime highs. ([Al Jazeera](https://www.aljazeera.com/economy/2026/6/18/oil-prices-fall-stocks-rally-as-us-iran-sign-framework-to-end-war), [Axios](https://www.axios.com/2026/06/14/oil-prices-us-iran-war-hormuz-strait-peace-deal))
+- **S&P 500 futures:** −1.43% premarket — Nasdaq futures sliding harder; global tech rout after Google AI talent departures spooked investors; KOSPI circuit breaker triggered in South Korea ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-23-2026), [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/06/60035209/sp500-june-23-open-up-or-down-polymarket-tech-selloff-fed-inflation))
+- **VIX:** 17.28 (+2.98%) — below 25 threshold, options technically permitted; rising but not alarming ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:**
+  1. **Global semiconductor rout** — South Korean KOSPI triggered circuit breaker (down 9.99% intraday); Philadelphia Semiconductor Index (SOX) −10% in recent sessions; ~$1.4T in AI chip market value erased; AVGO −12.6%, Marvell −17% in the June 5 crash epicenter ([Intellectia](https://intellectia.ai/blog/ai-semiconductor-selloff-june-2026), [MyFindex](https://www.myfindex.com/finance-trends/semiconductor-selloff-nvidia-amd-june-2026/))
+  2. **Google AI talent exodus** — Noam Shazeer (VP Engineering, Gemini co-lead, co-authored 2017 "Attention Is All You Need") left for OpenAI on June 18; Nobel laureate John Jumper (AlphaFold, DeepMind) left for Anthropic June 22; GOOGL −6.8% on June 22 (−$269B market cap) ([TechStartups](https://techstartups.com/2026/06/22/google-stock-drops-7-as-loss-of-top-ai-talent-to-openai-and-anthropic-deepens-investor-concerns/), [CryptoBriefing](https://cryptobriefing.com/alphabet-269b-loss-ai-talent-exits/))
+  3. **NVDA B200 chip price decline** — Cloud B200 rental rates fell 31% from peak ($6.11/hr late May → $4.22/hr June 21); NVDA only +12% YTD vs VanEck Semiconductor ETF +85%; stock structurally underperforming peers ([GuruFocus](https://www.gurufocus.com/news/8927174/nvidia-nvda-faces-declining-ai-chip-prices-amid-stock-underperformance), [CNBC](https://www.cnbc.com/2026/06/22/nvidias-stock-struggles-as-kalshi-traders-bet-chip-prices-are-coming-down.html))
+  4. **FedEx Q4 FY2026 earnings (today, after close)** — consensus $5.91 EPS / $24.18B rev; Industrials sector (LEADING); Network 2.0 savings + Freight spin-off; FY2027 guidance is the key watch ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/261975257-fedex-stock-forecast-q4-earnings-preview-network-2-0-freight-spin-off-tradingkey))
+  5. **Micron Q3 FY2026 earnings (tomorrow, June 24 AC)** — consensus $34.66B rev / $19.95 EPS; HBM oligopoly play; options pricing ±17% move; DO NOT trade options ahead of this ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/261975340-mu-q3-earnings-preview-june-2026-tradingkey))
+  6. **PCE inflation (Thursday, June 26)** — Wells Fargo expects PCE +4.1% YoY (energy-driven), core PCE +3.4% YoY; Fed's preferred inflation gauge; could reprice rate-cut expectations if hot
+  7. **NVDA AGM** — June 25 (2 days); routine board meeting, not a major catalyst
+- **Earnings before open today:** No major macro-relevant names before open; 29 reports total scheduled ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260623/3))
+- **Sector momentum YTD (current standings):**
+  - LEADING: Materials (XLB +22%), Industrials (XLI +20%), Consumer Staples (XLP +16%)
+  - WEAKENING: Energy (XLE — was +22%, now ~+8% as oil crashed from $100+ to $74)
+  - LAGGING: Technology (XLK), Communications (XLC), Consumer Discretionary (XLY), Financials (XLF)
+  - Note: Semiconductor ETF (VanEck SMH) +85% YTD but XLK overall classified LAGGING in relative-strength terms; strategy sector gate applies to XLK, not sub-index
+
+### Ticker Research: AVGO
+- **Next earnings:** Sep 3, 2026 (after close) — 72 days away; no pre-earnings options restriction
+- **Q2 FY2026 (June 3):** EPS $2.44 (+5.2% beat); Revenue $22.2B (+48% YoY, beat); AI semiconductor revenue $10.8B (+143% YoY); AI bookings >$30B; operating margin record 67%
+- **Stock reaction:** −15–20% from pre-earnings highs; market wanted raised full-year $100B AI chip guidance — Hock Tan held at $100B; profit-taking on sky-high expectations
+- **Q3 guide:** Revenue $29.4B (+84% YoY); AI semiconductor $16B (includes Anthropic, Google, Meta, OpenAI custom chips)
+- **Apollo/Blackstone deal:** $35B AI infrastructure financing platform
+- **Debt tender:** $2.5B offer June 18
+- **JPMorgan:** "Aggressive buyers," PT $523.84 (+39% from current)
+- **Risk:** With stop at $373.17, if AVGO opens down ≥1.1% from $377.15 = ≤$373.13, stop fires automatically
+
+### Ticker Research: NVDA
+- **Next earnings:** Aug 26, 2026 (after close) — 64 days away; no pre-earnings options restriction
+- **Recent headwinds:** B200 cloud pricing −31% from May peak; NVDA +12% YTD vs semi ETF +85%; stock underperforming its own sector significantly
+- **Thesis intact:** Agentic AI demand; Blackwell ramp; $80B buyback; Q2 FY27 guide $89–93B (above $87B est); but stock is digesting the monster run-up
+- **NVDA AGM:** June 25 — not a material catalyst
+- **Position check:** 20.12% of portfolio (marginally over 20% cap due to equity drawdown)
+
+### Trade Ideas
+1. **HOLD existing positions — let trailing stops manage risk**
+   - AVGO stop will likely trigger today given −1.43% futures and chip rout; do not manually override or cancel stop
+   - NVDA stop ($192.59, 5.6% below close) at moderate risk in a −3–5% open; do not intervene
+   - Rule: let the trailing stops do their job; that's why they exist
+
+2. **WMT (Walmart) — Consumer Staples / Post-selloff rotation [WATCH, NOT TODAY]**
+   - Catalyst: XLP is LEADING sector; WMT is largest defensive retailer; oil crash ($74 WTI) is a direct consumer tailwind (lower gas prices); prior Q1 beat
+   - Gate: Sector = XLP ✓ (leading) | Catalyst: sector tailwind ✓ | Today: wrong tape to initiate — wait for market to settle post-selloff
+   - Entry target: ~$130–133 on confirmed hold if market stabilizes Thursday post-PCE
+   - Action: WATCH — #1 rotation candidate if AVGO stop fires and capital frees up
+
+3. **FDX (FedEx) — Industrials / Post-earnings entry [CONTINGENT — tomorrow]**
+   - Catalyst: Q4 FY26 earnings tonight (AC); if beats with strong FY27 guide → Industrials sector (LEADING) + clean trend
+   - Gate: Sector = XLI ✓ | Beat + guidance ✓ (conditional) | IV rank: unknown; assess tomorrow morning
+   - Action: WATCH — assess pre-market tomorrow if FDX prints a clean beat; do NOT pre-position today
+
+### Risk Factors
+- **AVGO trailing stop near-certain to fire** — $373.17 stop vs $377.15 last close; chip sector down globally; stop fires at open if AVGO drops ≥1.1%
+- **NVDA stop at moderate risk** — $192.59 stop, 5.6% buffer; if global chip selloff extends −5%+, NVDA approaches stop
+- **PCE Thursday** — Wells Fargo: +4.1% YoY core PCE; another hot inflation print would reprice Fed path higher; risk-off catalyst
+- **Micron earnings tomorrow (June 24 AC)** — options pricing ±17% move; semiconductor sector in selloff; DO NOT trade options ahead of MU (sector gate fails + elevated IV)
+- **VIX rising** — 17.28 today (+2.98%); still below 25 but trend is upward; VIX >25 = no new options, tighten stock stops to 7%
+- **NVDA position 20.1% of portfolio** — marginally over 20% cap; if account equity falls further, may need to trim 1–2 shares to get back under limit
+
+### Decision
+**HOLD** — No new positions today.
+- Global semiconductor rout + S&P futures −1.43% = wrong tape to initiate
+- AVGO trailing stop will likely fire automatically; do not interfere — that is the risk management system working as intended
+- NVDA: monitor; stop at $192.59 provides 5.6% buffer; thesis intact (agentic AI demand) but sector (XLK) remains LAGGING
+- Post-stop rotation candidates: WMT (#1, XLP leading), FDX (#2, XLI leading, pending tonight's print)
+- No options trades: VIX rising, IV rank elevated across semis, Micron earnings tomorrow = no options this week
+- Patience > activity — let the market tell us where it wants to go post-PCE Thursday
