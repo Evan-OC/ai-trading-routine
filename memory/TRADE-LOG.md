@@ -83,3 +83,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### Jun 23 — EOD Snapshot (Day 31, Tuesday)
+**Portfolio:** $97,201 | **Cash:** $58,907 (60.6%) | **Day P&L:** −$1,343 (−1.36%) | **Phase P&L:** −$2,799 (−2.80%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 50 | $382.96 | $381.50 | −2.71% | −$73 (−0.38%) | $373.17 |
+| NVDA | 96 | $201.83 | $200.40 | −3.95% | −$137 (−0.71%) | $192.59 |
+
+**Notes:** Day 31 (Tue Jun 23). Broad market selloff — SPY −1.43%. AVGO shed −2.71% on above-normal volume (0.96×); NVDA fell −3.95% on below-normal volume (0.82×). No trades executed today or this week. Both positions remain open with 10% trailing GTC stops in place (AVGO HWM $414.63 → stop $373.17; NVDA HWM $213.99 → stop $192.59). Both stocks are in pullback-within-uptrend territory (below 50-day MA, above 200-day MA) with neutral RSI (~43–44). Portfolio down −1.36% today, slightly outperforming SPY by 0.07 points. Phase P&L −2.80% vs SPY +0.29% since launch — behind benchmark by 3.09 points. Cash at 60.6% ($58,907). No new positions opened; stops intact and not in danger of triggering unless markets continue lower. Next earnings: AVGO Sep 3, NVDA Aug 26 — no near-term event risk. Note: EOD snapshots for Days 10–30 (May 21 – Jun 22) were not logged; positions opened Jun 11 (NVDA, 96 sh @ $201.83) and Jun 12 (AVGO, 50 sh @ $382.96).
