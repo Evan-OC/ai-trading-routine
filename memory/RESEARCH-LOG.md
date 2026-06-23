@@ -712,3 +712,54 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-23 — Pre-market Research (inline — no prior entry for today)
+
+### Account
+- Equity: $97,481.52 (LIVE — API confirmed working)
+- Cash: $58,906.83 (60.4% of portfolio)
+- Buying Power: $343,636.45 (day trading)
+- Daytrade count: 0
+- Open positions: 2 (AVGO 50sh, NVDA 96sh)
+- Open orders: 2 (GTC trailing stops — AVGO $373.17, NVDA $192.59)
+
+### Market Context
+- WTI / Brent: Oil declining from May highs; Iran ceasefire progress since May 20; energy thesis weakened
+- S&P 500: SPY $732.45, down -1.59% intraday from $744.27 yesterday close. Tech selloff driving broad decline. Nasdaq down more heavily.
+- VIX: 17.28 (+2.98%) — below 25 threshold; no VIX-triggered restrictions active
+- Today's catalysts:
+  1. South Korean chip stocks (Samsung, SK Hynix) sold off sharply overnight, dragging global semis
+  2. Alphabet (GOOG) down on departure of two high-profile AI researchers to rivals
+  3. Broader AI trade rotation: investors questioning near-term AI capex ROI; semis pricing in slowdown risk
+  4. AVGO soft Q3 AI guide ($16B vs ~$17.2B whisper from June 3 earnings) still weighing on sector
+- Earnings: No major earnings before open today relevant to current positions
+- Economic calendar: Light — no CPI, PPI, FOMC, or NFP this week
+- Sector momentum (current): Leading — Energy (XLE +22-27% YTD), Industrials (XLI +16%), Materials (XLB), Consumer Staples (XLP); Lagging — Technology (XLK) "cooling after AI-driven run", Communications, Consumer Discretionary, Financials
+
+### Position Status
+| Ticker | Shares | Entry | Current | From Entry | Stop | Buffer | Next Earnings |
+|--------|--------|-------|---------|------------|------|--------|---------------|
+| AVGO | 50 | $382.96 | $382.19 | -0.20% | $373.17 | **2.36% ⚠️** | Sep 3 (71d) |
+| NVDA | 96 | $201.83 | $202.15 | +0.16% | $192.59 | 4.73% | Aug 26 (63d) |
+
+### Trade Ideas
+- No new entries today. Market-wide sell-off is not a clean entry point.
+- Leading sectors (Energy, Industrials, Materials) have no specific catalyst today.
+- Tech sector still in "cooling" classification — would not add to existing positions.
+- CVX/XOM: Iran ceasefire risk ongoing; energy thesis weakened.
+- Options: VIX <25 technically permits; but no gate-clearing setup exists (no catalyst + no leading sector + RSI neutral across watchlist).
+
+### Risk Factors
+- **AVGO stop 2.36% from current price** — in a -1.59% SPY day, stop could trigger today if selling accelerates
+- Broad tech/semiconductor sell-off continues; both positions in pullback mode
+- Portfolio -2.52% since launch vs SPY +0.13% since launch (behind by 2.65 points)
+- XLK sector momentum: up 32-33% YTD but recent cooling; watch for re-rating signals
+
+### Decision
+**HOLD** — No new positions.
+- Broad market sell-off, no clean edge in any leading sector
+- Trailing stops managing existing positions — no manual intervention required (neither position at -7% from entry)
+- AVGO stop proximity is a known risk; stop is functioning correctly, do not move down
+- Patience > activity; dry powder (60% cash) preserved for a cleaner setup

@@ -83,3 +83,52 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### 2026-06-11 — BUY NVDA (reconstructed from Alpaca — prior session changes not committed)
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-06-11 |
+| Ticker | NVDA |
+| Side | Buy |
+| Shares | 96 |
+| Entry Price | $201.83 |
+| Total Cost | $19,375.68 (19.4% of ~$100k equity) |
+| Stop Level | 10% trailing GTC (stop $192.591, HWM $213.99) |
+| Thesis | Post-Q1 FY27 monster beat ($81.6B rev +85% YoY, $1.87 EPS, Q2 guide $89-93B). Agentic AI demand acceleration confirmed by Jensen Huang ("Demand has gone parabolic"). XLK sector re-rated to leading tier after NVDA/AI run. Custom ASIC demand + Blackwell ramp as core catalyst. |
+| Target | ~$260 (analyst consensus range $250-275, ~+29% from entry) |
+| R:R | ~2.6:1 |
+| Invalidation | XLK sector demoted back to lagging; Blackwell demand signals weaken; earnings miss |
+
+---
+
+### 2026-06-12 — BUY AVGO (reconstructed from Alpaca — prior session changes not committed)
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-06-12 |
+| Ticker | AVGO |
+| Side | Buy |
+| Shares | 50 |
+| Entry Price | $382.96 |
+| Total Cost | $19,148.02 (19.1% of equity) |
+| Stop Level | 10% trailing GTC (stop $373.167, HWM $414.63) |
+| Thesis | AI custom ASIC demand moat: Google TPU, Meta Artemis, Apple silicon partnerships. Q2 FY26 earnings beat (EPS $2.44 vs $2.32 est, AI rev $10.8B +46% QoQ); Q3 AI rev guide $16B (tripling QoQ); FY AI semiconductor guidance >$100B maintained. XLK in leading sector tier. |
+| Target | ~$460 (analyst median; ~+20% from entry) |
+| R:R | ~2:1 |
+| Invalidation | Q3 AI guide walked back; infrastructure software drag accelerates; XLK sector demoted |
+
+---
+
+### 2026-06-23 — EOD/Market-Open Snapshot
+
+**Portfolio:** $97,481.52 | **Cash:** $58,906.83 (60.4%) | **Intraday P&L:** -$1,062.21 (-1.08%) | **Phase P&L:** -$2,518.48 (-2.52%)
+
+| Ticker | Shares | Entry | Current | Day Chg | Unrealized P&L | Stop | HWM |
+|--------|--------|-------|---------|---------|----------------|------|-----|
+| AVGO   | 50 | $382.96 | $382.19 | -2.53% | -$38.50 (-0.20%) | $373.17 (GTC trail 10%) | $414.63 |
+| NVDA   | 96 | $201.83 | $202.15 | -3.12% | +$30.24 (+0.16%) | $192.59 (GTC trail 10%) | $213.99 |
+
+**Notes:** Market-open June 23. Broad tech sell-off: SPY -1.59% intraday on South Korean chip stock contagion + GOOG AI researcher departures. AVGO stop within 2.36% of current price — watch for potential stop trigger today. NVDA stop 4.73% buffer. No new trades placed (no leading-sector catalyst, market-wide down day). Trailing stops managing risk on both positions. Trades this week: 0.
