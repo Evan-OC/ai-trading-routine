@@ -712,3 +712,76 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-24 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $97,341.71 |
+| Cash | $58,906.83 (60.5% of portfolio) |
+| Buying Power | $343,244.98 (daytrading) |
+| Open Positions | 2 — AVGO (50 sh), NVDA (96 sh) |
+| Open Orders | 2 — GTC 10% trailing stops on both |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Current Positions
+| Ticker | Shares | Avg Entry | Current | Unrealized P&L | Stop | HWM | Stop Distance |
+|--------|--------|-----------|---------|----------------|------|-----|---------------|
+| AVGO | 50 | $382.96 | $382.00 | -$48 (-0.25%) | $373.17 | $414.63 | 2.3% ⚠️ |
+| NVDA | 96 | $201.83 | $201.41 | -$41 (-0.21%) | $192.59 | $213.99 | 4.6% |
+
+AVGO stop is only 2.3% from current price — at risk of triggering if today's market opens down as futures suggest (-1.31%).
+
+### Market Context
+- **WTI / Brent:** WTI ~$73/bbl; Brent ~$76/bbl — sharply lower than May peaks ($102–107); Iran ceasefire and Hormuz reopening have fully deflated the energy risk premium ([Investing.com](https://www.investing.com/commodities/brent-oil), [Trading Economics](https://tradingeconomics.com/commodity/brent-crude-oil))
+- **S&P 500 futures:** September E-Mini -1.31% premarket — jittery; investors rotating away from AI/semis on ROI concerns; Tuesday close -1.44% SPY ([24/7 Wall St.](https://247wallst.com/investing/2026/06/23/stock-market-live-june-23-2026-sp-500-spy-futures-under-significant-pressure/), [Investing.com](https://www.investing.com/indices/us-spx-500-futures))
+- **VIX:** 19.49 — below 25 threshold, no VIX-triggered restrictions; approaching nervous zone ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:** (1) Micron (MU) earnings after close — $35.56B rev expected (+282% YoY), strong HBM/AI demand; (2) NVDA annual stockholder meeting 9am PT — focus on Blackwell/Vera ramp; (3) Fed bank stress test results; (4) May new home sales ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-24-2026), [TipRanks](https://www.tipranks.com/news/is-micron-stock-a-buy-before-june-24-earnings-watch-these-3-catalysts))
+- **Earnings before open:** Paychex (PAYX), Jefferies Financial (JEF) — no market-moving prints
+- **Economic calendar:** May new home sales; Fed bank stress test results — secondary events; no CPI/PPI/FOMC
+- **Sector momentum YTD:** Leading — Industrials (+22%), Materials (+22%), Consumer Staples (XLP outperforming today +1.6%, flight-to-safety); Lagging — Technology (XLK, AI ROI concerns dragging semis), Energy (XLE, Hormuz peace dividend crushed the thesis); S&P 500 YTD +10.2% ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook))
+
+### AVGO next earnings: September 3, 2026 (71 days away)
+### NVDA next earnings: August 26, 2026 (63 days away)
+
+### Recent news on holdings
+- **AVGO:** Q2 FY2026 earnings reported June 3 — record revenue, AI semiconductor revenue $10.8B (+143% YoY); EPS $2.44 beat; Q3 AI guidance $16B (+200%+ YoY); stock plunged 13–15% post-earnings because CEO did not raise full-year $100B AI target. Mid-June: partnered with Apollo/Blackstone on $35B AI infrastructure financing platform. JPMorgan reiterated bullish. ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html))
+- **NVDA:** Annual stockholder meeting today (June 24) 9am PT — focus on Blackwell chip ramp, Vera CPU production, capital returns. Stock down ~3.6% this week on memory supply chain concerns and profit-taking. HBM demand intact. Next quarter earnings Aug 26. ([NVIDIA newsroom](https://nvidianews.nvidia.com/news/nvidia-stockholder-meeting-set-for-june-24-individuals-can-participate-online))
+
+### Trade Ideas
+1. **AVGO — HOLD** (existing position)
+   - Both stops in place (GTC 10% trail); no new additions in lagging tech sector
+   - ⚠️ Stop at $373.17 is only 2.3% from current $382; futures -1.31% means stop could trigger at open
+   - If stopped out automatically, accept the exit — thesis (tech sector lagging) has not improved
+   - Next earnings Sept 3 — 71 days, no pre-earnings window concern today
+
+2. **NVDA — HOLD** (existing position)
+   - Stop at $192.59 is 4.6% below current $201.41 — safer cushion
+   - Stockholder meeting today (noon ET) — Blackwell/Vera narrative could provide short-term lift
+   - MU earnings tonight — strong MU print would confirm HBM/AI demand, positive read-through for NVDA
+   - Next earnings Aug 26 — 63 days, no pre-earnings window concern today
+
+3. **XLP (Consumer Staples) — WATCH ONLY**
+   - Sector clearly leading today as flight-to-safety (+1.6%); COST, WMT, KO are the liquid names
+   - No specific catalyst beyond broad rotation; would need a named driver (earnings beat, sector tailwind event) to clear conviction gate
+   - Action: WATCH — reassess if rotation continues into a setups with clear R:R and named catalyst
+
+### Risk Factors
+- **AVGO stop at $373 — 2.3% cushion** — could trigger on today's open if market opens down as futures suggest; prepare for automatic exit
+- **AI capex ROI rotation** — broad investor concern about returns on AI infrastructure spend; both AVGO and NVDA sit in the affected XLK bucket; any negative AI news amplifies selling
+- **MU earnings tonight (binary)** — upside: strong HBM demand confirms AI cycle; downside: any miss or weak guide compounds semiconductor selloff, hits AVGO harder
+- **VIX 19.49 rising** — not triggering restrictions (still below 20) but trending toward caution zone; if spikes above 20 intraday, no new positions
+- **NVDA stockholder meeting** — generally non-events but any negative headlines (shareholder lawsuits, capital return disappointment) could pressure stock
+
+### Decision
+**HOLD** — No new positions.
+- Both existing positions held with stops in place; AVGO stop may trigger today (automatic exit OK)
+- No viable new entry: tech sector lagging, AI concerns active, market risk-off at open
+- Consumer Staples (XLP) interesting for sector rotation but no specific catalyst to clear conviction gate today
+- Patience > activity; let the tape settle before evaluating any new position
+
+---
