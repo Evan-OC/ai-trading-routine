@@ -712,3 +712,98 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-24 — Pre-Market Research
+
+### Account
+- Equity: $97,376.73 (live pull ✅)
+- Cash: $58,906.83 (60.5% of portfolio)
+- Buying power: $343,343.04 (4x margin available)
+- Daytrade count: 0
+- Open positions: AVGO 50 shares @ $382.96 avg ($19,265.25 market value, +$117.23 unrealized); NVDA 96 shares @ $201.83 avg ($19,222.07 market value, −$153.61 unrealized)
+- Open stops: AVGO trailing stop 10% (stop $373.17, HWM $414.63); NVDA trailing stop 10% (stop $192.59, HWM $213.99)
+- Day P&L: +$258.56 (+0.27% intraday vs yesterday close $97,118.17)
+- Phase P&L: −$2,623.27 (−2.62% from $100,000 starting capital)
+
+### Market Context
+- **WTI / Brent:** WTI ~$71.02 (−3.0%); Brent ~$74.73 (−3.05%) — lowest since before Feb 28 conflict start; Hormuz reopening advancing as US-Iran 60-day peace deal clock ticks; Iran waiving transit fees through Aug 17; Trump confirmed "no tolls or charges" for Hormuz passage ([CNBC](https://www.cnbc.com/2026/06/24/oil-prices-wti-brent-crude-trump-doj-gasoline-prices-strait-of-hormuz.html))
+- **S&P 500 futures / SPY:** SPY $736–737 intraday (+0.47% vs yesterday close $733.62); futures edged higher on Micron earnings optimism + oil slide; Nasdaq/QQQ +0.46% premarket; chip stocks bouncing after yesterday's Korea-led selloff ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-24-2026))
+- **VIX:** ~19.49 (prior close) — below 25 threshold; options sleeve technically permitted; elevated but no restrictions triggered ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Sector momentum YTD 2026:** Leading — Consumer Staples (XLP), Industrials (XLI), Materials (XLB), Technology (XLK ~+28% YTD); Lagging — Energy (XLE weakening on oil drop), Communications (XLC), Consumer Discretionary (XLY), Financials (XLF); NOTE: Technology sector has re-rated materially higher YTD — XLK ~+28% — changes sector gate status from LAGGING to LEADING for strategy purposes ([Morningstar/XLK](https://www.morningstar.com/etfs/arcx/xlk/performance))
+- **Today's catalysts:**
+  1. **Micron Technology (MU) Q3 FY26 earnings AC today** — consensus $35B rev / ~$19.72–20.57 EPS; options pricing ±13% move; HBM/AI memory demand is the key metric; key for NVDA/AVGO read-through; report due ~4 PM ET ([TheStreet](https://www.thestreet.com/investing/stocks/mu-micron-stock-q3-2026-earnings-high-bandwidth-memory), [MarketBeat](https://www.marketbeat.com/earnings/reports/2026-6-24-micron-technology-inc-stock/))
+  2. **Fed bank stress test results (4 PM ET)** — 32 large US banks evaluated; this year's results do NOT affect capital requirements (no change until 2027); low market impact expected ([Fed](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260609a.htm))
+  3. **May New Home Sales (10 AM ET)** — housing sector data; secondary mover
+  4. **BofA rate hike forecast (June 22 call)** — BofA now forecasts 3 Fed hikes in 2026 (Sep/Oct/Dec, +75bp total to 4.25–4.50%); inflation "unambiguously worse"; Warsh's hawkish tone driving repricing ([CNBC](https://www.cnbc.com/2026/06/22/bank-of-america-sees-3-fed-hikes-in-2026-inflation-unambiguously-worse.html))
+  5. **SK Hynix $30B US IPO plans** — adds supply to AI memory group; weighing on MU/NVDA sentiment ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-24-2026))
+  6. **NVDA annual shareholder meeting June 24** — venue for Jensen Huang commentary; watch for any forward-looking statements
+- **Earnings before open:** Paychex (PAYX), Jefferies Financial (JEF) — no major AI/tech catalysts before open
+- **Economic calendar:** May New Home Sales (10 AM ET); Fed Stress Test results (4 PM ET); May PCE/Core PCE THURSDAY June 25 — next major macro event
+- **Oil / geopolitical:** US-Iran 60-day peace deal signed June 17; Hormuz traffic recovering (55 ships/day reported Jun 21 by US CENTCOM); Iran briefly re-closed Strait June 20 on ceasefire-violation claims (denied by US); situation volatile but trending toward normalization ([Wikipedia](https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire), [NPR](https://www.npr.org/2026/06/18/nx-s1-5863517/trump-iran-deal-blockade-strait-hormuz))
+
+### Held Positions — Status Check
+
+**AVGO (50 shares @ $382.96, currently $385.305):**
+- Unrealized: +$117.23 (+0.61%) — nearly breakeven
+- Trailing stop: $373.17 (10%), HWM $414.63
+- Next earnings: September 3, 2026 (confirmed via MarketBeat) — 71 days away; well clear of any pre-earnings window
+- AVGO Q2 FY26 (reported June 3): EPS $2.44 beat ($2.32 est); Rev $22.19B beat; AI revenue $10.8B (+143% YoY); Q3 AI chip forecast $16B below $17.2B analyst est → stock sank 12% post-print; since recovered partially
+- Today: Bernstein called NVDA/AVGO "absurdly cheap"; JPMorgan reiterated bullish; stock bouncing with semis today ([CNBC](https://www.cnbc.com/2026/06/03/broadcom-avgo-earnings-report-q2-2026.html), [heygotrade](https://www.heygotrade.com/en/blog/broadcom-avgo-stock-2026/))
+- Dividend: $0.65/share record date June 22; payable June 30 — small dividend credit incoming
+- Thesis check: AVGO is in a pullback-in-uptrend (above 200-MA $361, below 50-MA $413); RSI 44.9 (neutral); AI infrastructure thesis intact; hold with stop
+
+**NVDA (96 shares @ $201.83, currently $200.23):**
+- Unrealized: −$153.61 (−0.79%) — barely underwater; stop at $192.59
+- Trailing stop: $192.59 (10%), HWM $213.99; current price $200.23 is 3.9% above stop
+- Next earnings: August 26, 2026 (confirmed via MarketBeat) — 63 days away; pre-earnings window would begin ~Aug 19
+- Korea-led chip selloff June 23 dragged NVDA −4% to ~$189 intraday before recovering above $200; stock stalled at $200 resistance
+- NVDA H200 China shipments: some shipments likely underway but no confirmed order data; thesis intact (agentic AI demand acceleration, $80B buyback, Q2 guide $89–93B)
+- NVDA annual shareholder meeting June 24 — possible catalytic commentary from Jensen Huang
+- Today: slightly positive intraday (+0.10%); Micron AC is a key read-through for memory/AI complex
+- Thesis check: NVDA in pullback-in-uptrend (above 200-MA $190.39, below 50-MA $210.25); RSI 42.5 (neutral, drifting lower); hold with stop; stop at $192.59 gives $7.64/share cushion from current $200.23
+- Concern: Prediction markets give only 46% chance NVDA closes above $200 by month-end; insiders net selling across 9 recent transactions; watch closely
+
+### Trade Ideas
+
+1. **MU (Micron) — AI memory post-earnings bounce [WATCH ONLY — NOT yet held]**
+   - Catalyst: Q3 AC today; HBM sold out at premium pricing; AI data center memory demand structural; options pricing ±13% move
+   - Entry: DO NOT enter before earnings — IV elevated; watch for post-earnings reaction pre-market tomorrow
+   - If beat + positive guide: assess VWAP entry tomorrow morning; Technology sector now LEADING (~+28% YTD)
+   - Stop: −10% trailing GTC
+   - Target: +15–20%
+   - Gate: Catalyst ✓ | Sector = Technology (XLK, NOW LEADING based on ~+28% YTD) ✓ | Options: IV will be extreme immediately post-print (days to normalize) — stock-sleeve only for now
+   - Action: **WATCH** — do NOT pre-position; assess tomorrow pre-market based on actual print
+
+2. **Add to NVDA — if $200 holds and Micron prints well [CONDITIONAL]**
+   - Catalyst: Micron beat → AI memory demand confirmed → NVDA demand read-through positive; shareholder meeting today
+   - Entry: Only if NVDA holds above $200 on confirmed volume after Micron print; add ≤$5k (small add, within sleeve)
+   - Stop: Existing trailing stop $192.59 covers; new add shares at same stop level
+   - Constraint: Max 20% position size → current $19,222 = 19.7% of $97,376 → essentially at cap already; no add unless portfolio grows
+   - Gate: Position size constraint FAILS at current equity — cannot meaningfully add without breaching 20% cap
+   - Action: **HOLD current position** — already at position cap; no add today
+
+3. **GE Aerospace (GEV) or CAT — Industrials [LONGER-TERM WATCH]**
+   - Catalyst: Industrials sector (XLI) YTD leading; defense/aerospace/infrastructure spending sustained; oil price drop reduces input cost tailwinds for materials but industrials thesis standalone
+   - Action: **WATCH** — no immediate catalyst today; revisit when cash is deployed intelligently after confirming current book direction
+
+### Risk Factors
+- **BofA 3 Fed rate hikes (Sep/Oct/Dec 2026, +75bp)** — structural equity headwind; compresses multiples on growth names (NVDA/AVGO directly affected); 30Y still elevated; this is the #1 macro risk
+- **VIX at 19.49** — elevated but below 25; approaching the zone where new options become uncomfortable; watch closely
+- **NVDA at $200 support — fragile** — stock touched $189 intraday yesterday; if Micron disappoints AC today, NVDA could break below $192.59 stop; trailing stop would fire and we'd exit at a loss
+- **Oil crash and sector rotation** — energy now effectively dead as a leading sector; oil at $71 WTI is below pre-war levels; no energy exposure (correct)
+- **Hormuz ceasefire fragility** — Iran briefly re-closed June 20; 60-day deal runs through ~Aug 17; any re-escalation would spike oil and VIX sharply
+- **SK Hynix US IPO ($30B)** — massive supply addition to AI memory complex; near-term overhang on MU/NVDA sentiment
+- **AVGO 50-day MA drag** — trading $85 below its 50-MA ($413); sustained underperformance could tighten stop before target
+- **Insider selling at NVDA** — 9 consecutive net-sell transactions; unusual given stock still near $200
+
+### Decision
+**HOLD** — Maintain AVGO and NVDA with existing stops. No new positions today.
+
+- Micron AC tonight is a binary event for the entire AI memory complex — entering MU or adding to NVDA before the print violates the IV/binary-event discipline
+- NVDA position size is effectively at the 20% cap — no room to add without growing portfolio value first
+- Rate hike repricing (BofA +75bp) is a new structural headwind not fully discounted — avoid adding exposure into this
+- AVGO thesis intact but recovering from post-earnings gap-down; hold with stop; dividend $0.65 June 30 is a small positive
+- Next major catalyst: May PCE Thursday June 25 (key for rate-path read); Micron tonight is the near-term binary
+- **Tomorrow priority:** Assess Micron print → if strong beat + positive HBM guide → MU becomes top watchlist entry candidate; check XLK sector status confirms leading tier; reassess NVDA stop tightening if $210 target in sight
