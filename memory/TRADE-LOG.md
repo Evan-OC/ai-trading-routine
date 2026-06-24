@@ -82,4 +82,16 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 |--------|--------|-------|-------|---------|----------------|------|
 | —      | —      | —     | —     | —       | —              | —    |
 
+---
+
+### Jun 24 — EOD Snapshot (Day 32, Wednesday)
+**Portfolio:** $97,502.19 | **Cash:** $58,906.83 (60.4%) | **Day P&L:** +$384.02 (+0.40%) | **Phase P&L:** −$2,497.81 (−2.50%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 50 | $382.96 | $387.43 | +1.91% | +$223.48 (+1.17%) | $373.17 |
+| NVDA | 96 | $201.83 | $200.08 | +0.02% | −$168.00 (−0.87%) | $192.59 |
+
+**Notes:** Day 32 (Wed Jun 24). Portfolio gained +$384.02 (+0.40%), beating SPY (−0.04%) by 44 basis points. AVGO rebounded +1.91% as the chip sector bounced after Tuesday's 7% SMH selloff; AVGO Q2 earnings (June 3) beat on revenue but disappointed on Q3 AI-semi revenue guidance ($16B vs $17B+ buy-side whisper), weighing on the stock from its HWM of $414.63 down to $387.43 today. NVDA flat (+0.02%) on annual stockholder meeting day; Blackwell/Vera ramp was the focus. No trades today. Both 10% trailing stops in place: AVGO at $373.17 (HWM $414.63, 3.7% buffer from close), NVDA at $192.59 (HWM $213.99, 3.7% buffer). Portfolio is −2.50% since launch vs SPY +0.24%; trailing by 2.74 points. Note: TRADE-LOG was not updated May 21–Jun 23 due to routine gaps; yesterday's equity figure sourced from Alpaca last_equity ($97,118.17). Micron (MU) earnings reported after today's close — chip sector reaction Thursday will set tone for both positions.
+
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
