@@ -712,3 +712,89 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-25 — Pre-Market Research (Day ?, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $97,226.17 |
+| Cash | $58,906.83 (60.6%) |
+| Buying Power | $342,921.47 (4x margin) |
+| Open Positions | 2 (NVDA 96sh, AVGO 50sh) |
+| Open Orders | 2 (trailing stops GTC on both) |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Positions
+| Ticker | Shares | Entry | Current | P&L $ | P&L % | Trail Stop | HWM |
+|--------|--------|-------|---------|-------|-------|------------|-----|
+| NVDA | 96 | $201.83 | $198.88 | −$283 | −1.5% | $192.591 | $213.99 |
+| AVGO | 50 | $382.96 | $384.17 | +$60 | +0.3% | $373.167 | $414.63 |
+
+### Market Context
+- **WTI / Brent:** WTI ~$69.42 (−1.31%); Brent ~$73.43 — both down sharply as Hormuz reopens and ceasefire holds; oil at multi-month lows ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [Investing.com](https://www.investing.com/commodities/brent-oil))
+- **S&P 500 / SPY:** SPY ~$737.76 (+0.60% today); prior close $733.32; Micron-led AI rally driving gains ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-25-2026))
+- **VIX:** 18.24 (−6.41%, range 18.04–20.34) — below 25 threshold; options sleeve permitted ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **May PCE (released today):** 4.1% YoY (highest since Apr 2023); Core PCE 3.4% YoY (vs 3.3% forecast) — hot print; energy-driven inflation; Warsh vowed to hit 2% target ([CBS News](https://www.cbsnews.com/news/pce-report-report-may-2026-federal-reserve-inflation/), [CNBC](https://www.cnbc.com/2026/06/25/pce-inflation-report-may-2026-.html))
+  2. **Micron (MU) blowout AC June 24:** Revenue $35B+ beat (+279% YoY); EPS $20.28 beat; 2026 HBM supply fully sold out; MU +17% premarket to ~$1,420; AI memory trade reignited ([Investing.com](https://www.investing.com/news/earnings/micron-posts-record-profit-as-ai-memory-demand-fuels-explosive-growth-4758914))
+  3. **Iran-US ceasefire:** MOU signed June 17; 60-day extension to finalize. Hormuz reopened — vessels transiting normally (~23 ships past 24h). Iran previously threatened re-closure June 20 (cited Israeli violations) but US Central Command said shipping normal. Deal fragile but holding. ([NPR](https://www.npr.org/2026/06/15/nx-s1-5858590/us-iran-deal-updates), [CNN](https://www.cnn.com/2026/06/23/world/live-news/iran-war-trump-lebanon-israel))
+- **Earnings before open:** ~33 reports scheduled; no major macro-relevant names identified BMO today; Micron was the marquee (reported AC June 24) ([EarningsWhispers](https://www.earningswhispers.com/calendar))
+- **Economic calendar:** May PCE (8:30 AM ET, released today) — primary event; no FOMC meeting; next FOMC TBD; next NFP not until early July
+- **Sector momentum YTD:**
+  - Leading: Industrials (XLI), Materials (XLB), Consumer Staples (XLP), Energy (XLE — threatened by oil collapse)
+  - Lagging: Technology (XLK), Communications (XLC), Consumer Discretionary (XLY), Financials (XLF)
+  - Note: XLK up +27% over last 3 months — re-rating underway but not yet in leading tier by strategy rules; Micron print could accelerate re-rating
+- **Next earnings dates:**
+  - NVDA: August 26, 2026 (AC) — 62 days away; clear of 5-day pre-earnings window
+  - AVGO: September 3, 2026 (AC) — 70 days away; clear of 5-day pre-earnings window
+
+### Held Ticker Notes
+- **NVDA ($198.88):** In pullback-in-uptrend. Sitting −1.5% from entry. Below 50-day MA ($210.28), above 200-day MA ($190.54). Trail stop at $192.591 (HWM $213.99) — only $6.29 (3.2%) below current price. RSI 42 (neutral). Micron's blowout AI-memory print is a positive read-across — AI capex intact. Next earnings Aug 26 AC (62 days — no option blackout issues). Risk: if dips to $192–193, trail fires. Stop not yet tightenable (not at +15%/+20% profit target).
+- **AVGO ($384.17):** In pullback-in-uptrend. Tiny +0.3% gain from entry. Below 50-day MA ($412.67), above 200-day MA ($361.19). Trail stop at $373.167 (HWM $414.63) — $11 (2.9%) below current. RSI 45 (neutral). Next earnings Sep 3 AC (70 days — clear). Stop not tightenable at current level.
+
+### Trade Ideas
+1. **MU (Micron) — AI memory / HBM4 blowout [NEW, WATCH]**
+   - Catalyst: AC June 24 blowout ($35B+ rev, 2026 HBM supply sold out, HBM4 ramping for NVDA Vera Rubin); MU +17% premarket; AI memory infrastructure trade confirmed; Technology sector potentially re-rating
+   - Entry: VWAP retest after gap open at $1,420+ — do NOT chase first-minute spike; wait 30-min tape confirmation
+   - Stop: −10% trailing GTC
+   - Target: +15–20% on AI memory supercycle continuation
+   - Gate: Catalyst ✓ | Sector = XLK Technology — **LAGGING per strategy rules ✗** (though +27% last 3 months, re-rating in progress) | IV rank: unknown — check at open | R:R: TBD at open price
+   - Action: **WATCH** — XLK still classified lagging; sector gate fails under current rules; monitor for sector re-rating over next 1–2 sessions; do not chase gap open
+   - Risk: PCE hot (4.1%) = rate-hike fear headwind; MU already +325% YTD; 17% gap = momentum trap if chased
+
+2. **CAT (Caterpillar) — Industrials / AI infrastructure [NEW, WATCH]**
+   - Catalyst: Industrials = leading sector YTD; AI data center buildout + power grid construction; mentioned as top Industrials contributor; oil drop reduces input costs for construction equipment
+   - Entry: Any pullback to 50-day MA support; need live price and gate check
+   - Stop: −10% trailing GTC
+   - Target: +15–20%
+   - Gate: Sector = Industrials ✓ (leading) | Catalyst: need named event | R:R: TBD
+   - Action: **WATCH** — secondary priority; no immediate catalyst named; revisit when Industrials sector has a named near-term driver
+
+3. **LIN (Linde) — Materials / AI infrastructure copper/gas [NEW, WATCH]**
+   - Catalyst: Materials = leading sector YTD; AI data center demand for industrial gases (cooling, manufacturing); top Materials market cap per Morningstar; oil drop helps cost structure
+   - Entry: Need live price and full gate check
+   - Stop: −10% trailing GTC
+   - Target: +15–20%
+   - Gate: Sector = Materials ✓ (leading) | Catalyst: need specific named event | R:R: TBD
+   - Action: **WATCH** — tertiary priority; sector is right, catalyst needs sharpening
+
+### Risk Factors
+- **PCE 4.1% YoY — highest since Apr 2023:** Rate-hike probability rising; Warsh hawkish; 30Y already at 5.198% prior session; compresses all equity multiples; bad for growth/tech
+- **NVDA trail stop proximity:** Current $198.88 vs stop $192.591 = only $6.29 buffer; any $7 down move fires the stop; do NOT lower the stop
+- **AVGO trail stop proximity:** Current $384.17 vs stop $373.167 = $11 buffer; comparable risk
+- **MU momentum trap risk:** +17% gap on an already +325% YTD name = classic exhaustion setup if chased; institutional sell-the-news possible
+- **Technology sector still LAGGING per rules:** XLK up 27% last 3 months suggests re-rating underway but strategy rules haven't formally updated; no XLK-sector stock buys today
+- **Hormuz / ceasefire fragility:** Iran threatened re-closure June 20 (cited Israeli violations); deal is 60-day extension not final peace; any breakdown = oil spike = inflation spike
+- **Hot PCE + AI rally = mixed tape:** Positive (MU earnings, AI spend) vs negative (inflation, rate risk) signals; unclear direction argues for patience
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA and AVGO: hold; trail stops in place; stop proximity is the primary management concern — no action unless stop triggers or profit targets hit (+15% = tighten to 7% trail)
+- MU: compelling catalyst but XLK sector gate fails; chasing a 17% gap is momentum-trap risk; watch for retest over next 1–2 sessions if XLK re-rates into leading tier
+- CAT/LIN: sector is right, catalysts not sharp enough today; patience > activity
+- PCE hot print + rate-hike fear = wrong environment for initiating risk; hold cash, let existing positions breathe
+- 60.6% cash = dry powder preserved; wait for higher-conviction setup in a leading sector with named catalyst
