@@ -712,3 +712,37 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+> **NOTE — RESEARCH-LOG GAP (May 22 – June 24):** Pre-market research entries were not written for sessions May 22 – June 24. Five trades were executed during this period (see TRADE-LOG for full history). Reconstructed midday addendum for June 25 below.
+
+---
+
+## 2026-06-25 — Midday Addendum
+
+### Account (at midday)
+- Equity: $96,044.08 | Cash: $96,044.08 (100%) | Open positions: 0 | Open orders: 0
+- Day P&L: -$1,070.25 (-1.10%) vs yesterday close $97,114.33
+
+### Market Context (midday, ~1:00 PM ET)
+- **SPY:** $733.85 (+0.07% intraday vs $733.32 prior close); since launch (May 7 $731.53): +0.32%
+- **Sector:** Technology (XLK) in broad selloff; global AI/semiconductor rout in progress
+
+### Events Driving Today's Stop-Outs
+1. **Broadcom (AVGO) Q3 guidance miss:** AI chip revenue guide $16B vs $17.2B expected → triggered sector-wide selloff. AVGO down ~12–14% from recent highs.
+2. **Global semiconductor rout:** $1.3T in value wiped from chip/AI stocks; South Korea Kospi -10% overnight; SK Hynix and Samsung each down 12%+. Intel -6–7%, AMD -6%, Micron -8.5%, NVDA -5–6%.
+3. **Fed hawkish signals:** Rate headwind + crowded AI trade positioning unwind accelerated the move.
+
+### Actions Taken
+- **AVGO r2 trailing stop fired 9:55 AM ET:** 50 shares sold at $373.02 (HWM $414.63). Realized loss -$496.92.
+- **NVDA r2 trailing stop fired 9:59 AM ET:** 96 shares sold at $192.56 (HWM $213.99). Realized loss -$889.54.
+- Portfolio is now 100% cash.
+
+### Strategy Notes
+- Technology sector has produced **four consecutive losses** (NVDA r1, AVGO r1, NVDA r2, AVGO r2). Hard pause on XLK — no new Tech entries.
+- The two-failure sector rule was violated when NVDA r2 and AVGO r2 were opened after NVDA r1 + AVGO r1 had already failed. Approximately $1,386 in avoidable losses resulted.
+- All open name ideas from May research (CVX, DE, FCX) remain paused or invalidated. Fresh watchlist needed.
+
+### Decision
+**HOLD — 100% cash. No new entries. Friday weekly review will reset the watchlist and address strategy violations.**
