@@ -83,3 +83,17 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | —      | —      | —     | —     | —       | —              | —    |
 
 **Notes:** Day 9 (Wed May 20, Week 2). Alpaca 403 block persists — 6th consecutive trading day with all endpoints (account, positions, orders) unreachable from this host. Trades today: none. Trades this week (Mon–Wed): none. Portfolio assumed unchanged at $100,000.00 starting capital. Zero trading activity since launch (9 trading days). IP whitelist or host migration now critical — opportunity cost mounting with market trending upward.
+
+---
+
+### June 25 — Pre-Market Snapshot (2026-06-25, pre-open)
+**Portfolio:** $97,536.29 | **Cash:** $58,906.83 (60.4%) | **Day P&L (intraday):** +$421.96 (+0.43%) | **Phase P&L:** -$2,463.71 (-2.46%)
+
+> **⚠️ Log reconstruction:** No TRADE-LOG entries exist for 2026-05-21 through 2026-06-24. Positions were established in early June (NVDA trailing stop created 2026-06-11, AVGO trailing stop created 2026-06-12) but prior research and EOD routines did not commit/push memory file changes. Reconstructing current state from live Alpaca API.
+
+| Ticker | Shares | Avg Entry | Pre-Mkt Price | Unrealized P&L | % Portfolio | Stop | HWM |
+|--------|--------|-----------|---------------|----------------|-------------|------|-----|
+| AVGO | 50 | $382.96 | $386.54 | +$179.19 (+0.94%) | 19.6% | $373.17 (10% GTC trail) | $414.63 |
+| NVDA | 96 | $201.83 | $201.07 | -$73.43 (-0.38%) | 19.9% | $192.59 (10% GTC trail) | $213.99 |
+
+**Notes:** Both positions near 20% sleeve cap; no new adds without a close below the cap. Micron Q3 blowout (+17% premarket) is a positive sector signal for both holdings. PCE data at 8:30 AM ET is the key risk event for the session. Decision: HOLD all, watch MU for VWAP retest entry post-PCE.

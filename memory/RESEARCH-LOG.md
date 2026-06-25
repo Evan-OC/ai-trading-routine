@@ -712,3 +712,77 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-25 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $97,536.29 | **Cash:** $58,906.83 (60.4%) | **Long market value:** $38,629.46
+- **Buying power:** $343,789.81 (margin) / $78,221.55 (non-marginable)
+- **Yesterday close equity (last_equity):** $97,114.33 | **Intraday pre-market:** +$421.96 (+0.43%)
+- **Since launch:** -$2,463.71 (-2.46%) vs $100,000 starting capital (Day 0: 2026-05-07)
+- **Positions:** 2 open | **Open orders:** 2 GTC trailing stops | **Daytrade count:** 0
+- **⚠️ Log gap:** RESEARCH-LOG and TRADE-LOG have no entries from 2026-05-21 to 2026-06-24. Positions were established in June but no written audit trail in memory files (prior sessions not committed/pushed).
+
+### Open Positions (pre-market 2026-06-25)
+| Ticker | Shares | Avg Entry | Pre-Mkt | Unrealized P&L | % of Portfolio | Trailing Stop | HWM |
+|--------|--------|-----------|---------|----------------|----------------|---------------|-----|
+| AVGO | 50 | $382.96 | $386.54 | +$179.19 (+0.94%) | 19.6% | $373.17 (10%) | $414.63 |
+| NVDA | 96 | $201.83 | $201.07 | -$73.43 (-0.38%) | 19.9% | $192.59 (10%) | $213.99 |
+
+### Market Context
+- **WTI oil:** $69.42/bbl (−1.31%) — US-Iran ceasefire progress; Hormuz reopening; 4-day losing streak; supply outlook improving ([FXDailyReport](https://fxdailyreport.com/wti-crude-oil-price-analysis-for-june-25-2026/))
+- **S&P 500 futures:** +0.79% premarket — Micron Q3 blowout driving AI/semiconductor rally; Polymarket 97% probability opens higher ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-25-2026))
+- **VIX:** 18.24 (−6.41% from prior close) — normal 15-20 range; options sleeve permitted; watch PCE reaction
+- **PCE inflation (8:30 AM ET today):** Wells Fargo forecast: +0.5% MoM, +4.1% YoY; Core +0.3% MoM, +3.4% YoY — elevated; hot print = risk-off catalyst ([Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar))
+- **Micron Technology (MU):** Q3 FY2026 blowout post-close June 24; MU +17-18% premarket; AI data center memory (HBM) demand surging; direct positive read-through for AVGO and NVDA ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-25-2026))
+- **Fed:** BofA forecasting 3 rate hikes in 2026 under Chair Warsh (Sep, Oct, Dec); hawkish backdrop compresses multiples
+- **Sector momentum YTD (as of 2026-06-19):**
+  - Semiconductors (SOXX proxy): ~+90% YTD — AI-driven dominant leader
+  - Energy (XLE): +22% YTD — declining on Iran deal ($69 WTI); Energy thesis weakening
+  - S&P 500: +15.2% YTD
+  - Industrials (XLI): +2.5% YTD
+  - Technology broad (XLK): +3% YTD (dragged by non-semi names)
+  - Consumer Staples (XLP): -3.1% YTD — major shift from May leadership
+  - Materials (XLB): -2.5% YTD
+
+### Held Ticker Research
+**AVGO — signals 2026-06-24:** last $382.06, MA50 $412.60, MA200 $360.99, trend pullback_in_uptrend, RSI 44.1 (neutral), ATR $19.94 (5.22%), vol_ratio 0.97×
+- Q2 FY2026 (reported June 3): AI revenue $10.8B (+143% YoY), total rev $22.2B; stock −14% post-earnings (guidance miss on 2027+); analyst consensus Strong Buy, target $523.84
+- New custom chip "Jalapeño" co-developed with OpenAI; Q3 AI rev expected to triple to $16B
+- **Next earnings:** Q3 FY2026 ~early September 2026 (~75 days) — no near-term event risk
+
+**NVDA — signals 2026-06-24:** last $198.94, MA50 $210.22, MA200 $190.39, trend pullback_in_uptrend, RSI 41.7 (neutral), ATR $7.35 (3.69%), vol_ratio 0.68×
+- June 24: −4.1%; YTD +7.3% (lagging SOXX's ~+90%); P/E 19.34; FCF $195B projected 2026; Vera Rubin chips later 2026
+- **Next earnings:** Q2 FY2027 ~mid-August 2026 (~52 days) — no options premium within 5 days of that date
+- Micron HBM demand surge = bullish read-through for NVDA AI compute
+
+**MU — signals 2026-06-24:** last $1,047.92 (pre-earnings close), MA50 $773.67, MA200 $415.44, trend strong_uptrend, RSI 56.8 (bullish_momentum), ATR $86.38 (8.24%), vol_ratio 1.19×
+- Q3 FY2026 blowout (reported after June 24 close); +17-18% premarket (~$1,232 indicated)
+- **Next earnings:** Q4 FY2026 ~late September 2026 (~95 days)
+
+### Trade Ideas
+
+1. **AVGO — HOLD existing position** — Catalyst: Micron blowout = AI semiconductor demand surge; AVGO AI thesis (custom chips, networking) intact; pre-market +1.2%; no add (at 19.6% limit); trailing stop $373.17 in place
+
+2. **NVDA — HOLD existing position** — Catalyst: Micron HBM demand = bullish read-through; Vera Rubin cycle upcoming; pre-market +1.0%; no add (at 19.9% limit); trailing stop $192.59 in place; below 50-day MA ($210.22), recovery pending
+
+3. **MU — WATCH ONLY; no chase** — Q3 blowout confirmed, AI memory demand surging, strong uptrend; but DO NOT enter on +17% gap open; wait for VWAP retest post-PCE in first 30-60 min; if holds VWAP with above-normal volume, could be valid entry at ~$1,235-1,250 (≤20% position, ≤$19.5k)
+
+### Risk Factors
+- **PCE at 8:30 AM:** +0.5% MoM / +4.1% YoY (hot) forecast — biggest risk; could erase entire pre-market rally
+- **MU gap fade:** Post-earnings +17% gaps in semis often retrace 50%+ intraday; do not chase open
+- **Both holdings below 50-day MA:** AVGO ($382 vs MA50 $412.60) and NVDA ($199 vs MA50 $210.22) — recovery requires AI narrative to hold
+- **Fed hawkishness (3 hikes 2026):** Compresses multiples; structural headwind for high-growth semis
+- **SOXX vs S&P divergence (+90% vs +15.2%):** Elevated valuation risk; any AI narrative stumble = sharp semiconductor drawdown
+- **Log gap risk:** Missing 25 days of audit trail; unclear if all position rationale was properly gated
+
+### Decision
+**HOLD — Wait for PCE print at 8:30 AM before any action.**
+
+- **AVGO:** Hold, stop at $373.17. Micron catalyst = positive. No add (near 20% limit).
+- **NVDA:** Hold, stop at $192.59. Micron read-through = positive. No add (near 20% limit).
+- **MU:** Watch only. No gap chase. Reassess VWAP retest post-PCE if thesis holds.
+- **No new positions** until PCE reaction clears.
+- **60% cash** is dry powder; deploy only on high-conviction post-PCE setups.
