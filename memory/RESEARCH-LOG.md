@@ -712,3 +712,74 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-26 — Pre-Market Research
+
+### Account Snapshot
+- **Equity:** $96,044.04 | **Cash:** $96,044.04 (100%) | **Buying Power:** $384,176 (4× margin) / $96,044 (cash)
+- **Positions:** None | **Open Orders:** None | **Daytrade Count:** 0
+- **Context:** Both NVDA and AVGO 10% trailing stops triggered Jun 25 (yesterday); fully in cash. 5 trades since launch, 5 losses; stops worked correctly but no sustained winner yet.
+
+### Market Context
+- **WTI / Brent:** WTI $70.14/bbl | Brent $74.43/bbl — both declining; Iran peace deal progress reducing Hormuz risk; oil has been pressured all week. [Trading Economics](https://tradingeconomics.com/commodity/crude-oil)
+- **S&P 500 futures (premarket):** S&P −0.37%, Nasdaq 100 −0.89%, Dow +0.21% — tech-led weakness; global memory chip selloff (Samsung, SK Hynix down) pressuring NVDA/AMD/MU ecosystem; AI data center cost concerns resurfacing. [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-26-2026), [Investing.com](https://www.investing.com/indices/us-spx-500-futures)
+- **VIX:** 18.68 (+0.27%) — moderate; well below 25 threshold; no VIX-triggered restrictions active. [CBOE via Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/)
+- **Today's catalysts:**
+  1. **University of Michigan Sentiment (Final June reading)** — minor consumer confidence data; minimal market impact expected
+  2. **PCE (released yesterday Jun 25):** May PCE +0.5% MoM / Core PCE +0.3% MoM (3.4% YoY) — hotter than expected; reinforces hawkish Fed stance. [BEA](https://www.bea.gov/data/personal-consumption-expenditures-price-index)
+  3. **FOMC context:** Benchmark rate held at 3.50–3.75%; dot plots show 9 of 19 officials projecting further hikes in 2026; structural headwind for equity multiples
+  4. **NKE earnings:** June 30 after close — within 5-day pre-earnings window; NO options premium on NKE permitted per strategy rules
+  5. **Memory chip selloff:** Samsung, SK Hynix weak; AI data center cost concerns dragging XLK broadly
+  6. **Quarter-end (Jun 30):** Next week = Q2 close; institutional rebalancing / window dressing expected; unusual price action possible
+- **Sector momentum (approximate YTD 2026):**
+  - Leading: XLI (Industrials) ~+14%, XLB (Materials) ~+9%, XLP (Staples) ~+6%
+  - Middle: S&P 500 ~+4%, XLF (Financials) ~+4%, XLK (Tech) ~+6% YTD but momentum fading this month
+  - Lagging/declining: XLE (Energy) ~+2% (Iran deal risk); weakest recent momentum
+  - Sources: [Seeking Alpha 2026 sector analysis](https://seekingalpha.com/article/4854947-my-s-and-p-500-prediction-on-sector-out-performers-and-laggards-in-2026), [Investing.com sector rotation](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903)
+
+### Trade Ideas
+
+**1. DE (Deere & Company) — Industrials — WATCH / NOT BUYING TODAY**
+- **Catalyst:** Q2 FY26 massive beat May 21 (EPS $6.55 vs $5.74 est +14.1%; Rev $13.4B vs $11.4B est +17%); Construction & Forestry +29% YoY; FY2026 net income guide $4.5–5.0B raised; dividend $1.62/share (record Jun 30, pay Aug 10); Industrials = leading sector YTD
+- **Signal data:**
+  - Price: $631.00 | Trend: strong_uptrend | MA-50: $574 | MA-200: $530
+  - RSI: 70.3 (overbought — do NOT chase) | 52w range: 82.1% (near 1-year high $673.87)
+  - ATR: $16.93/±2.68% | Volume ratio: 0.95× (about-normal)
+  - **Next earnings: ~Aug 13–20, 2026** (no earnings risk in typical hold window)
+- **Entry condition:** Only buy on pullback to ~$595–610; for 2:1 R:R vs $673 target, need entry ≤ ~$560 → requires significant correction
+- **Entry:** Wait for pullback; current RSI 70.3 = overbought; do NOT buy today
+- **Stop:** 10% trailing GTC on any eventual fill
+- **Target:** $673 (52-week high $673.87)
+- **R:R at current $631:** +6.7% target / 10% stop = 0.67:1 → does NOT clear the 2:1 gate
+- **Action:** WATCH — do not buy today; wait for RSI to normalize and price to pull back toward 50-day MA ($574) range for a 2:1 R:R setup
+
+**2. WMT (Walmart) — Consumer Staples — AVOID**
+- **Signal data:**
+  - Price: $115.78 | Trend: weakening | MA-50: $124.42 | MA-200: $116.81
+  - RSI: 37.6 (neutral, downward bias) | 52w range: 52.7% (mid range)
+  - ATR: $2.73/±2.36% | Volume ratio: 0.80× (below-normal)
+  - **Next earnings: Aug 20, 2026**
+- **Context:** Stock fell from $132 post-Q1 FY27 beat (May 21) to $115.78 today (−12.3%) due to light Q2 guidance; now below 50-day MA ($124.42) → weakening trend gate FAILS
+- **Action:** AVOID — trend gate fails; no fresh catalyst; revisit only if price reclaims 50-day MA ($124)
+
+**3. Industrials/Materials sector scan (no specific signal data today)**
+- XLI and XLB remain leading sectors YTD; potential names to research next session: CAT (Caterpillar), ETN (Eaton Corp), LIN (Linde plc)
+- No signal data pulled today; these are watchlist additions for next pre-market scan
+
+### Risk Factors
+- **Fed hawkishness + hot PCE:** PCE +0.5% MoM yesterday; dot plots show potential hikes; higher-for-longer compresses equity multiples
+- **Memory chip selloff:** Samsung/SK Hynix weakness dragging entire XLK; AI data center cost concerns resurfacing; we exited NVDA and AVGO correctly yesterday but the sector headwind continues
+- **Iran peace deal binary:** If Hormuz fully reopens, XLE flash-crashes further; no energy longs on watchlist (correct positioning)
+- **Consecutive losses (5 of 5 since launch):** Stops all worked correctly, but no sustained winner yet; psychological pressure to "do something" — resist; conviction gate rules
+- **Overbought conditions in leading names:** DE RSI 70.3; the best idea in the best sector is extended; no high-conviction entry available today
+- **Quarter-end window dressing (Jun 30 next week):** Institutional rebalancing may cause unusual price action in both winners and losers; risk-off tendency on Fridays before a holiday-shortened week
+
+### Decision
+**HOLD — No new positions today.**
+- DE: Best-in-class setup but RSI overbought and R:R doesn't clear the 2:1 gate at current prices ($631); wait for meaningful pullback toward 50-day MA ($574)
+- WMT: Weakening trend; gate fails on price action; avoid
+- No other specific ideas at conviction threshold today
+- Priority next session: Pull signals on CAT, ETN, LIN for fresh Industrials/Materials names; reassess DE on any pullback; watch for sector rotation around quarter-end
+- Note: Friday + end-of-Q2 = lower conviction day; patience > activity
