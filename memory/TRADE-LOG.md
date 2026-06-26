@@ -95,3 +95,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jun 26 — EOD Snapshot (Day 34, Friday)
+**Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$3,956 (−3.96%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** All cash, no positions. No trades today. SPY fell −0.54% today (Jun 25 close $733.33 → Jun 26 close $729.35); we held cash and outperformed by +0.54 pts today. SPY since launch (May 7 $731.53 → $729.35): −0.30%; we're behind by −3.66 pts since launch. Week ends with 2 trades (both stop-outs on Jun 25: NVDA and AVGO). Portfolio flat in cash waiting for high-conviction setup in leading sectors (XLI, XLB, XLP). XLK sector gate still fails for tech re-entry. No new research log for today — watchlist unchanged from prior session. Phase loss: −$3,956 (−3.96%) across 34 trading days; 5 total completed trades, all losses via trailing stops. Strategy functioning correctly — stops limiting downside; need a sustained winner.
