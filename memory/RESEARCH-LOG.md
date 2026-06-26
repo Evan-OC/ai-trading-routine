@@ -712,3 +712,71 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-26 — Pre-Market Research (Day 34, Friday)
+
+### Account
+- Equity: $96,044.04 | Cash: $96,044.04 (100%) | Buying Power: $384,176.16
+- Open Positions: 0 | Open Orders: 0 | Daytrade Count: 0
+- Phase P&L: −$3,956 (−3.96% vs $100k launch capital)
+
+### Market Context
+- WTI / Brent: WTI ~$70.14 (−3.8% recent session), Brent ~$74.43 — Strait of Hormuz partially reopening; tanker traffic resuming; JPMorgan lowered Brent end-2026 forecast to $64/bbl; fear premium deflating sharply from $107+ peak
+- S&P 500 futures: ES −0.37% premarket — global tech sell-off; South Korea KOSPI circuit breaker triggered on margin calls (−8%); Asia contagion rippling; Nasdaq futures −0.5% to −0.6%
+- VIX: 18.68 (+0.27%) — below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- SPY: last_price $728.73; prior close $733.33; trend=pullback_in_uptrend (below 50-MA $734.30, above 200-MA $690.51); RSI 42.9 (neutral); SPY intraday −0.63%; SPY since launch (May 7 close $731.53): −0.38%
+- PCE inflation (May 2026): +4.10% YoY (up from +3.80% in April) — sticky inflation; Warsh-era Fed hawkish; no rate cuts in 2026
+- Sector momentum YTD: Leading — XLI (+26.69%), XLB (Materials +20%+), XLP (Consumer Staples); XLE (Energy +29% YTD but weakening — oil down −34% from $107 peak, Hormuz reopening); Lagging — XLK, XLC, XLY, XLF
+
+### Trade Ideas Assessed
+
+1. **GEV (GE Vernova) — Industrials / AI Power Infrastructure**
+   - Trend: strong_uptrend; RSI 54.8 (bullish momentum); 52w range 82.1%; price $1,055.75
+   - Catalyst: Vietnam LNG power plant order secured; $163B backlog; AI hyperscaler power demand (Amazon, Crusoe); Q2 earnings July 22
+   - Analyst consensus: $1,100–$1,252 avg; Bernstein Outperform $1,206 (Jun 17); Jefferies Buy $1,210 (Jun 11)
+   - R:R check: $1,212 target → 14.8% upside / 10% stop = **1.48:1 → FAILS ≥2:1 gate**
+   - Note: stock fell despite Vietnam LNG order (supply/demand signal muted); stock rose +3.42% on Jun 25 (chasing elevated)
+   - Decision: **PASS — R:R insufficient at current price**
+
+2. **RTX (Raytheon Technologies) — Industrials / Defense**
+   - Trend: recovering (above both MAs, 50-day $179.92 below 200-day $183.18); RSI 57.9 (bullish); 52w range 65.2%; price $188.88
+   - Catalyst: $515M Navy SPY-6 radar contract (Jun 3); $100M Portsmouth R.I. expansion (Jun 8); Citi 30-day catalyst watch ahead of Q2 earnings
+   - Headwind: US-Iran peace deal (Jun 18) deflated defense risk premiums; trend only "recovering" not "strong_uptrend"
+   - Analyst consensus: median $210.75; avg $222.82 (27 analysts)
+   - R:R check: $210 target → 11.2% upside / 10% stop = **1.12:1 → FAILS ≥2:1 gate**
+   - Decision: **PASS — R:R insufficient; trend not in full uptrend**
+
+3. **CAT (Caterpillar) — Industrials**
+   - Trend: strong_uptrend; RSI 62.3 (bullish); 52w range 94.7% (near ATH $1,056.87); price $1,020.44
+   - R:R check: only 3.6% to 52w high; need 20%+ for 2:1 → **FAILS gate badly**
+   - Decision: **PASS — near ATH, R:R 0.36:1**
+
+4. **LMT (Lockheed Martin) — Industrials / Defense**
+   - Trend: downtrend (below both 50-MA $525.89 and 200-MA $539.51); RSI 44.2; price $507.79
+   - Decision: **PASS immediately — downtrend disqualifies**
+
+### Risk Factors
+- South Korea KOSPI circuit breaker (−8%) on margin calls — potential contagion into US tech/semis
+- Hormuz reopening destroying energy sector thesis; XLE momentum deteriorating
+- PCE +4.10% YoY — sticky inflation; Warsh Fed hawkish; no rate cuts 2026; multiple compression ongoing
+- All leading-sector candidates fail R:R gate at current prices (near ATH or recovering from weakness)
+- Risk-off tape: futures −0.37%, KOSPI circuit breaker, Nasdaq −0.5–0.6% premarket
+
+### Earnings next (for watchlist)
+- GEV: Q2 earnings ~July 22, 2026 — within 26 days; watch 5-day pre-earnings blackout starting ~July 15
+- RTX: Q2 earnings upcoming (Citi 30-day watch); date TBD — confirm before any entry
+- CAT/LMT: no specific date confirmed today
+
+### Decision
+**HOLD** — No new positions.
+- All four leading-sector candidates fail the entry gate:
+  - LMT: downtrend (immediate fail)
+  - CAT: R:R 0.36:1 near ATH (immediate fail)
+  - GEV: R:R 1.48:1 — below 2:1 threshold; stock falling despite positive catalyst (Vietnam order)
+  - RTX: R:R 1.12:1 — below 2:1; recovering trend only; Iran peace deal deflated defense premium
+- Market is risk-off (futures −0.37%, KOSPI circuit breaker) — not a session to force entries
+- Patience > activity; conviction is the gate, not the calendar
+- Portfolio fully in cash ($96,044); no stops to manage, no losers to cut
+- Watchlist priority for next session: GEV if pulls back to ~$955–975 (restoring R:R to 2:1 vs $1,212 target); RTX if pulls back to ~$168–172 for clean 2:1 (analyst $222 avg)
