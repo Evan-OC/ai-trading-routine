@@ -103,6 +103,12 @@ Treat the account as two sleeves with separate rules.
 - VIX > 30: no new positions at all; manage existing only
 - Two failed options trades in a row → pause options sleeve for 1 week,
   document lessons in WEEKLY-REVIEW.md
+- **Five consecutive losing trades (any sleeve, all-time) → mandatory 1-week
+  trading pause.** Before placing the next trade, complete a full root-cause
+  review in WEEKLY-REVIEW.md. Document: which gates were checked at entry,
+  which gates were not, and the corrective action. Pause ends after 5 trading
+  days AND after the review is documented. (Added 2026-06-26 — 5/5 all-time
+  loss record triggered this rule.)
 
 ## Philosophy
 Stocks are the chassis. Options are the turbo — used sparingly, with a clear

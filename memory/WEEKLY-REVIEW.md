@@ -101,3 +101,68 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-06-26
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $99,657 (Jun 18 close: cash + NVDA 96sh × $210.38 + AVGO 50sh × $411.07) |
+| Ending portfolio | $96,044 |
+| Week return | −$3,613 (−3.62%) |
+| S&P 500 week | −2.33% (SPY $746.75 → $729.35) |
+| Bot vs S&P | −1.29 pts (lagged) |
+| Trades | 2 (W:0 / L:2 / open:0) — both trailing stop exits from prior-week entries |
+| Win rate | 0% (all-time: 0/5 since launch) |
+| Best trade | AVGO −2.60% (−$497) |
+| Worst trade | NVDA −4.59% (−$890) |
+| Profit factor | N/A (no winners this week) |
+
+*Note: Starting equity computed backward from Jun 25 stop-out data (cash $58,907 + NVDA/AVGO mark-to-market at Jun 18 close). Trailing stops fired Jun 25; account 100% cash at week end.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| NVDA | $201.83 avg (96 sh, ~Jun 10–11) | $192.564 (Jun 25 GTC stop) | −$890 / −4.59% | B200 compute pricing collapse + $410.6M insider selling; HWM $213.99 hit Jun 22 |
+| AVGO | $382.96 avg (50 sh, ~Jun 11–12) | $373.022 (Jun 25 GTC stop) | −$497 / −2.60% | Jun 3 AI guidance miss ($16B vs $17.2B) + SK Hynix HBM slowdown Jun 23; HWM $414.63 hit Jun 22 |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | — |
+
+*100% cash: $96,044. No open positions, no open orders.*
+
+### What Worked
+- Trailing stops executed precisely as designed — both GTC orders filled within cents of trigger price (NVDA stop $192.591 → fill $192.564; AVGO stop $373.167 → fill $373.022)
+- No new entries during a week that saw broad tech sector rout — sitting in cash was correct after the stops fired
+- Position sizing discipline held: both trades were ≤20% of portfolio ($19,376 NVDA / $19,148 AVGO), preventing any single name from being catastrophic
+- Exiting to 100% cash preserves the ability to restart cleanly with a fresh sector scan
+
+### What Didn't Work
+- Both NVDA and AVGO are XLK (Technology) names — the sector the strategy has classified as lagging since May 2026; entering them was a breach of the sector momentum gate
+- All 5 trades since launch are losses (0% win rate all-time); pattern indicates systematic entry timing failure, not bad luck
+- Both positions were entered as "bounce plays" after thesis-breaking catalysts (NVDA compute pricing collapse, AVGO guidance miss); entries too early relative to trend confirmation
+- HWM on both positions was Mon Jun 22 — the week's high — meaning both trades peaked on the first day of this review week and declined every subsequent day
+- No research log entries exist from May 22 through Jun 25 — operational documentation gap means post-entry management decisions cannot be audited
+
+### Key Lessons
+- **Sector gate is non-negotiable.** XLK was classified as lagging and two XLK names were entered anyway. The gate exists for exactly this reason: lagging sectors don't produce winning swing trades. No exceptions.
+- **Bounce plays after thesis-breaking events require extra confirmation.** NVDA and AVGO entered as post-crash bounces, but the underlying catalysts (AI compute pricing, HBM slowdown) had not resolved — the "thesis" to buy the bounce was not independently validated.
+- **Zero win rate after 5 trades is a system signal, not noise.** Five losses in a row across two different names and multiple weeks points to a systematic entry-quality problem, not bad luck. The strategy needs a circuit breaker.
+- **Research log discipline is critical.** Six weeks without RESEARCH-LOG entries means no audit trail on entry decisions. Rules cannot be enforced if there is no record of whether gates were checked at entry time.
+- **Both positions peaked on Monday of the final week and declined all week.** This is consistent with buying into a declining trend rather than confirmed breakouts.
+
+### Adjustments for Next Week
+- **Hard stop on all XLK entries.** After 2 consecutive losses in Technology (NVDA, AVGO), the "exit sector after 2 failed trades" rule applies. No new XLK positions until the sector re-enters the leading tier in the YTD momentum table and at least 1 week has elapsed.
+- **Pre-market research log is mandatory.** Resume daily RESEARCH-LOG entries. No trade can be placed without same-day RESEARCH-LOG documentation of the full gate check.
+- **Mandatory pause before next entry.** Per the new rule (see TRADING-STRATEGY.md): 5 consecutive losses trigger a 1-week pause and root-cause review. Review complete with this entry — next entry permitted only if all 7 checklist gates pass independently.
+- **Sector scan on Monday:** Confirm current leading sectors (expect XLI, XLB, XLP, XLE if oil recovers). Target high-conviction name in a confirmed leading sector with verifiable catalyst.
+- **Entry quality over speed.** Next entry requires: confirmed uptrend (price > 50-day MA), sector in leading tier, 2:1 R:R at entry, documented in RESEARCH-LOG before order is placed.
+
+### Overall Grade: D
+*Trailing stops functioned perfectly and losses were contained — the mechanical risk management worked. But 0% win rate all-time (5/5 losses) and repeated entry into a lagging sector (XLK) indicates the entry discipline framework is not being followed. The strategy is sound on paper; execution has been the failure. Next week: back to basics — leading sector, verified catalyst, all 7 gates green, documented before placing.*
+
+---
