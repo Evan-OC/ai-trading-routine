@@ -712,3 +712,76 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-29 — Market-Open Research
+
+### Account
+- Equity: $96,044.04
+- Cash: $96,044.04
+- Buying Power: $384,176.16 (4× margin)
+- Daytrade count: 0
+- Open positions: 0 | Open orders: 0
+
+### Market Context
+- WTI / Brent: WTI $69.82 (+0.85%); Brent $72.39 (+0.56%) — Iran peace deal progress ("standing down, talks on track") crushed the oil fear premium from $100+ highs in May
+- S&P 500 / SPY: $738.13 (+1.20% intraday); Nasdaq +1.31% premarket — broad risk-on rally on Iran de-escalation
+- VIX: ~18.41 (Jun 26 close, −2.54%) — below 25 threshold; options sleeve technically permitted by rule
+- Today's catalysts: (1) US-Iran tensions easing → risk-on; (2) HON spin-off (HONA Honeywell Aerospace) begins trading today on Nasdaq — concurrent 1-for-2 reverse stock split; (3) CMCSA +25% premarket on planned NBCUniversal/Sky spin-off (Communications sector, lagging — not in scope)
+- Earnings before open: AVAV, CNXC, QMCO — minor, no macro-relevant names
+- **NKE earnings tomorrow (June 30 AC)** — within 5-trading-day pre-earnings window; premium FORBIDDEN
+- Economic calendar this week: JOLTS (Jun 30), ADP + ISM Manufacturing PMI (Jul 1), **NFP Thursday July 2 8:30 AM ET (market closes early 1 PM)** — primary risk event; July 3 CLOSED (Independence Day observance)
+- Sector momentum (live ETF signals):
+  - Leading: XLI (strong_uptrend, RSI bullish, 90.8% of 52w range); XLP (strong_uptrend, RSI bullish, 64.6%)
+  - Recovering: XLF (recovering, RSI bullish, 69.6%); XLV (recovering, overbought, 98.8%)
+  - Downtrend (avoid): XLE (21% of 52w range — energy thesis broken); XLB (15.6%); XLC (17.9%); XLK (bouncing_off_lows, 31.3%)
+
+### Trade Ideas
+
+1. **LMT (Lockheed Martin) — Defense / DoD budget [EVALUATED, SKIPPED]**
+   - Catalyst: $87.6B DoD supplemental funding (Iran conflict), 416-jet F-35 backlog
+   - Gate check: Sector = XLI ✓ (leading) | Stock trend = **DOWNTREND** ✗ (price $507 < MA_50 $523 < MA_200 $539)
+   - Action: **SKIP** — individual stock trend gate fails despite leading sector
+
+2. **OXY (Occidental Petroleum) — Energy [EVALUATED, SKIPPED]**
+   - Catalyst: New CEO Richard Jackson, Gulf of America Bandit discovery (45.4% stake)
+   - Gate check: Sector = XLE = **DOWNTREND** ✗ (52w range 21%, near 1-year low; WTI $69.82 vs $100+ in May)
+   - Action: **SKIP** — sector gate fails; Iran peace deal broke the energy thesis
+
+3. **NKE (Nike) — Consumer Discretionary [EVALUATED, SKIPPED]**
+   - Gate check: Earnings June 30 AC = within 5-trading-day pre-earnings window ✗ — FORBIDDEN by strategy rule
+   - Action: **SKIP**
+
+4. **DE (Deere) — Industrials [EVALUATED, SKIPPED]**
+   - Catalyst: Q2 FY26 beat ($6.55 vs $5.74 est, +14%); US farm payments rising from $13.8B → $44.3B (3.2×)
+   - Setup: $611.51 | strong_uptrend | RSI 60.6 (bullish) | 52w low $433.81, high $673.87 (74% of range) | ATR 2.65%
+   - R:R check: 10% stop = $550.36 (risk $61.15); 2:1 target = $733.81; 52w high = $673.87 — needs 9% breakout above 52w high with no confirmed analyst PT at $733 ✗
+   - Next earnings: August 20, 2026 ✓
+   - Action: **SKIP** — R:R < 2:1 with available price targets; revisit if analyst PTs upgrade above $730 post-government-farm-payments thesis
+
+5. **CAT (Caterpillar) — Industrials [EVALUATED, SKIPPED]**
+   - Catalyst: Project Kilby (AI data center power — Microsoft/Chevron, West Texas); $63B record backlog; hit 52w ATH $1,057.07 on June 25
+   - Setup: $996.49 | strong_uptrend | RSI bullish | 91% of 52w range; pulled back 5.7% from ATH
+   - R:R check: 10% stop = $896.84 (risk $99.65); 2:1 target = $1,197.14 — needs 13% breakout above fresh ATH with no confirmed PT at $1,197 ✗
+   - Next earnings: August 4, 2026 ✓
+   - Action: **SKIP** — R:R < 2:1 at current price; pullback from ATH is interesting but target level unanchored
+
+6. **HON (Honeywell) — Industrials [EVALUATED, SKIPPED]**
+   - Catalyst: Aerospace spin-off (HONA) begins trading today; tax-free distribution 1 HONA per 2 HON; concurrent 1-for-2 reverse stock split
+   - Setup: $248.03 | strong_uptrend | RSI 68.6 | 97.9% of 52w range — but **price data unreliable today** due to corporate action
+   - Next earnings: July 23, 2026 ✓
+   - Action: **SKIP** — price data unreliable (spin-off + reverse split simultaneously); at 97.9% of 52w range; revisit Tuesday once post-action price settles
+
+### Risk Factors
+- **NFP Thursday July 2, 8:30 AM ET** — binary event; market closes early at 1 PM; July 3 closed; shortened 3.5-day week; don't initiate before Thursday resolves
+- **Track record: 0/5 realized trades** — all losses (NVDA and AVGO trailing-stopped June 25); discipline required
+- **Iran peace deal residual uncertainty** — oil at $69.82; energy spike possible but XLE in structural downtrend
+- **HON corporate actions** — spin-off + reverse split simultaneous today; settle before evaluating
+
+### Decision
+**HOLD** — No new positions.
+- 0/6 evaluated tickers passed all gates: LMT (stock trend fails), OXY (sector fails), NKE (pre-earnings window), DE (R:R < 2:1), CAT (R:R < 2:1), HON (data unreliable today)
+- XLI and XLP are the confirmed leading sectors; best names are DE and CAT — setup is directionally correct but price levels don't support confirmed 2:1 R:R right now
+- **Post-NFP watchlist (Thursday afternoon):** DE (if farm-payment catalyst drives analyst PT upgrades to $730+), CAT (if AI infrastructure capex narrative firm), HON (once post-spin-off price settles)
+- Default: Patience > activity. No edge today = no trade.
