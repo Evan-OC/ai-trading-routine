@@ -712,3 +712,77 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-29 — Pre-Market Research (Day 35, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,044.04 |
+| Cash | $96,044.04 (100%) |
+| Buying Power | $384,176.16 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| Intraday Δ | ≈ 0.00% (all cash, no positions) |
+| Since Launch | −3.96% (−$3,956 vs $100,000 start) |
+
+### Market Context
+- **WTI / Brent:** WTI ~$68.86–$69.82/bbl; Brent ~$72.01–$72.39/bbl — lowest WTI since February 2026; down ~22% over 4 weeks on US-Iran peace deal progress / Hormuz reopening ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [OilPrice.com](https://oilprice.com/))
+- **S&P 500 futures (pre-open):** +0.8%; Nasdaq-100 +1.1%; Dow +0.4% — risk-on driven by US-Iran ceasefire deal and Qatar talks expected this week; tech semis leading (ARM +1.9%, MRVL +1.6%, INTL +1.1%) ([Investing.com](https://www.investing.com/indices/us-spx-500-futures), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-29-2026))
+- **VIX:** 18.41 (June 26 close, −2.54%) — normal range (15–20); below 25 threshold; no VIX-triggered restrictions ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/))
+- **Today's catalysts:**
+  1. **US-Iran ceasefire** — dominant risk-on driver; Qatar meeting expected this week; oil -22% past month on Hormuz reopening; macro tailwind for consumer + global trade names ([StockTwits](https://stocktwits.com/news-articles/markets/equity/nasdaq-sp500-dow-futures-us-iran-ceasefire-dram-aapl-spcx-bb-wen-sti-stocks/cZ19crER7hL))
+  2. **CMCSA +25% premarket** — Comcast announced tax-free spin-off of NBCUniversal and Sky into separate public company (~1 yr to complete); XLC (lagging sector) — not a trade candidate; do not chase gap-up ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-29-2026))
+  3. **Q2 last trading day** — window dressing and rebalancing flows dominate; buy winners (XLE, XLV, XLI), sell laggards (XLK, XLC, XLY); choppy tape risk
+  4. **Light econ data today:** Initial Claims, Weekly Economic Index — no CPI, PPI, FOMC
+  5. **Tomorrow (June 30):** NKE + STZ earnings; Consumer Confidence; JOLTS data
+  6. **Thursday (July 2):** Nonfarm Payrolls + Unemployment Rate — major macro event this week
+- **Sector momentum YTD (approximate, June 2026):**
+  - Leading: Energy (XLE ~+22%), Healthcare (XLV, top YTD performer), Industrials (XLI), Materials (XLB), Consumer Staples (XLP)
+  - Lagging: **XLK — BLOCKED** (2 consecutive failed trades: NVDA + AVGO stopped out Jun 25), XLC, XLY, XLF
+  - [Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [Yahoo Finance Sectors](https://finance.yahoo.com/sectors/)
+
+### SPY Reference
+- Launch day close (May 7, 2026): $731.53
+- Last close (June 26, 2026): $729.35
+- SPY since launch: −0.30% (−$2.18/share); Us: −3.96%; lagging SPY by 3.66 pp
+
+### Trade Ideas
+
+1. **CAT (Caterpillar) — Industrials / WATCH (no entry at current price) [#1]**
+   - Catalyst: US-Iran ceasefire = global risk-on, more infrastructure investment globally; Q2 window dressing in XLI; Industrials = leading sector YTD
+   - Signals: Strong uptrend (>50d $895, >200d $685) ✓ | RSI 58.7 — bullish momentum ✓ | 91.4% of 52-week range (high $1,056.87) | ATR $38.46 (3.85%) | prior session 2.32× avg volume ⚡
+   - Next earnings: August 4, 2026 (36 days) — no blackout risk
+   - R:R at $998: upside to 52-week high = $1,057 (+$59) vs 10% stop ($100) = 0.59:1 ❌ FAILS 2:1 gate
+   - Better entry: $900–$920 (near 50d MA $895); at $910 entry, 2:1 requires $1,092 target (clears prior high) ✓
+   - Action: **WATCH** — alert at $920; do not chase the current level
+
+2. **LLY (Eli Lilly) — Healthcare / WATCH (RSI cooldown needed) [#2]**
+   - Catalyst: GLP-1 secular growth (Ozempic/Mounjaro expanding market); Healthcare = top-performing sector; Q2 window dressing in XLV
+   - Signals: Strong uptrend (>50d $1,032, >200d $976) ✓ | RSI 72.2 — OVERBOUGHT ⚠️ | 98.6% of 52-week range (ATH $1,214.59) | ATR $35.36 (2.93%) | prior session 2.25× avg volume ⚡
+   - Next earnings: August 5, 2026 (37 days) — would need exit by July 29 to avoid pre-earnings blackout
+   - R:R at $1,207: near ATH = minimal upside room; RSI overbought = entry timing poor
+   - Better entry: RSI < 65 + pullback to $1,100–$1,150 range
+   - Action: **WATCH** — excellent secular thesis; wrong timing; wait for RSI cooldown
+
+3. **XLK sector — BLOCKED (strategy rule 8: 2 consecutive failed trades)**
+   - NVDA stopped out ~−4.6% (Jun 25), AVGO stopped out ~−2.6% (Jun 25)
+   - Per strategy rule: exit sector after 2 consecutive failures → XLK off watchlist until formal review
+
+### Risk Factors
+- **Q2 last-day choppiness** — window dressing flows can reverse sharply on July 1 as institutional positioning settles; not ideal tape for new entries
+- **NFP Thursday (July 2)** — binary macro risk; hot = rates-higher headwind; miss = volatility + growth fear; any new long initiated today faces this risk before 1 week of holding
+- **CAT and LLY near 52-week highs** — both at 91–99% of range; upside limited relative to 10% stop = R:R fails 2:1 gate at current prices
+- **XLK blocked** — removes the highest-momentum tech/AI names from the tradeable universe
+- **Portfolio at −3.96% vs SPY −0.30%** — need disciplined conviction, not activity for its own sake
+
+### Decision
+**HOLD — No new positions today.**
+- CAT: R:R fails 2:1 at current price; alert set at $920 pullback
+- LLY: RSI overbought (72.2); wait for cooldown below 65
+- No setup clears the full conviction gate today
+- Q2 last day + NFP Thursday = wrong tape for fresh entries
+- **Next opportunity window:** July 1–2 after Q2 rebalancing clears and NFP context is known
