@@ -95,3 +95,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jun 29 — EOD Snapshot (Day 35, Monday)
+**Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$3,956 (−3.96%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** All-cash day. No positions, no trades. Portfolio has been in cash since Jun 25 trailing-stop exit (NVDA + AVGO). Day P&L $0 (100% cash). SPY gained +1.58% today (Jun 26 close $729.35 → Jun 29 close $740.86) as Dow crossed 52,000 for the first time — tech surged 2%, Alphabet officially joined the Dow, and U.S.-Iran tensions eased with both sides agreeing to stand down. Phase P&L: −$3,956 (−3.96%) vs SPY +1.28% since launch (May 7). Behind the S&P 500 by 5.24 percentage points since inception. No new setups initiated — seeking high-conviction re-entry in leading sectors (XLI, XLB, XLP) after 5-loss streak. Tomorrow is Q2 end with heavy institutional rebalancing flows and Nike (NKE) earnings AMC. Consumer Confidence and Chicago PMI data due AM. Trades today: 0. Trades this week (Mon Jun 29): 0.
