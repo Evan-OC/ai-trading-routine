@@ -712,3 +712,39 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-06-30 — Pre-market Research (Day 33+, Tuesday)
+
+### Account
+- Equity: $96,044.04
+- Cash: $96,044.04 (100%)
+- Buying power: $384,176.16 (margin) / $96,044.04 (non-marginable / options)
+- Daytrade count: 0
+- Positions: None | Open orders: None
+- No change since Jun 25 EOD snapshot (account flat over the gap — no trades Fri/Mon)
+
+### Market Context
+- **WTI / Brent:** WTI ~$70.24/bbl, Brent ~$73.61/bbl — both sliding toward multi-year lows; WTI on track for ~19% monthly decline and ~24% quarterly decline as the US-Iran peace framework reopens the Strait of Hormuz and unwinds the war risk premium ([TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [Investing.com](https://www.investing.com/commodities/brent-oil))
+- **S&P 500 futures:** Modestly higher pre-open, extending Monday's rally; Dow closed above 52,000 for the first time Monday on Iran de-escalation + Mag 7 strength; SMH +0.82%, MAGS +0.25% premarket ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-30-2026))
+- **VIX:** ~17.5, down slightly — calm, well under the 25 options-restriction threshold ([StreetStats](https://streetstats.finance/markets/volatility))
+- **Today's catalysts:** Comcast announced a tax-free spin-off of NBCUniversal + Sky (shares +4.4%); Rocket Lab to acquire Iridium for $8B (IRDM +25.4%); Alphabet officially joined the Dow (replacing Verizon) ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-30-2026))
+- **Earnings before open:** None of note for our watchlist. **After close today:** Constellation Brands (STZ, 4pm ET) and Nike (NKE) ([Benzinga](https://www.benzinga.com/news/earnings/26/06/60181032/earnings-scheduled-june-30-2026))
+- **Economic calendar:** Chicago PMI, Consumer Confidence, FHFA House Price Index, S&P Case-Shiller — no CPI/PPI/FOMC today; holiday-shortened week ahead of July 3 close ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-june-30-2026))
+- **Sector momentum (YTD):** Leading — Consumer Staples (XLP), Industrials (XLI), Materials (XLB); Energy (XLE) now confirmed downtrend (price < 50MA < 200MA) — **demote/avoid**, oil collapse breaking the prior energy thesis. Improving: Real Estate (XLRE), Utilities (XLU). Lagging: Technology (XLK), Communications (XLC), Discretionary (XLY), Financials (XLF) — despite the Mag 7/Alphabet-driven rally, momentum table still classifies Tech as lagging ([Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### Trade Ideas
+1. KALU — Materials/Industrials momentum, no fresh dated catalyst (Q1 beat was Apr 25; next earnings ~Jul 22-27, outside hold-window risk), entry only on pullback near $176 (50-day MA), stop $168 (-10%), target $205 (+16%), R:R ~2:1. Extended at 93.8% of 52-week range — do not chase here.
+2. STZ — Consumer Staples, reports Q1 FY27 AFTER close today (4pm ET) — not actionable intraday. Technicals currently weak (trend=weakening, price below both 50/200-day MAs, RSI neutral 43.6). Watch print tonight; only consider entry tomorrow pre-market on a clear beat + raised guide that flips trend, with normal 10% trailing stop.
+
+### Risk Factors
+- Oil collapse (WTI -19% MTD) breaks the Energy sector thesis entirely — XLE confirmed downtrend; no new energy longs, including any residual CVX/XOM watch
+- CENX (aluminum) screened initially but is a falling knife: down from $68.77 (Jun 2) to $46.63 today (-32%), RSI 33.4, ATR 7.18% — its rally was war/supply-shock driven and is unwinding now that Hormuz risk is resolved. Avoided.
+- GRC (Industrials) is overbought (RSI 71.2, 98.8% of 52-week range) — too extended to chase, no catalyst
+- NKE reports after close but Consumer Discretionary is a lagging sector — sector gate fails regardless of print; not on watchlist
+- Tech/Mag 7 rally (Alphabet joining Dow) could continue without flipping the formal YTD momentum table for several sessions — stay disciplined, don't anticipate the gate
+- Account has 5 straight losing trades since launch and is -3.96% vs SPY +1.4% since launch — bar for next entry should be high, not lowered out of urgency
+
+### Decision
+HOLD — No actionable open-print catalyst today; KALU is extended (wait for pullback) and STZ doesn't report until after the close. Patience > activity.
