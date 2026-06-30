@@ -95,3 +95,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jun 30 — EOD Snapshot (Day 36, Tuesday)
+**Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$3,956 (−3.96%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Fourth straight session fully in cash since the NVDA/AVGO trailing-stop exits on Jun 25 — no new high-conviction setup has cleared the sector + catalyst gate (XLK still lagging; no leading-sector name with a confirmed catalyst on the watchlist). Portfolio unchanged at $96,044.04. Day P&L $0 (flat, no positions). SPY closed $746.65 vs $740.86 prior close (+0.78%) — we lagged by 0.78 pts today. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +2.07% since launch (SPY $731.53 → $746.65) — behind by 6.03 pts. Trades today: none. Trades this week (Mon–Tue): none. Pre-market/midday research logs have not been refreshed since May 21 — next pre-market run should re-scan sector momentum and rebuild a watchlist before any new entry.
