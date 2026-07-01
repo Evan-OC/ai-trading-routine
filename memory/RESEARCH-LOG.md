@@ -712,3 +712,78 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-01 — Pre-market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,044.04 (live — API working) |
+| Cash | $96,044.04 (100%) |
+| Buying Power | $384,176.16 (4x margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Market Context
+- **WTI / Brent:** WTI ~$69–71/bbl; Brent ~$72/bbl — down ~35% from May peak ($107); Iran ceasefire progressing, Hormuz reopening; XLE in confirmed downtrend (below both MAs); energy thesis dead
+- **S&P 500:** SPY $742.64 (strong uptrend, MA-50 $736.50, MA-200 $691.82); Q2 ended with SPY +~1.5% from launch; S&P +14% Q2, Nasdaq +20% Q2 — strong quarter; Q3 opens cautiously
+- **VIX:** ~17.65 (Jun 30 close) — below 25 threshold; options sleeve technically permitted; calm environment
+- **Today's catalysts:** ADP employment report (AM); ISM Manufacturing PMI (10 AM ET); construction spending; USMCA review deadline (vague, negotiations ongoing); **no major earnings today**
+- **Earnings before open:** No major macro-relevant reports today
+- **Economic calendar:** ADP + ISM Manufacturing PMI are the primary catalysts; no CPI, PPI, FOMC; HON reports Jul 23; CAT reports Aug 4
+- **Sector momentum (live signals):**
+  - ✅ Leading: XLI (Industrials) — strong_uptrend; MA-50 $175, MA-200 $164
+  - ⚠️ Watch: XLP (Consumer Staples) — pullback_in_uptrend (above 200-day, below 50-day)
+  - ❌ Avoid: XLB (Materials) — downtrend despite YTD narrative; below both MAs
+  - ❌ Avoid: XLE (Energy) — downtrend; oil collapsed from $107→$70
+  - ❌ Avoid: XLK (Technology) — bouncing_off_lows; still below 200-day ($192.90)
+  - ❌ Avoid: LMT, COST — downtrend or weakening
+
+### Trade Ideas
+
+1. **CAT (Caterpillar) — XLI / Wells Fargo PT raise [WATCH — R:R fails]**
+   - Catalyst: Wells Fargo raised PT to $1,155 (Jun 23, 8 days ago); AI data center power demand cited; strong uptrend
+   - Entry: $1,016
+   - Stop: −10% trailing GTC (~$914)
+   - Target: $1,155 (Wells Fargo PT)
+   - R:R: $139 / $102 = **1.37:1** — FAILS 2:1 gate
+   - Consensus avg PT: $937 (current price already above consensus!)
+   - Action: PASS today — wait for pullback to ~$850–870 where $1,155 target gives 2:1+ R:R; no near-term dated catalyst
+   - Next earnings: Aug 4, 2026
+
+2. **HON (Honeywell) — XLI / Guidance reaffirmed [WATCH — R:R fails, earnings 22 days]**
+   - Catalyst: Reaffirmed 2026 guidance 3–6% organic growth; strong uptrend; 52-week high $252 only 12% above
+   - Entry: $224.86
+   - Stop: −10% trailing GTC (~$202)
+   - Target: $252 (52-week high / analyst avg PT $251.54)
+   - R:R: $27 / $22 = **1.21:1** — FAILS 2:1 gate
+   - Earnings: Jul 23 (22 days) — approaching blackout window
+   - Action: PASS today; watch for pullback to ~$195–200 where R:R to $252 improves to 2:1+
+
+3. **GE / URI [HARD PASS]**
+   - GE RSI 73.8 (overbought), 95.4% of 52-week range — no upside room
+   - URI 95.7% of 52-week range, near ATH $1,142 — no upside room
+   - Action: PASS
+
+### Risk Factors
+- **ISM Manufacturing PMI (10 AM ET):** Binary; miss → XLI sells off; beat → names gap up making R:R even worse
+- **Q3 start rotation:** Strong Q2 (+14% S&P) may trigger profit-taking as funds rebalance
+- **HON earnings Jul 23 timing:** 22 days = approaching blackout; options forbidden in 5 trading days prior (July 16–22)
+- **XLK still below 200-day:** Tech has not recovered to leading tier; avoid NVDA/AVGO re-entry
+- **All 5 prior trades were losses:** Require genuinely HIGH conviction before next entry; bad math is not a setup
+
+### Earnings Dates (for upcoming options planning)
+- HON: Jul 23, 2026
+- CAT: Aug 4, 2026
+
+### Decision
+**HOLD** — No new positions.
+- No stock clears the 2:1 R:R gate at current prices
+- XLI is the only clean leading sector but all major names are near 52-week highs with limited upside
+- No specific dated catalyst for any individual stock today
+- Patience > activity; 5 consecutive losses require high-conviction setups only
+- **Next entry opportunity:** CAT or HON pullback (−10–15% from current) would restore R:R; or a fresh earnings-driven catalyst in XLI/XLP
