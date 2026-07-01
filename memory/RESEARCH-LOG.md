@@ -712,3 +712,90 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-01 — Pre-Market Research (Day 39, Tuesday — Q3 Day 1)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,044.04 ✅ LIVE |
+| Cash | $96,044.04 (100%) |
+| Buying Power | $384,176.16 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| Balance As Of | 2026-06-30 (last_equity = $96,044.04) |
+
+### Market Context
+- **WTI / Brent:** WTI $70.55/bbl, Brent $73.61/bbl — down ~34% from May peak of ~$107; Iran peace deal advancing, Hormuz risk materially reduced; energy sector thesis broken ([OilPrice.com](https://oilprice.com/), [Trading Economics](https://tradingeconomics.com/commodity/brent-crude-oil))
+- **S&P 500 futures:** ES -0.38% premarket (27% Polymarket odds of green open); Q2 2026 was +14.9% for S&P 500 (best quarter since Q2 2020); early Q3 profit-taking expected ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/07/60208782/sp500-july-1-open-up-or-down-polymarket-first-half-2026-quarter-ai-chip-stocks-fed), [Investing.com](https://www.investing.com/indices/us-spx-500-futures))
+- **VIX:** 16.45 (-6.8%) — calm; well below 25 threshold; no VIX-triggered restrictions; options sleeve permitted by rule ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **ISM Manufacturing PMI (June 2026, released today):** 54.0 — beat forecast 53.3; up from 52.70 in May; highest level in 37 months; signals strong manufacturing expansion — BULLISH for Industrials/Materials ([PR Newswire](https://www.prnewswire.com/news-releases/manufacturing-pmi-at-54-may-2026-ism-manufacturing-pmi-report-302786165.html), [Investing.com](https://www.investing.com/economic-calendar/ism-manufacturing-pmi-173))
+- **ADP Employment (June 2026):** Released 8:15 AM ET today; May print was 122,000 jobs (new high since Jan 2025); full June number pending ([ADP](https://adpemploymentreport.com/))
+- **NFP (June 2026):** Tomorrow, July 2, 8:30 AM ET — DOMINANT risk event this week; released early ahead of July 4 holiday; positions entered today face overnight binary risk
+- **July 4 Holiday:** Thursday July 4 = market closed; any position entered this week carries a 3-day weekend gap risk
+- **Earnings BMO today:** General Mills (GIS) — $4.6B rev / $0.82 EPS expected; Consumer Staples sector expected to underperform in 2026 ([BusinessWire](https://www.businesswire.com/news/home/20260603438879/en/General-Mills-to-Webcast-Fiscal-2026-Fourth-Quarter-and-Full-Year-Earnings-Results-on-July-1-2026))
+- **NVDA:** $200.09 (closed Jun 30, +2.63%); -23% from May ATH highs of ~$263; -12% in June; fell despite May earnings monster beat ($81.6B rev, +85% YoY); AI capex concerns and Blackwell production challenges cited; partnership with Palantir announced ([Yahoo Finance](https://finance.yahoo.com/quote/NVDA/), [CNBC](https://www.cnbc.com/quotes/NVDA))
+- **Sector momentum YTD 2026:** Leading — Materials (+22% YTD, XLB), Industrials (XLI, ISM 54.0 confirms), XLK +26.1% YTD but **downgraded to H2 underperform**; Weakening — Energy (oil crash from $107 → $70), XLP Consumer Staples (expected underperform); Lagging — XLF, XLY, XLC ([Seeking Alpha](https://seekingalpha.com/article/4918414-my-s-and-p-500-prediction-on-sector-outperformers-and-underperformers-for-2h2026), [Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### Sector Exclusions in Effect
+- **XLK (Technology/Semis): EXCLUDED** — 2 consecutive losing trades in sector (NVDA -$890 realized Jun 25, AVGO -$497 realized Jun 25); strategy rule: exit sector after 2 failed trades
+- **Energy (XLE/CVX/XOM): AVOIDED** — thesis broken by Iran peace deal; WTI fell from $107 to $70.55 (-34%); no energy longs until oil finds a floor and re-establishes bullish trend
+
+### Trade Ideas
+
+1. **CAT (Caterpillar) — Industrials / ISM 54.0 + AI infra backlog [#1 WATCH]**
+   - Catalyst: ISM Manufacturing PMI 54.0 (37-month high, released today); $63B record backlog from AI data center construction, US infrastructure, and power projects; 8% dividend increase (32nd consecutive year of increases); CAT +175% YTD; CAT stock price $1,064.60
+   - Entry: Post-holiday pullback to $1,000–$1,040 for clean 2:1 R:R; OR confirmed ATH breakout above $1,073.46 with 1.5×+ normal volume; do NOT chase at $1,064 today
+   - Stop: -10% trailing GTC from fill price
+   - Target: $1,300 (+22–29% from entry zone)
+   - R:R: ~2.2:1 at $1,040 entry ($260 gain / $104 risk); 2.9:1 at $1,000 entry; inadequate at current $1,064 without ATH break
+   - Next earnings: August 4, 2026 (34 days — well outside 5-day pre-earnings window)
+   - Gate: Catalyst ✓ | Sector = Industrials ✓ (leading) | Stop ✓ | R:R at current price: needs pullback or ATH breakout | Options: check IV rank at entry
+   - Concern: Mining segment profit plunged 39%; manufacturing inflation pressures; stock at 98.7% of 52w range
+   - Action: **WATCH** — post-NFP (July 7+) is the target entry window; ISM catalyst is live but NFP + holiday weekend = wrong timing to enter today
+
+2. **FCX (Freeport-McMoRan) — Materials / copper cycle [#2 — LOWER CONVICTION, PASS near-term]**
+   - Catalyst: Materials sector YTD leader (+22%); copper demand from AI data center power infrastructure and EV buildout; global copper supply constrained
+   - Headwinds: Grasberg mine (Indonesia) delays impacting output guidance (specific negative catalyst); RSI 45.3 declining (neutral/weakening momentum); pullback in uptrend with stock below 50-day MA ($63.96) at $62.88
+   - Next earnings: July 16–22, 2026 (~15–21 days) — short hold window; binary earnings risk for new positions entered today
+   - Entry if thesis improves: Pullback to $58–60 with confirmed Materials sector support
+   - Stop: -10% trailing GTC (~$52.20–$54)
+   - Target: $75–80 (new cycle high on copper demand confirmation)
+   - R:R at $58 entry to $75 target: $17 gain / $5.80 risk = 2.93:1 — qualifies; but entry zone not reached and thesis has headwinds
+   - Gate: Catalyst ✓ (copper/Materials) | Sector = Materials ✓ | Grasberg delays ✗ | Earnings in 15–21 days = risk | RSI weakening ✗
+   - Action: **PASS for now** — revisit after July 22 earnings when output guidance is clarified; monitor for entry if Materials confirms and Grasberg resolved
+
+3. **GIS (General Mills) — Consumer Staples / BMO earnings today [PASS]**
+   - Reporting today; $4.6B rev / $0.82 EPS expected
+   - Fundamental disqualifiers: (1) Price $34.81 at only 13.6% of 52w range (near multi-year lows); (2) Trend = bouncing off lows, below 200-day MA ($42.40); (3) Sector (XLP) expected to underperform in 2026; (4) Even a beat doesn't fix the downtrend
+   - Action: **PASS** — sector gate fails; stock not in a position to justify a swing trade entry regardless of earnings result
+
+### Risk Factors
+- **NFP July 2 (tomorrow)** — June jobs report ahead of holiday; primary market-mover this week; positions entered today carry overnight binary risk from this report
+- **July 4 holiday (Thursday)** — 3-day weekend; markets closed; can't actively manage GTC stops intraday for holiday gap risk
+- **Q3 profit-taking** — S&P 500 +14.9% in Q2 (best since Q2 2020); early Q3 often sees some unwinding of H1 winners; SPY futures -0.38% premarket confirms this dynamic
+- **XLK sector exclusion** — 2 consecutive failed trades (NVDA + AVGO); no XLK/semiconductor plays; NVDA at $200 (-23% from ATH) means thesis was not recovered
+- **Energy breakdown** — WTI $107 → $70.55 (Iran deal); XLE names dropped significantly; sector reversed from leading to weakening in June
+- **CAT near-ATH** — entering at $1,064 when 52w high is $1,073 is a near-ATH chase; momentum trap risk; patience for entry at better R:R
+- **FCX Grasberg delays** — specific operational negative for the company's largest copper mine; acts as ceiling on near-term upside conviction
+
+### Decision
+**HOLD** — No new positions today.
+
+- NFP tomorrow + July 4 holiday = worst 2-day window to initiate swing positions; any entry today holds through a major binary event with markets then closed
+- CAT is the strongest idea: ISM 54.0 is a live catalyst, $63B backlog + AI infra demand is intact, sector is leading. But the entry at $1,064 (98.7% of 52w range) with 2:1 R:R only possible at pullback → wait for July 7+ post-holiday entry
+- FCX: Grasberg delays + near-term earnings + RSI weakening = too many headwinds for near-term entry; PASS until post-July 22 earnings
+- GIS: PASS — sector + chart position disqualify
+- XLK exclusion remains in effect
+- Energy thesis broken, no oil/energy re-entry yet
+- **Priority watch for next week (July 7+):** CAT pullback to $1,000–$1,040 is the #1 target entry for Q3; if ISM strength and NFP both confirm, Manufacturing/Industrials is the high-conviction sector to own
+
+### SPY Scoreboard Reference
+- SPY May 7, 2026 close (launch day): $731.53
+- SPY Jun 30, 2026 close (yesterday): $746.65
+- SPY since-launch: +2.07%
+- Our since-launch: -3.96%
+- Deficit vs SPY: -6.03 points
