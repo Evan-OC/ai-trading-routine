@@ -712,3 +712,75 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-02 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,044.04 ✅ LIVE |
+| Cash | $96,044.04 (100%) |
+| Buying Power | $384,176 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+| Yesterday Close | $96,044.04 (unchanged — all cash since Jun 25 stop-outs) |
+
+### Market Context
+- **WTI / Brent:** WTI ~$68.73 (multi-month low; down from $107 peak in May; US-Iran peace deal deflated Hormuz-closure premium); Brent est. ~$72–73. Energy thesis from prior sessions fully broken — XLE now in downtrend, price below both MA50 ($57.04) and MA200 ($64.19). ([OilPrice.com](https://oilprice.com/), [TradingEconomics](https://tradingeconomics.com/commodity/crude-oil))
+- **S&P 500 futures:** Cautious; ADP June private payrolls +98K (vs consensus ~172K, soft miss). Focus: June NFP **today 8:30 AM ET** (FactSet consensus +100K; prior month +172K). ADP signal implies downside risk to payrolls. ([Schwab](https://www.schwab.com/learn/story/stock-market-update-open), [FactSet](https://insight.factset.com/total-nonfarm-payrolls-for-june-2026-are-projected-to-rise-by-100000))
+- **VIX:** 16.59 (prior close; 1-month avg 17.91) — calm; well below 25 threshold; options technically permitted by rule. ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **⚠️ HOLIDAY SCHEDULE:** Market closes at **1 PM ET today** (Independence Day early close). Markets **closed Friday July 3**. Any new position must survive a 3-day holiday weekend hold.
+- **Today's catalysts:**
+  1. **June NFP + Unemployment Rate + Hourly Earnings (8:30 AM ET)** — binary; consensus +100K; ADP soft at +98K signals potential miss; prior May was +172K. ([BLS](https://www.bls.gov/news.release/empsit.nr0.htm))
+  2. **Initial Jobless Claims (8:30 AM ET)** — released today (Thursday timing, moved to Wednesday due to July 4)
+  3. **Fed Chair Kevin Warsh** speaking at ECB Annual Symposium (Sintra, Portugal) — hawkish tone on inflation, AI bubble risk, and rising sovereign debt expected
+  4. **Factory Orders** — secondary release today
+- **Earnings before open:** No major earnings today. Q2 season: PepsiCo (Jul 9), Delta (Jul 10), bank earnings July 13–14 (JPM, WFC, C). ([Yahoo Finance](https://finance.yahoo.com/calendar/earnings/))
+- **Sector momentum (YTD through ~Jun 26):** Leading — Energy (+7.8% YTD, BUT now in downtrend as WTI collapsed from $107→$69); Financials (+4.2%); Industrials (+3.8%); Materials (+1.7%). Lagging — Health Care (−2.2%), Communications (−5.3%), Consumer Discretionary (−6.1%). Industrials in "Leading" quadrant of rotation; Financials in "Lagging" quadrant. ([S&P SPDJI](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [SSGA](https://www.ssga.com/us/en/intermediary/resources/sector-tracker))
+- **NVDA / AI theme:** NVDA $197.58 (−4.74% over 10 days); Michael Burry disclosed short at $198.09. Also shorting CAT, TSLA, AMAT, SOXX — broad AI/industrial overvaluation thesis. B200 GPU rental prices down 31% recently. ([Benzinga](https://www.benzinga.com/markets/tech/26/07/60207524/big-short-investor-michael-burry-reveals-tesla-nvidia-shorts-says-chip-boom-is-beginning-of-the-end))
+- **CAT:** −4.63% on July 1; ATH $1,073; Burry shorted at $1,060.98 citing price-to-sales at 30-year high. ([TradingKey](https://www.tradingkey.com/news/market-movers/262004711-market-movers-cat-20260701))
+
+### Trade Ideas
+
+1. **JPM (JPMorgan Chase) — Financials / Pre-earnings watch [WATCH ONLY]**
+   - Catalyst: Q2 earnings July 14, 2026 (confirmed — official BusinessWire PR); consensus EPS $5.44 (+9.7% YoY); beat 4 of last 4 quarters; strong uptrend, bullish momentum
+   - Entry: July 6 post-holiday; pullback preferred; VWAP retest
+   - Stop: −10% trailing GTC (~$300.65)
+   - Target: $400 (+19.8% from $334.06)
+   - R:R: ~1.98:1 — borderline (just below 2:1 gate); does not fully qualify at current price
+   - Gate: Catalyst ✓ | Sector = Financials — "Lagging" in rotation ✗ | R:R just under 2:1 ✗ | 12 days to earnings → no options (inside 21-day window); stock sleeve OK
+   - Next earnings: July 14, 2026 (confirmed)
+   - Signals: Price $334.06, MA50 $312.17, MA200 $308.36, RSI 62.8 (bullish momentum), 52w range 85.6% (near high), ATR $7.20 (2.16%), prior vol 202.9K vs avg 279.1K (0.73×)
+   - Action: **WATCH** — do NOT enter today (NFP + early close + holiday weekend); re-evaluate July 6
+
+2. **HON (Honeywell International) — Industrials / Post-holiday watch [WATCH ONLY]**
+   - Catalyst: Industrials sector leading (rotation "Leading" quadrant); European rearmament + AI infrastructure; NOT in Burry's short basket (unlike CAT); mid-range vs 52-week high ($252) = less extended
+   - Entry: July 6 post-holiday; confirm sector momentum holds after NFP; VWAP retest preferred
+   - Stop: −10% trailing GTC (~$199.57)
+   - Target: $265 (+19.5% from $221.74; new highs above 52-week $252)
+   - R:R: ~1.95:1 — borderline (just below 2:1 gate); does not fully qualify at current price
+   - Gate: Catalyst ✓ | Sector = Industrials ✓ (leading) | R:R just under 2:1 ✗ | 21 days to earnings (July 23) — exactly at options time-stop threshold; stock sleeve OK
+   - Next earnings: July 23, 2026 (from MarketBeat/Investing.com aggregators)
+   - Signals: Price $221.74, MA50 $220.99, MA200 $216.40, RSI 46.9 (neutral), 52w range 53.6% (mid range), ATR $8.17 (3.69%), prior vol 307.8K vs avg 218.9K (1.41×)
+   - Action: **WATCH** — do NOT enter today; re-evaluate July 6
+
+### Risk Factors
+- **NFP binary today (8:30 AM ET):** Soft ADP signal (+98K) increases miss probability; a miss → either dovish relief rally or recession fear; hard to know which in a 2.5-hour trading window
+- **Market closes 1 PM ET + closed Friday July 3:** Any new position holds through 3-day weekend — gap risk on Monday July 6
+- **Fed Chair Warsh (ECB Sintra):** Hawkish messaging expected; bond yields could rise; compresses equity multiples
+- **Burry's AI/industrial short thesis:** NVDA, CAT, TSLA, AMAT, SOXX all shorted simultaneously — signals broad overvaluation concern, not just one name; CAT already down 4.63% July 1 from ATH
+- **Energy sector broken:** XLE downtrend (price $52.81 below MA50 $57, MA200 $64); WTI $69 vs $107 peak; no energy longs — correct positioning
+- **R:R gap on best ideas:** JPM and HON both require prices ~5% lower for clean 2:1 entries; forcing at current prices violates the gate
+
+### Decision
+**HOLD** — No new positions today.
+- NFP binary + 1 PM early close + 3-day holiday weekend = wrong environment to initiate
+- Neither JPM nor HON clears full 2:1 R:R gate at current prices; forcing borderline setups into a binary event day violates the conviction gate
+- Financials sector classified as "Lagging" in rotation — JPM's individual signals are strong but sector gate is borderline
+- VIX 16.59 — calm; options permitted in principle; no VIX-triggered restrictions
+- **Re-evaluate July 6 (Monday post-holiday):** Watch NFP reaction for directional clarity; confirm Industrials leadership; JPM pre-earnings window remains open for stock entry; HON entry if price pulls back and R:R improves
+- Patience > activity. Holiday week early close is exactly the environment to sit still.
