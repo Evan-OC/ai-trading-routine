@@ -712,3 +712,72 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-02 — Pre-market Research (Day ~41, Thursday — pre-holiday session)
+
+### Account
+- Equity: $96,044.04 (live pull confirmed)
+- Cash: $96,044.04 (100%)
+- Buying Power: $384,176.16 (4× daytrading)
+- Open Positions: 0
+- Open Orders: 0
+- Daytrade Count: 0
+- API Status: LIVE
+
+### Market Context
+- WTI: ~$69.49/bbl (Jul 1 close) — down sharply from $107 peak during Iran-Hormuz crisis; peace deal progress since May has deflated oil fear premium
+- S&P 500 futures: −0.11% premarket; rallied post-payrolls to Dow +246pts (+0.5%), S&P +0.4%
+- VIX: ~16.59 (Jul 1 close) — well below 25 threshold; options permitted by rule
+- Today's catalysts:
+  1. June Nonfarm Payrolls (released today — moved up from Fri due to Jul 4 holiday observed Jul 3): 57K actual vs 115K estimate — significant miss; labor market cooling; rate cut probability elevated for Jul 28–29 FOMC
+  2. July 3 market-closed (July 4 Independence Day observed on Friday) — today is effectively a pre-holiday session; lighter volume and wider spreads expected
+  3. PLTR: D.A. Davidson upgrade to Buy (Neutral → Buy), analyst Gil Luria; PLTR down 26% YTD; NVDA AI partnership + Army contract win (Jul 1)
+  4. AVAV: $500M DoD contract win (Jul 1–2); defense drone systems; earnings already reported Jun 29
+  5. Q2 earnings season approaching (Apple ~Jul 30; FOMC Jul 28–29 is next major catalyst)
+- Earnings before open: No major macro-relevant names today; Q2 season begins week of Jul 7
+- Economic calendar: June payrolls (primary today); factory orders; no CPI/PPI/FOMC until Jul 28–29
+- Sector momentum (current):
+  - Leading: XLP (Consumer Staples), XLI (Industrials), XLB (Materials), XLE (Energy — though oil dropped 35% from $107 Hormuz peak to $69)
+  - Lagging: XLK (Technology — "sole leading on some weekly RRG" per one source, but momentum-lagging per Investing.com RRG), XLC, XLY, XLF
+  - XLE: Still +21.6% YTD 2026 but fundamentally weaker with oil at $69 vs $107 thesis level
+
+### Trade Ideas
+
+1. **AVAV (AeroVironment) — Industrials / DoD Contract**
+   - Catalyst: $500M DoD contract win (Jul 1–2); earnings already reported Jun 29 (no pre-earnings window)
+   - Price: $188.39; Bid $183.03 / Ask $202.46 — bid-ask spread 10.3% (EXTREME illiquidity ✗)
+   - Trend: `bouncing_off_lows` — above 50-day MA ($175.67) but BELOW 200-day MA ($254.37); stock 55% off 52w high ($416.41)
+   - R:R: Entry $188 → Stop $169.55 (10% trail) → Target $226 (+20%); R:R ~2.0:1 (borderline)
+   - Gate check: Catalyst ✓ | Sector XLI ✓ (leading) | R:R 2:1 ✓ | Trend ✗ (`bouncing_off_lows`; 50-day still below 200-day) | Liquidity ✗ (bid-ask spread 10.3%) | Gap-chase risk ✗ (stock opened higher on DoD news) | Pre-holiday volume ✗
+   - Next earnings: TBD (next quarter not yet announced)
+   - Action: **SKIP** — 3 gate failures: trend, liquidity, gap-chase
+
+2. **PLTR (Palantir) — Technology / Analyst Upgrade**
+   - Catalyst: D.A. Davidson upgrade; NVDA partnership; Army contract win
+   - Price: $132.44; Trend: `downtrend` (below both MA50 $134.64 and MA200 $157.93)
+   - Gate check: Sector = XLK LAGGING ✗ | Trend = `downtrend` ✗ | Two clear gate failures
+   - Action: **SKIP** — XLK lagging + downtrend; PASS immediately
+
+3. **XOM (ExxonMobil) — Energy / Momentum Play**
+   - Catalyst: XLE still leading YTD (+21.6%); but no specific new catalyst today
+   - Price: $137.64; Trend: `pullback_in_uptrend` (below 50-day $147.91; above 200-day $135.68)
+   - RSI: 38.1 — neutral, near oversold; prior session volume 400,070 vs avg 608,844 = 0.66× (below normal)
+   - Gate check: Specific catalyst ✗ (no new named catalyst today) | Trend borderline (`pullback_in_uptrend` = below 50-day) | Oil thesis fundamentally weakened (WTI $69 vs $107 peak)
+   - Action: **SKIP** — no specific named catalyst today; oil has dropped 35% from thesis level; below 50-day MA
+
+### Risk Factors
+- Weak jobs report (57K vs 115K) signals labor market softening; recession risk building; rate cut narrative supportive but not enough to take on borderline setups
+- Pre-holiday session (Jul 3 closed): lighter volume, wider spreads — confirmed by AVAV's 10% bid-ask spread
+- No clean momentum setups with confirmed uptrend + 2:1 R:R + named catalyst in leading sector
+- Portfolio −3.96% since launch vs SPY +2.33% — 6.29-point gap; 5 consecutive losing trades on record
+- FOMC Jul 28–29 = next major catalyst for direction; Q2 earnings begin next week (week of Jul 7)
+
+### Decision
+**HOLD** — No new positions.
+- AVAV: `bouncing_off_lows` below 200-day MA + 10% bid-ask spread + gap-chase; SKIP
+- PLTR: XLK lagging + downtrend; SKIP immediately
+- XOM: oil down 35% from thesis level, no fresh catalyst, below 50-day MA; SKIP
+- Best opportunity window: Jul 7+ when post-holiday volume returns and Q2 earnings season begins
+- Watching: AVAV if spread normalizes and holds above $180 with volume; XOM if oil finds floor above $70; any XLI/XLP/XLB name with clean uptrend + specific catalyst after holiday
