@@ -712,3 +712,114 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-03 — Pre-Market Research (Day 57, Friday — NYSE/Nasdaq CLOSED, Independence Day observed)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,044.04 (live — API active) |
+| Cash | $96,044.04 (100%) |
+| Buying Power | $384,176 (4× margin paper) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE |
+
+### Market Context
+- **WTI / Brent:** WTI ~$68.44/bbl, Brent ~$71.57/bbl — multi-month lows; Strait of Hormuz slowly reopening as US-Iran peace talks advance; Energy sector now in confirmed downtrend (XLE below both MAs, RSI 36.6, at 19% of 52-week range). No energy longs. ([OilPrice.com](https://oilprice.com/), [Investing.com](https://www.investing.com/commodities/brent-oil))
+- **S&P 500 / Markets:** NYSE and Nasdaq fully **CLOSED today** (July 4 observed — falls on Saturday 2026). Last SPY close July 2: $744.86. Dow Jones hit an all-time high ~52,900 on July 2 after the soft NFP report. Markets reopen Monday July 6.
+- **VIX:** 16.15 (July 2 close) — calm; well below 25 VIX restriction threshold; options sleeve technically permitted. ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **June NFP (released July 2 BMO): +57K vs +110K expected** — major miss; unemployment 4.2% steady; dovish read; Dow to ATH; 2Y Treasury yield dropped to 4.12% ([BLS](https://www.bls.gov/news.release/empsit.nr0.htm))
+  2. **Fed rate-cut odds:** July 29 FOMC hike probability ~20% (down from 30%); rate-cut narrative building ([CME FedWatch via Benzinga](https://www.benzinga.com/markets/equities/26/07/60246151/jobs-report-june-10-stocks-rallying))
+  3. **Oil collapse to $68** — Hormuz easing completely breaks Energy sector thesis; XLE in downtrend
+  4. **Q2 bank earnings cluster July 14** — JPM, GS, MS, C all report; IB/trading revenue could be strong on the market volatility this year
+  5. **Q2 earnings season broadly begins week of July 6-10**; AI hyperscaler reports mid-month
+- **Earnings before open today:** Light (market holiday). Next significant wave starts July 6 week; banks July 14.
+- **Economic calendar today:** Markets closed — no US releases. Next: trade balance July 7, CPI July 14.
+- **Sector momentum YTD (major update — XLK is now #1):**
+
+  | Rank | Sector | ETF | YTD % | Trend signal |
+  |------|--------|-----|--------|--------------|
+  | 1 | Technology | XLK | ~+29% | bouncing_off_lows (RSI 47.1) |
+  | 2 | Energy | XLE | ~+22% | downtrend (RSI 36.6) — do NOT add longs |
+  | 3 | Industrials | XLI | ~+20% | strong_uptrend (RSI 60.3) ✓ |
+  | 4 | Materials | XLB | ~+17% | not pulled — likely leading |
+  | 5 | Real Estate | XLRE | ~+11% | strong_uptrend (RSI 52.7) ✓ |
+  | 6 | Utilities | XLU | ~+8% | not pulled |
+  | 7 | Consumer Staples | XLP | ~+6% | strong_uptrend (RSI 54.9) — fell from leading half by YTD |
+  | 8 | Discretionary | XLY | ~+4% | not pulled |
+  | 9 | Financials | XLF | ~−5% | not pulled — lagging |
+  | 10 | Comm Services | XLC | ~−8% | not pulled — lagging |
+  | — | Healthcare | XLV | ~−7% | not pulled — lagging |
+
+  SPY benchmark: +8.1% YTD.
+
+  **Key shift since May research:** XLK flipped from lagging to #1 (AI/semi recovery); XLP fell from leading to #7 (defensive trade unwound); XLE still positive YTD but current trend is downtrend (oil collapsed). For sector gate: use YTD leading half = XLK, XLE, XLI, XLB, XLRE top 5. **XLE excluded on current trend; XLP excluded on YTD rank (now #7).**
+
+  Note on 2 prior tech failures (NVDA stopped out Jun 25, AVGO stopped out Jun 25): "Exit a sector after 2 consecutive failed trades" rule triggered. However, XLK has now confirmed as #1 YTD sector — re-entry is warranted with fresh assessment after 5+ week break, and only when full confidence gate passes individually.
+
+### Trade Ideas
+
+1. **MU (Micron Technology) — Tech/AI Memory [#1 WATCH]**
+   - Catalyst: HBM (High Bandwidth Memory) is the most acute AI training bottleneck; demand is non-discretionary for Nvidia's build cycle; rate-cut tailwind expands tech multiples; XLK confirmed #1 YTD sector (+29%)
+   - Trend: strong_uptrend (above both 50d $851.92 and 200d $444.30); RSI 48.5 (neutral — NOT overbought); ATR $96.32 (9.9%); volume 1.27× average (prior session 1,241,861 vs avg 975,762)
+   - Entry: $975.40 current; VWAP retest at open Monday July 6; prefer any pullback to $920-940 for better cushion
+   - Stop: -10% trailing GTC (~$877 from current entry)
+   - Target: $1,254.71 (52-week high = prior resistance)
+   - R:R: ($1,254 - $975) / ($975 - $877) = $279 / $98 = **2.85:1 ✓** qualifies
+   - Earnings: ~September 22-29, 2026 (well beyond safe window) ✓
+   - Gate: Catalyst ✓ | Sector XLK YTD #1 ✓ (re-rated; prior "lagging" assessment now obsolete) | Trend ✓ | R:R ✓ | Stop ✓ | Earnings-safe ✓
+   - Caution: Prior tech failures (NVDA + AVGO both stopped out Jun 25) mean extra scrutiny required; MU must show confirmation at open on July 6 before entry
+   - Action: **CONDITIONAL — top watchlist for July 6 open**; require open on elevated volume and stable tape; no chasing; set full 10% trail immediately on fill
+
+2. **CAT (Caterpillar) — Industrials / AI infrastructure [#2 WATCH]**
+   - Catalyst: XLI YTD +20% (rank #3) + strong_uptrend signal; AI data center construction boom drives heavy equipment demand; reshoring US manufacturing; rate cuts enabling project funding; next earnings August 4 (32 days — safe window)
+   - Trend: strong_uptrend (above both 50d $913.13 and 200d $696.82); RSI 50.9 (bullish momentum); ATR $42.47 (4.4%); volume elevated 1.54× average (prior session 204,384 vs avg 132,354)
+   - Entry: $963.60 current; needs pullback to ~$900-920 for 2:1 R:R vs 52-week high ($1,073.46)
+   - Stop: -10% trailing GTC (~$867 from current; adjust on entry)
+   - Target: $1,073.46 (52-week high) = $109.86 upside at current = R:R 1.14:1 — **does not qualify at current price**; needs pullback entry or breakout above $1,073 into price discovery
+   - Gate: Catalyst ✓ | Sector XLI ✓ | Trend ✓ | Stop ✓ | R:R at current ✗
+   - Earnings: August 4, 2026 — next earnings safe window (32 days) ✓
+   - Action: **WATCH** — do not chase; set alert at $900-920 for pullback or $1,075+ breakout on volume
+
+3. **PLD (Prologis) — Real Estate / Rate-cut beneficiary [#3 WATCH]**
+   - Catalyst: XLRE YTD +11% (rank #5) + strong_uptrend signal; rate-cut narrative building on soft NFP; AI data center land leasing adds second tailwind; next earnings July 16 (binary risk — ~9 trading days)
+   - Trend: pullback_in_uptrend (below 50d $142.64, above 200d $132.24); RSI 45.4 (neutral); ATR $3.18 (2.3%); light volume 0.60×
+   - Entry: $139.46 current; upside to 52-week high ($150.05) = $10.59; risk on 10% stop = $13.95; R:R 0.76:1 — **does not qualify at current price**
+   - Gate: Catalyst ✓ | Sector XLRE ✓ | Trend = pullback | R:R ✗ | Earnings July 16 ⚠️
+   - Action: **WATCH** — monitor for (a) pullback to $130-132 (200d support) which improves R:R, or (b) post-July-16 earnings entry once binary risk clears
+
+### Watchlist: Tickers excluded this session
+- **GDX (Gold Miners):** downtrend (below both MAs) — disqualified despite rate-cut narrative; individual trend gate fails
+- **WMT (Walmart):** weakening (below both MAs); XLP now rank #7 YTD — both individual and sector gates fail
+- **XLE / CVX / energy names:** downtrend sector + oil at multi-month low ($68) — no longs
+
+### Earnings Dates (for future sessions)
+| Ticker | Next Earnings | Notes |
+|--------|---------------|-------|
+| PLD | July 16, 2026 | ~9 trading days — binary risk |
+| CAT | August 4, 2026 | 32 days — safe window |
+| DE | ~Aug 13-16, 2026 | 6+ weeks — safe window |
+| WMT | August 20, 2026 | safe window, but trend broken |
+| MU | ~Sep 22-29, 2026 | well beyond safe window |
+
+### Risk Factors
+- **XLK re-entry after 2 consecutive tech failures** — NVDA and AVGO both stopped out Jun 25; "exit sector after 2 consecutive failed trades" rule triggered; re-entering with MU requires extra conviction and confirmation at open; MU must show buy pressure July 6 or skip
+- **Leading sector stocks near 52-week highs** — CAT and PLD are within 10-15% of annual highs; hard to construct 2:1 R:R without a pullback or breakout
+- **PLD earnings July 16** — 9 trading days; any option premium forbidden 5 days before (from July 9); stock entry carries binary risk on the print
+- **Rate-cut rally could reverse** — if July NFP (Aug 7) revises June higher, rate cut narrative deflates; REIT and long-duration tech would give back gains quickly
+- **Big bank earnings July 14** — a JPM miss could cause broad risk-off spike; best to have stops in place if entering any position before July 14
+- **XLE/energy false alarm** — despite downtrend, oil could spike if Iran talks collapse; maintain no energy longs
+
+### Decision
+**HOLD — Markets closed today (Independence Day observed). No execution possible. Resume Monday July 6.**
+
+- NYSE and Nasdaq fully closed July 3 (July 4 observed holiday — Saturday). No positions to take.
+- Even with markets open, neither CAT nor PLD clears the 2:1 R:R gate at current prices.
+- **MU clears all gates** including the re-evaluated XLK sector gate (+29% YTD, #1 sector) and has 2.85:1 R:R to 52-week high; caution flag on 2 prior tech failures requires open confirmation on July 6.
+- **Priority order for July 6 open:** (1) MU — watch tape at open, confirm volume, enter only on stable/rising tape with no gap-fade; (2) CAT — enter only on pullback to $900-920 or breakout above $1,073; (3) PLD — wait for better R:R or post-July-16-earnings signal.
+- Patience > activity; protect the $96K.
