@@ -101,3 +101,62 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-07-03
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $96,044.04 |
+| Ending portfolio | $96,044.04 |
+| Week return | +$0 (0.0%) |
+| S&P 500 week | +2.1% (SPY Jun 26→Jul 2; NYSE closed Jul 3 — Independence Day observance) |
+| Bot vs S&P | -2.1% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*Portfolio fully in cash since Jun 25 trailing stops (NVDA + AVGO). All 5 trades since launch have been losses. Cumulative since-launch: -$3,956 (-3.96%) vs SPY +1.82% — behind by 5.78 points. NYSE closed Friday Jul 3 in observance of Independence Day.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades this week; 100% cash since Jun 25 |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | 100% cash ($96,044) |
+
+### What Worked
+- Trailing stop discipline: NVDA and AVGO stops (fired Jun 25) protected capital from further downside — NVDA now $194.51 (vs $192.56 exit), AVGO $360.50 (vs $373.02 exit); stops caught the bulk of the move correctly
+- Technology sector cooldown correctly applied: 2 consecutive losses (NVDA + AVGO) triggered the "exit sector after 2 failed trades" rule; no new XLK exposure this week
+- No chasing in a low-conviction environment: correct to hold cash rather than force entries in a 4-day pre-holiday week
+- VIX declining to 16.59 by week end — conditions improving; options sleeve fully open next week
+
+### What Didn't Work
+- Zero market participation in a +2.1% week: 100% cash while SPY, Industrials, Consumer Staples, and even Energy outperformed
+- No new entries identified in leading sectors (XLI, XLP, XLB) despite full capital and working API
+- Research documentation gap: no RESEARCH-LOG entries this week — pre-market scans must be committed daily even on HOLD days
+- Since-launch deficit widening: -3.96% vs SPY +1.82% = 5.78 points behind; every flat week costs
+- Oil fell to ~$70/bbl (from $100+ peak) — Energy thesis is now broken; exit was correct on Jun 25, but no replacement sector entry materialized
+
+### Key Lessons
+- Cash is a position with real opportunity cost — 0.0% in a +2.1% week is not "staying safe," it's falling further behind
+- The 2-consecutive-failures sector-exit rule is working as designed; the gap is redirecting conviction to alternatives fast enough
+- Market rotation confirmed this week: Industrials and Consumer Staples led while Technology lagged and Nasdaq was negative — this matches the playbook; our failure is not acting on it
+- Research logs must be committed daily regardless of trade activity; gaps break the audit trail and prevent pattern recognition
+
+### Adjustments for Next Week
+- **Monday pre-market**: full sector scan for XLI (Industrials), XLP (Consumer Staples), XLB (Materials); target 2-3 concrete setups with full gate checks before open
+- **Technology/XLK**: on cooldown after 2 consecutive losses — no new entries until we have 2+ winning trades in other sectors
+- **Energy/XLE**: thesis broken (oil ~$70 vs $100+ entry thesis) — avoid; no new energy positions
+- **VIX 16.59**: well below 25, full options sleeve available; look for debit spread setups if IV rank < 50 in leading sectors
+- **Floor rule**: entering Week 9 with 5 consecutive losses and -3.96% since launch; we need a winner — but conviction gate still rules; no forced trades
+
+### Overall Grade: D
+*Zero trades in a +2.1% week. Full cash, working API, valid strategy — the only missing ingredient is finding and pulling the trigger on entries in leading sectors. Technology cooldown is correct. Failure is not redirecting to Industrials/Staples alternatives quickly enough. Since launch: -5.78 points behind SPY with 0 wins from 5 closed trades.*
