@@ -712,3 +712,102 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-03 — Pre-market Research
+
+### Account
+- Equity: $96,044.04 (LIVE — API confirmed working)
+- Cash: $96,044.04 (100% — fully in cash since Jun 25 stop-outs)
+- Buying Power: $384,176.16 (4x margin)
+- Daytrade Count: 0
+- Open Positions: 0 | Open Orders: 0
+- **MARKET CLOSED: NYSE observes July 4 holiday on Friday July 3 (Independence Day falls Sat Jul 4)**
+- Next trading day: Monday July 6, 2026
+
+### Market Context
+- **WTI / Brent:** WTI ~$68.11 | Brent ~$71.13 — multi-month lows; Iran-US peace talks "positive progress" (Qatar-mediated indirect talks); Khamenei funeral pauses negotiations through ~Jul 9; Hormuz at ~35 ships/day vs 110 normal but trending toward reopening. Energy thesis BROKEN — do not initiate XLE/CVX/XOM longs.
+- **S&P 500:** ~7,499 close July 2 (+9% YTD); SPY at $744.86 (strong uptrend, above 50-day $737 and 200-day $692); RSI 53.7 (bullish momentum); June jobs report 57K (below 110K est) pushed back rate-hike fears — mild equity tailwind
+- **VIX:** ~16.15 (July 2 close) — well below 25 threshold; options sleeve green-lit; June range was 15.18–23.34; no VIX-triggered restrictions
+- **10Y Treasury:** ~4.49% — Fed held at 3.50–3.75% at June 17 FOMC; 9 dot-plot members lean hawkish; no cuts likely near-term
+- **Today's catalysts:** None (market closed). FOMC June meeting minutes Wed Jul 8 = biggest event next week; Khamenei funeral ceremonies Jul 4–9 (affects Iran negotiation cadence); light economic calendar otherwise; Q2 earnings season begins mid-July
+- **Earnings before open:** N/A (market closed). Major earnings next week: GE Aerospace Jul 16 BMO
+- **Economic calendar next week:** Mon Jul 6 light; Tue Jul 7 Advance Trade Goods; Wed Jul 8 **FOMC June minutes** (biggest mover — Warsh's first minutes, hawkish tone risk); light Thu–Fri; NFP not until early August
+- **Sector momentum — MAJOR ROTATION (update from prior weeks):**
+  - **LEADING:** XLK Technology (+33% YTD) ← WAS LAGGING, NOW #1 | XLI Industrials (+17–21%) | XLV Healthcare (+15%) | XLF Financials (recovering, +7% MTD)
+  - **REVERSING/LAGGING:** XLE Energy (dropping on Iran deal; oil from $107 → $68) | XLP Consumer Staples (underperforming in risk-on tape) | XLRE Real Estate | XLC Comms
+  - **Key change:** XLK is now the leading sector. This UNLOCKS the Technology sector gate for NVDA, AMD, and other tech names that were blocked all spring.
+
+### Earnings Research (next 25 trading days)
+- NVDA: Aug 26, 2026 (AC) — 37+ trading days out. Clean window. ([AlphaQuery](https://www.alphaquery.com/stock/NVDA/earnings-history))
+- AMD: Aug 4, 2026 (AC) — ~23 trading days. Clean window.
+- META: Jul 29, 2026 (AC) — ~17 trading days. Options blackout starts Jul 22; stock entry OK with exit plan.
+- GE: Jul 16, 2026 (BMO) — 8 trading days. Only 3-day valid entry window (Jul 6–8). Very tight.
+- MRNA: Jul 30, 2026 (AC) — ~18 trading days. Plan exit by Jul 22 if options; stock entry fine with trail.
+
+### Trade Ideas
+
+1. **NVDA — Technology (XLK) / OpenAI + IREN Infrastructure Partnerships [#1 PRIORITY]**
+   - Catalyst: (1) OpenAI strategic partnership — 10GW of NVIDIA Vera Rubin systems; first GW deploys H2 2026; NVDA to invest up to $100B in OpenAI ([NVIDIA Newsroom](https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems)); (2) IREN partnership — up to 5GW NVIDIA DSX-aligned AI infrastructure ([NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure))
+   - Current price: $194.51 (Jul 2 close)
+   - Trend: pullback_in_uptrend — below 50-day MA ($209.77) but above 200-day MA ($191.02). Classic dip-buy setup within confirmed uptrend.
+   - RSI: 41.0 (neutral — 30–50 range, room to run)
+   - 52-week range: 49.7% (mid-range vs $153–$236; ~18% off ATH)
+   - Entry: ~$194–198 on VWAP confirmation at Monday open; below $200 preferred
+   - Stop: 10% trailing GTC; manual cut at -7% ($180.90) per rules
+   - Invalidation: Close below 200-day MA ($191.02) = uptrend breaks; exit immediately
+   - Target: $240–250 (prior ATH retest + AI infrastructure premium); analyst consensus PT $301 (+55%)
+   - R:R: ($243 - $195) / ($195 - $175) = $48/$20 = 2.4:1 ✓
+   - Position size: 97 shares @ $194.51 = $18,867 (19.6% of $96k — within 20% cap)
+   - Gate check: Catalyst ✓ | Sector = XLK ✓ (leading YTD +33%) | R:R ≥ 2:1 ✓ | Stop ✓ | Daytrade count 0 ✓ | Positions 0→1 ✓ | Earnings Aug 26 ✓ (clean)
+   - Action: **CONDITIONAL ENTRY Monday** — buy VWAP retest at open; confirm SOXX/XLK tape is constructive; do not chase gap above $205
+
+2. **AMD — Technology (XLK) / AI Data Center Supercycle [#2 WATCH]**
+   - Catalyst: AI data center revenue +70% YoY; Q2 rev guided ~$11.2B (+46% YoY); XLK sector now leading
+   - Current price: $518.25 (Jul 2 close, strong_uptrend, RSI 52.3 — healthy)
+   - Entry: Need analyst targets above $621 to clear 2:1 R:R gate from current levels (10% stop = $46.6 risk, need $93+ upside). SOXX -6.4% on Jul 1 may create better entry Monday — VWAP retest preferred
+   - Stop: 10% trailing GTC
+   - Target: Needs sell-side PT verification; 52-week high is $584.62; extended target $600+
+   - R:R: BORDERLINE at current price — verify analyst targets at Monday open
+   - Earnings: Aug 4 ✓ (23 trading days, clean)
+   - Gate: Catalyst ✓ | Sector XLK ✓ | R:R: pending confirmation
+   - Action: **WATCH** — secondary to NVDA; only enter if NVDA fills and strong conviction remains, and if SOXX stabilizes providing a lower AMD entry point
+
+3. **MRNA — Healthcare (XLV) / PDUFA Flu Vaccine Catalyst [#3 WATCH]**
+   - Catalyst: FDA advisory committee unanimously backed mFLUSIVA flu vaccine for adults 50+; PDUFA approval date August 5, 2026 — specific named event ([StocksToTrade](https://stockstotrade.com/news/moderna-inc-mrna-news-2026_07_02-2/))
+   - Current price: $79.85 (Jul 2 close) — RSI 80.7 (OVERBOUGHT), 52-week range at 97.9% (near ATH $81.10)
+   - Entry: **DO NOT ENTER at current price.** Wait for pullback to $72–76. Entry at $79.85 has R:R < 2:1 and RSI overbought.
+   - Stop: 10% trailing (~$65–68 from $72–76 entry zone)
+   - Target: $90–95 (pre-PDUFA run into Aug 5)
+   - R:R: 2.5:1 at $74 entry ($90 target vs $66.60 stop)
+   - Earnings: Jul 30 — plan stock exit by Jul 22 if still holding near earnings; options blackout starts Jul 23
+   - Gate: Catalyst ✓ | Sector XLV ✓ | RSI OVERBOUGHT at current price ✗ | R:R at current price ✗ | Need pullback
+   - Action: **WATCH** — set alert at $76; do not chase current price
+
+4. **GE Aerospace — Industrials (XLI) / Pre-Earnings Guidance Signal [TIGHT WINDOW — PASS]**
+   - Catalyst: Management stated "trending toward higher end of guidance"; Citi raised PT to $431; earnings Jul 16 BMO
+   - Current price: $377.49 — RSI 75.7 (OVERBOUGHT), range 96.3% (near ATH $382.69)
+   - Entry window: Only Jul 6–8 (3 trading days before 5-day pre-earnings blackout starts Jul 9)
+   - R:R: ($431 - $377) / ($377 - $340) = $54/$37 = 1.46:1 — DOES NOT QUALIFY (< 2:1)
+   - Action: **PASS** — R:R gate fails; RSI overbought; too tight a window
+
+### Risk Factors
+- **FOMC Minutes (Wed Jul 8):** Warsh's first minutes; hawkish surprises could spike rates and pressure tech/growth multiples — biggest macro risk next week
+- **Iran deal / oil:** Talks paused through Jul 9 (Khamenei funeral); any collapse sends oil spiking → energy fear premium returns; indirect equity headwind via inflation
+- **AI valuation / SOXX bubble concerns:** BofA "bubble" call triggered SOXX -6.4% Jul 1; semiconductor names in short-term pullback; NVDA must hold above 200-day MA ($191) or thesis breaks
+- **VIX at 16 = complacency:** Any macro shock (Iran deal collapse, FOMC surprise, tariff escalation) could rapidly expand VIX toward 25 stop-zone
+- **Q2 earnings season begins mid-July:** AMD (Aug 4), META (Jul 29), NVDA (Aug 26) — elevated expectations; any guide-down reprices the AI trade
+- **Weak jobs data signal:** June payrolls 57K (below 110K) and Apr/May revised -74K — potential demand slowdown; if July data continues weak, cyclicals under pressure
+- **5 consecutive losses since launch:** All 5 completed trades were stopped out (GOOGL, NVDA, AVGO ×2, NVDA). Two AVGO trades in a row = strategy rule triggers: "Exit a sector after 2 failed trades." AVGO is in XLK (semiconductors) — note for position management.
+
+### Decision
+**HOLD today (market closed). CONDITIONAL ENTRY on NVDA at Monday open.**
+
+- **NVDA is the #1 priority:** All gates clear — XLK now leading, named AI infrastructure catalysts (OpenAI 10GW + IREN 5GW), pullback entry (RSI 41, below 50-day, above 200-day support), earnings Aug 26 (clean window), R:R 2.4:1. Enter on VWAP retest Monday, max 97 shares (~$18,867, 19.6% of portfolio).
+- **SECTOR UPDATE — critical:** XLK Technology has rotated to LEADING sector at +33% YTD. Energy (XLE) thesis is broken (oil from $107 → $68). Update sector momentum table before every trade.
+- **Two AVGO losses trigger sector exit rule:** Per strategy — "Exit a sector after 2 failed trades." Both AVBO trades were losses. AVGO is a semiconductor stock. Do NOT re-enter AVGO.
+- **AMD:** Secondary; WATCH for Monday tape; R:R borderline at $518 current price.
+- **MRNA:** WATCH; wait for pullback to $72–76; do not chase overbought at $79.85.
+- **GE:** PASS — R:R fails, RSI overbought, 3-day entry window is too tight.
+- **Default:** One high-conviction entry (NVDA) is correct. Do not build full book on first day back.
