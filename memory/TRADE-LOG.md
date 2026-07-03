@@ -95,3 +95,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 03 — Holiday EOD Snapshot (Market Closed — Independence Day Observance)
+**Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$3,956 (−3.96%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Market fully closed today — NYSE and Nasdaq observed Independence Day holiday (July 4 falls on Saturday; July 3 is the official observance). No trades. Portfolio unchanged at $96,044.04, 100% cash. Last active trading day: July 2, 2026 (Day 38); S&P 500 +0.49% that session. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +1.82% since launch (May 7 close $731.53 → Jul 2 close $744.86) — behind by 5.78 points. No open positions since June 25 when NVDA and AVGO trailing stops triggered. Trades this week (Jun 30–Jul 3): 0. Next trading day: Monday, July 6, 2026.
