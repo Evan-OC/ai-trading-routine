@@ -712,3 +712,46 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-06 — Midday Scan (Day 39, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,907.19 |
+| Cash | $76,826.62 (80.1%) |
+| Long Market Value | $19,080.57 (ETN × 46) |
+| Open Positions | 1 (ETN) |
+| Open Orders | 1 (ETN 10% trailing stop GTC) |
+| Intraday P&L | −$137 (−0.14%) vs SPY +0.80% intraday |
+| Phase P&L (since May 7) | −$4,093 (−4.09%) vs SPY +2.63% |
+| VIX | 15.81 — calm, no restrictions |
+
+### ETN Position Check
+- **Shares:** 46 | **Entry:** $417.77 | **Current:** $414.80 | **Unrealized:** −$137 (−0.71%)
+- **Trailing stop:** 10% GTC — HWM $420.25, stop at $378.22 (9.5% below entry)
+- **Cut rule (-7%)?** No — at −0.71%. No cut.
+- **Tighten stop (+15%/+20%)?** No — not in profit. No tighten.
+- **Thesis check:** ETN (Eaton Corp, Industrials/XLI) — thesis intact.
+  - Trend: strong_uptrend (price > 50d MA $407 > 200d MA $372) ✓
+  - RSI 52.3 — bullish momentum ✓
+  - Analyst consensus: Bernstein Buy, BMO Buy ✓
+  - Mobility/Dana RMT deal ($5.1B) focuses Eaton on electrical + aerospace; secular tailwind ✓
+  - Sector (XLI) — leading ✓
+  - No thesis-breaking news found
+- **Action:** HOLD. No cut, no tighten.
+
+### Market Context
+- **SPY:** $750.79 (+0.80% intraday) — strong_uptrend, RSI 57.6
+- **VIX:** 15.81 — below 25; no restrictions on options or new positions
+- **ETN volume today:** 43,149 vs 30d avg 129,688 (0.33× partial session — Monday after July 4 holiday; expected light volume)
+- **Prior session (Jul 2) ETN volume:** 151,622 vs avg 129,688 = 1.17× normal — adequate conviction on close
+
+### Action Taken
+None. No cuts, no stop tightening, no thesis breaks. No ClickUp midday message sent (silence per protocol when no action taken). Daily summary at 4pm will cover the day.
+
+### Watching into the Close
+- ETN bounced from today's open ($405.49) to HOD $420.10 before settling ~$415. Volume light (holiday week). Hold as long as above trailing stop at $378.22.
+- SPY trend bullish. No macro events flagged that would break ETN thesis before close.

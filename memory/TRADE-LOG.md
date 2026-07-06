@@ -95,3 +95,20 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 6 — Trade Entry: ETN (Day 39, Monday)
+**Portfolio (intraday):** $95,907 | **Cash:** $76,827 (80.1%) | **Intraday P&L:** −$137 (−0.14%) | **Phase P&L:** −$4,093 (−4.09%)
+
+**OPEN: ETN — Eaton Corporation (Industrials / XLI) — entered via market-open routine**
+
+| Ticker | Shares | Avg Entry | Cost Basis | Current | Unrealized P&L | Stop |
+|--------|--------|-----------|------------|---------|----------------|------|
+| ETN | 46 | $417.77 | $19,217.42 | $414.80 | −$137 (−0.71%) | $378.22 GTC (10% trail, HWM $420.25) |
+
+**Thesis:** Eaton Corporation is a power management and electrification company in the Industrials sector (XLI — leading). Strong uptrend: price $414 > 50d MA $407 > 200d MA $372. Bernstein and BMO Capital both rate Buy. Mobility/Dana Reverse Morris Trust deal ($5.1B) focuses Eaton on electrical + aerospace — secular tailwind aligned with AI infrastructure and grid modernization. Entry on rebound from July 2 low ($392.52). Q2 earnings est: EPS $3.07 (+4.07% YoY), revenue $8B (+13.88% YoY). R:R: ~10% stop vs ~15–20% target = 1.5–2:1.
+
+**Invalidation:** XLI sector rotates to lagging; ETN breaks $378 (stop triggers); earnings miss with guide cut.
+
+**Notes:** Trailing stop GTC confirmed active in Alpaca (order ID 63082adc, created 2026-07-06 09:52 ET). Entry not committed at market-open — logged here at midday scan. VIX 15.81 at entry (no restrictions). Position size: 19.9% of equity — at the 20% cap.
