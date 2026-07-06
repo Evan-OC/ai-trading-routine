@@ -95,3 +95,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 6 — Market Open Trade (Day 43, Monday)
+
+| Date | Ticker | Side | Shares | Entry | Stop | Target | R:R |
+|------|--------|------|--------|-------|------|--------|-----|
+| 2026-07-06 | ETN | BUY | 46 | $417.77 | $375.69 trail-10% GTC | $501 (+20%) | 2.0:1 |
+
+**Thesis:** Eaton Corporation — AI data center electrical infrastructure. Q1 2026: data center orders +240% YoY, order backlog +44% YoY, record revenue $7.5B (+17% YoY), raised FY2026 guidance. Boyd Thermal acquisition adds liquid cooling for high-density AI compute. Multiple analyst PT upgrades first week of July (JPM $445, Evercore $453, Citi $471, consensus $469). Iran peace deal (signed June 14-19) accelerating AI capex spending into H2 2026. XLI (Industrials) in strong_uptrend, 98.6% of 52-week range, Dow at all-time high 52,900 today.
+**Invalidation:** Q2 earnings (est. Aug 4) show data center order deceleration OR major hyperscaler cuts AI capex guidance.
+**Stop order id:** 63082adc-6319-47fa-99e8-69feeaaded3d (trail 10% GTC, HWM $417.44, stop $375.69)

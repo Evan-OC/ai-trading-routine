@@ -712,3 +712,80 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-06 — Pre-market Research (Day 43, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,044.04 (live) |
+| Cash | $96,044.04 (100%) |
+| Buying Power | $384,176.16 (4x margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | **LIVE** |
+
+### Market Context
+- **WTI / Brent:** WTI $68.78 / Brent $71.70–71.92 — near post-conflict lows; OPEC+ agreed Sunday +188k bpd output increase from August; Saudi exports ~90% of pre-war levels; Iran peace MOU signed June 14-19 ([Al Jazeera](https://www.aljazeera.com/economy/2026/6/15/stock-markets-soar-oil-falls-as-us-iran-confirm-deal-to-end-war), [HDFCSky](https://hdfcsky.com/news/url-brent-crude-oil-price-today-july-6-2026-oil-prices-ease-as-opec-aims-to-bump-up-output-from-august-brent-below-72))
+- **S&P 500:** Dow +1.1% to 52,900 (new all-time high); S&P 500 ~flat (+0.01%); Nasdaq -0.8% — rotation day out of tech into industrials ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-july-2-2026))
+- **VIX:** ~15.97 (prior close 15.81) — well below 25 threshold; options sleeve fully permitted; below 30 — new positions fully permitted ([Macrotrends](https://www.macrotrends.net/2603/vix-volatility-index-historical-chart))
+- **Today's catalysts:**
+  1. **Post-July 4 holiday return** — light session, no major catalysts
+  2. **FOMC minutes Wednesday July 8** — Fed signaling 2 cuts H2 2026; watch for language shift
+  3. **Possible ISM Services PMI (June)** — May was 54.5 (expansion); will confirm or deny industrial activity
+  4. **Iran peace deal aftermath** — full Hormuz reopening ongoing; oil risk premium unwinding; AI spending "brakes off" ([Opening Bell Daily](https://www.openingbelldailynews.com/p/stock-market-outlook-iran-peace-ai-nvda))
+  5. **June NFP already digested** — 57K jobs vs 115K expected miss; markets rose anyway, pricing in Fed cut acceleration
+- **Earnings:** None — Q2 season not started; major reports hit late July
+- **Sector momentum (live signals, Alpaca):**
+  - XLI (Industrials): strong_uptrend — price $185.55 > 50-day $175.57 > 200-day $164.70; RSI 62.8 (bullish momentum); 98.6% of 52-week range → **LEADING ✓**
+  - XLP (Consumer Staples): strong_uptrend — RSI 51.9; 61.8% of 52w range → **LEADING ✓**
+  - XLK (Technology): bouncing_off_lows — above 50-day but below 200-day; RSI 49.9; 31.6% of range → **NOT LEADING** (sector also blocked: 2 consecutive failed trades NVDA+AVGO)
+  - XLB (Materials): bouncing_off_lows — above 50-day but below 200-day; 17.1% of range → **MIXED**
+  - XLE (Energy): downtrend — below both MAs; RSI 37.6; 19.5% of range → **AVOID** (oil falling on OPEC+ hike + Hormuz reopening)
+  - SPY: strong_uptrend — RSI 56.3; 91.7% of range → market healthy
+
+### Trade Ideas
+
+1. **ETN (Eaton Corporation) — Industrials / AI Data Center Electrical Infrastructure [#1 PRIORITY]**
+   - Catalyst: AI data center orders +240% YoY in Q1 2026; backlog +44% YoY; record revenue $7.5B Q1 (+17% YoY); raised FY2026 guidance; Boyd Thermal acquisition (liquid cooling for high-density AI compute); multiple analyst PT upgrades this week (JPM $445, Evercore $453, Citi $471, consensus $469)
+   - Earnings: Est. August 4, 2026 (~29 days out, outside 21-day options window; no options being considered — stock sleeve only)
+   - Entry: Signals last_price $415.63 (July 2 close); market order at open; expect fill ~$415–425
+   - Stop: −10% trailing GTC (~$374–383 depending on fill)
+   - Target: $499 (+20% from $415 close) — AI data center trajectory expected to exceed current analyst consensus on Q2 print; above analyst range ($471 Citi top) but supported by order backlog trajectory
+   - R:R: At $415 fill: $83 gain / $41.56 risk = 2.0:1 ✓ (borderline — requires fill at or near $415)
+   - Gate: Catalyst ✓ | Sector = XLI ✓ (leading, strong_uptrend) | Stop ✓ | R:R 2:1 ✓ (at $415 fill) | No earnings in 21 days ✓ | Position ≤20% ✓
+   - Action: **EXECUTE AT OPEN** — 46 shares × ~$415 = ~$19,090 (19.9% of equity)
+
+2. **VRT (Vertiv) — Industrials / AI Data Center Cooling [SECONDARY WATCH]**
+   - Catalyst: Same AI infra thesis as ETN; Vertiv is dominant cooling/power supplier for data centers; quote ~$325 (at 50-day MA — testing support)
+   - Issue: ATR 6.65% is very high (normal daily move $21.61 vs 10% stop buffer $32.50 = only 1.5× ATR — very thin margin); sitting right on 50-day ($325.07 vs MA $324.99) — needs to confirm hold above
+   - Action: **WATCH** — enter only if ETN fails and VRT confirms hold above 50-day with volume; same sector thesis
+
+3. **HOLD (all others):**
+   - GE: RSI 75.8 (overbought) — skip
+   - UNP: RSI 66.1, at 52-week high — no specific catalyst; skip
+   - CAT/DE/HON: At or near 52-week highs; 2:1 R:R requires targets well above analyst consensus without documented new catalysts; WATCH for pullback entry
+
+### Risk Factors
+- **ETN R:R borderline** — passes at $415 fill, fails above $420; market order fill uncertain with wide early spread
+- **OPEC+ supply shock** — crude falling could continue to pressure overall equity sentiment if oil drop accelerates
+- **FOMC minutes Wednesday** — if more hawkish than expected, equities could sell off; rate-cut timeline uncertainty
+- **XLK sector blocked** — 2 consecutive failed trades (NVDA Jun 4, AVGO Jun 25); no tech re-entry per strategy rule until pattern changes
+- **Holiday-weekend return** — light volume, wider spreads at open; allow price discovery before assuming fill price
+
+### Sector Classification Update
+- **BLOCKED:** XLK (Technology) — 2 consecutive failed trades (NVDA, AVGO)
+- **LEADING:** XLI, XLP
+- **AVOID:** XLE (downtrend)
+- **MIXED/SECONDARY:** XLB, XLK (blocked regardless)
+
+### Next Earnings for Planned Tickers
+- ETN: ~August 4, 2026 (estimated; outside 21-day window ✓)
+
+### Decision
+**EXECUTE — ETN at market open, ~46 shares.** Single high-conviction entry in leading sector (XLI) with documented catalyst (AI data center +240% YoY orders). All gates clear at $415 fill. If fill > $420, R:R slips below 2:1; document actual fill and re-assess stop/target accordingly.
+
+---
