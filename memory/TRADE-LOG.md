@@ -95,3 +95,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 6 — EOD Snapshot (Day 39, Monday)
+**Portfolio:** $95,844 | **Cash:** $76,827 (80.2%) | **Day P&L:** −$200 (−0.21%) | **Phase P&L:** −$4,156 (−4.16%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| ETN | 46 | $417.77 | $413.42 | +3.74% from prior close | −$200 (−1.04% from entry) | $378.22 (10% trail, HWM $420.25) |
+
+**Notes:** First trading day back after Independence Day break (Jul 3 NYSE holiday). Initiated ETN (Eaton Corp, Industrials) at $417.77 — 20% position in a leading-sector name with strong uptrend (above 50-day MA $407 and 200-day MA $372). ETN traded up to HWM $420.25 intraday before pulling back to close at $413.42 (+3.74% from Jul 2 close of $398.52). We entered near the day's high; position is currently −$200 (−1.04% from entry). Trailing stop GTC active at $378.22. SPY +0.86% today vs us −0.21% — lagged by 1.07 pts on an entry day (expected given intraday pullback from peak). Phase P&L: −$4,156 (−4.16%) vs SPY +2.70% since launch (May 7). Note: sessions Jun 26 through Jul 2 were in cash with no trades executed; no EOD snapshots logged for those days (bot was running with no tradeable setups meeting conviction gate). ETN next earnings ~Aug 4 (29 days). Trades today: 1 (ETN buy). Trades this week (Mon): 1.
