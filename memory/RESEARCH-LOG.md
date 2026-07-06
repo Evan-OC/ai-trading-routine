@@ -712,3 +712,95 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-06 — Pre-Market Research (Monday, post-July 4 holiday weekend)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,044.04 |
+| Cash | $96,044.04 (100%) |
+| Buying Power | $192,088.08 (2× margin) / $96,044.04 (non-marginable) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✓ |
+| Balance as of | 2026-07-02 (last trading day; July 3 was Independence Day observed) |
+
+### Market Context
+- **WTI / Brent:** WTI ~$69/bbl; Brent ~$71.92/bbl — collapsed from $107/$110 peak; Saudi exports ~90% of pre-war levels; Strait of Hormuz largely normalized; Iran-US peace deal progressing. Energy thesis DEAD — no energy longs. ([Forbes](https://www.forbes.com/advisor/investing/oil-prices-today/), [TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil))
+- **S&P 500 futures:** Pointing higher — tech/semiconductor-led; SMH (semis ETF) +2.4% premarket; ~62% probability of opening above July 2 close; cautiously bullish tone. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-6-2026), [Lines.com](https://www.lines.com/prediction-markets/finance/spx-opens-up-or-down-on-july-6-2026))
+- **VIX:** ~15.81 (July 2 close) — calm; well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted. ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **Semi/AI tape:** SMH +2.4% premarket; AI infrastructure theme dominant; tech-led rally post-holiday
+  2. **Jobless claims (prior week):** 215K vs 221K estimate — labor market resilient; reduces recession risk
+  3. **SpaceX joins Nasdaq-100 Tuesday July 7** — potential AI/tech sentiment boost
+  4. **Light earnings today:** ~25 reports; Samsung preliminary Q2; no major US names before open
+- **Economic calendar this week:**
+  - **July 8 (Wed): FOMC minutes** — primary event; Warsh hawkish tone expected; rate-pause guidance focus
+  - No CPI, PPI, or NFP this week
+  - **July 14–15: Major bank earnings begin** (JPM, GS, etc.); Magnificent 7 to follow; FactSet projects ~22% Q2 earnings growth
+  ([Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar), [Invezz](https://invezz.com/news/2026/07/01/sp-500-index-voo-and-spy-outlook-for-july-2026-key-catalysts-to-watch/))
+- **Sector momentum YTD — MAJOR ROTATION UPDATE:**
+  - **XLK (Technology): NOW LEADING (~+26–33% YTD)** — major shift from prior "lagging" classification; semis and AI infrastructure driving; options gate now potentially clearable
+  - XLI (Industrials): leading
+  - XLB (Materials): leading
+  - XLP (Consumer Staples): leading
+  - XLE (Energy): sector-perform — recovering but thesis dead at $69 oil; NO new energy longs
+  - XLF, XLC, XLY: lagging
+  ([Seeking Alpha](https://seekingalpha.com/article/4918414-my-s-and-p-500-prediction-on-sector-outperformers-and-underperformers-for-2h2026), [Investing.com](https://www.investing.com/analysis/sector-rotation-a-guide-to-the-sp-500-momentum-status-200675903))
+
+### Trade Ideas
+
+1. **MU (Micron Technology) — Semiconductor / AI memory [#1 PRIORITY]**
+   - Catalyst: FQ3 2026 massive beat ($41.46B rev vs $35.84B est, +15.7% surprise); 16 unprecedented multiyear customer contracts signed; Japan Hiroshima ¥1.5T (~$9.3B) factory ramping; Jensen Huang confirmed AI memory demand "will outpace supply for years"; AI infrastructure mega-cycle intact. ([Motley Fool](https://www.fool.com/investing/2026/07/05/micron-stock-good-news-wall-street-nvidia-jensen/))
+   - Signals (2026-07-06): trend=strong_uptrend; last=$975.40; MA50=$851.92; MA200=$444.30; RSI=48.5 (neutral); 52w range=75.7% (near 1-year high); ATR=$96.32 (9.87%); prior_vol=1,241,861 vs avg=975,762 (1.27×)
+   - Entry: VWAP retest post-open (~$960–975); do NOT chase if MU gaps above $1,005 (3%+ gap reduces R:R)
+   - Stop: −10% trailing GTC (~$877)
+   - Target: 52-week high $1,254.71 = +28.6% upside
+   - R:R: $279.31 gain / $97.54 stop = **2.86:1 ✓**
+   - Position size: ≤20% = ≤$19,208 → ~19 shares at $975
+   - Gate: Catalyst ✓ | Sector = XLK ✓ (now leading) | Trend = strong_uptrend ✓ | R:R ✓ | Earnings ~Sept 29 ✓ (no window concern) | Stop ✓
+   - Action: **CONDITIONAL ENTRY** — enter if open price holds above VWAP with above-avg volume; document in TRADE-LOG before order
+   - Next earnings: ~September 29, 2026
+   - Risk: Michael Burry short position disclosed; ATR 9.87% (stop = ~1× ATR, very volatile); may gap up today on SMH pre-market strength
+
+2. **NVDA (Nvidia) — AI chips / near 200-day support [#2 WATCH]**
+   - Catalyst: Rubin architecture 2 quarters ahead of schedule; flat YTD (~$194) despite massive AI demand cycle; holding near 200-day moving average support ($191.02); $80B buyback authorized; AI demand "parabolic." ([Motley Fool](https://www.fool.com/investing/2026/07/04/nvidia-stock-is-flat-for-2026-time-to-cash-out-or/))
+   - Signals (2026-07-06): trend=pullback_in_uptrend; last=$194.51; MA50=$209.77; MA200=$191.02; RSI=41.0 (neutral); 52w range=49.7% (mid-range); ATR=$7.08 (3.64%); prior_vol=5,880,254 vs avg=4,992,328 (1.18×)
+   - Entry: Watch for 50-day recovery (close above $210) OR test of 200-day support ($191) on strong volume
+   - Stop: −10% trailing GTC
+   - Target: Prior ATH $236.54 = +21.6% from current $194.51
+   - R:R: 2.15:1 ✓ (at current price to ATH)
+   - Gate: Sector = XLK ✓ (now leading) | Trend ✗ (price $194.51 < MA50 $209.77 = pullback, yellow flag) | Options gate fails (below 50-day)
+   - Action: **WATCH** — stock sleeve entry possible but below 50-day reduces conviction; prefer close above $210 or 200-day retest with volume
+   - Next earnings: August 26, 2026
+
+3. **VRT (Vertiv Holdings) — AI cooling / Industrials [#3 WATCH]**
+   - Catalyst: Malaysia facility opened July 1; Q1 2026 EPS $1.17 beat ($0.17 surprise); revenue +30.1% YoY; AI data center high-density cooling demand accelerating; analyst consensus PT $388 (+29% from current); +86% YTD winner pulling back. ([MoneyCheck](https://moneycheck.com/vertiv-vrt-stock-soars-86-in-2026-wall-street-sees-more-upside-ahead/), [CoinCentral](https://coincentral.com/vertiv-vrt-stock-is-one-of-2026s-biggest-winners-analysts-think-its-not-done/))
+   - Signals (2026-07-06): trend=pullback_in_uptrend; last=$300.50; MA50=$324.60; MA200=$232.48; RSI=45.6 (neutral); 52w range=70.6% (mid-range); ATR=$21.26 (7.08%); prior_vol=386,911 vs avg=284,792 (1.36×)
+   - Entry: Pullback to $295–305 with volume confirmation; do NOT enter before earnings date confirmed
+   - Stop: −10% trailing GTC (~$270)
+   - Target: $388 (analyst consensus PT) = +29.1% from $300
+   - R:R: 2.91:1 ✓
+   - Gate: Sector = XLI ✓ (leading) | Trend ✗ (below 50-day) | Earnings ~July 29–Aug 5 ⚠️ (~23 days; timing uncertain)
+   - Action: **WATCH** — earnings proximity + below 50-day = wait; confirm exact earnings date before sizing
+   - Next earnings: ~July 29–August 5, 2026 (unconfirmed; check investor relations)
+
+### Risk Factors
+1. **FOMC minutes July 8** — Warsh hawkish bias; any rate-hike signal compresses multiples across tech; especially dangerous for high-P/E semis
+2. **MU — Burry short** — Michael Burry disclosed short position in MU; he can be early and right; don't over-size
+3. **Semi gap risk today** — SMH +2.4% premarket; if MU gaps 3–5% at open, R:R at entry worsens; must wait for VWAP retest
+4. **Post-holiday volume** — July 6 first day after Independence Day weekend; lighter volume, wider spreads typical
+5. **Bank earnings July 14–15** — financial sector catalyst; could shift risk appetite
+6. **30Y Treasury ~5.2% area** — elevated yields remain structural headwind for equities
+
+### Decision
+**CONDITIONAL ENTRY on MU if tape confirms at open; NVDA and VRT WATCH.**
+- **MU:** Cleanest setup — strong uptrend, massive earnings beat, XLK now leading sector, RSI neutral (not chasing), R:R 2.86:1; enter ~$975 VWAP retest with ≤20% position (≤$19,208 → ~19 shares); 10% trailing stop GTC; document in TRADE-LOG before order; do NOT chase if pre-market strength gaps MU above $1,005
+- **NVDA:** Below 50-day moving average — wait for trend recovery or 200-day test; next earnings Aug 26 (no window concern)
+- **VRT:** Earnings timing too uncertain (~23 days); below 50-day; hold off until earnings date confirmed and trend recovers
+- **Energy (XLE/CVX/XOM):** Completely removed from watchlist; oil at $69 (vs $107 peak); Hormuz resolved; thesis dead
+- **Sector rotation key takeaway:** XLK is now the dominant leading sector; AI infrastructure (memory → MU, chips → NVDA, cooling → VRT) is the primary opportunity this month
