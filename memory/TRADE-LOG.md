@@ -100,6 +100,30 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Jul 7 — Trade Exit: ETN (Day ~43, Tuesday — market-open session)
+**Sold ETN** | 46 shares | Est. exit: ~$394/share | Est. realized P&L: ~−$1,093 (−5.7%)
+**Reason:** Exited by market-open session Jul 7. Position at −5.5% (below −7% rule). Thesis check: Samsung Q2 2026 earnings raised concerns about elevated AI expectations → Nasdaq −0.9% intraday; ETN data-center power thesis at risk if AI capex narrative softens. Capital rotated into NVDA (XLK sector now leading at +33% YTD). Trailing stop GTC (HWM $420.245, stop $378.22) left orphaned by market-open session; canceled in midday scan Jul 7.
+**AUDIT NOTE:** Exact fill price not confirmed — estimated from account cash-flow analysis. ETN sale proceeds (~$18,068) pending T+1 settlement; excluded from reported equity today ($77,132); settle tomorrow Jul 8.
+
+---
+
+### Jul 7 — Trade Entry: NVDA (Day ~43, Tuesday — market-open session)
+**Bought NVDA** | 93 shares | Entry: $191.90 avg | Cost: $17,846.70 (18.8% of ~$95k true equity)
+**Stop:** 10% trailing GTC placed same session; HWM $195.975, current stop $176.38
+**Thesis:** Nvidia — XLK Technology sector now #1 YTD (+33%), NVDA at 200-day MA support ($191.23); AI/agentic demand confirmed ("demand has gone parabolic" — Jensen Huang Q1 FY27 call); H200 China exports ongoing; no earnings until Aug 26, 2026 (7+ weeks, well outside 5-day pre-earnings window).
+**Catalyst:** XLK sector leadership flip (from lagging to #1 YTD); NVDA at technical 200-day MA support with RSI 39.7 (approaching oversold on pullback in confirmed uptrend — contrarian dip signal). Re-entry after prior NVDA stop-out Jun 25.
+**Target:** $236 (52-week high, +22% from entry)
+**Stop level:** $176.38 trailing (10% below HWM $195.975, updating in real time)
+**R:R:** $44 reward / $19 risk ≈ 2.3:1
+**AUDIT NOTE:** Trade executed in market-open session Jul 7; backfilled here from Alpaca position and order data. ETN sale financed this entry.
+
+---
+
+### Jul 7 — Midday Scan Note
+**No additional trades.** ETN orphaned trailing stop canceled (order ID 63082adc). NVDA at +1.77% ($195.30), no rules triggered (not at −7% cut, not at +15%/+20% tighten thresholds). Portfolio: 1 open position (NVDA), ~$77K in cash + ~$18K unsettled ETN proceeds.
+
+---
+
 ### Jun 25 — EOD Snapshot (Day 33, Thursday)
 **Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** −$1,070 (−1.10%) | **Phase P&L:** −$3,956 (−3.96%)
 

@@ -858,3 +858,11 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+### Midday Addendum (2026-07-07)
+- **ETN:** Not in positions at midday (404 confirmed). Market-open session exited ETN; estimated sale ~$394/share, realized P&L ~−$1,093 (−5.7% from $417.77 entry). Position was below −7% rule (at −5.5%) — exit was a thesis-check decision in response to Samsung AI expectation concerns and sector rotation monitoring. ETN orphaned trailing stop GTC (ID 63082adc) canceled in this midday scan.
+- **NVDA (newly entered by market-open session):** 93 shares @ $191.90 avg, current $195.30 (+1.77%). Trend=pullback_in_uptrend; RSI 41.9 (neutral); above 200d MA ($191.25) ✓; 10% trailing stop GTC (HWM $195.975, stop $176.38). No rules triggered (not at −7% cut, not at +15%/+20% tighten thresholds). Thesis intact: XLK #1 sector YTD +33%; AI/agentic demand; 200-day MA support.
+- **Volume:** NVDA today volume 2.13M vs 30d avg 4.98M = 0.43× — very light volume on post-holiday Tuesday. SPY volume similarly light (0.31× of 30d avg). Market quiet; no anomalies.
+- **SPY:** $747.82, −0.46% intraday (from Jul 6 close $751.27). SPY trend strong_uptrend; RSI 55.0.
+- **Account reported equity:** $77,132 — ARTIFACT: ETN sale proceeds (~$18,068) pending T+1 settlement; true economic equity ≈ $95,200 (settles tomorrow Jul 8).
+- **No additional actions taken.** NVDA holding. No thesis breaks. No cuts. No tightens.
