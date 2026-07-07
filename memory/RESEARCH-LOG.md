@@ -712,3 +712,56 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-07 — Pre-market Research (Day ~43, Tuesday)
+
+### Account
+- Equity: $94,997.31 | Cash: $76,826.62 | Buying Power: $358,184.41
+- Open positions: 1 (ETN — 46 shares, avg entry $417.77, current ~$395, unrealized −$1,049 / −5.46%)
+- Open orders: 1 (ETN 10% trailing stop GTC at $378.22, HWM $420.245)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: Not directly confirmed; prior context shows oil declining on Iran peace-deal progress
+- S&P 500: −0.14% (~7,527); Dow +0.27% (value/cyclicals holding); Nasdaq −0.9% (Samsung earnings raised AI expectation concerns)
+- VIX: ~15.88 — well below 25 threshold; no VIX overrides triggered; all strategy rules active normally
+- Today's catalysts: Samsung Q2 earnings → market concern about elevated AI-sector expectations → tech rotation; Dow value/cyclical outperformance; post-July 4 holiday positioning adjustment
+- Earnings before open: No major macro-relevant names
+- Economic calendar: Light — no CPI, PPI, FOMC
+- Sector momentum (current):
+  - Leading: XLI Industrials (strong_uptrend, bullish RSI) ✅; XLP Consumer Staples (strong_uptrend, bullish RSI) ✅
+  - Recovering: XLB Materials (bouncing_off_lows); XLF Financials (recovering); XLV Healthcare (recovering)
+  - Lagging/downtrend: XLE Energy ❌; XLK Technology ❌; XLC Communications ❌
+
+### ETN Position Review (existing)
+- 46 shares @ $417.77 entry (bought July 6, 2026 — AUDIT NOTE: trade not committed to git prior to this session)
+- Current: $394.95 (−5.46% from entry)
+- Today's drop: giveback of July 6's +3.86% one-day surge; no negative catalyst; Eaton fundamentals intact (Q1 record $7.5B rev +17% YoY, raised FY guide to +10% organic growth)
+- Thesis: Power grid / AI data-center electrical infrastructure demand; Industrials sector (XLI) remains strong_uptrend ✅
+- Trend: pullback_in_uptrend (price $395 below 50d MA $406 but above 200d MA $372) — within normal volatility
+- Next earnings: est. July 31 – Aug 6, 2026 (~25 days away; no pre-earnings options restriction yet)
+- Stop: 10% trailing GTC at $378.22 (4.3% below current — within rules)
+- −7% manual-cut level: $388.53 — current $394.95 is ABOVE this; no manual cut needed
+- Action: HOLD. Do not adjust stop. Thesis intact; this is noise from July 6 run-up giveback.
+
+### Trade Ideas
+1. **HON (Honeywell)** — XLI strong_uptrend, RSI 57.7 (bullish_momentum) — WATCH; no specific dated catalyst today
+2. **KO (Coca-Cola)** — XLP strong_uptrend, RSI 64.2 (bullish_momentum) — WATCH; defensive rotation bid; no specific catalyst yet
+3. **CAT (Caterpillar)** — XLI strong_uptrend, RSI 46.4 (neutral, not overbought) — WATCH; no catalyst yet
+
+### Risk Factors
+- Samsung earnings raised AI expectations concern → Nasdaq −0.9%; if AI capex narrative softens, ETN (data center power thesis) could see further pressure
+- ETN at −5.46% — if reaches −7% ($388.53), must manually cut
+- Post-July 4 holiday volume may distort price action today
+- No named catalyst for any new position → confidence gate fails for new trades
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.88 → all rules normal; options technically permitted but no clean setup
+- ETN: hold, thesis intact, stop at $378.22
+- New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
+- Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
+- Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar

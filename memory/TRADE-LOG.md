@@ -86,6 +86,20 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+---
+
+### Jul 6 — Trade Entry: ETN (Day ~42, Monday)
+**Bought ETN** | 46 shares | Entry: $417.77 | Cost: $19,217.42 (20.2% of $95k equity)
+**Stop:** 10% trailing GTC placed same session; HWM $420.245, current stop $378.22
+**Thesis:** Eaton Corporation — power grid / AI data-center electrical infrastructure demand. Record Q1 2026 sales $7.5B (+17% YoY); raised FY organic growth guide to +10%; sector XLI in strong_uptrend (leading YTD).
+**Catalyst:** Industrials sector leadership + AI data-center electrical infrastructure build-out (power-hungry GPU clusters require grid upgrades, transformers, switchgear — ETN is a direct beneficiary). Eaton's diversified industrial portfolio spans aerospace, vehicle, and eMobility.
+**Target:** $490–510 (+17-22% from entry; based on sector momentum + analyst PT consensus ~$490)
+**Stop level:** $378.22 trailing (10% below HWM $420.245)
+**R:R:** ~$90 reward / $40 risk ≈ 2.25:1
+**AUDIT NOTE:** This trade was executed but not committed to git prior to the 2026-07-07 market-open session. Backfilled here from live Alpaca position and order data.
+
+---
+
 ### Jun 25 — EOD Snapshot (Day 33, Thursday)
 **Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** −$1,070 (−1.10%) | **Phase P&L:** −$3,956 (−3.96%)
 
