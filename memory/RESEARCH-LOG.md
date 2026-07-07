@@ -712,3 +712,91 @@ Key changes from prior sessions:
 - **NVDA:** HOLD — XLK sector gate fails; IV rank needs 2–3 sessions to normalize; LEAPS preferred vehicle when gates clear
 - **Energy (CVX/XOM):** AVOIDED — correct per May 20 decision; Iran deal risk remains
 - **Default:** Patience > activity; one clean, gated entry beats forcing the watchlist
+
+---
+
+## 2026-07-07 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,549.08 |
+| Cash | $76,826.62 (80.4%) |
+| Buying Power | $359,729.37 (4× margin) |
+| Long Market Value | $18,722.46 (ETN) |
+| Open Positions | ETN — 46 shares @ $417.77 avg entry |
+| Open Orders | ETN trailing stop GTC — 10% trail, HWM $420.245, stop $378.22 |
+| Daytrade Count | 0 |
+
+### Scoreboard Inputs
+- Intraday equity change (ETN premarket): −$294.86 / $95,843.94 = **−0.31%**
+- Since launch (May 7, $100,000): ($95,549.08 − $100,000) / $100,000 = **−4.45%** (−$4,451)
+- SPY launch close (May 7): $731.53 | SPY last close (Jul 6): $751.27 → SPY since launch: **+2.70%**
+- SPY today (futures estimate): **−0.28%** (market not yet open)
+- vs SPY since launch: behind by **7.15 percentage points** ⚠️
+
+### Market Context
+- **WTI / Brent:** WTI ~$69.00/bbl — 4-month lows; OPEC+ agreed to increase production quotas; Saudi Aramco cut Arab Light price for Asian buyers by $11/bbl; Hormuz stable; Iran conflict oil fear premium deflating ([FX Daily Report](https://fxdailyreport.com/wti-crude-oil-price-analysis-for-july-7-2026/))
+- **S&P 500 Futures:** ES −0.25% to −0.30% premarket; Samsung Q2 AI spending concern dragging semis globally (Samsung −7%, Kospi −5%); Nasdaq futures lag; yesterday S&P +0.72%, Dow 53K+ new record ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/07/60297181/sp500-july-7-open-up-or-down-polymarket-dow-record-semiconductor-stocks-market-rotation), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-lag-samsung-selloff-084343032.html))
+- **VIX:** ~15.88 (prior close 15.81; day range 15.87–16.50) — low/calm; well below 25 threshold; options sleeve technically permitted ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **SpaceX joins Nasdaq-100 (effective today, pre-open)** — largest IPO in history; market cap >$2T; triggers passive index-fund buying in SPCX; described as "historic" ([Yahoo Finance/Motley Fool](https://finance.yahoo.com/markets/stocks/articles/stock-market-history-july-7-184921004.html))
+  2. **Samsung Q2 preliminary earnings** — profits increased but AI spending/demand concerns; Samsung −7%, Kospi −5%; dragging semis and AI-infrastructure names broadly ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-lag-samsung-selloff-084343032.html))
+  3. **Fed minutes (Wednesday July 8)** — next major macro catalyst; hawkish risk; no major US data releases today
+- **Earnings before open:** Light; no major macro-relevant names confirmed pre-open today; Q2 2026 earnings season just starting ([EarningsWhispers](https://www.earningswhispers.com/calendar))
+- **Economic calendar:** Light — no CPI, PPI, FOMC decision, or jobs data today; Fed minutes Wednesday; FOMC meeting later July
+- **Sector momentum YTD 2026:** XLK (Technology) has emerged as the YTD leader (~+26–33%), driven by AI buildout — but 2H downgrade risk cited; XLI (Industrials), XLB (Materials), XLP (Consumer Staples) remain leading; XLE (Energy) weakening rapidly (WTI $69, 4-month low); XLC, XLY, XLF lagging ([Seeking Alpha](https://seekingalpha.com/article/4854947-my-s-and-p-500-prediction-on-sector-out-performers-and-laggards-in-2026))
+
+### ETN Position Status (held since ~July 6)
+- **46 shares @ $417.77 avg** | Premarket price: ~$407.01 | Unrealized P&L: −$494.96 (−2.58%) | Intraday: −$294.86 (−1.55%)
+- **Trailing stop:** GTC, HWM $420.245, stop $378.22 (10% from HWM) — intact; no action needed
+- **Key technical level:** 50-day MA = $407.01 — ETN is trading exactly at the 50-day MA in premarket; a break below would shift trend from "strong uptrend" to "pullback in uptrend"
+- **Signals:** Trend = strong_uptrend (yesterday close $413.46 > 50-day $407.01 > 200-day $371.60); RSI 52.0 (bullish_momentum); 52-week range 81.4% (near 1-year high); ATR $17.47 (4.23%/day)
+- **Next earnings:** ~August 4, 2026 (28 calendar days away, ~19 trading days) — not in 5-day pre-earnings window; no new options after ~July 28
+- **Yesterday volume:** 85,087 vs 30-day avg 128,584 (0.66× — below-normal; post-holiday light session on July 6)
+- **ETN catalysts:** (1) Mobility/Dana $5.1B Reverse Morris Trust merger — sharpens focus on higher-growth Electrical and Aerospace segments; (2) FTSE Russell 1000 Growth, Top 200 Growth, and 3000E Growth inclusion (passive buying demand); (3) AI data center grid electrification; (4) Q2 consensus $3.07 EPS (+4.1% YoY) / ~$8B rev (+13.9% YoY)
+- **Today's risk:** Samsung AI spending concern = sympathy pressure on all AI-adjacent industrial names; ETN's data center electrification thesis directly tied to hyperscaler AI capex
+
+### Trade Ideas
+
+1. **ETN — HOLD (monitor 50-day MA)**
+   - No add — already at 19.6% position (cap = 20%)
+   - Stop at $378.22 is protecting
+   - Thesis intact if Samsung concern doesn't escalate into broad AI capex pullback
+   - Watch: close below $407 (50-day MA breach) = trend downgrade signal but not a stop trigger; close below $395 = reassess thesis
+
+2. **COST (Costco) — Consumer Staples / New Entry Candidate [WATCH — assess at open]**
+   - Catalyst: XLP (Consumer Staples) is a leading sector; WTI $69 (4-month low) = consumer has more disposable income = tailwind for Costco warehouse model; membership revenue recurring and recession-resistant; Q2 earnings mid-September (well outside 5-day window)
+   - Entry: Watch for VWAP retest post-open; pull full signal card at 9:30 AM before deciding
+   - Stop: −10% trailing GTC on fill
+   - Target: +15–20%
+   - Gate: Catalyst ✓ | Sector = Consumer Staples (XLP) ✓ (leading) | Earnings: mid-Sep ✓ (safe) | Price/R:R/RSI: TBD at open
+   - Action: **WATCH** — cleanest new setup in a clearly leading sector with oil-price tailwind; pull COST signals at market-open workflow and assess
+
+3. **CAT (Caterpillar) — Industrials / Secondary Watch [WATCH — need signal card]**
+   - Catalyst: XLI (Industrials) leading; AI data center construction demand; energy infrastructure rebuild as Iran conflict normalizes
+   - Entry: VWAP retest post-open; pull full signal card at 9:30 AM
+   - Stop: −10% trailing GTC
+   - Target: +15–20%
+   - Gate: Catalyst ✓ | Sector = Industrials (XLI) ✓ (leading) | Earnings: late July — **must confirm before entering** (within 5-day window soon); Price/R:R: TBD
+   - Action: **WATCH** — secondary to COST; check CAT earnings date (likely late July) before any entry; stock sleeve would still be fine but confirms needed
+
+### Risk Factors
+- **Samsung Q2 AI spending concern** — profits up but demand uncertainty flagged; Samsung −7%; ripples into all AI-adjacent names including ETN (data center electrification); directly tests our thesis
+- **ETN at 50-day MA ($407.01) in premarket** — key technical level; breach = trend downgrade from "strong uptrend" to "pullback in uptrend"; not a stop trigger but a signal to watch
+- **Fed minutes Wednesday (July 8)** — next major macro risk event; hawkish tone possible given persistent inflation backdrop; argues for conservative positioning today
+- **WTI at $69 (4-month lows)** — Energy sector (XLE) losing leadership; no energy positions on watchlist (correct); but lower energy prices also compress some industrial end-markets
+- **ETN at the 20% cap** — no ability to average down if it falls further; stop is the only risk tool
+- **Q2 2026 earnings season starting** — several large-cap reports over next 2 weeks; market may reprice broadly; adds uncertainty for new entries
+- **CAT earnings timeline** — likely reports late July; options/stock entry window needs to be confirmed before adding
+
+### Decision
+**HOLD** — No new positions today.
+- Samsung AI spending concern creates direct uncertainty for ETN's thesis (AI electrification); wait for the tape to speak at market open before adding any positions
+- ETN already at the 20% cap — stop at $378.22 is the risk tool; watch the 50-day MA at $407
+- Fed minutes Wednesday argues for conservative posture heading into the risk event
+- Best new setup if tape stabilizes: COST (Consumer Staples, XLP leading, low-oil tailwind) — assess full signal card at market-open workflow
+- CAT is secondary watch; confirm CAT earnings date before entry
+- Patience > activity; the Samsung AI concern is today's wildcard; let it resolve before initiating
+
+---
