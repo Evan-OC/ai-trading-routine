@@ -88,6 +88,19 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Jul 7 — Trade Entry: NVDA (Day ~43, Tuesday)
+**Bought:** 93 shares | Fill: $191.90 avg | Cost basis: $17,846.70 (18.8% of $94,975 equity)
+**Stop:** 10% trailing GTC placed immediately — current stop $172.60 (HWM $191.78)
+**Thesis:** XLK (Technology) sector has rotated to #1 YTD (+33%). NVDA is sitting exactly at 200-day MA support ($191.23) with RSI 39.3 approaching oversold — strongest technical setup in the leading sector. AI/data center buildout thesis intact (sector tailwind + defined MA support as invalidation level).
+**Catalyst:** XLK sector tailwind (now #1 YTD) + 200-day MA technical support bounce + RSI approaching oversold
+**Target:** $236 (prior 52-week high; +23% from entry)
+**Stop level:** $172.60 trailing GTC (10% below HWM)
+**Invalidation:** Break below 200-day MA ($191.23) → exit
+**R:R:** $44.10 reward / $19.19 risk = 2.3:1 ✅
+**Next earnings:** August 26, 2026 (~50 days away — clear of 5-day pre-earnings blackout ✅)
+
+---
+
 ### Jul 6 — Trade Entry: ETN (Day ~42, Monday)
 **Bought ETN** | 46 shares | Entry: $417.77 | Cost: $19,217.42 (20.2% of $95k equity)
 **Stop:** 10% trailing GTC placed same session; HWM $420.245, current stop $378.22

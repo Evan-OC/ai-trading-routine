@@ -852,9 +852,10 @@ We trail SPY by 7.49 points since launch.
 - No named catalyst for any new position → confidence gate fails for new trades
 
 ### Decision
-**HOLD** — No new positions today.
-- VIX 15.88 → all rules normal; options technically permitted but no clean setup
-- ETN: hold, thesis intact, stop at $378.22
-- New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
-- Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
-- Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+**UPDATED → NVDA BOUGHT at 9:54am.**
+Initial call was HOLD. Background research agent completed mid-session with key new finding: XLK (Technology) has rotated to #1 sector YTD (+33%) — clearing the sector gate for NVDA. NVDA at 200-day MA support ($191.23), RSI 39.3 approaching oversold, R:R 2.3:1, next earnings Aug 26 (50 days, clear of 5-day blackout). All gates cleared.
+
+- **NVDA: BOUGHT** — 93 shares at $191.90 fill; 10% trailing stop GTC at $172.60.
+- **ETN: HOLD** — thesis intact; −5.6% unrealized, above −7% cut floor ($388.53), stop active at $378.22.
+- **Open positions: 2 of 6** (ETN + NVDA). **Cash: $58,980 (62%).**
+- FOMC minutes Wednesday July 8 — holding 62% cash buffer through that event per research agent guidance.
