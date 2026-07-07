@@ -715,6 +715,99 @@ Key changes from prior sessions:
 
 ---
 
+## 2026-07-07 — Pre-market Research
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $94,979.37 |
+| Cash | $76,826.62 (80.9% of portfolio) |
+| Buying Power | $358,134.18 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — ETN (46 shares) |
+| Open Orders | 1 — ETN trailing stop GTC |
+
+Day P&L: −$1,064.67 (−1.11%) vs yesterday's close of $96,044.04.
+Phase P&L since launch (May 7, 2026): −$5,020.63 (−5.02%).
+SPY today: $749.61 (−0.22% from Jul 6 close $751.27).
+SPY since launch est. (May 7 ≈ $731.50 per Jun 25 TRADE-LOG anchor): +2.47%.
+We trail SPY by 7.49 points since launch.
+
+**ETN position detail:**
+- 46 shares @ $417.77 avg entry | Current $394.63 | Unrealized −$1,064.67 (−5.54%)
+- Today's intraday drop: −$18.79 (−4.55%) from Jul 6 close of $413.42
+- Trailing stop (GTC): HWM $420.25 → stop $378.22 (10% below HWM)
+- Manual cut trigger (−7% from entry): $388.52 — currently $6.11 above this level
+
+### Market Context
+- **WTI / Brent:** WTI ~$69/bbl (+1.0% on LNG carrier strike near Omani coast exiting Hormuz); Brent ~$72.94/bbl — near 4-month lows; OPEC+ increased output for 5th consecutive month (7 nations, +188k bpd for August). Hormuz substantially normalized from peak crisis. ([Vietnam.vn](https://www.vietnam.vn/en/gia-xang-dau-hom-nay-7-7-dau-the-gioi-wti-brent-giam-nhe), [Washington Times](https://www.washingtontimes.com/news/2026/jul/5/7-opec-countries-agree-expand-monthly-oil-production-modestly-prices/))
+- **S&P 500 futures:** −0.25% premarket; coming off record-setting week. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/live/stock-market-today-monday-july-7-225645420.html))
+- **VIX:** ~15.88 (+0.44%) — very low; well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted. ([StreetStats](https://streetstats.finance/markets/volatility))
+- **10Y Treasury:** 4.50% (+0.016) — slight inflation bid from Hormuz LNG incident. ([TradingEconomics](https://tradingeconomics.com/united-states/government-bond-yield))
+- **Today's catalysts:** (1) Post-holiday positioning, light volume; (2) FOMC minutes Wednesday July 8 — June meeting hawkish, 9 Fed officials project rate hike before year-end; primary event this week; (3) LNG carrier struck near Hormuz (holiday weekend) — limited oil impact (+1%); (4) Q2 earnings season opening: PepsiCo (PEP) July 9 BMO, Delta Air Lines (DAL) July 10. ([HeyGoTrade](https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-07-06/))
+- **Earnings before open:** ~4 reports today; no macro-relevant names identified; essentially a non-earnings day.
+- **Economic calendar:** No major US releases today. FOMC minutes Wednesday July 8 = primary event this week. ([TradingEconomics](https://tradingeconomics.com/calendar))
+
+**SECTOR ROTATION — MAJOR UPDATE vs. prior entries:**
+- Leading YTD (early July 2026): **XLK (Technology) +33%**, XLE (Energy) +21%, XLI (Industrials) +20%
+- Lagging: XLP (Consumer Staples), XLRE (Real Estate), XLC (Communications)
+- XLK has completely flipped from LAGGING (where it sat through May–Jun) to the #1 sector — semiconductor/AI names (NVDA, MU, AVGO, MRVL) driving.
+- Energy context: WTI collapsed from ~$107 (May peak) to ~$69 (−35%) on Hormuz reopening + OPEC+ supply increases; XLE still +21% YTD but momentum fading; no energy longs appropriate.
+- XLP rotated OUT of leading tier — consumer budget strain + oil drop removing staples defensive bid.
+- **Strategy gate update:** XLK is now LEADING; stock trades in XLK are sector-gate-clear.
+([Benzinga Jul 6](https://www.benzinga.com/etfs/sector-etfs/26/07/60277464/leading-and-lagging-sectors-july-6-2026), [ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/))
+
+**ETN news (held position):**
+- Up 3.86% on July 6; down 4.55% today — no specific news found driving today's drop; likely post-holiday rotation and sector leadership shifting toward XLK.
+- Q1 2026 results (reported May 5): Record $7.45B revenue (+17% YoY), adj. EPS $2.81 beat; data center/electrical orders +240% YoY; margin pressure and cautious guidance weighed on stock at that time.
+- Dana/Mobility RMT deal: $5.1B Reverse Morris Trust spin creating combined powertrain firm worth $10B+; focuses ETN on electrical + aerospace — thesis-positive.
+- Analyst ratings: Bernstein Buy (Jul 2, 2026), BMO Capital Buy (Jul 1, 2026). ETN was +28% YTD entering July.
+- Next earnings: **August 4, 2026** — EPS est. $3.07, revenue est. $8B (+13.88% YoY); 28 days away.
+([Yahoo Finance ETN](https://finance.yahoo.com/markets/stocks/articles/eaton-etn-down-7-8-051347919.html), [Seeking Alpha](https://seekingalpha.com/news/4546135-eaton-shares-slide-after-revenue-miss-2026-outlook-trails-estimates), [MarketBeat ETN](https://www.marketbeat.com/stocks/NYSE/ETN/earnings/))
+
+### Trade Ideas
+
+1. **NVDA — XLK Technology / 200-day MA dip entry [#1 WATCH]**
+   - Catalyst: XLK = #1 sector YTD (+33%); NVDA at 200-day MA support ($191.23 vs current $192.41); AI/agentic demand acceleration per Q1 call ("demand has gone parabolic"); H200 China exports ongoing; no earnings until August 26, 2026 (well outside 5-day pre-earnings window).
+   - Signals: trend=pullback_in_uptrend; RSI 39.7 (neutral, approaching oversold — contrarian dip signal); MA50 $209.49, MA200 $191.23; 52-week range $157.37–$236.54 at 44.3%; ATR $6.63 (3.45%); prior session volume 4,538,784 vs 30d avg 4,980,592 = 0.91× (about-normal).
+   - Entry: $188–193 (at/near 200-day MA); VWAP hold post-open; do not chase above $198
+   - Stop: −10% trailing GTC (~$173–174)
+   - Target: $236 (52-week high; +22% upside from $192)
+   - R:R: $44 upside / $19 risk = 2.3:1 — QUALIFIES
+   - Gate: Catalyst ✓ | Sector = XLK ✓ (now #1 leading — cleared) | R:R ✓ | Stop ✓ | Earnings Aug 26 ✓ | IV rank: check before any options; stock sleeve clear
+   - **Next earnings: August 26, 2026 (Q2 FY27)**
+   - Position size: ≤$18,000 (≤93 shares at $192) to stay under 20% cap alongside ETN
+   - Action: **CONDITIONAL ENTRY** — enter if NVDA holds $190+ with volume at open
+
+2. **MU (Micron) — XLK Technology / Strong uptrend continuation [#2 SECONDARY]**
+   - Catalyst: HBM3/HBM4 AI memory chip demand; XLK #1 sector; MU +290% YTD; strong_uptrend confirmed.
+   - Signals: trend=strong_uptrend; MA50 $870.70, MA200 $452.24; price $926.20 well above both; RSI 45.7 neutral; 52-week range $103.38–$1,254.71 at 71.5%; ATR $90.85 (9.81%) — extreme volatility.
+   - Entry: $900–930 VWAP retest; current $926
+   - Stop: −10% trailing GTC (~$833)
+   - Target: $1,100–$1,200 (+19–30% upside)
+   - R:R: ~1.9:1 at current; improves at $900 entry
+   - Gate: ATR WARNING — 9.81% ATR means a single normal-range day can fire a 10% stop; requires very careful sizing and discipline
+   - **Next earnings: To be researched before entry**
+   - Action: **SECONDARY WATCH** — only if NVDA fails at open; too volatile for primary position
+
+### Risk Factors
+- **ETN approaching −7% cut**: At −5.54% unrealized loss, $6.11 above the $388.52 manual cut trigger. One ATR move ($17.55) would push through the cut level and approach the trailing stop ($378.22). Thesis fundamentally intact but technically deteriorating. Monitor intraday; cut immediately if $388 is breached.
+- **FOMC minutes Wednesday July 8**: Hawkish expected (9 officials projecting rate hike); bond market repricing and potential VIX spike. Hold meaningful dry powder (60%+) through Wednesday before adding second position.
+- **Post-holiday low liquidity**: Light volume; wide spreads; gap-and-fill risk both directions. Avoid chasing opening moves.
+- **Oil thesis dead**: WTI $69 (−35% from peak). Correct to hold no energy longs. XLE momentum fading; XLP also rotating out.
+- **MU volatility**: ATR 9.81% — nearly the full trailing stop in one daily move. Only a secondary consideration after NVDA.
+
+### Decision
+**HOLD ETN. CONDITIONAL ENTRY — NVDA if tape confirms at open (hold ≥60% cash through FOMC minutes Wednesday).**
+
+- **ETN:** Do not cut. Thesis intact. Rules say −7% ($388.52) is the cut threshold; we are not there. Monitor intraday. If ETN reaches $388, cut manually.
+- **NVDA:** Strongest new setup: XLK gate cleared, 200-day MA support, 2.3:1 R:R, earnings 7+ weeks away. Enter ≤$18,000 (≤93 shares) if holds $190+ with volume at open. Set 10% trailing stop GTC immediately on fill. Document in TRADE-LOG before order.
+- **MU:** Secondary watch; skip if NVDA entered (two volatile positions at once in XLK is enough).
+- **FOMC caution:** Keep ≥60% cash through Wednesday July 8 post-minutes. Do not build a full position book ahead of that event.
+- **Options:** No gate-clearing options setup today. IV rank unknown; FOMC uncertainty adds vol. All options pass.
+
+---
+
 ## 2026-07-07 — Pre-market Research (Day ~43, Tuesday)
 
 ### Account
