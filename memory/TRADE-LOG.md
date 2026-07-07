@@ -100,6 +100,30 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Jul 7 — Trade Entry: NVDA (Day 43, Tuesday) — Re-entry
+**Bought NVDA** | 93 shares | Entry: $191.90 | Cost: $17,846.70 (18.7% of ~$95.5k equity)
+**Stop:** 10% trailing GTC placed 9:54 AM ET; HWM $198.41, current stop $178.57
+**Thesis:** Re-entry at 200-day MA support ($191.25) after Jun 25 trailing-stop exit at $192.56. Goldman Sachs flagged NVDA's forward P/E at 21.7× as compelling vs its 5-yr average of 72× and near S&P 500 average. AI data-center demand narrative intact; Nvidia denied Kyber NVL144 platform delay (on schedule).
+**Catalyst:** Goldman Sachs buy note (Jul 7) on valuation; Nvidia Kyber denial clarifies product roadmap. Technical: 200d MA ($191.25) held as support on 2nd retest.
+**Target:** $215–220 (+12–15% from entry)
+**Stop level:** $178.57 trailing (10% below HWM $198.41)
+**R:R:** ~$25 reward / $14 risk ≈ 1.8:1
+**AUDIT NOTE:** NVDA buy executed by market-open routine. Entry and stop confirmed from live Alpaca position and order data.
+
+---
+
+### Jul 7 — EOD Snapshot (Day 43, Tuesday)
+**Portfolio:** $95,481 | **Cash:** $58,980 (61.8%) | **Day P&L:** −$363 (−0.38%) | **Phase P&L:** −$4,519 (−4.52%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| ETN | 46 | $417.77 | $395.68 | −4.29% | −$1,016 (−5.29%) | $378.22 GTC trail ⚠️ unverified in orders |
+| NVDA | 93 | $191.90 | $196.77 | +0.62% | +$453 (+2.54%) | $178.57 GTC trail ✅ |
+
+**Notes:** Day 43 (Tue Jul 7). NVDA re-entered at $191.90 (93 shares, $17,847) via market-open routine — 200d MA support retest + Goldman Sachs buy call citing 21.7× forward P/E. NVDA rose to $198.41 intraday HWM then pulled back to $196.77 close; 10% trailing stop placed at $178.57. ETN fell −4.29% (day 2 of two-day decline) on Seeking Alpha report: revenue miss and weak 2026 guidance; thesis at risk. Current ETN $395.68 is above the −7% manual-cut trigger ($388.53) — no forced cut, but thesis impairment requires close monitoring. CRITICAL: ETN trailing stop not visible in open Alpaca orders (only NVDA stop confirmed); ETN stop should be at $378.22 per Jul 6 entry — must verify/re-place at market open Wed Jul 8. Day P&L −$363 (−0.38%) vs SPY −0.47% — beat market by 0.09 pts ✅. Phase P&L −$4,519 (−4.52%) vs SPY +2.22% since May 7 launch — behind by 6.74 pts ⚠️. Trades today: 1 (NVDA re-entry). Trades this week (Mon–Tue): 2 (ETN Jul 6 + NVDA Jul 7). Two open positions: $36,501 invested (38.2%), $58,980 cash.
+
+---
+
 ### Jun 25 — EOD Snapshot (Day 33, Thursday)
 **Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** −$1,070 (−1.10%) | **Phase P&L:** −$3,956 (−3.96%)
 
