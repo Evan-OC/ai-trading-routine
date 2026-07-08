@@ -858,3 +858,81 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-08 — Pre-market Research (Day ~44, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $95,546.14 |
+| Cash | $58,979.90 (61.7% of portfolio) |
+| Buying Power | $338,305.07 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 shares), NVDA (93 shares) |
+| Open Orders | 2 — NVDA trailing stop GTC; ETN trailing stop GTC (replaced this session) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$50.47 (+0.05%) vs yesterday close $95,495.67.
+Phase P&L since launch (May 7, 2026): −$4,453.86 (−4.45%).
+SPY today: $743.22 (−0.61% from Jul 7 close $747.77).
+SPY since launch (May 7 ≈ $731.50): +1.60%.
+We trail SPY by 6.05 points since launch.
+
+### Market Context
+- **WTI / Brent:** ~$69–70/bbl — continued decline from $107 May peak on OPEC+ output increases (+188k bpd for August) and Iran peace deal progress; Hormuz mostly normalized; energy thesis DEAD — no new energy longs appropriate.
+- **S&P 500 futures:** ES +0.15% (~7,554) premarket — mild risk-on ahead of FOMC minutes; prior sessions choppy sideways.
+- **VIX:** ~15.87 (range 15.53–16.64) — well below 25 threshold; options sleeve technically permitted; complacency territory.
+- **10Y Treasury:** ~4.50% — remains elevated; Warsh hawkish Fed era; structural headwind.
+- **Today's catalysts:**
+  1. **FOMC minutes (2 PM ET)** — June 16–17 meeting minutes; 9 of 18 dots project ≥1 hike by year-end; Warsh withheld his dot (minutes = only on-record view); binary event for rates/equities. If voting members dominate the hawk dots → USD rips, rates higher, growth stocks under pressure. If mostly non-voting regional presidents → more dovish read, market relief rally.
+  2. **NVDA Kyber delay rumor** (Jul 7) — NVDA denied; Kyber NVL144 on schedule; premarket -1.66% on rumor; watch $191 MA200 support.
+  3. **DeepSeek chip development** — Chinese firms reported cutting NVDA orders to reduce dependence; medium-term headwind.
+  4. **Q2 earnings opening:** PepsiCo (PEP) Jul 9 BMO; Delta Air Lines (DAL) Jul 10 — first meaningful consumer/travel prints.
+- **Earnings today:** No major macro-relevant reports today.
+- **Economic calendar:** FOMC minutes 2 PM ET — primary event; no CPI, PPI, NFP.
+- **Sector momentum YTD (early July 2026):**
+  - Leading: XLK (Technology) +33% YTD ✅, XLE (Energy) +21% ✅, XLI (Industrials) +20% ✅
+  - Lagging: XLP (Consumer Staples), XLRE (Real Estate), XLC (Communications)
+  - Key shift vs. May: XLK has rotated from #1 laggard to #1 leader; XLP rotated from leading to lagging.
+
+### Position Review
+
+**ETN (held — XLI):**
+- 46 shares @ $417.77 avg entry | Current $395.56 | Unrealized −$997 (−5.19%)
+- **CRITICAL: Prior trailing stop CANCELED Jul 7 16:13 UTC — NO active stop. Replaced this session with new 10% trailing GTC (HWM $398.35, stop $358.51).**
+- Trend: pullback_in_uptrend (above MA200 $371.88, below MA50 $405.86)
+- RSI 46.5 — neutral, approaching oversold
+- -7% manual-cut level: $388.52 — current $395.56 is above ($7.04 buffer); no cut needed
+- Thesis: Power grid / AI data-center electrical infrastructure demand; XLI sector still leading YTD (+20%)
+- Next earnings: August 4, 2026 (~27 days; no pre-earnings options restrictions yet)
+- Action: HOLD. Stop restored. Monitor $388.52 cut level.
+
+**NVDA (held — XLK):**
+- 93 shares @ $191.90 avg entry | Current $197.25 | Unrealized +$519 (+2.91%)
+- Trailing stop GTC: HWM $198.41, stop $178.57 (active)
+- Trend: pullback_in_uptrend (above MA200 $191.36, below MA50 $209.36)
+- RSI 44.0 — neutral; Kyber rumor overhang
+- Thesis: XLK = #1 sector YTD; at 200-day MA support; AI/agentic demand ("demand has gone parabolic" — Jensen Huang Q1 call); $80B additional buyback; Goldman 21.7x fwd PE "compelling" vs 5-yr avg 72x
+- Next earnings: August 26, 2026 (~49 days)
+- Action: HOLD. Thesis intact. Watch $191 MA200 support level intraday.
+
+### Trade Ideas
+
+1. **HON, KO, CAT** — residual watchlist from Jul 7; no specific dated catalyst today; FOMC binary event today prevents new entries regardless.
+
+### Risk Factors
+- **FOMC minutes 2 PM ET** — primary binary event; hawkish print (voting members dominate hawk dots) → rates spike, XLK/growth under pressure → NVDA sells off; FOMC caution = hold ≥60% cash through the event (currently 61.7% ✅)
+- **NVDA at/near MA200 ($191.36)** — if Kyber/China fears compound with hawkish FOMC, could test $191 or break lower; stop at $178.57 is active
+- **ETN at −5.19%** — stop was missing since Jul 7 afternoon (CRITICAL gap, now fixed); -7% cut at $388.52 is monitoring level; if hit, cut immediately
+- **SPY −0.61% intraday** — mild risk-off; low-volume morning ahead of 2 PM catalyst; avoid chasing
+- **Post-FOMC opportunity** — if minutes print dovish (neutral or below hawk threshold), XLK names could rally into close; monitor for potential position add on NVDA or new name; but need specific new catalyst per confidence gate
+
+### Decision
+**HOLD — no new positions today. Monitor ETN $388.52 cut level; NVDA $191 MA200 support.**
+
+- Prior plan (Jul 7): "keep ≥60% cash through Wednesday July 8 post-minutes" — honored; cash 61.7% ✅
+- No confidence-gate-clearing new trade today: no specific named catalyst, FOMC binary event, ETN approaching cut level
+- ETN trailing stop gap was CRITICAL risk found and fixed this session (new stop placed)
+- After 2 PM FOMC minutes: reassess for post-close or pre-market opportunity tomorrow; if dovish, XLK/NVDA add or new Industrials/Tech entry; if hawkish, continue holding and tighten mental stop on NVDA near $191 MA200

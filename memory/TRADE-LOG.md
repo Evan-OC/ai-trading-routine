@@ -88,6 +88,18 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Jul 7 — Trade Entry: NVDA (Day ~43, Tuesday)
+**Bought NVDA** | 93 shares | Entry: $191.90 | Cost: $17,846.70 (18.7% of ~$95.5k equity)
+**Stop:** 10% trailing GTC placed same session; HWM $198.41, current stop $178.57
+**Thesis:** Nvidia — XLK is the #1 leading sector YTD (+33%); NVDA bouncing off 200-day MA support ($191.36); AI/agentic demand acceleration confirmed on Q1 call ("demand has gone parabolic"); $80B additional buyback authorized; no earnings until Aug 26 (>7 weeks away, clear of 5-day pre-earnings window).
+**Catalyst:** XLK sector gate cleared (sector rotated from lagging to leading); 200-day MA dip entry; Goldman Sachs flagged NVDA at 21.7× forward PE as "compelling" vs 5-year average of 72×; H200 China export approvals ongoing.
+**Target:** $236 (52-week high; +23% upside from $192 entry)
+**Stop level:** $178.57 trailing (10% below HWM $198.41)
+**R:R:** ~$44 reward / $19 risk ≈ 2.3:1
+**AUDIT NOTE:** Executed Jul 7; backfilled to TRADE-LOG on Jul 8 market-open session from live Alpaca position and order data.
+
+---
+
 ### Jul 6 — Trade Entry: ETN (Day ~42, Monday)
 **Bought ETN** | 46 shares | Entry: $417.77 | Cost: $19,217.42 (20.2% of $95k equity)
 **Stop:** 10% trailing GTC placed same session; HWM $420.245, current stop $378.22
