@@ -858,3 +858,69 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-08 — Pre-market Research (Day ~44, Wednesday)
+
+### Account
+- Equity: $95,073.33 | Cash: $58,979.90 (62.0%) | Buying Power: $336,981.21
+- Open positions: 2 (ETN 46 shares, NVDA 93 shares)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Positions
+- **ETN**: 46 sh @ $417.77 entry, current $390.99 → unrealized −$1,231.88 (−6.41%). ⚠️ NEAR CUT: manual cut at $388.53 (only $2.46 buffer). Trailing stop GTC $378.22, HWM $420.245. Next earnings: ~August 4, 2026 (~27 days).
+- **NVDA**: 93 sh @ $191.90 entry, current $194.71 → unrealized +$261.19 (+1.46%). Trailing stop GTC $178.569, HWM $198.41. Next earnings: August 26, 2026 (~49 days).
+
+### Market Context
+- **WTI**: ~$74.19/bbl (up from ~$69 last week). Iran escalation — Trump declared ceasefire over; fresh U.S.–Iran strikes near Strait of Hormuz driving oil spike. Sources: FX Daily Report, Investing.com
+- **S&P 500 futures**: Flat-to-down overnight; ESU26 −0.52% on July 7. Iran risk-off + chipmaker weakness (Samsung disappointment spilling into AI names). Source: CNBC
+- **VIX**: 16.36, up +5.07% — below 25 threshold; all strategy rules normal (no overrides). Source: CNBC, Macrotrends
+- **Today's catalysts**: (1) FOMC minutes release this afternoon — hawkish tone expected; potential VIX spike. (2) Iran/geopolitical escalation — oil up, risk-off. (3) Samsung earnings hangover — AI capex narrative pressure on chipmakers. Source: TheStreet, Schwab
+- **Earnings before open**: Levi Strauss (LEVI), FuelCell Energy — no market-moving names. Light day. Source: EarningsWhispers
+- **Economic calendar**: FOMC minutes (key), EIA crude inventories, MBA mortgage apps, wholesale inventories. No CPI, no jobs data today. Source: Trading Economics, Fed calendar
+- **Sector momentum (YTD 2026)**:
+  - XLK Tech: +26–33% (leading YTD but June rotation hurt)
+  - XLE Energy: +21% (today's Iran spike catching a bid — watch for momentum confirmation)
+  - XLI Industrials: +20% (AI data-center buildout + aerospace demand; our core sector)
+  - S&P 500: ~+16%
+  - XLP Staples, XLF Financials: mid-single digits
+  - Source: Seeking Alpha, ETFdb
+
+### ETN News (held ticker)
+- Q1 2026 record revenue $7.5B (+17% YoY); adj. EPS $2.81 (beat). Data-center orders +240% YoY. Backlog record ~$22.8B.
+- July 6: +3.86% pop from FTSE Russell growth index addition.
+- July 7: −3.34% giveback of index-rebalancing move; no negative fundamental catalyst.
+- Q2 est. EPS $3.07, rev. $8B (+13.9% YoY). Analyst Zacks #3 Hold.
+- Sources: Yahoo Finance, TradingKey
+- **Next earnings: ~August 4, 2026 (~27 days out)**
+
+### NVDA News (held ticker)
+- Kyber NVL144 delay rumors circulated; Nvidia denied — stock recovered +1%+.
+- Goldman Sachs: 21.7x forward P/E "compelling" (vs. 5-yr avg 72x). Avg analyst PT $301.62 (+53% upside). 58 Buy / 1 Sell.
+- China shifting to domestic AI chips — known risk, manageable.
+- YTD: roughly flat for 2026 (~+5%), recovery potential if AI capex narrative holds.
+- Sources: TradingKey, 247WallSt, Yahoo Finance
+- **Next earnings: August 26, 2026 (~49 days out)**
+
+### Trade Ideas
+1. **ETN — HOLD, ON ALERT**: Current $390.99, manual cut $388.53 (buffer $2.46 / 0.63%). Thesis intact: AI data-center power demand, record backlog, XLI leadership. Technical pullback (below 50d MA $406 but above 200d MA $371). No new negative catalyst. Cut immediately if $388.53 is breached intraday. Stop GTC $378.22 remains active.
+2. **NVDA — HOLD**: +1.46% unrealized. Kyber rumor denied, Goldman bullish, 49 days to earnings (safe window). Thesis: AI infrastructure bottleneck. Stop GTC $178.569 active. No action needed.
+3. **XLE/Energy watch (XOM/CVX) — SECONDARY**: Iran/Strait of Hormuz escalation pushing WTI to $74 from $69 — oil up ~7% in days. Energy sector (XLE) catching tailwind. No confirmed position yet; XLE was lagging recently. Wait for today's FOMC minutes to pass before evaluating. Confidence gate partially cleared (catalyst named, sector recovering) but not all conditions met — defer entry decision to tomorrow's pre-market.
+
+### Risk Factors
+- **ETN approaching −7% manual cut ($388.53)**: Only $2.46 buffer at current price. FOMC minutes + Iran risk-off could push through. Monitor intraday; cut if $388.53 is broken.
+- **FOMC minutes today (~2pm ET)**: Hawkish expectations. Could spike VIX mid-session and reprice rate trajectory. Hold cash through this event before adding new positions.
+- **Iran/Strait of Hormuz escalation**: Risk-off tone, possible gap moves. Light volume post-July 4 holiday week compounds gap-fill risk.
+- **Chipmaker narrative risk**: Samsung earnings raised AI-expectation concerns; NVDA declined −1.13% yesterday. Kyber denial helped but tail risk remains.
+- **Two consecutive underperformers**: ETN −6.41%, NVDA not yet in meaningful profit. Watch rule: if ETN cut today, review XLI sector exposure before adding another XLI name.
+
+### Decision
+**HOLD ETN and NVDA. No new positions today.**
+- ETN: rules say cut at −7% ($388.53); not there yet. Thesis intact. Watch intraday — cut on breach.
+- NVDA: thesis intact, stop active, no action needed.
+- New trades: FOMC minutes create mid-session event risk. Oil/energy setup (XOM/CVX) is interesting but not gate-cleared today — evaluate tomorrow post-FOMC clarity.
+- Cash: 62% — dry powder preserved for high-conviction entry post-FOMC.
+- Patience > activity. Two positions, two stops, FOMC today. Sit still.
+
