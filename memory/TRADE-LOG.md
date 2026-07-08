@@ -109,3 +109,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 8 — EOD Snapshot (Day 41, Wednesday)
+**Portfolio:** $96,278 | **Cash:** $58,980 (61.3%) | **Day P&L:** +$782 (+0.82%) | **Phase P&L:** −$3,722 (−3.72%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| ETN | 46 | $417.77 | $399.56 | +0.98% | −$838 (−4.36%) | $361.45 |
+| NVDA | 93 | $191.90 | $203.42 | +3.30% | +$1,072 (+6.00%) | $184.64 |
+
+**Notes:** Strong session: NVDA +3.30% on reports Beijing may allow Alibaba, ByteDance, and DeepSeek limited H200 chip purchases — first concrete China demand signal since export controls. ETN recovered +0.98%, still underwater at −4.36% from entry. FOMC minutes released today (June 16–17 meeting) — hawkish: 9 of 18 officials project at least one rate hike in 2026, PCE inflation forecast revised sharply up to 3.6% (from 2.7% in March). Market absorbed the minutes reasonably well; SPY fell only −0.33%. No trades today. Week-to-date: 2 trades (ETN Jul 6, NVDA Jul 7). ETN trailing stop was replaced intraday today (new order Jul 8 13:41 ET, HWM $401.61, stop $361.45); original stop HWM $420.245/stop $378.22 from Jul 6 no longer on books — stop level moved lower, flagged as possible rule deviation (never move stop down). NVDA trailing stop intact (HWM $205.15, stop $184.64). Combined positions = 38.7% of portfolio; 61.3% cash. Today: us +0.82% vs SPY −0.33%, beat by 1.15 pts ✅. Since launch: us −3.72% vs SPY +1.88%, behind by 5.60 pts ⚠️. Sector update: XLK (Technology) remains #1 sector YTD; XLI (Industrials) and XLP (Consumer Staples) also in uptrend. ETN (XLI) and NVDA (XLK) both sector-aligned. Next earnings: ETN Aug 4 (27 days), NVDA Aug 26 (49 days).
