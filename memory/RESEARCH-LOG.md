@@ -858,3 +858,46 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-08 — Midday Scan (~1:00 PM ET)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,440.52 (−$55.15 / −0.06% intraday) |
+| Cash | $58,979.90 (61.8% of portfolio) |
+| Positions | 2 — ETN (46 sh), NVDA (93 sh) |
+| Phase P&L since launch | −$4,559.48 (−4.56%) vs SPY ~+1.33% since launch |
+
+### Intraday Market
+- SPY: $741.25 (−0.87% from Jul 7 close $747.77)
+- Us: −0.06% intraday → beating SPY by ~0.81 pts today ✅
+- VIX: estimated moderate (SPY pulling back but orderly)
+- FOMC minutes release at 2:00 PM ET — June meeting, hawkish tone expected (9 officials projected rate hike before year-end); primary catalyst this afternoon
+
+### Position Review
+
+**ETN** (46 sh @ $417.77 avg | Current $391.73 | Unrealized −6.23%)
+- −7% manual cut trigger: $388.52 — current is $3.21 ABOVE the trigger
+- Trailing stop: HWM $401.61, stop $361.45 (7.9% below current — valid)
+- Trend: pullback_in_uptrend; RSI 45.3 (neutral); 52-week range 64.0% (mid-range)
+- ATR $17.53 (4.47%) — one normal daily swing nearly reaches the cut level
+- Volume: 50,425 vs 30d avg 128,296 (0.39× — very light; no panic selling)
+- Thesis intact: XLI Industrials leading; power grid / AI data-center electrical infrastructure demand unchanged; next earnings August 4
+- Action: HOLD. No cut. Watch $388.52 closely into close and tomorrow.
+
+**NVDA** (93 sh @ $191.90 avg | Current $197.72 | Unrealized +3.13%)
+- Trailing stop: HWM $199.87, stop $179.88 (9.1% below current — valid)
+- Trend: pullback_in_uptrend; RSI 44.6 (neutral); price above 200d MA ($191.36) ✅
+- Volume: 2.73M vs 30d avg 4.93M (0.55× — below normal; no strong conviction either direction)
+- Thesis intact: AI/agentic demand; XLK #1 sector YTD; 200-day MA support holding
+- Action: HOLD. No stop tighten (need +15% / +20%). Monitor FOMC minutes reaction.
+
+### Actions Taken
+- None. No cuts, no stop tightens, no thesis breaks.
+
+### Watching Into the Close
+- FOMC minutes at 2pm ET — hawkish signal could pressure equities and push ETN through the $388.52 cut level. Ready to cut ETN immediately if price breaches $388.52.
+- ETN is the watch item: $3.21 buffer with $17.53 daily ATR = fragile. One volatility spike from FOMC could trigger the -7% rule.
