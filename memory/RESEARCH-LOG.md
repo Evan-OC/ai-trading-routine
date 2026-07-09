@@ -858,3 +858,91 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-09 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,788.52 |
+| Cash | $58,979.90 (61.0% of portfolio) |
+| Buying Power | $341,783.73 |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 shares), NVDA (93 shares) |
+| Open Orders | 2 — ETN trailing stop GTC, NVDA trailing stop GTC |
+
+**Intraday P&L (pre-market, July 9):** +$445.70 (+0.46%) vs yesterday close $96,342.82
+**Phase P&L since launch (May 7, 2026):** −$3,211.48 (−3.21%)
+**SPY launch anchor (May 7 ~$731.50):** current $745.28 → SPY since launch +1.88% → we trail by 5.09 points
+
+**ETN position:**
+- 46 shares @ $417.77 avg | Current $406.10 (+1.64% today) | Unrealized −$536.82 (−2.79%)
+- Trailing stop GTC: HWM $401.61 → stop $361.45 (10% trail)
+- Manual cut at −7% from entry: $388.53 — ETN at $406.10 is $17.57 above this; no action required
+- Next earnings: **August 4, 2026** (26 days; no pre-earnings restriction)
+
+**NVDA position:**
+- 93 shares @ $191.90 avg | Current $205.65 (+0.75% today) | Unrealized +$1,278.75 (+7.17%)
+- Trailing stop GTC: HWM $205.15 → stop $184.635 (10% trail)
+- Stop tighten trigger at +15% profit: $220.69 — NOT yet reached; no adjustment needed
+- Next earnings: **August 26, 2026** (48 days; no pre-earnings restriction)
+
+### Market Context
+- **WTI / Brent:** WTI ~$73.52 (+4.4%); Brent ~$78.19 (+5.4%) — sharp spike after Trump declared ceasefire over and US launched strikes on Iran (July 8); additional vessel attacks near Strait of Hormuz. WTI bounced from ~$69 (Jul 7) back to $73-74 as geopolitical fear premium re-entered oil market. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-july-9-093800837.html), [Fortune](https://fortune.com/article/price-of-oil-07-07-2026/))
+- **S&P 500 futures:** +0.2% premarket July 9; ~85% probability of positive open per Polymarket. AI/chip names rebounding on SK Hynix strong ADR demand. ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/07/60350218/sp500-july-9-open-up-or-down-polymarket-iran-oil-fed-minutes))
+- **VIX:** 16.90 (Jul 8 close, +4.77% on Iran news day); well below 25 threshold; no VIX-triggered restrictions; options sleeve permitted by rule.
+- **FOMC June minutes (released Jul 8):** Officials divided on rate path; inflation data is now the key determinant for next move. Not as hawkish as feared — mildly constructive. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-july-9-093800837.html))
+- **Today's catalysts:**
+  1. **PepsiCo (PEP) earnings BMO (call 8:15 AM ET)** — Q2 2026; consensus EPS $2.21, revenue ~$23.96B. Analysts scrutinizing Frito-Lay North America volume; UBS cut PT $186→$172 but kept Buy. Consumer Staples health signal. ([AlphaStreet](https://news.alphastreet.com/pepsico-q2-2026-earnings-preview-july-9-street-expects-2-21-eps/))
+  2. **US-Iran re-escalation** — Trump declared ceasefire over July 8; US struck Iran; vessel attacks near Hormuz; oil +4-5% response. Primary macro risk backdrop today.
+  3. **Initial Claims (8:30 AM ET)** — forecast 218K (prior 215K); secondary.
+  4. **Existing Home Sales (10:00 AM ET)** — forecast 4.19M; secondary.
+  5. **AI/chip recovery** — NVDA Kyber NVL144 delay rumors officially denied (Jul 7); Goldman Sachs: NVDA 21.7x forward P/E "compelling" (5-yr avg 72x); Nemotron 3 Ultra released for agentic AI (Jul 8); Blackwell still sold out through mid-2026. ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262015350-nvidia-nvda-stock-forecast-july-2026-kyber-denial-goldman-tradingkey))
+- **Earnings before open:** PEP (primary); CRMT (minor); no other macro-relevant names.
+- **Economic calendar:** Initial Claims 8:30 AM, Existing Home Sales 10:00 AM, Natural Gas Storage 10:30 AM. No CPI, PPI, or FOMC today.
+- **Sector momentum YTD:**
+  - Leading: XLK Technology (+33%), XLV Healthcare (+22%, emerging leader), XLI Industrials (+20%), XLE Energy (+21%, recovering on oil re-spike)
+  - Lagging: XLP Consumer Staples (flat/slight +), XLC Communications, XLRE Real Estate
+  - S&P 500 YTD: +9.3%
+  - Note: Momentum unwind risk — SPMO ETF fell 6.6% first 2 July sessions; watch for tech/growth rotation ([SPGlobal June 30 Dashboard](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf))
+
+### Held Ticker News
+- **ETN:** Dan Simpson named President, Global Energy Infrastructure Solutions (Jul 6) — reinforces AI data center power thesis. Bernstein + BMO Capital both reaffirmed Buy ratings (Jul 2/1), citing $5.1B Reverse Morris Trust deal with Dana. No specific negative catalyst for recent dip — normal giveback after Jul 6 surge. ([Yahoo Finance ETN](https://finance.yahoo.com/quote/ETN/news/))
+- **NVDA:** Kyber NVL144 delay rumors officially denied Jul 7; Goldman called it a catalyst and flagged NVDA's 21.7x forward P/E as "compelling" vs 5-yr avg of 72x. Nemotron 3 Ultra launched Jul 8 (agentic AI focus). Blackwell sold out through mid-2026. ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262015350-nvidia-nvda-stock-forecast-july-2026-kyber-denial-goldman-tradingkey), [NVDA Newsroom](https://nvidianews.nvidia.com/news/latest))
+
+### Trade Ideas
+
+1. **ETN — HOLD (existing position)**
+   - Thesis intact: power grid / AI data-center electrical infrastructure demand
+   - At −2.79% unrealized; well above −7% manual cut trigger ($388.53); trailing stop in place
+   - XLI in strong_uptrend; exec hire + dual Buy reaffirmations this week positive
+   - No action needed; let GTC trailing stop manage exit
+
+2. **NVDA — HOLD (existing position)**
+   - Thesis improving: Kyber delay fears dismissed; Goldman "compelling" valuation; agentic AI demand intact; up +7.17%
+   - Not yet at +15% profit tightening threshold ($220.69); no stop adjustment required
+   - XLK (Technology) in pullback_in_uptrend — needs to reclaim 50d MA ($209.50) to exit pullback
+   - No action needed; let GTC trailing stop manage exit
+
+3. **No new positions today:**
+   - PEP: Earnings BMO today; watch result; XLP currently LAGGING — sector gate fails; do not initiate ahead of print
+   - Energy (COP, XOM, CVX): Oil +4-5% on US-Iran re-escalation; do not chase intraday spike; thesis would need sustained price action and XLE re-entry to leading tier
+   - We have 2 of max 4-6 positions; room to add, but conviction gate (named catalyst + sector + R:R + stop) must clear — nothing clears all gates today
+
+### Risk Factors
+- **US-Iran re-escalation**: Trump declared ceasefire over; US launched strikes; Hormuz vessel attacks; potential for broad market volatility if situation worsens; SPY futures +0.2% suggests controlled for now
+- **ETN at −2.79% unrealized**: One bad session pushes toward −7% cut trigger ($388.53); monitor intraday; Industrials selloff on oil-driven risk-off is the main path to trigger
+- **NVDA pullback_in_uptrend**: Still below 50d MA $209.50; stop at $184.64; thesis intact but needs MA reclaim to turn bullish
+- **Momentum unwind**: SPMO down 6.6% in early July sessions; if tech/growth factor rotates out, both positions face headwinds
+- **VIX trending up** (4.77% yesterday to 16.90): Still well below 25 but geopolitical backdrop could spike it further; watch closely
+- **PEP results**: If Consumer Staples signals weakness (miss + guide cut), negative consumer sentiment backdrop for holding ETN (industrial demand) and NVDA (enterprise spend)
+- **Oil spike tail risk**: WTI at $73 vs $69 (Jul 7) is a big 1-day move; if Hormuz fully closes again, energy dominates macro narrative and risk assets sell off broadly
+
+### Decision
+**HOLD — No new positions.**
+- ETN and NVDA theses intact; both stops in place; unrealized positions within rules
+- No high-conviction new entry meeting ALL gates today
+- PEP and energy signals worth monitoring; revisit at midday scan
+- Default: patience > activity
