@@ -109,3 +109,26 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### ~Jul 6-7 — Trade Entry: NVDA (Day ~40-41, estimated)
+**Bought NVDA** | 93 shares | Entry: $191.90 | Cost: $17,847 (18.5% of ~$96k equity)
+**Stop:** 10% trailing GTC placed Jul 7; HWM $205.15, stop $184.64
+**Thesis:** Nvidia re-entry near 200d MA support ($191.52). Dominant AI GPU franchise; data-center demand structural. Entry at 200d MA dip after prior position stopped out Jun 25 at $192.56 (near breakeven from revised thesis). Stock recovered to $205 (HWM) before pulling back.
+**Catalyst:** AI infrastructure spend re-acceleration; NVDA AI accelerator monopoly pricing; post-Jun-25 re-entry at technical support.
+**Target:** $230–240 (+20-25% from entry)
+**Stop level:** $184.64 trailing (10% below HWM $205.15)
+**AUDIT NOTE:** Exact entry date unknown — position discovered live on Jul 7 when trailing stop was placed. Avg entry confirmed at $191.90 (93 shares, cost $17,847). Backfilled from live Alpaca position data on Jul 9.
+
+---
+
+### Jul 9 — EOD Snapshot (Day 44, Wednesday)
+**Portfolio:** $96,513 | **Cash:** $58,980 (61.1%) | **Day P&L:** +$170 (+0.18%) | **Phase P&L:** −$3,487 (−3.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| ETN | 46 | $417.77 | $405.80 | +1.56% | −$551 (−2.87%) | $372.34 (HWM $413.71) |
+| NVDA | 93 | $191.90 | $202.86 | −0.62% | +$1,019 (+5.71%) | $184.64 (HWM $205.15) |
+
+**Notes:** Day 44 (Wed Jul 9, Week 9). Portfolio up +$170 (+0.18%); SPY gained +0.84% — we lagged by 0.66 pts. Phase P&L since launch (May 7): −$3,487 (−3.49%) vs SPY est. +2.74% — 6.2 pts behind. Two open positions: ETN bounced +1.56% today (power grid thesis intact, approaching earnings Jul 31–Aug 6, ~22-28 days) and NVDA slipped −0.62% (in pullback below 50d MA $209 but above 200d $191; stop firm at $184.64). No trades today; no trades this week (Mon–Wed). Cash 61.1% — waiting for conviction setup with named catalyst. SPY day return from Alpaca bars (Jul 8 close $745.28 → Jul 9 close $751.55).
