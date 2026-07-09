@@ -858,3 +858,94 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-09 — Pre-market Research (Day ~45, Thursday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,772.39 (+$429.57 intraday, +0.45%) |
+| Cash | $58,979.90 (61.0% of portfolio) |
+| Buying Power | $341,738.57 (4× paper) |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 shares), NVDA (93 shares) |
+| Open Orders | 2 — ETN trailing stop GTC, NVDA trailing stop GTC |
+
+Day P&L (intraday): +$429.57 (+0.45%) vs yesterday close $96,342.82.
+Phase P&L since launch (May 7, 2026): −$3,227.61 (−3.23%).
+SPY Jul 9 (early): $747.80 (+0.34% from Jul 8 close $745.28).
+SPY since launch (May 7 ≈ $731.50): +2.23%.
+We trail SPY by 5.46 points since launch.
+
+### Market Context
+- **WTI / Brent:** WTI $73.52 (+4.4%); Brent $78.19 (+5.4%) — Trump declared ceasefire over at NATO summit in Turkey; US resumed strikes on 80+ Iranian sites after 3 merchant vessels attacked in Strait of Hormuz ([Benzinga](https://www.benzinga.com/news/politics/26/07/60321995/us-resumes-powerful-strikes-on-iran-after-3-ships-attacked-in-strait-of-hormuz))
+- **S&P 500:** Jul 8 close 7,482.71 (−0.3%); DJIA Jul 8 −1.1%; Nasdaq Jul 8 +0.2%; SPY Jul 9 recovering +0.34% early ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-9-2026))
+- **VIX:** 16.90 (+4.8%) — rising on geopolitical fear but below 25 threshold; no strategy restrictions triggered ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-july-9-093800837.html))
+- **Today's catalysts:**
+  1. **US-Iran re-escalation:** Trump ended ceasefire at NATO summit; US resumed air strikes; oil +4.4%; defense/energy catching bid; broad equity caution
+  2. **NVDA H200 China:** China planning to allow top AI firms to buy limited H200 chips — conditional approvals; NVDA +3.7% pre-market
+  3. **PEP Q2 earnings (BMO):** EPS $2.20 miss (est $2.21); Rev $24.18B beat; Guidance reiterated (no raise); stock reaction muted
+  4. **ISM Manufacturing (9:00 AM ET):** Key read; prices component critical given oil spike + stagflation risk
+- **Earnings before open:** PepsiCo (PEP) — see above
+- **Economic calendar:** ISM Manufacturing SA + Prices (9:00 AM ET); Construction Spending (9:00 AM ET)
+- **Sector momentum:**
+  - Leading: XLK (Technology +33% YTD), XLI (Industrials, strong_uptrend), XLV (Healthcare recovering)
+  - Rotating in intraday: Energy (XLE) catching bid on oil spike; Defense (within XLI) getting geopolitical bid
+  - Lagging: XLP (Consumer Staples — rotated out of leading tier), XLB (Materials), XLRE (Real Estate)
+  - Energy context: WTI collapsed $107→$69 (May–Jul), now spiking back to $73; treat as binary/event-driven, not sustained trend
+
+### Position Reviews
+
+**ETN (existing — 46 shares @ $417.77 entry):**
+- Current: $411.27 (+2.95% intraday from yesterday's close $399.56)
+- Unrealized: −$294.63 (−1.53%)
+- Trailing stop: HWM $413.71 → stop $372.34 (10% trail); created Jul 8 (new stop after original canceled)
+- Signals: trend=strong_uptrend; RSI 51.6 bullish_momentum; MA50 $405.84; MA200 $372.08
+- −7% manual cut level: $388.52 — current $411.27 is $22.75 above (safe)
+- Next earnings: est. Aug 4, 2026
+- Action: HOLD. Recovering from Jul 8 dip. Thesis intact (power grid / AI data center infra demand).
+
+**NVDA (existing — 93 shares @ $191.90 entry, bought Jul 7):**
+- Current: $202.82 (intraday −0.59%, but +3.7% pre-market on H200 China news)
+- Unrealized: +$1,024.40 (+5.74%)
+- Trailing stop: HWM $205.15 → stop $184.64 (10% trail); placed Jul 7
+- Signals: trend=pullback_in_uptrend; RSI 49.8 neutral; MA50 $209.23; MA200 $191.52
+- −7% manual cut level: $178.47 — current $202.82 is $24.35 above (safe)
+- Next earnings: August 26, 2026 (Q2 FY27)
+- **H200 China catalyst: China planning to allow top AI firms to buy limited H200 chips — direct positive for NVDA thesis.** ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262015350-nvidia-nvda-stock-forecast-july-2026-kyber-denial-goldman-tradingkey))
+- Action: HOLD. Thesis confirmed and strengthening. Let it run.
+
+### Trade Ideas Evaluated
+
+1. **PEP (PepsiCo) — SKIP [FAILED GATES]**
+   - Catalyst: BMO earnings today
+   - Result: EPS $2.20 miss (est $2.21); Rev $24.18B beat; Guide reiterated (no raise); organic growth +2.4% only
+   - Signals: trend=downtrend (below MA50 $146.34 and MA200 $150.08); RSI 38.7; 52-week range 8.2% (near 52-week low $132.97)
+   - Sector: XLP — rotated out of leading tier; lagging
+   - Gate failures: EPS miss ✗; No guidance raise ✗; Downtrend ✗; Sector lagging ✗
+   - **Decision: SKIP** — 4 gate failures
+
+2. **LMT / NOC (Defense) — WATCH [NOT TODAY]**
+   - Catalyst: US-Iran re-escalation; US resumed strikes; LMT +0.9%, NOC +1.2% AM
+   - Sector: XLI (Industrials) — strong_uptrend ✅
+   - Risks: Binary geopolitical (de-escalation = 5-10% reversal); Wells Fargo cut LMT PT $650→$575 (Equal Weight); market broadly risk-off Jul 8
+   - Gate issue: R:R unverified; binary catalyst; not enough sustained conviction
+   - **Decision: WATCH** — preserve last trade slot for cleaner, less binary setup
+
+### Risk Factors
+- **US-Iran re-escalation binary:** Oil +4.4%; any de-escalation = immediate energy/defense reversal
+- **VIX 16.90 and rising:** Below 25 but trending up; watch for VIX >25 trigger (would require tightening stops to 7%)
+- **ISM Manufacturing (9:00 AM ET):** Oil spike + stagflation concern; weak read amplifies risk-off
+- **NVDA H200 partial access:** China "limited" approvals could be walked back; monitor for any reversal of this news
+- **Market split tape:** DJIA −1.1% Jul 8 vs Nasdaq +0.2% Jul 8 → our ETN (XLI) and NVDA (XLK) straddling the split
+
+### Decision
+**HOLD all positions. No new trades today.**
+- ETN: HOLD (recovering, thesis intact, stop $372.34)
+- NVDA: HOLD (H200 China catalyst is thesis-confirming; let it run; stop $184.64)
+- PEP: SKIP (4 gate failures)
+- LMT/NOC: WATCH, not today (binary geopolitical play, reserve last trade slot)
+- Trades this week (Jul 6–11): 2 of 3 max; 1 slot remaining — reserve for cleaner setup
+- Options: No viable gate-clearing setup; VIX rising; geopolitical uncertainty; pass
