@@ -101,3 +101,63 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-07-10
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $96,044.04 (Mon Jul 6 open, all cash) |
+| Ending portfolio | $97,346.15 |
+| Week return | +$1,302.11 (+1.36%) |
+| S&P 500 week | +1.35% |
+| Bot vs S&P | +0.01% (essentially tied) |
+| Trades | 2 (W:0 / L:0 / open:2) |
+| Win rate | N/A — no closed trades |
+| Best trade | NVDA +10.0% unrealized (open) |
+| Worst trade | ETN −2.51% unrealized (open) |
+| Profit factor | N/A — no closed trades |
+
+*Both positions entered this week and remain open. Best/worst = unrealized P&L at week end.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No closed trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| ETN | $417.77 (Jul 6) | $407.28 | −$482.54 (−2.51%) | $372.34 trail (HWM $413.71; stop placed Jul 8) |
+| NVDA | $191.90 (Jul 7) | $211.09 | +$1,784.67 (+10.00%) | $189.90 trail (HWM $211.00) |
+
+### What Worked
+- NVDA entry textbook: XLK sector re-rated to #1 YTD (+33%) after 6+ weeks of lagging status, entered at 200-day MA support ($191.23), R:R 2.3:1, earnings 7+ weeks out — all gates cleared; +10% in 3 sessions
+- FOMC discipline: held ≥60% cash through Wednesday hawkish FOMC minutes; flexibility preserved; position wasn't shaken out
+- Sector rotation correctly tracked: waited since May for XLK to earn leading status before initiating tech position; discipline paid off with a high-conviction entry at the right level
+- Trailing stops placed on both positions (NVDA same day, ETN two days after fill)
+- Portfolio essentially matched SPY this week (+1.36% vs +1.35%) — first week with real trading activity where we didn't fall behind the market
+
+### What Didn't Work
+- ETN entered on Jul 6, the same day the stock surged +3.86% on holiday-reopen momentum — immediately gave back gains over the next two sessions
+- ETN entry-day volume was 0.69× normal (below-normal) — weaker conviction signal; noted in research but not weighted as a filter
+- ETN is in XLI (Industrials, #3 sector); XLK (#1) is leading hard; holding a lower-momentum sector name creates opportunity cost vs concentrating in the strongest sector
+- Still -2.65% since launch vs SPY +3.20%; the 5.9-point deficit from May–Jun API block and early losses (NVDA1, AVGO) remains the primary performance drag
+- ETN trailing stop placed July 8, not July 7 — 1-session gap in stop protection after the entry-day surge reversed
+
+### Key Lessons
+- **Don't enter the same day a stock surges.** ETN was up 3.86% on Jul 6 (holiday-reopen). Buying into a 1-day gap increases the likelihood of giving back gains within 1–2 sessions. Wait for 1–3 session consolidation or a VWAP retest.
+- **Below-normal volume on entry day is a warning flag.** ETN's 0.69× volume signaled weaker conviction behind the Jul 6 move. The signal card surfaces this data — use it. Entries at <0.80× volume warrant a reduced position size (15% vs 20%).
+- **Sector alignment compounds returns.** NVDA (XLK #1) outperformed ETN (XLI #3) in the same week. When a sector is the undisputed #1, concentrate there; diversifying into lower-momentum sectors dilutes the edge.
+- **NVDA illustrates the value of patient sector waiting.** Six weeks of watching XLK while it was lagging produced a gated entry at a technical inflection point. That is the process working correctly.
+
+### Adjustments for Next Week
+- **ETN:** Manual cut at −7% from entry = $388.53; stop at $372.34. If ETN continues to slide and XLI momentum weakens, consider closing before Aug 4 earnings. Do not add to the position.
+- **NVDA:** HWM $211.00, stop $189.90. Tighten trail to 7% if/when +15% is reached ($220.69). Aug 26 earnings = time horizon; no options changes needed yet.
+- **Volume soft rule (observe, not yet a strategy change):** Flag entries with <0.80× entry-day volume and size at 15% vs 20%. Needs 2+ more instances before formalizing into TRADING-STRATEGY.md.
+- **3rd position:** 60.6% cash available. If a gated XLK setup emerges (MU was secondary candidate Jul 7), can open a 3rd position within 20% cap. Verify MU earnings date before sizing.
+
+### Overall Grade: B
+*Two gated entries made. NVDA executing perfectly (+10%). ETN entry was rushed — post-surge, below-normal volume, not the #1 sector. Week return matched SPY (+1.36% vs +1.35%). Discipline held on stops and FOMC caution. Still rebuilding the since-launch gap. NVDA needs to compound from here.*
