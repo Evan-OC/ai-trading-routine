@@ -858,3 +858,106 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-10 — Pre-Market Research (Day ~46, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,364.96 |
+| Cash | $58,979.90 (61.2% of portfolio) |
+| Buying Power | $340,597.77 (4× paper margin) |
+| Long Market Value | $37,385.06 |
+| Open Positions | 2 — ETN (46 shares), NVDA (93 shares) |
+| Open Orders | 2 — ETN 10% trailing stop GTC; NVDA 10% trailing stop GTC |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$141.66 (−0.15%) vs yesterday close $96,506.62
+Phase P&L since launch (May 7, 2026): −$3,635.04 (−3.64%)
+
+**Position detail:**
+- **ETN:** 46 shares @ $417.77 avg | Current $405.92 | Unrealized −$545 (−2.84%)
+  - Trailing stop GTC: HWM $413.71, stop $372.34 (10% trail). Replaced Jul 8.
+  - Manual cut trigger (−7% from entry $388.53): current $17.39 above trigger — SAFE
+  - Next earnings: ~August 4, 2026 (25 days — no pre-earnings options restriction yet)
+- **NVDA:** 93 shares @ $191.90 avg | Current $202.69 | Unrealized +$1,003 (+5.0%)
+  - Trailing stop GTC: HWM $205.15, stop $184.64 (10% trail)
+  - +15% tighten trigger: $220.69 — not reached (current $17.40 below threshold)
+  - Next earnings: August 26, 2026 (47 days)
+
+### Market Context
+- **WTI / Brent:** WTI ~$72.22/bbl; Brent ~$76.80/bbl — down ~$2.45 from prior session; continuing decline from $107 May peak as Hormuz crisis has largely normalized. ([Fortune](https://fortune.com/article/price-of-oil-07-10-2026/), [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/))
+- **S&P 500 futures:** ~+0.2% premarket (ES ~7,581); 10Y yield holding ~4.6%; Fed rate-hold probability 79.1% for July meeting. ([Yahoo Finance](https://finance.yahoo.com/news/live/stock-market-today-friday-july-10-dow-sp-nasdaq-113921604.html), [CNBC](https://www.cnbc.com/markets/pre-markets/))
+- **VIX:** 16.07 — calm; well below 25 threshold; no VIX-triggered restrictions. ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **SK Hynix (SKHY) Nasdaq IPO** — $26.5B listing, largest foreign company IPO on Nasdaq. AI memory demand signal; HBM chip demand validation. MU +4.5% premarket. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-july-10-075400187.html))
+  2. **Meta Muse Spark 1.1 AI chip announcement** — Meta's in-house AI chip and model; AI infrastructure demand narrative intact; NVDA positive (more compute needed). ([Benzinga](https://www.benzinga.com/markets/equities/26/07/60377462/stock-market-today-dow-jones-futures-gain-nasdaq-100-falls-as-investors-await-sk-hynix-debut-and-us-reportedly-mulls-technical-talks-with-iran-pmgc-holdings-wd-40-netfli))
+  3. **Delta Air Lines (DAL) Q2 beat BMO** — EPS $1.56 vs $1.46 est; rev $17.67B vs $17.53B est; FY guidance $6.50–7.50 maintained. Consumer spending on travel resilient. ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-july-10-075400187.html))
+  4. **Jobless claims 215K (beat, est 223K)** — released Thursday Jul 9; labor market healthy; supports "soft landing" narrative.
+  5. **US/Iran technical talks reported** — slight geopolitical de-escalation signal; mild oil negative. ([Benzinga](https://www.benzinga.com/markets/equities/26/07/60377462/stock-market-today-dow-jones-futures-gain-nasdaq-100-falls-as-investors-await-sk-hynix-debut-and-us-reportedly-mulls-technical-talks-with-iran-pmgc-holdings-wd-40-netfli))
+- **Earnings before open:** DAL (beat, above). No other major macro-relevant prints today.
+- **Economic calendar:** No CPI, PPI, FOMC, or NFP today. FOMC minutes released Wednesday Jul 8 (hawkish; 9 officials project rate hike before year-end). Light close to the week.
+- **Sector momentum YTD (confirmed Jul 2026 via TrendSpider/S&P Global):**
+  - Leading: XLE Energy +24.3%, XLK Technology +20.6%
+  - Mid-tier: XLB Materials ~+13–18%, XLV Healthcare ~+11–19%, XLI Industrials ~+10–20%
+  - Lagging: XLP Consumer Staples ~+6%, XLY Consumer Discretionary ~+4%, XLF Financials ~+3%, XLC Communications ~−10%
+  - **Strategy gate update:** XLE and XLK confirmed leading. ETN (XLI) in upper mid-tier — sector gate continues to pass. NVDA (XLK) gate clear.
+  - ([TrendSpider/Facebook confirmed data](https://www.facebook.com/trendspider/posts/performance-across-sectors-ytd-energy-xle-243-technology-xlk-206-materials-xlb-1/1574007231391947/))
+
+**ETN news:**
+- Russell index inclusion (Jul 6) added to Russell 1000 Growth / Russell 3000E Growth — structural demand from index funds. ([TradingKey](https://www.tradingkey.com/news/market-movers/262013904-market-movers-etn-20260706))
+- Bernstein Buy PT $454; avg analyst PT $454 (+12% from current). ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262015350-nvidia-nvda-stock-forecast-july-2026-kyber-denial-goldman-tradingkey))
+- Secular thesis intact: AI data-center power demand, 100GW US electricity shortfall projected by 2030, grid upgrade cycle.
+
+**NVDA news:**
+- Jul 8 +3.47%: Kyber next-gen chip delay rumor denied; Goldman Sachs called valuation "compelling" at 21.7× forward earnings. ([TradingKey](https://www.tradingkey.com/news/market-movers/262018374-market-movers-nvda-20260708))
+- Beijing reportedly allowing select Chinese AI firms (Alibaba, ByteDance, DeepSeek) limited H200 access — revenue upside. ([247 Wall St.](https://247wallst.com/investing/2026/06/30/nvidia-stock-is-seeing-a-summer-swoon-5-catalysts-could-rocket-it-to-300-by-the-end-of-2026/))
+- Today: Meta Muse Spark 1.1 = more AI chips needed; SK Hynix IPO validates AI infra demand.
+
+### Trade Ideas
+
+1. **ETN (Eaton Corp.) — Existing position [HOLD]**
+   - Catalyst: AI data-center power grid, Russell index inclusion, Bernstein Buy, 100GW shortfall thesis
+   - Current: $405.92 | Entry $417.77 | Unrealized −$545 (−2.84%)
+   - Status: Trend=strong_uptrend; RSI 49.9 (neutral); above 50d MA $405.73 (barely) and 200d MA $372.06
+   - Stop: GTC trailing at $372.34 (HWM $413.71); −7% manual cut at $388.53 — current $17.39 above trigger
+   - Action: **HOLD** — thesis intact, stop active, earnings 25 days away. Do not adjust stop.
+
+2. **NVDA (Nvidia) — Existing position [HOLD]**
+   - Catalyst: AI demand acceleration, Goldman Buy, China H200 access, SK Hynix/Meta AI chips today
+   - Current: $202.69 | Entry $191.90 | Unrealized +$1,003 (+5.0%)
+   - Status: Trend=pullback_in_uptrend; RSI 49.6 (neutral); below 50d MA $209.22, above 200d MA $191.52
+   - Stop: GTC trailing at $184.64 (HWM $205.15); +15% tighten trigger at $220.69 — not reached
+   - Action: **HOLD** — AI thesis strengthening today; let winners run; stop protecting $14+ gain/share
+
+3. **MU (Micron Technology) — New WATCH (entry next week only)**
+   - Catalyst: SK Hynix IPO validates HBM3/HBM4 AI memory demand; MU is the direct US beneficiary; XLK leading sector; MU +4.5% premarket on IPO day
+   - Signals: Trend=strong_uptrend (MA50 $889.35, MA200 $460.36); RSI 50.0 (neutral); 52w range 77.1% (near 1-year high); ATR $89.54 (9.03%) — WARNING: a single daily swing nearly equals the 10% trailing stop
+   - Entry: Pullback to $950–$970 VWAP retest Monday; do NOT chase premarket surge
+   - Stop: −10% trailing GTC
+   - Target: $1,150–$1,200 (+19–24% from $970 entry)
+   - R:R: ~$230 upside / $97 risk ≈ 2.4:1 — qualifies at $970 entry
+   - Position size: ATR warning → max 10% ($9,600 ≈ 10 shares) due to extreme daily volatility
+   - Gate: Catalyst ✓ | Sector = XLK ✓ (leading) | R:R ✓ at $970 | ATR WARNING ⚠️ | Earnings Sept 29 ✓ (81 days)
+   - **Next earnings: September 29, 2026 after market** ([MarketBeat](https://www.marketbeat.com/stocks/NASDAQ/MU/earnings/))
+   - Action: **WATCH — do not enter today (Friday low liquidity)**; assess Monday if pullback from IPO excitement available
+
+### Risk Factors
+- **ETN near manual cut threshold**: At −2.84%, only $17.39 above the −7% cut level ($388.53). One bad session (ATR $17.22) could push through. No negative catalyst identified but monitoring required.
+- **SK Hynix IPO day volatility**: First trading day for SKHY; if IPO disappoints, AI memory narrative weakens; could pressure MU, NVDA, and AI-adjacent names intraday.
+- **NVDA pullback risk**: At $202.69, below 50d MA $209.22 — technically in a pullback phase. HWM $205.15 was not broken; if stock can't reclaim $205–210, momentum stalls.
+- **FOMC hawkish rate outlook**: 9 officials project hike before year-end; 10Y at 4.6%; persistent equity multiple compression headwind.
+- **Friday low liquidity**: Wider spreads, gap-and-fill risk; wrong day to initiate new positions; no new trades appropriate.
+- **MU ATR danger**: At 9.03% ATR, a single normal day can nearly fire the 10% stop. Only suitable with very small sizing if/when entered.
+- **Oil continuing to fall**: WTI $72 from $107 peak — energy thesis correctly avoided. XLE still +24.3% YTD but momentum is fading on Hormuz normalization.
+
+### Decision
+**HOLD** — No new positions. Both existing positions healthy with active stops.
+- **ETN:** Hold. Thesis intact. Stop active at $372.34. Monitor intraday; cut immediately if $388.53 breached.
+- **NVDA:** Hold. AI tailwinds strengthening today (SK Hynix, Meta AI). Let winners run. Stop at $184.64.
+- **MU:** Watch for Monday entry on pullback from IPO enthusiasm; set alert at $970; do not chase today.
+- **Options:** No gate-clearing setup. VIX 16 is low, but FOMC hawkish + Friday = pass.
+- **Priority Monday:** Assess MU post-IPO tape; check if ETN has recovered or approaches −7% trigger; confirm sector momentum refresh.
