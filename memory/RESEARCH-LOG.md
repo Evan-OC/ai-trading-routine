@@ -858,3 +858,83 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-10 — Pre-market Research (Day ~44, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,548.29 |
+| Cash | $58,979.90 (61.1%) |
+| Buying Power | $341,111.09 |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46sh), NVDA (93sh) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$41.67 (+0.04%) vs yesterday close $96,506.62
+Phase P&L since launch (May 7): −$3,451.71 (−3.45%)
+SPY intraday: +0.14% (from $751.55 → $752.63). SPY since launch (May 7 base ~$731.50): +2.89%
+
+**Positions:**
+- ETN: 46sh @ $417.77 avg | Current $402.94 | −$682 / −3.55% | GTC trail stop $372.34 (HWM $413.71)
+- NVDA: 93sh @ $191.90 avg | Current $204.69 | +$1,181 / +6.62% | GTC trail stop $184.64 (HWM $205.15)
+
+### Market Context
+- **VIX:** 16.79 (+4.77% close) — low vol, well below 25; no strategy overrides; options permitted
+- **SPY:** $752.63 | strong_uptrend | RSI 58.2 bullish_momentum | 94.8% of 52-week range (near ATH)
+- **S&P 500 futures:** flat/−0.22%; Dow +0.2% (value bid); Nasdaq −0.2–0.3% (SK Hynix rotation)
+- **WTI:** ~$72/bbl | Brent ~$77/bbl — Iran nuclear talks cooling oil; no energy longs on watchlist (correct)
+- **Economic calendar:** CLEAN — no CPI, PPI, FOMC, jobs data today. Week's primary event (FOMC minutes) landed Wednesday July 8
+
+### Key Events Today
+1. **SK Hynix ADR listing (SKHYV) on Nasdaq** — $26.5B offering at $149/ADR; largest foreign US IPO ever. Capital reallocation risk: Morgan Stanley and UBS warn investors may trim NVDA/MU/AMD positions to fund SKHY. Nasdaq futures −0.2% premarket. Primary risk to NVDA position today. ([CNBC](https://www.cnbc.com/2026/07/09/sk-hynix-adr-listing-comes-friday-what-it-means-for-us-memory-stocks.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-07-09/sk-hynix-s-26-5-billion-listing-reopens-asia-route-to-us-market))
+2. **DAL Q2 2026 (BMO):** EPS $1.56 vs $1.48 est (beat); Rev $17.7B vs $17.53B (beat); FY EPS guide $6.50–$7.50 affirmed; dividend +15%; but net income −25% YoY on fuel ($3.93/gal +75% YoY). XLY not in leading sector tier → no trade. ([AlphaStreet](https://news.alphastreet.com/delta-air-lines-inc-dal-announces-june-quarter-2026-financial-results/))
+3. **PEP Q2 2026 (BMO):** EPS $2.20 vs $2.21 (miss); Rev $24.18B (beat); organic +2.4%. PEP signal: DOWNTREND, RSI 38.9, price $136 vs MA50 $146 — do not touch. ([Quiver Quant](https://www.quiverquant.com/news/PEPSICO+%28%24PEP%29+Releases+Q2+2026+Earnings))
+
+### Sector Scoreboard YTD 2026
+- XLK Technology: +33% (YTD leader; SK Hynix rotation risk today)
+- XLE Energy: +21% (Iran deal tailwind cooling oil; no longs appropriate)
+- XLI Industrials: +20% (strong_uptrend confirmed ✅ — ETN held here)
+- XLP Consumer Staples: mixed — KO strong_uptrend ✅; PEP downtrend ❌
+([ETF DB](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/), [Seeking Alpha 2H 2026](https://seekingalpha.com/article/4918414-my-s-and-p-500-prediction-on-sector-outperformers-and-underperformers-for-2h2026))
+
+### Position Signal Cards
+**ETN** — $402.94 | pullback_in_uptrend | MA50 $405.55 | MA200 $372.19 | RSI 49.3 neutral | ATR $16.20 (4.01%)
+- Recent: Bernstein Buy reiterated Jul 6; Dan Simpson appointed president Global Energy Infra Jul 6; FranklinWH partnership Jul 8; analyst PT consensus $454.22 (+12%)
+- Next earnings: ~Aug 4, 2026 (25 days); no pre-earnings restrictions yet
+- Stop: GTC trail $372.34 (HWM $413.71) | −7% cut at $388.53 (current $14.41 above) | Action: **HOLD**
+
+**NVDA** — $204.69 | pullback_in_uptrend | MA50 $209.05 | MA200 $191.63 | RSI 51.7 bullish_momentum | ATR $6.67 (3.26%)
+- Thesis: Blackwell sold out through mid-2026; $1T AI chip demand pipeline; 80% accelerator market share; agentic AI demand acceleration
+- SK Hynix IPO = short-term rotation headwind; does not invalidate multi-month thesis
+- Next earnings: Aug 26, 2026 (47 days — FQ2 FY2027); no pre-earnings restrictions yet
+- Stop: GTC trail $184.64 (HWM $205.15) | Action: **HOLD. Do not add ahead of SK Hynix volatility**
+
+### Trade Ideas
+1. **KO (Coca-Cola) — XLP / PEP miss rotation [CONDITIONAL — SKIPPED]**
+   - Catalyst: PEP EPS miss today → potential rotation to quality within XLP; KO strong_uptrend, RSI 57.0 bullish_momentum, price $83.12 vs MA50 $80.59 ✅
+   - Entry gate: Volume ≥1.5× 30d avg (1,155,467) by 9:45 AM confirmed
+   - At 9:42 AM: 31,542 shares traded — tracking normal pace (~44k expected at normal; 66k needed for 1.5×). **Volume gate NOT met → SKIP**
+   - R:R: ~2:1 at $83 entry / $90–92 target / 10% stop ($74.50) ✅
+   - Position size: ≤$16k (≤192 shares) at ≤20% cap ✅
+   - **Decision: SKIPPED — volume confirmation not achieved; soft catalyst (PEP rotation) insufficient alone**
+2. **HON — XLI strong_uptrend — no specific catalyst today → SKIP**
+3. **DAL — beat but XLY not leading sector → SKIP**
+
+### Risk Factors
+- SK Hynix IPO capital rotation → Nasdaq pressure → NVDA short-term headwind (GTC stop at $184.64 is the protection)
+- NVDA below MA50 ($209.05) — in pullback within uptrend; thesis intact but weak technical read
+- ETN below MA50 ($405.55) — same; needs to reclaim for full technical momentum
+- PEP miss confirms North American consumer stress; XLP momentum mixed
+- VIX +4.77% close (to 16.90) — mild anxiety uptick; Friday afternoon position squaring
+
+### Decision
+**HOLD ETN + HOLD NVDA. No new positions today.**
+- KO conditional entry did not trigger (volume gate unmet at open check)
+- Both existing positions within rules: ETN −3.55% (cut at −7% = $388.53), NVDA +6.62% (tighten at +15% = $220.69 — not there)
+- No stop adjustments needed
+- Next earnings: ETN ~Aug 4 (25 days), NVDA Aug 26 (47 days)
+- Cash: 61.1% — ample dry powder for next high-conviction entry
+- Revisit Monday with fresh sector scan; KO remains on radar if volume confirms
