@@ -858,3 +858,57 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-13 — Pre-market Research
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $97,244.53 |
+| Cash | $58,979.90 (60.7% of portfolio) |
+| Buying Power | $343,060.57 |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 sh), NVDA (93 sh) |
+| Open Orders | 2 — ETN trailing stop GTC $372.34; NVDA trailing stop GTC $189.90 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **S&P 500:** −0.31% today (~7,552); futures opened lower on geopolitical risk (US-Iran military exchange over weekend); pre-CPI positioning cautious
+- **VIX:** 15.03 (−5.11%) — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **Today's catalysts:** (1) US-Iran military exchange over weekend — geopolitical overhang, oil elevated; (2) CPI June (8:30 AM ET Tuesday July 14) — week's dominant macro event; expected +3.8% YoY (down from 4.2% May); hot print = risk-off, cool print = risk-on; (3) Fed Chair Warsh Congressional testimony Tue–Wed — hawkish; Sep rate hike in market pricing; (4) 5 mega-bank earnings Tuesday pre-market (JPM, GS, BAC, C, WFC); (5) GE Aerospace earnings Thursday July 16; (6) NFLX earnings Thursday July 16
+- **Earnings before open:** Light today (Monday); earnings season kickoff week
+- **Economic calendar:** CPI June (Tue July 14, 8:30 AM ET) — primary; Fed Chair testimony Tue–Wed; no FOMC or NFP today
+- **Sector momentum YTD:**
+  - Leading: XLK Technology (+33%) ✅, XLI Industrials (+20%) ✅, XLB Materials (~+13%)
+  - Lagging: XLP Consumer Staples (+7%), XLV Healthcare (−3%), XLF Financials (−5%) ❌
+  - Note: XLE Energy ~+21–26% YTD but declining from May peak as Hormuz normalized; no energy longs appropriate
+
+### Open Position Review
+- **ETN (46 sh @ $417.77 avg):** Current $406.94 (−2.59%, −$498 unrealized). Trend=strong_uptrend, RSI 50.2 (bullish_momentum). 52w range 76.2% (near high). HWM $413.71, trailing stop $372.34. Manual cut level $388.53 — current ABOVE this ✓. Thesis intact (XLI power grid / AI data-center electrical infrastructure). Next earnings ~Aug 4. **HOLD, no action.**
+- **NVDA (93 sh @ $191.90 avg):** Current $210.21 (+9.54%, +$1,703 unrealized). Trend=strong_uptrend, RSI 56.3 (bullish_momentum). HWM $211.00, trailing stop $189.90 (10% below HWM). +15% tightening trigger = $220.69 — not yet reached. No action needed. **HOLD.**
+
+### Trade Ideas
+1. **GE Aerospace (GE) — XLI leading sector, reports Thu July 16**: Aerospace/defense demand; XLI #2 YTD. Gate: Catalyst ✓ | Sector = XLI ✓ | **Earnings 3 trading days away — entering today creates binary gap risk; PASS until post-earnings clean read**
+2. **ANET (Arista Networks) — XLK leading sector**: +16.86% this week on AI data-center infrastructure demand. Gate: Extended move (+17% already); do not chase. **WATCH for pullback entry**
+3. **AMD — XLK leading sector**: AI chip catalyst (MI300 series; OpenAI/Oracle partnerships). No signals data pulled today. Action: **WATCH — run signals next session as potential post-CPI entry**
+4. **Banks (JPM, GS, BAC) — XLF LAGGING**: XLF −5% YTD. Sector gate fails regardless of individual setup. **PASS**
+
+### Risk Factors
+- **CPI June (Tue July 14)** — binary macro event; hot print = rates higher longer = risk-off; entering positions today means riding through this event with gap risk
+- **Fed Chair Warsh Congressional testimony (Tue–Wed)** — hawkish tone expected; Sep rate hike probability rising; rate headwind for equities
+- **US-Iran military exchange** — oil elevated; geopolitical uncertainty overhang
+- **GE earnings Thu July 16** — 3 days away; entering today creates gap-down risk; unacceptable
+- **ETN approaching prior entry** — at $406.94 vs entry $417.77; if tape deteriorates post-CPI, could approach −7% cut level ($388.53); watch closely Wednesday open
+
+### Decision
+**HOLD** — No new positions.
+- CPI binary tomorrow is the primary constraint; historical precedent (May 12) = preserve dry powder through binary macro prints
+- SPY −0.31% today = negative tape; poor timing for initiating new entries
+- GE: rejected — earnings Thursday creates unacceptable gap risk
+- ANET: extended +17%; don't chase
+- XLF banks: sector gate fails
+- AMD: WATCH for post-CPI entry if print is cool and tape recovers; run signals before any entry
+- Dry powder preserved at 60.7% for post-CPI opportunity
+- Both ETN and NVDA in strong_uptrend in leading sectors; hold without adjustment
