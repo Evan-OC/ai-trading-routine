@@ -858,3 +858,78 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-13 — Pre-market Research (Day ~50, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,862.36 |
+| Cash | $58,979.90 (60.9%) |
+| Buying Power | $341,990.49 |
+| Open Positions | 2 — ETN (46 sh), NVDA (93 sh) |
+| Open Orders | 2 — ETN and NVDA trailing stops GTC |
+| Daytrade Count | 0 |
+| Intraday P&L | −$471.70 (−0.48%) vs Jul 10 close $97,334.06 |
+| Phase P&L | −$3,137.64 (−3.14%) vs $100,000 launch |
+| SPY intraday | −0.40% (pre-market ~$751.90 vs Jul 10 close $754.94) |
+| SPY since launch | +3.20% ($731.50 May 7 → $754.94 Jul 10) |
+
+**Position detail:**
+- ETN: 46 sh @ $417.77 avg | Pre-market ~$403–407 | Unrealized −$678.96 (−3.53%)
+  - Stop: $372.34 GTC trail (HWM $413.71) | Manual cut if ≤$388.53 | Signals: strong_uptrend, RSI 50.3
+  - Cost: $19,217.42 = 19.8% of portfolio | Next earnings: ~Aug 4, 2026 (est., 22 days)
+- NVDA: 93 sh @ $191.90 avg | Pre-market ~$208 | Unrealized +$1,497.30 (+8.39%)
+  - Stop: $189.90 GTC trail (HWM $211.00) | +8.4% profit — below +15% tighten threshold
+  - Cost: $17,846.70 = 18.4% of portfolio | Next earnings: Aug 26, 2026 (confirmed, 44 days)
+
+### Market Context
+- **WTI / Brent:** WTI ~$71–72/bbl; Brent ~$73–75/bbl — +4% weekly gain on US-Iran weekend military confrontation; well below May peak ($107); energy sector still lagging YTD ([Fortune](https://fortune.com/article/price-of-oil-07-13-2026/), [LiteFinance](https://www.litefinance.org/blog/analysts-opinions/oil-price-prediction-forecast/daily-and-weekly/))
+- **S&P 500 futures:** ES −0.4% pre-market — chip sector weakness (SK Hynix −8% on Nasdaq debut) + US-Iran tensions driving risk-off tone ([CNBC](https://www.cnbc.com/2026/07/12/stock-market-today-live-updates.html), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-081032919.html))
+- **VIX:** ~15.03 (prior close 15.84) — very low; well below 25 threshold; no VIX-triggered restrictions; options sleeve permitted
+- **Sector momentum (July 2026):** XLK Technology +33% YTD (#1), XLI Industrials +20% YTD (#2), S&P 500 +9.3% YTD; XLE Energy worst Q2 performer (−13% in Q2), declining; XLB Materials ~mid-tier ([Wespath July 3](https://extranet.wespath.org/express/WII-Weekly/Weekly-Newsletter-Master.pdf), [Seeking Alpha July 4](https://seekingalpha.com/article/4919859-the-1-minute-market-report-july-4-2026))
+- **Today's catalysts (July 13):** Quiet Monday — no scheduled data releases; setup/positioning day ahead of week's events
+- **Earnings before open:** No major macro-relevant reports today
+- **Economic calendar — WEEK AHEAD:**
+  - **CPI June — Tuesday Jul 14, 8:30 AM ET** (primary event; prior: +4.2% YoY / +0.5% MoM, energy-driven; watch for moderation as oil fell from May peaks) ([BLS](https://www.bls.gov/schedule/news_release/cpi.htm), [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar))
+  - **Fed Chair Warsh testimony — Tuesday Jul 14, 10:00 AM ET** (House Financial Services; hawkish tone expected; markets pricing 9 Fed officials projecting 2026 hike)
+  - **Big bank earnings (JPM, BAC, GS, C, WFC, MS) — Tuesday–Wednesday Jul 14–15 BMO** (Q2 season kickoff; consensus >20% EPS growth)
+  - **PPI June — Wednesday Jul 15, 8:30 AM ET**
+
+### Trade Ideas
+
+1. **VRT (Vertiv) — XLI / AI data center power & cooling [WATCH — NOT TODAY]**
+   - Catalyst: AI capex projected $750B in 2026 → $1T+ in 2027; hyperscaler capex raised $62B to $527B for FY2026; VRT is the primary power/thermal management beneficiary ($15B backlog, +34% rev / +47% EPS growth 2026, raised full-year guide). Liquid cooling as the AI bottleneck name. ([247 Wall St.](https://247wallst.com/investing/2026/07/04/3-ai-data-center-power-stocks-to-buy-in-july/), [Forbes](https://www.forbes.com/sites/investor-hub/article/data-center-stocks-how-to-invest-wisely/))
+   - Current: $318.82 | MA50: $324.74 (below — pullback) | MA200: $236.85 (well above) | trend: pullback_in_uptrend
+   - Entry zone: $300–310 (pullback to improved R:R)
+   - Stop: −10% trailing GTC (~$270–279 from $300–310 entry)
+   - Target: $379 (52-week high; +22–26% from entry zone)
+   - R:R at $300 entry: $79 upside / $30 risk = 2.6:1 — qualifies; at $318 current = 1.9:1 (fails gate)
+   - Gate at $318: Sector = XLI ✓ (leading +20% YTD) | Catalyst ✓ | Stop ✓ | R:R ✗ at current price | CPI risk tomorrow ✗
+   - **Next earnings: unconfirmed; likely late Jul / early Aug 2026 — MUST confirm before entry**
+   - Action: WATCH; revisit Tuesday after CPI settles; entry only on pullback to $300–310 OR post-CPI confirmation
+
+2. **ETN (held — HOLD, no add):**
+   - Same AI data center power thesis; thesis intact per analyst upgrades (Citi PT $471); monitoring for stop-trail tighten at +15% ($480.44 would be high — ETN is still negative); watchng approach of earnings date ~Aug 4
+
+3. **NVDA (held — HOLD, monitor HWM):**
+   - At +8.39%; tighten trail to 7% when it reaches +15% (price $220.89 avg implied — not yet); next earnings Aug 26; XLK #1 sector
+
+### Risk Factors
+- **CPI Tuesday July 14 (binary):** Hot print (>+4.5% YoY or >+0.6% MoM) = rates higher, growth selloff, NVDA and tech under pressure; benign print = risk-on, XLK pushes higher
+- **Warsh Fed testimony (Tuesday 10 AM):** Hawkish likely; bond yield repricing risk; structural headwind for growth equities
+- **SK Hynix chip sector concern:** −8% on Nasdaq debut raises AI-expectations risk — could weigh on NVDA sentiment short-term today
+- **ETN at MA50 boundary:** Price ~$403–407 vs MA50 $405.61 — monitoring; well above stop ($372.34) and cut ($388.53) levels; no action needed unless thesis changes
+- **VRT earnings unknown:** Must confirm earnings date before entry; could be inside the 5-day window soon
+- **US-Iran tensions (weekend):** Oil +4% weekly; geopolitical uncertainty creates intraday spike risk
+
+### Decision
+**HOLD all — no new entries today.**
+- CPI Tuesday is the binary gate for the week; no new positions ahead of it
+- ETN and NVDA both healthy; theses intact; stops properly placed
+- VRT is the best new idea (XLI leading, AI power infra, specific structural catalyst) but R:R at $318 doesn't clear 2:1; need pullback to $300–310; no entry before CPI regardless
+- Cash 60.9% — correct dry-powder positioning heading into CPI/bank earnings/Warsh week
+- Pattern: tech/XLK remains the #1 sector; NVDA position correctly positioned; ETN (XLI) also in leading tier
+- Revisit market-open routine after CPI Tuesday 8:30 AM ET settles and tape direction confirmed
