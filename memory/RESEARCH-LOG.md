@@ -858,3 +858,88 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-14 — Pre-market Research (Day ~49, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $97,070.79 |
+| Cash | $58,979.90 (60.7%) |
+| Buying Power | $342,574.09 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 shares @ $417.77 avg), NVDA (93 shares @ $191.90 avg) |
+| Open Orders | 2 — ETN 10% trailing stop GTC ($375.30, HWM $417), NVDA 10% trailing stop GTC ($189.90, HWM $211) |
+| API Status | LIVE ✅ |
+
+Day P&L: +$631.50 (+0.66%) vs yesterday's close of $96,439.29.
+Phase P&L since launch (May 7, 2026): −$2,929.21 (−2.93%).
+SPY intraday: $749.64 (+0.07% vs yesterday's $749.13).
+SPY since launch (May 7 ≈ $731.50): +2.48%.
+We trail SPY by 5.41 points since launch.
+
+### Market Context
+- **WTI / Brent:** WTI ~$79.50/bbl (+8–9% today) — Iran/Hormuz escalation; 3rd consecutive night of US strikes; Hormuz blockade reinstated
+- **S&P 500 futures:** −0.11% premarket; Nasdaq flat; Dow futures −0.20%
+- **VIX:** ~17.1 (+14% from last week) — below 25 threshold; options sleeve permitted; watch for further increase
+- **June CPI (8:30 AM ET — RELEASED):** Headline −0.4% m/m vs −0.2% est; +3.5% y/y vs +3.8% est. Core 0.0% m/m vs +0.2% est; +2.6% y/y vs +2.9% est. All 4 metrics beat. Energy drove headline (gasoline −5.7% m/m). Market reaction: S&P +0.2%, Nasdaq +0.5%, 10Y yield +2bps → 4.626%; Fed July hike odds collapsed 42%→17%. ([CNBC](https://www.cnbc.com/2026/07/14/consumer-price-index-inflation-report-june-2026.html), [CBS News](https://www.cbsnews.com/news/june-2026-cpi-report/))
+- **Warsh testimony (10 AM ET):** Fed Chair Warsh's first congressional testimony (House); Gov. Cook + FOMC member Bowman also speaking. Hawkish risk, though CPI beat softens tone.
+- **Q2 bank earnings (today):** Citi, Wells Fargo, Goldman Sachs, Morgan Stanley — JPMorgan tomorrow (Jul 15)
+- **Sector momentum YTD:** Leading — XLK Technology (+33%), XLI Industrials (+20%), XLE Energy (+27% but volatile/oil-driven); Others lagging
+- **AI hyperscalers pre-market:** MSFT −3%, ORCL −3% — headwind for NVDA at open
+
+### Positions Review
+
+**ETN ($413.14):**
+- Trend: strong_uptrend ✅ | RSI: 52.6 (bullish_momentum) ✅ | 52w range: 81.2% (near 1-year high)
+- Unrealized: −$176.87 (−0.92%) — above −7% cut level ($388.52) ✅
+- Stop: HWM $417 → $375.30 trailing GTC (9.2% below current) ✅
+- Prior session volume: 87,492 vs avg 116,860 = 0.75× (below-normal)
+- Next earnings: **July 31, 2026** (~12 trading days) — no options within 5 trading days before earnings (cutoff ~July 23)
+- Thesis: Power grid / AI data-center electrical infrastructure; XLI leading sector. Intact.
+- Action: HOLD. No stop adjustment needed.
+
+**NVDA ($204.93):**
+- Trend: pullback_in_uptrend | RSI: 51.2 (bullish_momentum) ✅ | 52w range: 57.6% (mid range)
+- Unrealized: +$1,215.51 (+6.81%) — below +15% tighten trigger ✅
+- Stop: HWM $211 → $189.90 trailing GTC (7.3% below current) ✅
+- Prior session volume: 3,818,565 vs avg 5,058,874 = 0.75× (below-normal)
+- Next earnings: **August 26, 2026** (43 days) — well outside pre-earnings window
+- Thesis: AI/agentic demand acceleration; XLK #1 sector YTD (+33%); CPI beat = rate hike odds down = tech tailwind
+- Headwind: MSFT −3% and ORCL −3% pre-market
+- Action: HOLD. No stop adjustment needed. Position size cap ($19,062 = 19.6% of equity) prevents adding.
+
+### Trade Ideas
+
+1. **Financial sector (C, WFC, GS, MS) — Q2 earnings [WATCH]**
+   - Catalyst: Major bank earnings today; CPI beat + rate-hike odds collapse benefit bank valuations; net interest income resilient
+   - Gate: XLF sector momentum unclear; need beat + tape confirmation; no signal data pulled
+   - Action: WATCH — assess midday if bank prints strongly positive and XLF shows uptrend; no pre-open entry
+
+2. **XLE / Energy (XOM, CVX) — Hormuz re-escalation [PASS]**
+   - Catalyst: WTI +8-9% today; Hormuz blockade reinstated; 3rd consecutive night of US strikes on Iran
+   - Gate: Oil thesis has been deeply volatile (peaked $107 May, fell to $69 July, now $79.50); one-day spike ≠ durable thesis; R:R cannot be confirmed without stable trend
+   - Action: PASS — need WTI sustained above $85 across multiple sessions before entering energy positions
+
+### Risk Factors
+- **Warsh testimony (10 AM ET):** First Fed Chair congressional hearing; wildcard even with good CPI
+- **AI hyperscaler weakness:** MSFT −3%, ORCL −3% pre-market could pressure NVDA (held)
+- **ETN earnings approaching:** July 31 = 12 trading days; options cutoff ~July 23
+- **Oil spike volatility:** WTI +8-9% in one day is fear-driven; one ceasefire headline = violent reversal
+- **10Y yield 4.626%:** Elevated despite CPI beat; still a structural headwind
+
+### Next Earnings (portfolio)
+- ETN: **July 31, 2026** (12 trading days) — NVDA-style options pre-earnings freeze begins ~July 23
+- NVDA: **August 26, 2026** (43 days) — safe window for LEAPS setup
+
+### Decision
+**HOLD** — No new positions.
+- CPI beat is very positive macro tailwind, but Warsh testimony at 10 AM adds uncertainty; patience is correct at open
+- NVDA: at position cap (19.6% of equity); hold, stop $189.90; no add permitted
+- ETN: strong_uptrend, thesis intact; hold, stop $375.30
+- Financials: interesting but gate needs tape confirmation post-bank earnings; revisit midday
+- Energy: oil spike not a durable thesis entry signal; PASS
+- Options: No gate-clearing setup today; rate hike risk declining (positive signal for future setup)
+- Cash: $58.9k (60.7%) preserved for high-conviction entries post-Warsh clarity
