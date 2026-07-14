@@ -858,3 +858,82 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-14 — Pre-market Research (Day ~50, Tuesday)
+
+### Account
+- Equity: $96,798.04 | Cash: $58,979.90 (60.9%) | Buying Power: $341,810.39
+- Positions: 2
+  - ETN: 46 shares @ $417.77 avg | current $406.03 | unrealized −$540 (−2.81%) | today +0.79%
+  - NVDA: 93 shares @ $191.90 avg | current $205.81 | unrealized +$1,294 (+7.25%) | today +1.12%
+- Open orders:
+  - ETN trailing stop GTC: stop $372.34, HWM $413.71
+  - NVDA trailing stop GTC: stop $189.90, HWM $211.00
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: WTI ~$79.56 (+2.0%) — US/Iran Strait of Hormuz tensions driving oil bid ([FX Daily Report](https://fxdailyreport.com/wti-crude-oil-price-analysis-for-july-14-2026/), [FX Leaders](https://www.fxleaders.com/news/2026/07/14/wti-oil-price-forecast-crude-rebounds-to-79-50-as-the-iran-deal-resets-the-market/))
+- S&P 500 futures: ES −0.2% pre-market; market cautious ahead of June CPI 8:30 AM ET ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-july-14-dow-sp-500-nasdaq-070833816.html), [Schwab](https://www.schwab.com/learn/story/stock-market-update-open))
+- VIX: 17.26 — moderate, below 25; all strategy rules active ([ConvexTrade](https://convextrade.com/metrics/vixcls))
+- Today's catalysts:
+  1. June CPI (BLS, 8:30 AM ET) — Cleveland Nowcast: headline −0.1% MoM / +3.9% YoY, core +0.2% MoM. Hot print = sell-off risk; cool/in-line = relief rally. ([Motley Fool](https://www.fool.com/investing/2026/07/13/the-latest-inflation-data-will-drop-on-july-14-here-s-why-it-s-a-big-deal-for-the-stock-market/))
+  2. Bank Q2 earnings: JPMorgan EPS $6.14 (beat $5.59 est), revenue $57.3B +28% YoY, net income +41% YoY; Wells Fargo beat; Citigroup +38% EPS est. Broad bank sector strength. ([BusinessWire](https://www.businesswire.com/news/home/20260713327923/en/JPMorganChase-Reports-Second-Quarter-2026-Financial-Results))
+  3. US/Iran Strait of Hormuz tensions — oil elevated; WTI up +2% today ([FX Leaders](https://www.fxleaders.com/news/2026/07/14/wti-oil-price-forecast-crude-rebounds-to-79-50-as-the-iran-deal-resets-the-market/))
+- Earnings before open: JPMorgan (beat), Wells Fargo (beat), Citigroup, BlackRock; 22 companies total ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260714/1))
+- Economic calendar: June CPI 8:30 AM ET — primary event; no FOMC this week
+- Sector momentum:
+  - Leading: XLI Industrials (strong_uptrend) ✅; XLF Financials (recovering → bank earnings catalyst today)
+  - Recovering: XLB Materials, XLV Healthcare
+  - Mixed: XLK Technology (pullback_in_uptrend per signals; YTD strong but AI recalibration risk 2H)
+  - Underperforming: XLE Energy (neutral — oil elevated but sector trend fading); XLP Staples (expected to underperform per 2H analysts)
+
+### ETN Hold Review
+- Signals: trend=pullback_in_uptrend, price $402.76 (Jul 13 close), MA50 $405.45, MA200 $372.37; RSI 48.8 neutral
+- 52-week range: 72.9% (mid range); ATR $16.15 (4.01%); prior session volume 87,492 (0.75× avg, below-normal)
+- Stop: $372.34 trailing GTC, HWM $413.71 — 8.3% below current price; intact
+- −7% manual cut level: $388.52 — current $406.03 is $17.51 above trigger; NO cut needed
+- Next earnings: est. July 31, 2026 (~17 days); no pre-earnings options restriction on stock position
+- Analyst median PT: $429 (~5.7% above current); thesis intact — AI data-center power infrastructure, Q1 record $7.5B +17% YoY, FY guide raised to +10% organic growth
+- Action: HOLD. Thesis intact. Stop rules intact. No adjustments.
+
+### NVDA Hold Review
+- Signals: trend=pullback_in_uptrend, price $203.49 (Jul 13 close), MA50 $209.06, MA200 $191.79; RSI 49.9 neutral
+- 52-week range: 55.6% (mid range); ATR $7.14 (3.51%); prior session volume 3,818,565 (0.75× avg, below-normal)
+- Stop: $189.90 trailing GTC, HWM $211.00 — 7.7% below current; intact
+- +7.25% unrealized gain; not yet at +15% threshold for trail-tighten rule
+- Next earnings: August 26, 2026 (~43 days) — clean runway, no pre-earnings restriction
+- Analyst consensus: 58 buys / 1 sell; avg 12-mo PT $301.62 ([Yahoo Finance](https://finance.yahoo.com/))
+- Action: HOLD. No adjustments needed. CPI risk today — monitor at open.
+
+### Trade Ideas
+1. **JPM (JPMorgan Chase) / XLF — Bank earnings sector breakout [WATCH]**
+   - Catalyst: JPM Q2 EPS $6.14 beat (+10% vs est), revenue $57.3B +28% YoY, net income +41% — every business line hit a record. WFC and Citi also beat. Bank sector earnings est. +12.6% YoY for Q2. Dimon called it the strongest quarter on record. ([BusinessWire](https://www.businesswire.com/news/home/20260713327923/en/JPMorganChase-Reports-Second-Quarter-2026-Financial-Results), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-14-2026))
+   - Gate check: XLF sector needs signal confirmation at open (recovering → if today's bank move pushes it to strong_uptrend, gate clears); JPM signals not yet pulled
+   - Entry: Pull JPM signals at market open; buy near open if XLF confirms uptrend AND post-CPI tape supports
+   - Stop: −10% trailing GTC
+   - Max position: ~$19,200 (≤20% of $96,798)
+   - Action: WATCH ONLY pre-CPI. Best new entry candidate if CPI in-line/cool.
+
+2. **CAT (Caterpillar) — XLI AI infrastructure buildout [SECONDARY WATCH]**
+   - Catalyst: Oppenheimer PT raised to $1,105 (Jul 9); Wells Fargo PT $1,155 Overweight; Construction Industries +38% sales; AI infrastructure demand. Stock pulled back ~5.8% Jul 7 — possible entry point. ([Kalkine Media](https://kalkinemedia.com/us/stocks/industrial/caterpillar-nysecat-can-business-momentum-continue))
+   - Gate check: XLI strong_uptrend ✅; need to verify CAT RSI not overbought + specific recent catalyst dated
+   - Action: SECONDARY WATCH — only if JPM/XLF not entered; need to pull signals at open.
+
+### Risk Factors
+- **June CPI (8:30 AM ET)**: Binary event. Hot print → rate-hike odds spike → broad sell-off; could push ETN toward −7% manual cut and threaten NVDA stop.
+- **Iran/Strait of Hormuz tensions**: WTI $79.56 and elevated; if oil continues spiking, inflation fears compound the CPI risk.
+- **AI capex recalibration**: Semis (AMD, INTC, NVDA) all weak premarket July 13-14; if AI capex narrative softens further, NVDA and ETN (data-center power thesis) both pressured.
+- **ETN earnings July 31 (17 days)**: Earnings approaching; no pre-earnings rule restricts the stock position itself, but IV will rise into the date. No options for ETN.
+- **Portfolio lag**: We are −5.61 points behind SPY since launch. Need a sustained winner, not just entries.
+
+### Decision
+**HOLD — no new positions before the CPI print.**
+- ETN: Hold. Above −7% cut level. Stop $372.34. Thesis intact.
+- NVDA: Hold. +7.25% unrealized. Stop $189.90. No adjustments.
+- JPM/XLF: Best new candidate. Pull signals at market open. Only enter IF: (1) CPI in-line/cool, (2) XLF signals confirm uptrend, (3) JPM opening tape is positive.
+- Cash at 60.9% — healthy; no pressure to deploy.
+- No options: VIX 17.26 OK by rule, but no clean setup + CPI binary = skip.
+- Default: Patience > activity.
