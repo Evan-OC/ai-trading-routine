@@ -109,3 +109,27 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 7 — Trade Entry: NVDA Re-Entry (Day ~43, Tuesday)
+**Bought NVDA** | 93 shares | Entry: $191.90 | Cost: $17,846.70 (18.3% of ~$97k equity at time)
+**Stop:** 10% trailing GTC placed same session; HWM $213.81 (current), stop $192.43
+**Thesis:** Nvidia — XLK Technology sector flipped to #1 YTD (+33%) by early July; NVDA bouncing off 200-day MA support (~$191.23); H200 AI chip exports ongoing; Q1 FY27 call described AI demand as "gone parabolic." Re-entry thesis distinct from June position — sector gate now clear (XLK #1 vs lagging in June).
+**Catalyst:** XLK sector gate cleared (leading YTD); 200-day MA dip entry; earnings 7+ weeks away (Aug 26 — well outside 5-day pre-earnings window).
+**Target:** $236 (52-week high; +23% from $191.90 entry)
+**Stop level:** $192.43 trailing (10% below HWM $213.81); now essentially at breakeven
+**R:R at entry:** ~2.3:1 ($44 upside to 52-wk high / $19 risk to trailing stop)
+**AUDIT NOTE:** Executed Jul 7, 2026; not committed to git until Jul 15 EOD session. Backfilled from live Alpaca position and order data (trailing stop order created 2026-07-07T13:54:21Z).
+
+---
+
+### Jul 15 — EOD Snapshot (Day 47, Wednesday)
+**Portfolio:** $97,662 | **Cash:** $58,980 (60.4%) | **Day P&L:** −$129 (−0.13%) | **Phase P&L:** −$2,338 (−2.34%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| ETN | 46 | $417.77 | $411.70 | −0.92% | −$279 (−1.45%) | $377.10 (HWM $419) |
+| NVDA | 93 | $191.90 | $212.30 | +0.24% | +$1,897 (+10.63%) | $192.43 (HWM $213.81) |
+
+**Notes:** No trades today. ETN pulled back 0.92%, NVDA gained 0.24%; net portfolio −$129 (−0.13%) vs S&P 500 +0.40% — lagged by 0.53 points today. Phase P&L since launch (May 7): −$2,338 (−2.34%) vs SPY +3.18% (SPY May 7 close $731.53, today $754.77). Both positions in strong uptrend; thesis intact. NVDA trailing stop ratcheted to $192.43 — essentially breakeven vs $191.90 entry; position is now risk-free. ETN at −1.45% from $417.77 entry, trailing stop $377.10 (HWM $419); power grid / AI data-center thesis intact. Upcoming: ETN earnings Aug 4 (20 days — event risk approaching); NVDA earnings Aug 26 (42 days). Trades today: 0. Trades this week (Mon–Wed): 0. AUDIT NOTE: Jul 7 NVDA re-entry and EOD snapshots for Jul 6–14 backfilled above; prior sessions had git commit gaps.
