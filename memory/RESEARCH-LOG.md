@@ -858,3 +858,95 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-15 — Pre-market Research (inline, Day ~51, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $97,911.68 (LIVE) |
+| Cash | $58,979.90 (60.2%) |
+| Buying Power | $344,928.58 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 shares), NVDA (93 shares) |
+| Open Orders | 2 — ETN trailing stop GTC, NVDA trailing stop GTC |
+
+Day P&L: +$120.46 (+0.12%) vs yesterday's close $97,791.22.
+Phase P&L since launch (May 7, 2026, $100,000): −$2,088.32 (−2.09%).
+SPY today: $755.45 (+0.47% from Jul 14 close $751.94).
+SPY since launch est. (May 7 ≈ $731.50): +3.27%.
+We trail SPY by 5.36 points since launch; lag SPY by 0.35 pts today.
+
+**Position detail:**
+- ETN: 46 shares @ $417.77 avg entry | Current $416.45 | Unrealized −$60.72 (−0.10%) | Stop: HWM $419.00, GTC trailing stop at $377.10 (10% below HWM, placed Jul 8)
+- NVDA: 93 shares @ $191.90 avg entry | Current $212.23 | Unrealized +$1,890.23 (+10.59%) | Stop: HWM $213.81, GTC trailing stop at $192.43 (10% below HWM, placed Jul 7)
+
+### Market Context
+- **WTI / Brent:** WTI $79.34 (+1.5%); Brent $84.73–$85.92 — 1-month highs driven by US-Iran military re-escalation (Jul 13-14 airstrikes; US reimposed Iranian port blockade; Hormuz crossings dropped >50% from prior week). Re-escalation significant vs WTI $69 from Jul 7.
+- **S&P 500 futures:** +0.12% (ES); Nasdaq-100 +0.54% — tech-led rally on cooling CPI/PPI data.
+- **VIX:** ~16.50 (Jul 14 close, −3.85%) — below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted.
+- **June CPI (released today):** −0.4% MoM, +3.5% YoY (vs +3.8% expected) — better than expected. Core flat MoM, +2.6% YoY (vs +2.9% expected). Energy dragged (-5.7% MoM); energy still +15.7% YoY. Double beat on CPI + PPI. ([CNBC](https://www.cnbc.com/2026/07/14/consumer-price-index-inflation-report-june-2026.html), [BLS](https://www.bls.gov/news.release/cpi.nr0.htm))
+- **June PPI (released yesterday):** −0.3% MoM (vs 0.0% expected); core +0.2% (vs +0.3% expected). ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-15-2026))
+- **Iran escalation:** US launched new airstrikes on Iran Jul 13-14; reimposed blockade of Iranian ports; Iran attacked commercial ships at Hormuz. Brent spiked to $86 (1-month high). Crossings through Hormuz down >50% this week. Trump vowed "very hard" further strikes. ([Al Jazeera](https://www.aljazeera.com/economy/2026/7/13/oil-prices-jump-as-us-and-iran-trade-attacks-over-strait-of-hormuz), [CNBC](https://www.cnbc.com/2026/07/14/oil-prices-today-brent-wti-hormuz-trump-toll-iran.html))
+- **Earnings before open (key):** ASML Q2 beat + guidance raise; Morgan Stanley Q2 beat; BlackRock Q2 beat; M&T Bank beat; Elevance Health beat; PayPal +20% premarket on acquisition offer ($60.50/share from Stripe + Advent International).
+- **Economic calendar:** June CPI (released) — primary event; no FOMC, PPI, or NFP this week.
+- **Sector momentum YTD (confirmed):** Leading — XLK (Technology) +33%, XLI (Industrials) +20%, XLE (Energy) +21% (though momentum fading as Hormuz re-opened then re-shut). Lagging — XLF (Financials) +2% YTD, XLP (Consumer Staples) flat/negative in July. ([ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/), [Benzinga Jul 9](https://www.benzinga.com/etfs/sector-etfs/26/07/60356055/leading-and-lagging-sectors-july-9-2026))
+
+### Existing Position Review
+
+**ETN (HOLD):**
+- Strong uptrend; price $416.45, MA50 $404.91, MA200 $372.85 — above both ✅
+- RSI 53.7 — bullish_momentum; 52-week range 83.8% (near high)
+- ATR $14.97 (3.59%); stop at $377.10 (10% below HWM $419) → 9.5% below current ✅
+- Catalyst intact: AI data-center electrical infrastructure; Citi raised PT to $471 (Buy); up 3.24% yesterday
+- Next earnings: **July 31, 2026** (16 days away) — stock position fine to hold; no options pre-earnings restriction applies to stocks; no options contemplated
+- Action: HOLD. No stop adjustment needed (not yet at +15% for 7% tightening)
+
+**NVDA (HOLD):**
+- Strong uptrend; price $212.23, MA50 $209.58, MA200 $192.13 — above both ✅
+- RSI 56.7 — bullish_momentum; 52-week range 66.5% (mid-high)
+- ATR $6.94 (3.27%); stop at $192.43 (10% below HWM $213.81) → 9.3% below current ✅
+- Thesis intact: AI chip demand; ASML Q2 confirms "extremely strong" AI chip equipment demand → tailwind for NVDA
+- Next earnings: **~August 19-26, 2026** (35+ days away) — well outside 5-day pre-earnings window
+- At +10.59% from entry; tightening to 7% at +15% ($220.69) — not triggered yet
+- Action: HOLD. No stop adjustment needed.
+
+### Trade Ideas Evaluated
+
+1. **ASML — XLK Technology / Q2 beat + guidance raise [EVALUATED → R:R GATE FAILS]**
+   - Catalyst: Q2 net sales €9.3B beat (est. €8.8B); raised FY2026 guide to €43-45B from €36-40B (+13% midpoint increase); "extremely strong" AI chip equipment demand; stock +3.6% premarket (~$1,851 estimated open)
+   - Signals: strong_uptrend; RSI 50.8 (bullish_momentum); 52-week range 83.8% (near high — $684.80–$1,999.94); ATR $85.93 (4.81%)
+   - Sector: XLK ✅ (leading #1 YTD +33%)
+   - Earnings: Just reported today; Q3 likely mid-October 2026 (~90 DTE) ✅
+   - **R:R FAILS:** Entry ~$1,851 (gap); 10% stop = $1,666 (risk $185); prior 52-week high = $1,999.94 (reward $149) → R:R = 0.8:1 — well below 2:1 minimum ✗
+   - Action: **PASS** — R:R gate hard fails at current gap-open price. Re-evaluate if/when ASML pulls back to $1,620-1,650 (would give +18% upside to $2,000 vs 10% stop risk = 1.8:1, borderline) or analyst PTs revised higher above $2,200+ (would restore 2:1). Do not chase the gap.
+
+2. **Morgan Stanley (MS) / BlackRock (BLK) — Financials / Q2 beats [SECTOR GATE FAILS]**
+   - Catalyst: MS Q2 EPS $3.46 vs $2.94 est (+17.7%); BLK Q2 EPS $13.91 vs $12.67 est (+9.8%); both strong beats
+   - Sector: XLF +2% YTD — **LAGGING** vs XLK +33%; sector gate fails ✗
+   - Action: **PASS** — even with strong earnings beats, XLF is well outside the leading sector tier. No entry until XLF re-rates to leading.
+
+3. **Energy (XLE names) — Iran Re-escalation [THESIS MIXED]**
+   - Brent jumped from $69 (Jul 7) to $85 today on renewed military action
+   - However: We correctly avoided energy after prior Hormuz escalation (peak→crash cycle demonstrated in May-Jun). Re-entering now at higher prices after another spike risks the same trap.
+   - VIX only 16.5 → no mandatory halt; but geo uncertainty warrants caution
+   - Action: **PASS** — Iran binary risk remains (any deal flash-crashes energy); no energy longs appropriate until geopolitical baseline stabilizes.
+
+### Risk Factors
+- **Iran military escalation**: US airstrikes + blockade reimposed Jul 13-14; Brent at $85-86 (1-month high); Hormuz crossings down >50%; VIX stable at 16.5 but geo risk elevated; any further escalation could spike VIX toward 20+
+- **CPI "last mile" problem**: Despite cool June print (+3.5%), Fed still expected to raise rates in September; energy prices already re-rising (Brent +23% from Jul 7); July CPI likely to show energy reversal
+- **ETN earnings July 31**: 16 days away; no pre-earnings options restriction for stocks; watch for pre-earnings drift; Q2 results are the next key catalyst
+- **NVDA near HWM $213.81**: At +10.6% open P&L; tightening triggers at +15% ($220.69) and +20% ($230.28); hold stop as-is today
+- **ASML gap-open overshoot**: Chasing a 3.6% gap at 52-week-high proximity is a momentum trap; R:R confirms this math
+
+### Decision
+**HOLD** — No new positions today. No trades to execute.
+
+- ASML: R:R gate fails (0.8:1 at gap price); do not chase
+- MS/BLK: XLF sector lagging; pass
+- Energy: Binary Iran risk; pass
+- ETN + NVDA: Both in strong uptrend; thesis intact; stops properly placed
+- Trades this week (Jul 13–): 0. Room for up to 3, but conviction gate is the filter.
+- Next priority: Monitor ETN into July 31 earnings; watch ASML for $1,620-1,650 pullback; reassess XLF if it enters leading tier after more Q2 bank beats
