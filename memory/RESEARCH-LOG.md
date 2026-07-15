@@ -32,6 +32,88 @@ TRADE or HOLD (default HOLD if no edge)
 
 ---
 
+## 2026-07-15 — Pre-market Research (Day ~50, Wednesday)
+
+### Account
+- Equity: $97,852.97 | Cash: $58,979.90 (60.3%) | Buying Power: $344,764.20
+- Open positions: 2
+  - ETN: 46 shares @ $417.77 avg entry | current $418.50 | unrealized +$33.58 (+0.18%) | intraday +$137.08 (+0.72%)
+  - NVDA: 93 shares @ $191.90 avg entry | current $211.00 | unrealized +$1,776.30 (+9.95%) | intraday −$74.40 (−0.38%)
+- Open orders: 2 trailing stops (GTC)
+  - ETN: 10% trail, stop price $375.30, HWM $417.00
+  - NVDA: 10% trail, stop price $191.295, HWM $212.55
+- Daytrade count: 0
+- Day P&L: +$61.75 (+0.06%) vs yesterday close $97,791.22
+- Since-launch P&L: −$2,147.03 (−2.15%) vs $100,000 starting capital (May 7, 2026)
+- SPY since launch: +2.79% ($731.53 May 7 close → $751.94 Jul 14 close)
+
+### Market Context
+- WTI / Brent: WTI ~$78–80/bbl, Brent ~$84–85/bbl — rising for third consecutive session on US-Iran Strait of Hormuz escalation (Brent climbed above $85, advancing 3 sessions on renewed US strikes and Iranian retaliatory attacks on Emirati oil tankers in Hormuz). Note: Oil had fallen as low as ~$69 in late June on Iran peace-deal hopes; now reversing hard on ceasefire breakdown. ([CNBC](https://www.cnbc.com/2026/07/14/us-iran-hormuz-strikes-oil-toll.html), [Fortune](https://fortune.com/article/price-of-oil-07-15-2026/))
+- S&P 500 futures: +0.11% premarket — positive despite Iran tensions; cool CPI released July 14 sharply reduced Fed rate-hike expectations; risk appetite supported. ([USNews/Benzinga](https://money.usnews.com/investing/news/articles/2026-07-15/wall-st-futures-edge-up-with-earnings-in-focus-paypal-jumps))
+- VIX: 16.50 (Jul 14 close, −3.85%) — normal range; well below 25 threshold; all strategy rules active (no VIX overrides triggered). ([GuruFocus](https://www.gurufocus.com/economic_indicators/234/vix))
+- Today's catalysts:
+  1. **US-Iran Strait of Hormuz crisis (ongoing)**: US has struck Iran military assets for 3rd+ consecutive night. Iran responded: hit US bases in Kuwait, Bahrain, Jordan, Oman, Qatar; attacked two Emirati oil tankers in Hormuz. Hormuz traffic down 52% week-on-week. Ceasefire that was negotiated last month has completely broken down. ([CNBC](https://www.cnbc.com/2026/07/14/us-iran-hormuz-strikes-oil-toll.html), [Wikipedia](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis))
+  2. **CPI June 2026 (released July 14)**: −0.4% MoM (prior +0.5%); +3.5% YoY. Energy fell 5.7% MoM (prior +3.9%). Cooler than expected; reduced immediate Fed rate-hike expectations significantly. ([BLS](https://www.bls.gov/news.release/cpi.nr0.htm))
+  3. **Major Q2 earnings this morning**: JNJ (est. $25.02B rev / $2.86 EPS), MS (est. $19.62B / $2.93 EPS), BLK, ASML (est. $10.29B / $7.95 EPS), PNC, UAL, JBHT. ASML particularly relevant — AI chip demand signal. ([Investing.com](https://www.investing.com/news/stock-market-news/asml-morgan-stanley-johnson--johnson-and-more-set-to-report-wednesday-93CH-4791456))
+- Earnings before open: JNJ, MS, BLK, ASML, PNC, UAL, JBHT (major financial, industrial, tech names)
+- Economic calendar: No major macro releases today (CPI was yesterday); next significant data point is July CPI on August 12.
+- Sector momentum YTD (approximate, per search results): XLK Technology +25%+ (semis +59% YTD, leading); XLI Industrials ~+8% (strong_uptrend); XLB Materials ~+3–5%; XLP Consumer Staples ~+5%; XLE Energy: was deeply negative Q2 (−13% in Q2), oil now recovering on Iran; Defense: LMT/NOC actually negative since Iran conflict started (counterintuitive — munitions demand loud but budget politics and delivery risk weighed); RTX recovering. ([S&P Global SPDJI dashboard](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [HeyGoTrade](https://www.heygotrade.com/en/blog/sp-500-mid-year-outlook-2026/))
+
+### ETN Position Review
+- 46 shares @ $417.77 avg entry; current $418.50 intraday (prior close $415.52) — now slightly above entry; intraday +$137.08 (+0.72%)
+- Unrealized P&L: +$33.58 (+0.18%) on cost basis $19,217.42
+- Trailing stop: $375.30 GTC, HWM $417.00, 10% trail
+- Signal: trend=strong_uptrend, MA50=$405.09, MA200=$372.59; RSI 53.4 (bullish_momentum); 52w range 83.2% (near high)
+- Next earnings: **July 31, 2026** (16 calendar days) — confirmed by BusinessWire (BMO, 11 AM ET call)
+  - Options note: 5-trading-day pre-earnings restriction starts ~July 24; avoid new ETN options premium from that date
+  - Stock position: HOLD — thesis intact; Q1 record $7.5B rev (+17% YoY), raised FY organic growth guide +10%
+- News: ETN +3.1% July 14 to $415.52; Eaton separating Mobility Group into Dana Inc. via Reverse Morris Trust ($10B+ deal) — strategic positive (pure-play electrical infrastructure / data center power); Dan Simpson named president GEIS July 6. ([BusinessWire](https://www.businesswire.com/news/home/20260713733308/en/Eaton-to-announce-second-quarter-2026-earnings-on-July-31-2026), [GuruFocus](https://www.gurufocus.com/news/8958628/eaton-corp-plc-etn-shares-surge-31-what-gf-score-of-89-tells-investors))
+- Action: **HOLD.** Thesis intact. Stop at $375.30 protects downside (~10% below HWM). Monitor for any sharp drop below $388 (−7% from entry = manual cut level).
+
+### NVDA Position Review
+- 93 shares @ $191.90 avg entry; current $211.00 intraday (prior close $211.80) — intraday −$0.80 (−0.38%)
+- Unrealized P&L: +$1,776.30 (+9.95%) on cost basis $17,846.70
+- Trailing stop: $191.295 GTC, HWM $212.55, 10% trail
+- Signal: trend=strong_uptrend, MA50=$209.31, MA200=$191.96; RSI 56.4 (bullish_momentum); 52w range 66.8% (mid-high range); ATR $7.28 (3.44%)
+- **Next earnings: August 26, 2026** (42 calendar days) — well outside pre-earnings 5-day window; no restriction until ~Aug 19
+- News Jul 2026: +4.03% July 10 on UAE export easing (new revenue stream); Goldman says 21.7x P/E "compelling" vs 72x 5-year avg; Q2 FY27 guidance $91B (enormous); Kyber NVL144 delay claim denied (on schedule); headwind: DeepSeek building own chip (Chinese self-sufficiency trend); NVDA flat for calendar 2026 while semi ETF +59% (lagging peers). ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262024598-nvidia-nvda-stock-forecast-july-2026-uae-export-double-top-tradingkey), [Motley Fool](https://www.fool.com/investing/2026/07/04/nvidia-stock-is-flat-for-2026-time-to-cash-out-or/))
+- Action: **HOLD.** Cool CPI positive for AI/tech spending. Trailing stop at $191.30 protects $1,776 unrealized gain. HWM $212.55 — stop would fire at $191.30 if price pulls back from current $211.
+
+### Trade Ideas
+1. **RTX (Raytheon Technologies)** — Iran/Hormuz conflict catalyst; FAILS gate today
+   - Catalyst: Iran-Hormuz active conflict; $35B DoD THAAD contract (announced Jul 2026); US DoD $1.5T FY27 budget request; record munitions usage
+   - Signal: trend=**recovering** (price $193.71 > MA200 $185.20, but MA50 $182.68 < MA200 — fails `strong_uptrend` requirement for options); RSI 56.0 (bullish_momentum); 52w range 70.8%; ATR $4.22 (2.18%)
+   - R:R check: Entry ~$195; stop −10% = −$19.50 risk. Target: 52w high $214.31 = +$19.31 reward. R:R = **0.99:1 — FAILS 2:1 gate.**
+   - Next earnings: ~late July (need to check before any entry)
+   - Gate verdict: FAIL on R:R. Would need target of ~$234+ for 2:1, which is above the 52-week high.
+   - Action: **PASS.** Watch for RTX to break above $200 with volume — that resets R:R calculation.
+
+2. **LMT (Lockheed Martin)** — Iran/defense catalyst; FAILS gate
+   - Signal: trend=**downtrend** (price $515.38 below both MA50 $520.92 AND MA200 $542.16); RSI 46.7 (neutral); 52w range 37.4% (near 52w low)
+   - Gate verdict: FAIL on trend. "Confirmed uptrend" required for calls. LMT is in active downtrend despite conflict.
+   - Context: LMT and NOC actually declined ~29% since the Iran conflict started in Feb 2026 (budget politics, delivery risk). Recent bounce from Trump ending ceasefire is not enough to reverse the trend.
+   - Action: **PASS.** Not a candidate until trend reverses.
+
+### Risk Factors
+- US-Iran Strait of Hormuz escalation: Hormuz traffic down 52%; oil rising; if full Hormuz closure, energy shock across all sectors
+- NVDA trailing stop exposure: HWM $212.55, stop $191.30 — only $19.70 of cushion below current $211. A single −9.4% day or string of down days fires the stop and locks in the remaining gain
+- ETN earnings July 31 (16 days): pre-earnings vol likely; Q2 miss or guide cut would be a major negative; thesis is power/data center demand
+- ASML earnings this morning: if AI chip demand commentary disappoints (Samsung effect), NVDA and XLK names could sell off
+- Major earnings risk today (JNJ, MS, ASML): any miss sets risk-off tone across financial/tech sectors
+- VIX 16.50 under 25 — options technically permitted but no gate-clearing setup today
+
+### Decision
+**HOLD — No new positions today.**
+- ETN: HOLD, trailing stop active at $375.30. Thesis intact. Earnings approaching July 31.
+- NVDA: HOLD, trailing stop active at $191.30 protecting +$1,776 gain. Cool CPI tailwind.
+- RTX: PASS — R:R 0.99:1 fails 2:1 gate. Watch for breakout above $200 for re-evaluation.
+- LMT: PASS — downtrend. Not a candidate.
+- Options: No gate-clearing setup. VIX 16.50 permits options in principle, but Iran uncertainty and today's earnings slate increase vol. Pass.
+- Portfolio is 39.7% invested (ETN 19.7% + NVDA 20.1%), 60.3% cash. Healthy dry powder.
+- Patience > activity.
+
+---
+
 ## 2026-05-12 — Pre-market Research
 
 ### Account
