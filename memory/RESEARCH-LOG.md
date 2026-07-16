@@ -858,3 +858,117 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-16 — Pre-Market Research
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,934.93 |
+| Cash | $58,979.90 (60.8% of portfolio) |
+| Buying Power | $342,193.68 |
+| Long Market Value | $37,955.03 |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 shares), NVDA (93 shares) |
+| Open Orders | 2 — ETN trailing stop GTC ($377.10, HWM $419.00), NVDA trailing stop GTC ($192.43, HWM $213.81) |
+| API Status | LIVE ✅ |
+
+**Portfolio P&L:**
+- Day (premarket vs Jul 15 close $97,733.96): −$799.03 (−0.82%)
+- Since launch (May 7, $100,000): −$3,065.07 (−3.07%)
+- SPY Jul 15 close: $754.77 | SPY day (Jul 15): +0.38% | SPY since launch ($731.50 → $754.77): +3.18%
+- We trail SPY by ~6.25 points since launch
+
+**Position Detail (premarket Jul 16):**
+| Ticker | Shares | Entry | Premarket | Last Close | Intraday | Unrealized P&L | Stop | HWM | −7% Cut |
+|--------|--------|-------|-----------|------------|----------|----------------|------|-----|---------|
+| ETN | 46 | $417.77 | $402.95 | $412.86 | −2.40% | −$681.72 (−3.55%) | $377.10 | $419.00 | $388.53 |
+| NVDA | 93 | $191.90 | $208.81 | $212.50 | −1.74% | +$1,572.63 (+8.81%) | $192.43 | $213.81 | $178.47 |
+
+ETN: $14.42 above −7% cut ($388.53) — HOLD. Trail tighten trigger (+15%: $480.44) not reached.
+NVDA: +8.81% unrealized. Trail tighten trigger (+15%: $220.69) not reached. Stop near break-even from $191.90 entry.
+
+### Market Context
+- **WTI / Brent:** WTI ~$79–80/bbl; Brent ~$84.63/bbl — elevated on Middle East geopolitical tension; well off May peak ($107+); Hormuz substantially normalized; no crisis recurrence
+- **S&P 500:** Prior close (Jul 15) 7,572.40 (+0.38%); ES futures −0.10% premarket Jul 16; cautious tone; Polymarket 37% implied probability opening higher
+- **VIX:** ~16.26 (prior close 15.67) — low; well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **CPI (released Jul 14):** Consumer prices easing — macro tailwind already priced in; no new CPI today
+- **Today's macro:** Advance Retail Sales (8:30 AM ET) — KEY event; Initial Claims (8:30 AM ET); Philly Fed Manufacturing (8:30 AM ET); Business Inventories (10 AM); Pending Home Sales (10 AM)
+- **Fed Chair Warsh testimony:** Congress hearing today; hawkish tone expected; any rate-hike acceleration signal = equity headwind; rate-hike probability elevated given CPI + jobs backdrop
+- **Treasury yields:** ~4.60% 10Y (persistent headwind for growth equities)
+- **Oil note:** $84 Brent = elevated vs $69 low (early July) on Middle East risk premium; transport cost / inflation headwind; complicates Fed path
+- **Sector momentum YTD (mid-July 2026):**
+  - Leading: XLK (+33%, may be fading per 2H analyst downgrades), XLI (+20%), XLB (+22%), XLE (+21%)
+  - XLK momentum flagged as stretched for 2H 2026 by multiple analysts; still #1 YTD
+  - XLI (Industrials): intact; GE Aerospace reporting BMO today
+  - XLF (Financials): BlackRock Q2 beat; regional banks reporting today
+  - Lagging: XLC, XLY, XLP (expected 2H underperform)
+
+### Earnings Today (Jul 16 — BMO)
+- **TSM (Taiwan Semiconductor)** — AI chip demand read-through for NVDA/XLK thesis
+- **GE Aerospace (GE)** — Industrials/XLI; defense + commercial aviation
+- **UnitedHealth (UNH)** — Healthcare; Medicare Advantage margins
+- **Abbott Labs (ABT)**, **State Street (STT)**, **US Bancorp (USB)** — Financials
+- AMC: **Netflix (NFLX)**, **Intuitive Surgical (ISRG)**
+
+### Position News
+**ETN (held — premarket $402.95, close $412.81):**
+- Next earnings: **July 31, 2026** (BMO, 15 days away) — first report with standalone data center segment + Boyd Thermal liquid cooling acquisition
+- Citi raised PT to $471 (Buy, Jul 2026); 27-analyst consensus PT $455.79 (Buy)
+- Jul 9: Partnership with FranklinWH for residential energy storage (new growth front beyond data centers)
+- Jul 8: Dan Simpson named President of GEIS (grid infrastructure leadership)
+- Thesis intact: AI data-center power infrastructure demand + grid upgrade cycle; XLI leading YTD
+- Premarket drop to $402.95 brings price below MA50 ($404.84) — monitor intraday stabilization
+
+**NVDA (held — premarket $208.81, close $212.50):**
+- Next earnings: **August 26, 2026** (AMC, Q2 FY27, 41 days away) — well outside 5-day pre-earnings ban
+- Jul 15 (yesterday): Jensen Huang confirmed Vera Rubin AI accelerator in production — squashed delay rumors that had weighed on stock
+- Goldman Sachs: 21.7x valuation "compelling" after Kyber delay concerns denied
+- ASML raised 2026 guidance (second time, Jul 15) — semiconductor equipment demand intact
+- TSM reports BMO today — direct AI chip demand read-through for NVDA thesis
+- Walden Robotics (NVDA-backed) raised $300M at $1.1B valuation (humanoid robots — AI ecosystem expansion)
+- Premarket dip to $208.81 = slightly below MA50 ($209.59); watch for recovery at open
+
+### Trade Ideas
+
+1. **GE Aerospace (GE) — Industrials / Post-BMO Entry [CONDITIONAL WATCH]**
+   - Catalyst: Q2 earnings BMO today (Jul 16); GE Aerospace = pure-play commercial aviation + defense in leading XLI sector; ASML raised semicap guidance (positive aerospace/industrial read-through)
+   - Signals (Jul 15 close): trend=strong_uptrend; RSI 56.4 (bullish_momentum); MA50 $331.12, MA200 $311.90; 52w range 82.4% (near high); ATR $8.91 (2.47%); prior session 236,197 vs avg 202,245 = 1.17× (above-normal)
+   - Next earnings: Reports BMO today (Jul 16); next after = Q3 approximately October 2026
+   - Entry: ONLY on beat + raised guide; VWAP retest post-open; do NOT chase first-minute gap
+   - Stop: −10% trailing GTC (~$324 from $360 level)
+   - Target: $420–432 (+17–20% from current $360; analyst stretch target on beat + raise)
+   - R:R: ~2:1 at VWAP retest entry on beat scenario
+   - Gate: Earnings print required first | Sector = XLI ✓ (leading) | R:R: ~2:1 conditional | Options: skip (IV will spike post-print)
+   - Action: **CONDITIONAL WATCH** — strongest immediate catalyst; assess tape at 9:30 AM; max 20% position (≤$19k) if gate clears
+
+2. **ETN (Eaton) — Current Hold [HOLD, MONITOR PRE-EARNINGS]**
+   - Current: $402.95 premarket (−3.55% from entry); 15 days to earnings (Jul 31)
+   - Thesis: Power grid / AI data-center electrical infrastructure; XLI leading
+   - Action: **HOLD** — above −7% cut level; trailing stop provides protection; thesis intact
+
+3. **NVDA (Nvidia) — Current Hold [HOLD, TSM READ-THROUGH TODAY]**
+   - Current: $208.81 premarket (+8.81% from entry); 41 days to earnings (Aug 26)
+   - Thesis: AI/agentic demand; Vera Rubin production confirmed; XLK leading YTD
+   - TSM print BMO today = key catalyst confirmation; strong beat = bullish read-through
+   - Action: **HOLD** — stop near break-even ($192.43 vs $191.90 entry); thesis confirmed
+
+### Risk Factors
+- **Retail Sales (8:30 AM ET)** — strong print → rate hike fear revival + yield spike; weak print → consumer slowdown signal; both have risk-off implications; wait for data before new entries
+- **Warsh Fed Chair testimony** — hawkish; any rate-hike acceleration signal = equity headwind; 10Y already at 4.60%
+- **ETN below 50-day MA in premarket** — $402.95 vs MA50 $404.84; not a cut signal but technically softening; if holds below $400 at open, thesis pressure building
+- **NVDA at 50-day MA ($209.59)** — premarket $208.81; holding this level intraday is important
+- **XLK momentum fading** — Seeking Alpha 2H sector rotation risk; if capital rotates out of tech, NVDA faces additional headwind beyond premarket weakness
+- **Oil at $84 Brent** — Middle East risk premium; persistent inflation complication for Fed path
+- **Dual BMO events (GE + TSM)** — rapid tape changes at 9:30 AM open; digest before acting
+
+### Decision
+**HOLD** — No new positions before Retail Sales (8:30 AM ET).
+- ETN: Hold. Thesis intact. Stop provides protection. Not at −7% cut level ($388.53).
+- NVDA: Hold. Vera Rubin in production confirmed. Stop near break-even. TSM print today will inform tape.
+- GE Aerospace: Conditional WATCH — need to see earnings print before entry; best new setup if beats; sector gate (XLI) ✓; will assess at open
+- HON: PASS today — pullback_in_uptrend, neutral RSI, very low volume (0.52×); no specific catalyst; earnings July 23 (too close without catalyst today)
+- Cash: $58,980 (60.8%) — sufficient dry powder for one more 20% position if GE gate clears
+- Default: Patience > activity; wait for 8:30 AM Retail Sales data before any new commitment
