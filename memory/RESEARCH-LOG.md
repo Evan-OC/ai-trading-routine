@@ -858,3 +858,78 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-16 — Pre-market Research (Day ~52, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $97,030.49 |
+| Cash | $58,979.90 (60.8% of portfolio) |
+| Buying Power | $342,461.25 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 shares), NVDA (93 shares) |
+| Open Orders | 2 — ETN trailing stop GTC ($377.10, HWM $419), NVDA trailing stop GTC ($192.43, HWM $213.81) |
+| API Status | LIVE ✅ |
+
+Day intraday P&L: −$703.47 (−0.72%) vs yesterday close $97,733.96.
+Phase P&L since launch (May 7, 2026): −$2,969.51 (−2.97%).
+SPY intraday: −0.38% (prior close $754.77 → current $751.92).
+SPY since launch (May 7 ~$731.50): +2.79%.
+We trail SPY by 5.76 pts since launch.
+
+### Market Context
+- **WTI / Brent:** Not confirmed live; prior context: ~$69–72/bbl range post-Hormuz normalization; OPEC+ output increasing
+- **S&P 500 futures:** +0.2% premarket — driven by soft June CPI print
+- **VIX:** ~17.21, trending down to 15.67–16.26 intraday — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **June CPI (released this morning):** −0.4% MoM, +3.5% YoY annual, core +2.6% — SOFT; best read in months; rate-hike probability falls; rate-cut path re-opens; growth/tech stocks rally. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-16-2026))
+- **10Y Treasury:** ~4.57% — soft CPI should ease pressure modestly
+- **Earnings before open:** No macro-relevant names identified
+- **Economic calendar:** CPI was primary release; no FOMC, PPI, NFP today
+- **Sector momentum YTD (per Jul 7 scan — refresh needed):** Leading: XLK (+33%), XLE, XLI; Lagging: XLP, XLRE, XLC — note: soft CPI may accelerate XLK/growth re-rating; XLI still supported
+
+### Existing Positions Review
+**ETN (held, 46 shares @ $417.77)**
+- Current: $405.46 | Unrealized: −$574 (−2.99%)
+- Trend: strong_uptrend | RSI 49.4 (neutral)
+- 52-week range: 75.0% (near 1-year high)
+- Trailing stop: HWM $419 → stop $377.10 (9.7% below current) — correctly set ✅
+- Manual cut trigger (−7%): $388.53 — current $405.46 is 4.2% above ✅
+- **Next earnings: July 31, 2026 (15 days away)** — no pre-earnings option restriction yet; stock hold fine; watch for entry to 5-day pre-earnings window (July 24)
+- Thesis (power-grid / AI data-center electrical infra demand): intact; soft CPI + stable rates = positive for capex-heavy infrastructure investment
+- Action: HOLD. No adjustment needed.
+
+**NVDA (held, 93 shares @ $191.90)**
+- Current: $208.62 | Unrealized: +$1,556 (+8.72%)
+- Trend: pullback_in_uptrend | RSI 53.2 (bullish_momentum)
+- 52-week range: 61.5% (mid range)
+- Trailing stop: HWM $213.81 → stop $192.43 (7.8% below current) — correctly set ✅
+- Tighten trail threshold: +15% from entry = $220.69; at $208.62 we are not there yet → 10% trail remains correct
+- **Next earnings: August 26, 2026 (41 days away)** — no restrictions ✅
+- Thesis (AI GPU demand, agentic AI acceleration): intact; soft CPI + rate relief = net positive for growth multiples
+- Action: HOLD. Monitor for $220.69 — at that level tighten trail to 7% per strategy rules.
+
+### Trade Ideas
+No pre-researched candidates for today — research log entry was missing pre-market; running inline at open.
+
+1. **HOLD — No new entries today**
+   - Confidence gate requires specific named catalyst documented in RESEARCH-LOG before executing
+   - Soft CPI is a macro positive but insufficient alone without a specific ticker with verified signals, sector gate, and R:R ≥ 2:1
+   - Both existing positions are healthy; no urgency to deploy additional capital
+   - Revisit tomorrow pre-market with fresh sector scan; candidates: HON, CAT (XLI), MSFT (XLK)
+
+### Risk Factors
+- **ETN approaching July 31 earnings** — 15 days away; no options; stock hold is fine; watch for sector rotation pre-earnings
+- **NVDA approaching +15% tighten threshold** — at $220.69 must tighten trail to 7%; track intraday
+- **Soft CPI euphoria reversal risk** — if initial rally fades intraday, "buy the rumor sell the news" could emerge
+- **No new catalyst researched** — confidence gate prevents new entries; patience is the correct posture
+
+### Decision
+**HOLD** — No new positions.
+- Both existing positions healthy; stops properly set; no manual intervention needed
+- No pre-researched trade candidates for today; confidence gate cannot be fully cleared without documented research
+- ETN earnings July 31: flag for options blackout starting July 24 (5 trading days prior)
+- NVDA: watch $220.69 for trail tightening to 7%
+- Soft CPI is broadly constructive; use tomorrow's pre-market to identify specific entry candidates in XLK/XLI
