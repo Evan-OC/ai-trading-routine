@@ -109,3 +109,27 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 7 — Trade Entry: NVDA (Day ~43, Tuesday)
+**Bought NVDA** | 93 shares | Entry: $191.90 avg | Cost: $17,846.70 (18.7% of ~$95k equity)
+**Stop:** 10% trailing GTC; HWM $213.81, current stop $192.43
+**Thesis:** Nvidia — XLK/AI semiconductor leadership. 200-day MA ($192.28) acting as near-term floor after Jul 7 Samsung-driven tech selloff. Blackwell GPU cycle intact; AI data-center demand multi-year runway; XLK sector cleared confidence gate after Jul 7 recovery.
+**Catalyst:** Post-Samsung-earnings tech rotation stabilization; NVDA held 200-day MA support on pullback; Industrials still leading but XLK bottomed.
+**Target:** $230–240 (+20-25% from entry)
+**Stop level:** $192.43 trailing (10% below HWM $213.81)
+**R:R:** ~$40 reward / $17 risk ≈ ~2.3:1 at entry
+**AUDIT NOTE:** Trade executed Jul 7; not committed to git before Jul 16 session. Backfilled from live Alpaca position data (93 shares, avg_entry_price $191.90).
+
+---
+
+### Jul 16 — EOD Snapshot (Day ~50, Wednesday)
+**Portfolio:** $96,457 | **Cash:** $58,980 (61.1%) | **Day P&L:** −$1,277 (−1.31%) | **Phase P&L:** −$3,543 (−3.54%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| ETN | 46 | $417.77 | $396.27 | −4.02% | −$989 (−5.15%) | $377.10 |
+| NVDA | 93 | $191.90 | $206.98 | −2.60% | +$1,402 (+7.86%) | $192.43 |
+
+**Notes:** Broad market selloff today (SPY −0.52%). ETN dropped 4.02% to $396.27 — unrealized −5.15% from $417.77 entry, now only $7.74 above the −7% manual-cut threshold ($388.53); trailing stop at $377.10 (HWM $419). ETN thesis (power grid/AI data-center electrical demand) intact — no ETN-specific negative catalyst identified; move appears broad-market driven. ETN earnings Jul 31 (11 trading days away) adds event risk. NVDA gave back 2.60% to close $206.98 but remains +7.86% unrealized from Jul 7 entry at $191.90; trailing stop $192.43 (HWM $213.81) near-breakeven protection. No trades today; 0 trades this week (Mon–Wed Jul 13–16). SPY closed $750.87 (−0.52% vs $754.77 yesterday; +2.64% since launch May 7 close $731.53). Since launch: us −3.54% vs SPY +2.64% — 6.19 pts behind.
