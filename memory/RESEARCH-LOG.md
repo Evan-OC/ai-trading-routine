@@ -858,3 +858,52 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-16 — Midday Scan
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,446.93 |
+| Cash | $58,979.90 (61.1%) |
+| Intraday P&L | −$1,287.03 (−1.31%) |
+| Phase P&L since launch | −$3,553.07 (−3.55%) |
+| Open Positions | 2 — ETN (46 sh), NVDA (93 sh) |
+| Open Orders | 2 — ETN trailing stop GTC, NVDA trailing stop GTC |
+
+### Position Status
+
+| Ticker | Entry | Current | Unrealized | −7% Cut Trigger | Status |
+|--------|-------|---------|------------|-----------------|--------|
+| ETN | $417.77 | $395.41 | −$1,040 (−5.41%) | $388.52 | ↩️ HOLD — above cut trigger |
+| NVDA | $191.90 | $207.51 | +$1,443 (+8.09%) | N/A | 📈 HOLD — +15% tighten at $220.68 |
+
+### Trailing Stops
+- ETN: HWM $419.00 → stop $377.10 (10% trail, placed 2026-07-08) — 4.6% below current; intact.
+- NVDA: HWM $213.81 → stop $192.43 (10% trail, placed 2026-07-07) — 7.3% below current; intact.
+
+### Thesis Check
+
+**ETN (−4.29% intraday, volume 1.01× daily avg at midday = heavy):**
+- No company-specific negative catalyst found for July 16. No earnings warning, guidance cut, or ETN-specific downgrade.
+- Move is pre-earnings profit-taking. ETN ran to 52-week high ~$436 around Jul 7; unwinding into July 31 Q2 earnings as high-multiple names get sold ahead of results (cumulative ~8–10% off high over 7–8 trading days).
+- Sector-wide: Vertiv (VRT) also down 4.43% Jul 13; AI/electrification basket (ETN, VRT, GEV) trading together. Not ETN-specific.
+- Fundamental thesis intact: Q1 2026 record $7.5B rev (+17% YoY), Electrical Americas orders +42%, backlog +48% YoY, full-year guide raised to +9–11% organic growth. Hyperscaler capex $700–725B consensus unchanged.
+- **EARNINGS DATE CORRECTION**: Q2 earnings confirmed July 31, 2026 (not August 4 as noted in Jul 6 TRADE-LOG). 5-day pre-earnings options blackout window begins ~July 24. No options in ETN within that window.
+- **DECISION: HOLD.** Thesis not broken. Manual cut threshold ($388.52) not breached. Stop intact.
+
+**NVDA (−2.39% intraday, volume 0.37× daily avg at midday = light/below-normal pace):**
+- Light volume pullback; no news catalyst identified.
+- Trend: pullback_in_uptrend; RSI 52.2 (bullish_momentum). Thesis intact.
+- **DECISION: HOLD.** Not at +15% tighten threshold ($220.68). Stop intact at $192.43.
+
+### SPY / Scoreboard
+- SPY intraday: −0.27% (prior close $754.77 → current $752.75); strong_uptrend, RSI 56.3.
+- SPY since launch (May 7 est. $731.50): +2.91%.
+- Us vs SPY intraday: Us −1.31% vs SPY −0.27% — lagging by 1.04 pts today (ETN drag).
+- Us vs SPY since launch: Us −3.55% vs SPY +2.91% — trailing by 6.46 pts.
+
+### Actions Taken
+None. No cuts, no stop tightens, no thesis breaks. Silent per midday rule.
