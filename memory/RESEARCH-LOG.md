@@ -905,5 +905,27 @@ We trail SPY by 7.49 points since launch.
 - Us vs SPY intraday: Us −1.31% vs SPY −0.27% — lagging by 1.04 pts today (ETN drag).
 - Us vs SPY since launch: Us −3.55% vs SPY +2.91% — trailing by 6.46 pts.
 
+### Additional Research (from midday news scan)
+
+**ETN deeper dive — confirmed four layered risk factors:**
+
+1. **Pre-earnings flush (primary driver).** ETN hit all-time high $435.78 on Jun 22, opened today ~$385, hit intraday low $380.56 = −8.91% from entry (below the −7% manual cut threshold at $388.52, and only $3.46 above the trailing stop at $377.10). Recovered to ~$393 mid-afternoon. Pre-Q2 risk-shedding after stock fell ~6% on Q1 day despite a record revenue beat + raised guide — market is in "show me" posture on margin recovery.
+
+2. **Q1 Electrical Americas margin collapse (known, not new, but persistent).** Q1 2026: Electrical Americas margin 25.6% vs. ~30% prior year (−440 bps) due to commodity inflation (−480 bps) and 12 new factory ramp-up costs (−100 bps). Management promised recovery to ~27% in Q2 and exit rate >30% in H2. This is the decisive test on July 31.
+
+3. **OBBBA utility segment headwind (new — July 4 deadline passed).** The One Big Beautiful Bill Act construction-start deadline for solar/wind IRA credits (Sections 45Y/48E) passed July 4. New projects missing that deadline lose credits entirely if placed in service after 2027. This creates a pause/cancellation risk in Eaton's utility/commercial-institutional end markets. Core AI data-center business is NOT affected, but utility is a meaningful segment.
+
+4. **Tariff pressure on margins.** New 10-12.5% tariff wave on ~60 economy imports (June 2-3) stacks on top of existing steel/aluminum duties. Q1 already showed −480 bps commodity inflation hit. New tariff layer delays promised margin recovery trajectory.
+
+**Thesis verdict:** Demand story INTACT (orders +240% YoY, backlog +48%, FY guide raised to +9–11%). UBS downgrade (Jan 2026, PT $360) remains a ceiling on near-term re-rating. Analyst consensus still 73% Buy, avg PT ~$456-$469. If Q2 Electrical Americas margin fails to recover toward 27%+, UBS PT $360 comes into play (~−9% from current ~$393). July 31 is the decisive event.
+
+**CRITICAL — Intraday stop proximity:** ETN low was $380.56, trailing stop at $377.10. Gap was $3.46. Stop held; position recovered. Monitor closely into close and pre-market tomorrow.
+
 ### Actions Taken
-None. No cuts, no stop tightens, no thesis breaks. Silent per midday rule.
+None. No cuts, no stop tightens. Thesis demand fundamentals intact; no formal thesis break triggered. Current price $393.18 (−5.89%) above the −7% cut trigger ($388.52). Margin execution risk elevated — July 31 Q2 earnings is the next decision point. Push notification sent to user given near-miss on manual cut level.
+
+**Watch levels:**
+- −7% manual cut trigger: $388.52 (currently $4.66 of cushion)
+- Trailing stop fires: $377.10 (10% trail, HWM $419.00)
+- Pre-earnings 5-day options blackout: begins ~July 24
+- Q2 earnings: July 31 before market open (decisive margin test)
