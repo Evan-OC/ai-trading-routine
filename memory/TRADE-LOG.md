@@ -88,6 +88,28 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Jul 17 — Trade Exit: ETN (manual cut at −7% rule, Day ~53, Friday)
+**Sold ETN** | 46 shares | Exit: $382.44 | Proceeds: $17,592
+**Realized loss:** −$1,625 (−8.46% from $417.77 entry)
+**Reason:** Manual cut rule triggered — ETN fell to −8.30% from entry, past the −7% threshold, while the trailing stop (HWM $419, stop $377.10) had not yet fired. Strategy requires manual cut at −7% when trail hasn't triggered.
+**Actions:** (1) Canceled ETN trailing stop GTC (order 25c36fca, stop $377.10, HWM $419); (2) Sold 46 shares at market; filled ~$382.44/share
+**Driver:** No ETN-specific news. Broad semiconductor selloff + market risk-off (Nasdaq −1.86%) from Netflix Q3 guide miss + U.S. airstrikes on Iranian oil tanker near Hormuz. ETN dropped ~7.7% from Jul 14 close ($415.52) over 2 sessions.
+**Thesis check:** Electricals infrastructure demand and XLI leadership remain valid. Q2 2026 earnings Jul 31 are ahead — reassess after print if price recovers to 2:1 R:R entry zone.
+
+---
+
+### Jul 7 — Trade Entry: NVDA (Day ~43, Tuesday)
+**Bought NVDA** | 93 shares | Entry: $191.90 | Cost: $17,846.70 (18.8% of ~$95k equity)
+**Stop:** 10% trailing GTC placed same session (2026-07-07T13:54Z); HWM $213.81, stop $192.43
+**Thesis:** Nvidia — AI/agentic demand acceleration; XLK Technology sector #1 YTD (+33%); NVDA at 200-day MA support; H200 China export approval; UAE chip market opened Jul 10; earnings Aug 26, 2026 (well outside pre-earnings window).
+**Catalyst:** XLK sector cleared to LEADING; NVDA at key 200-day MA technical support; Q1 FY27 beat ($1.87 EPS, $81.6B rev, Q2 guide $89–93B); forward P/E ~21.7× near S&P 500 average.
+**Target:** $236 (52-week high; +23% upside)
+**Stop level:** $192.43 trailing (10% below HWM $213.81)
+**R:R:** ~$44 reward / $19 risk ≈ 2.3:1
+**AUDIT NOTE:** Backfilled from live Alpaca position and order data; no prior git commit found.
+
+---
+
 ### Jul 6 — Trade Entry: ETN (Day ~42, Monday)
 **Bought ETN** | 46 shares | Entry: $417.77 | Cost: $19,217.42 (20.2% of $95k equity)
 **Stop:** 10% trailing GTC placed same session; HWM $420.245, current stop $378.22

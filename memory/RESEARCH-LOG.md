@@ -858,3 +858,70 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-17 — Pre-market Research (Day ~53, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $95,229.52 (live, pre-ETN-cut) |
+| Cash | $58,979.90 |
+| Buying Power | $337,418.52 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 2 — ETN (46 sh), NVDA (93 sh) |
+| Open Orders | 2 — ETN trailing stop GTC $377.10 (HWM $419); NVDA trailing stop GTC $192.43 (HWM $213.81) |
+| API Status | LIVE ✅ |
+
+Day P&L intraday: −$1,267 (−1.31%) vs yesterday $96,496.52
+Phase P&L since launch (May 7): −$4,770 (−4.77%)
+
+### Market Context
+- **WTI / Brent:** WTI ~$79/bbl, Brent ~$86/bbl — rising on U.S. airstrikes on Iranian oil tanker near main export terminal; first such strike since blockade reimposed; Iran risk premium lifting energy
+- **S&P 500 / Nasdaq futures:** S&P −0.8%, Nasdaq −1.6% to −1.86% — broad semiconductor selloff (Micron, Nvidia, Broadcom, Qualcomm, Intel under pressure) + Netflix Q3 guidance miss (−8%) pulling growth/tech sentiment
+- **VIX:** ~17.21 (range 16.15–17.56) — below 25 threshold; no VIX-triggered restrictions
+- **Today's catalysts:** (1) Broad semiconductor selloff — AI valuation concerns; (2) Netflix Q3 guide miss (EPS $0.82 vs $0.84 est, Rev $12.86B vs $13.0B est) — stock down 8–10%; (3) U.S. airstrikes on Iranian oil tanker near Hormuz (first such strike since blockade reimposed); (4) ASML strong beat (EUR 9.33B rev, EUR 2.92B net profit) — counterpoint positive; (5) Economic data: June Housing Starts, Building Permits, Industrial Production, UMich Consumer Sentiment
+- **Earnings today:** TRV, TFC, FITB — financial sector only, not market-moving for our thesis
+- **Sector momentum YTD (July 2026):** Leading — XLK (Technology, +33%), XLE (Energy, +21%), XLI (Industrials, +20%); Lagging — XLP, XLRE, XLC, XLB, XLF
+
+### Position Review
+
+**ETN (46 shares, held since Jul 6, entry $417.77):**
+- Current: $383.10 | Unrealized: −$1,593 (−8.30%)
+- −7% manual-cut level: $388.52 — **BREACHED** (price $383.10 below cut threshold)
+- Trailing stop: $377.10 (HWM $419, 10% below) — has NOT fired ($383 > $377)
+- Rule triggered: "Manual cut at −7% if trail hasn't fired" → **SELL REQUIRED**
+- Driver: No ETN-specific news; fell ~7.7% from Jul 14 close ($415.52) on broad industrial rotation and semiconductor-led market risk-off; Q2 earnings Jul 31 still ahead
+
+**NVDA (93 shares, held since Jul 7, entry $191.90):**
+- Current: $199.75 | Unrealized: +$730 (+4.09%)
+- Today: −3.69% (from $207.40 yesterday) — broad semiconductor selloff, no NVDA-specific news
+- Trailing stop: $192.43 (HWM $213.81, 10% below) — has NOT fired ($200 > $192)
+- Buffer to stop: $7.32 (3.66%) — tight but within rules (must be >3% from current price)
+- No tightening triggered yet (+4.09% < +15% threshold)
+- XLK sector still #1 YTD (+33%); thesis intact; earnings Aug 26, 2026
+
+### Trade Ideas
+- **No new buys.** Risk-off Friday; broad semiconductor selloff and Iran geopolitical escalation; no high-conviction catalyst passing the confidence gate.
+- **NVDA: HOLD.** Thesis intact. Sector gate clear. Trailing stop in place.
+
+### Risk Factors
+- Broad semiconductor selloff — Nasdaq −1.86% premarket; AI valuation concerns spreading
+- Netflix Q3 guide miss pulling growth/tech sentiment negative
+- U.S.-Iran airstrikes near Hormuz — oil rising but equity risk-off
+- NVDA trailing stop at $192.43 is ~1 ATR ($7.28) from today's price — stop may fire on continued selloff
+- Risk-off Friday = wrong tape to initiate new positions
+
+### Decision
+**SELL ETN (manual cut at −7% rule). HOLD NVDA. No new positions.**
+
+### Market-Open Actions (executed Jul 17, 2026)
+1. Canceled ETN trailing stop GTC (order 25c36fca)
+2. Sold 46 ETN at market → filled ~$382.44/share → realized loss −$1,625 (−8.46%)
+3. NVDA: no action; trailing stop in place at $192.43
+4. No new entries; patience in risk-off tape with no high-conviction catalyst
+
+**Post-sell account:**
+- Equity: $95,149.82 | Cash: $76,572.14 (80.5%) | NVDA: $18,577 (19.5%)
+- Day P&L: −$1,347 (−1.40%) | Since launch: −$4,850 (−4.85%)
