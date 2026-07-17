@@ -858,3 +858,133 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-17 — Pre-market Research (Day ~51, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,673.70 |
+| Cash | $58,979.90 (61.6% of portfolio) |
+| Buying Power | $338,662.24 |
+| Open Positions | 2 — ETN (46 sh), NVDA (93 sh) |
+| Open Orders | 2 — ETN trailing stop GTC, NVDA trailing stop GTC |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$822.82 (−0.85%) vs yesterday's close of $96,496.52
+Phase P&L since launch (May 7, 2026): −$4,326.30 (−4.33%)
+SPY today (pre-market $743.70 vs Jul 16 close $750.87): −0.95%
+SPY since launch (current pre-market vs May 7 est. $731.50): +1.67%
+**We trail SPY by ~6.0 pts since launch. Today we lead SPY by 0.10 pts intraday.**
+
+**⚠️ POSITION ALERT — ETN APPROACHING MANUAL CUT THRESHOLD**
+- ETN: 46 sh @ $417.77 avg | Pre-market $389.30 | Unrealized −$1,309.62 (−6.82%)
+- Manual cut trigger at −7% from entry: **$388.53**
+- Gap to cut: $0.77 — ETN is ONE normal tick below the cut level in pre-market
+- Today is risk-off Friday (SPY −0.95%, Nasdaq −1.80%); ETN very likely to open at or below $388.53
+- ETN trailing stop: HWM $419.00 → stop $377.10 (10%) — cut rule fires BEFORE the trail
+- ETN Q2 earnings: **July 31, 2026** (14 calendar days — 10 trading days away)
+- Action: Set manual cut order at **$388.00 limit / $387.50 stop** at market open; do not wait
+
+**NVDA position:**
+- NVDA: 93 sh @ $191.90 avg | Pre-market $202.00 | Unrealized +$939.30 (+5.26%)
+- Trailing stop: HWM $213.81 → stop $192.43 — gap $9.57 (4.7%)
+- Semiconductor storm today (TSM capex warning, NFLX tech drag, Nasdaq −1.80%)
+- Stop sits at 200-day MA ($192.28) — well-placed invalidation level
+- NVDA Q2 FY27 earnings: **August 26, 2026** (40 calendar days; outside 5-day pre-earnings window)
+- Action: HOLD; let stop do its job; do not add into selloff
+
+### Market Context
+- **WTI / Brent:** Brent $85.95/bbl (+2.04%); WTI est. ~$78–80/bbl — US launched multiple Iran strikes this week; Trump warned of targeting Iran infrastructure; oil elevated but 20% below May's $110 peak; Hormuz substantially normalized from crisis ([TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil), [Forbes](https://www.forbes.com/advisor/investing/oil-prices-today/))
+- **S&P 500 futures:** SPY −0.95% at $743.70 pre-market; S&P 500 futures −0.9%; Nasdaq futures −1.80% — chip and tech led; Dow futures also negative ([Benzinga](https://www.benzinga.com/markets/equities/26/07/60517314/stock-market-today-dow-futures-sp-500-futures-slump-even-as-trump-says-us-is-doing-great-netflix-coca-cola-nebius-in-focus), [StockTwits](https://stocktwits.com/news-articles/markets/equity/nasdaq-sp500-futures-slide-chip-stocks-tumble-iran-tensions-fuel-risk-off-mood-why-nflx-nbis-spcx-tsla-djt-sls-are-in-focus/cZZ7OemR7tK))
+- **VIX:** 16.73 (Jul 16 close, +6.76%) — below 25 threshold; no VIX-triggered rule overrides; options sleeve technically permitted ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **Today's catalysts:**
+  1. **TSM Q2 2026 (reported Jul 16 AC):** EPS $4.31 beat ($3.77 est, +14%); revenue +36% YoY; net income +77.4% YoY — strong fundamental beat. BUT shares fell 4%+: TSMC issued heavy capex spending warning, raising concern about the sustainability of AI infrastructure investment cycle. Broad chip sector selling off on the capex concern today. ([SEC 6-K](https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000451/a2q26e_withguidancexfinal.htm), [InvestingEngineer](https://investingengineer.com/tsmc-earnings-preview-july-16-2026/))
+  2. **Netflix Q3 guidance (reported Jul 16 AC):** NFLX −8.92% pre-market on second straight quarter of slowing sales growth in Q3 guide — risk-off catalyst for broad tech/Nasdaq ([Benzinga](https://www.benzinga.com/markets/equities/26/07/60517314/stock-market-today-dow-futures-sp-500-futures-slump-even-as-trump-says-us-is-doing-great-netflix-coca-cola-nebius-in-focus))
+  3. **Retail sales (June):** +0.2% MoM, below +0.3% consensus — consumer spending softening; modest negative for equities ([Schwab](https://www.schwab.com/learn/story/stock-market-update-open))
+  4. **US–Iran strikes ongoing:** US military struck Iranian targets this week; Trump warned further strikes possible; geopolitical risk elevated; oil +2% Brent
+  5. **Economic data today (Jul 17):** Housing starts + Building permits (8:30am ET); Industrial Production + Cap Utilization (9:15am ET); Michigan Consumer Sentiment preliminary (10:00am ET); no CPI, PPI, or FOMC ([TradingEconomics](https://tradingeconomics.com/united-states/calendar))
+  6. **Earnings before open today:** TRV (Travelers), TFC (Truist Financial), FITB (Fifth Third Bancorp) — financials sector; results and guidance will shape XLF tone for the session
+- **Sector momentum YTD (updated):**
+  - Leading: **XLK Technology +33%** (now #1 sector — semiconductor/AI names driving); XLE Energy +21%; XLI Industrials +20%; XLB Materials ~+20%
+  - Lagging: XLP Consumer Staples (rotated out), XLRE Real Estate, XLC Communications
+  - Note: XLK flipped from LAGGING (through May–June) to **#1 YTD sector** by early July; stock sleeve gate now PASSES for tech/semi names. Today's semiconductor selloff is a pullback within the broader uptrend. ([Benzinga Jul 6](https://www.benzinga.com/etfs/sector-etfs/26/07/60277464/leading-and-lagging-sectors-july-6-2026), [ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/), [HeyGoTrade](https://www.heygotrade.com/en/blog/sp-500-outlook-2026/))
+
+### Trade Ideas
+
+1. **ETN — CONDITIONAL MANUAL CUT [URGENT — PRIMARY ACTION TODAY]**
+   - Status: Held 46 shares @ $417.77 entry since Jul 6
+   - Pre-market $389.30 = −6.82% unrealized; −7% cut trigger = $388.53
+   - Gap to mandatory cut: only $0.77
+   - Thesis: AI power infrastructure / data center electrical demand (Eaton electrical segment orders +240% YoY in Q1); XLI still in leading tier (+20% YTD)
+   - BUT technical picture: below 50-day MA ($404.31); HWM barely above entry ($419 vs $417.77 entry); stock never ran meaningfully after purchase; prior session −4.02%
+   - Near-term risk: Q2 earnings July 31 (10 trading days) — valuation at Forward P/E 30.93× vs industry 22.97×; earnings miss would accelerate downside through trailing stop
+   - Strategy rule: Cut at −7% from entry, no exceptions
+   - **Action: Place sell order at $388.00 (just inside −7% trigger) as protection if not already at market; CUT IMMEDIATELY if ETN prints ≤$388.53 at any point during the session**
+   - If cut executes: record in TRADE-LOG; thesis broken on price discipline grounds, not fundamental; reassess re-entry post-earnings (Aug if Q2 beats)
+   - Next earnings: **July 31, 2026** — 10 trading days
+
+   **Signals — ETN (as of Jul 16 close)**
+   - **Trend:** ↩️ Pullback within an uptrend — below the 50-day, still above the 200-day.
+   - **Momentum:** RSI 46.2 — neutral, slight downward bias (30–50)
+   - **52-week range:** ███████     67.7% — mid range
+   - **Typical daily move:** ±$16.41 (4.14%) — a single normal day can swing $750 on our 46 shares
+   - **Next earnings:** July 31, 2026 — in 10 trading days ⚠️ event risk inside near-term hold window
+   - **Position size:** $19,217.42 cost basis = 20.1% of portfolio (at cap)
+   - **Volume today vs usual:**
+     ```
+     Yesterday  ████████████ 208,601
+     Average    ██████       121,020
+     ```
+     **1.72× normal** — elevated volume — meaningful interest (sellers active)
+
+2. **NVDA — HOLD; let stop protect; thesis intact [ACTIVE POSITION]**
+   - Status: Held 93 shares @ $191.90 entry since Jul 7
+   - Pre-market $202.00 = +5.26% unrealized; stop at $192.43 (4.7% below pre-market)
+   - Today: semiconductor selloff on TSM capex warning (−4%); NVDA pre-market −2.60%
+   - Thesis still intact: XLK is #1 sector YTD (+33%); AI demand confirmed (TSM's capex increase is bullish for long-term AI chip demand, even if near-term it spooks investors); NVDA Q2 earnings Aug 26 well outside blackout
+   - Stop at $192.43 ≈ 200-day MA ($192.28) — automatic invalidation-level protection
+   - No action needed: do not add, do not cut early; let the stop do its job
+   - If stop fires today: exit is near breakeven (+$0.53/sh); not a disaster; can reassess post-selloff
+   - Next earnings: **August 26, 2026** — 28 trading days (outside pre-earnings options blackout)
+
+   **Signals — NVDA (as of Jul 16 close)**
+   - **Trend:** ↩️ Pullback within an uptrend — below the 50-day, still above the 200-day.
+   - **Momentum:** RSI 52.2 — healthy upward momentum (50–70)
+   - **52-week range:** ██████      59.9% — mid range
+   - **Typical daily move:** ±$7.27 (3.50%)
+   - **Next earnings:** August 26, 2026 — in 28 trading days (outside pre-earnings window ✅)
+   - **Position size:** $17,846.70 cost basis = 18.7% of portfolio
+   - **Volume today vs usual:**
+     ```
+     Yesterday  ██████████   4,036,020
+     Average    ████████████ 4,799,272
+     ```
+     **0.84× normal** — about-normal volume
+
+3. **Prospective: HOLD CASH — No new entries today [CORRECT DEFAULT]**
+   - Risk-off Friday; broad market down 0.9–1.8%; not a session to build positions
+   - ETN cut, if it fires, frees up ~$17,908 cash; total cash post-cut ~$76,888 (80%+ of portfolio)
+   - Next viable entry window: after today's selloff settles; watch XLK tech names for post-selloff bounce Monday; financials (TRV, TFC, FITB prints today) merit monitoring for next week
+   - Options: No clean gate-clearing setup; VIX below 25 (permitted) but IV rank unknown; risk-off not the day to buy premium; all options pass today
+
+### Risk Factors
+- **ETN at −7% cut threshold (primary)** — rule-mandated cut if $388.53 breached; do not hesitate; Q2 earnings in 10 days adds urgency
+- **TSM capex warning** — NVDA drags lower as investors worry about AI capex sustainability; stop at $192.43 is the protection
+- **NFLX −8.92% premarket** — tech/Nasdaq sentiment driver; broad XLK selling could pressure NVDA further
+- **Retail sales miss (+0.2% vs 0.3%)** — consumer spending softening; modest macro headwind
+- **US–Iran escalation** — US strikes ongoing; oil +2% Brent; energy elevated but well below May crisis levels; geopolitical risk could spike VIX
+- **Michigan Consumer Sentiment (10am ET)** — preliminary July reading; a weak print could extend the selloff intraday
+- **Friday risk-off dynamics** — light positioning going into weekend; institutional "sell first, ask questions later" behavior amplifies moves; wider spreads around economic data at 8:30/9:15/10:00am
+
+### Decision
+**CONDITIONAL CUT (ETN) + HOLD (all else). No new positions.**
+
+- **ETN:** Cut immediately if price ≤ $388.53 at any point today. Pre-market already at $389.30 — essentially there. Thesis intact fundamentally but strategy rule is non-negotiable. Accept the −7% loss ($1,309 realized). Reassess re-entry after Q2 earnings July 31.
+- **NVDA:** Hold. XLK is the #1 YTD sector (+33%); thesis intact; stop at 200-day MA provides clean invalidation. Do not cut early and do not add into today's selloff.
+- **New positions:** None today. Risk-off Friday, market-wide selling, no named catalyst that clears the conviction gate.
+- **Options:** No setup today — IV elevated on risk-off; no clean entry.
+- **Cash:** 61.6% → potentially 80%+ if ETN cut fires. Dry powder is correctly positioned for next week's re-entry scan.
