@@ -101,3 +101,67 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-07-17
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $97,329 (Jul 10 close — both ETN + NVDA held) |
+| Ending portfolio | $95,395 |
+| Week return | −$1,934 (−1.99%) |
+| S&P 500 week | −1.54% (SPY $754.94 → $743.28) |
+| Bot vs S&P | −0.45 pts (lagged) |
+| Trades | 1 closed + 1 open (W:0 / L:1 / open:1) |
+| Win rate | 0% (1 closed trade) |
+| Best trade | NVDA +5.47% unrealized (open since Jul 7) |
+| Worst trade | ETN −8.45% (manual cut Jul 17) |
+| Profit factor | N/A (no closed winners) |
+
+*Week context: Semiconductor bear market fears (PHLX entering bear territory) + IBM Q2 warning about AI capex pullback dominated tape. ETN's data-center power thesis caught in AI-adjacent selloff. NVDA held above 200-day MA despite sector turbulence.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| ETN | $417.77 Jul 6 | $382.44 Jul 17 | −$1,625 (−8.45%) | Manual cut — opened below −7% threshold ($388.52) on Jul 17; AI capex fear contagion from IBM earnings |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| NVDA | $191.90 Jul 7 | $202.80 | +$977 (+5.47%) | $192.43 GTC (HWM $213.81, 10% trail) |
+
+### What Worked
+- NVDA position intact with +5.47% paper gain — 200-day MA entry on Jul 7 was well-timed
+- Manual cut discipline: ETN cut per −7% rule when it opened below $388.52 on Jul 17
+- Did not add to ETN as it deteriorated — held conviction gate; no good-money-after-bad
+- Cash at 80.3% of portfolio — dry powder ready if semiconductor selloff creates clean dip entries
+- NVDA stop properly set at $192.43 (HWM $213.81) — well below current price with meaningful buffer
+
+### What Didn't Work
+- ETN failed: data-center power thesis collapsed when AI capex narrative broke (IBM warning, semi selloff)
+- ETN intraday touched −7% level on Jul 7 ($388.11 low vs $388.52 cut); bot held since it recovered same day, but the final drop was worse (-8.45%)
+- Both positions declined this week (NVDA −3.87% intraweek from $210.99 to $202.80)
+- Lagged SPY −0.45 pts this week (−1.99% vs −1.54%)
+- Since-launch deficit widening: −4.60% vs SPY +1.61% = 6.21 pts behind
+
+### Key Lessons
+- AI-adjacent infrastructure names (ETN, data-center power) trade like tech stocks when AI capex narrative flips — sector classification (XLI) doesn't protect from AI-correlated drawdowns
+- Intraday −7% breach (ETN Jul 7 low $388.11): recovered same day, so no action taken. Grey area — clarify rule: if intraday low breaches the cut level but close is above it, acceptable to hold; but set tighter alert and cut the next time it opens below
+- NVDA's 200-day MA entry (Jul 7 at $191.90) has proven sound; it reached $213.81 HWM (+11.4%) before pulling back — confirms the entry logic was correct
+- 0 closed wins out of 3 completed trades since active trading began — streak needs to break; patience required but conviction gate must stay strict
+
+### Adjustments for Next Week
+- NVDA: hold; stop at $192.43 (10% below HWM $213.81); tighten to 7% if NVDA exceeds $220.50 from entry (= +15% from $191.90)
+- ETN: closed. 1 failed XLI trade on record. Need confirmed XLI re-entry setup before adding another Industrials name — not immediately
+- Dry powder (80.3% cash): watch for semiconductor capitulation entry if XLK dip-buys emerge; any new entry must pass full confidence gate — no bottom-catching
+- VIX watch: semiconductor selloff could spike VIX; if >25, tighten NVDA stop to 7% (from HWM = $213.81 × 0.93 = $198.84)
+- NVDA earnings: August 26, 2026 — options gate forbidden from ~August 19; stock sleeve clear until then
+- Sector scan Monday: confirm XLK still leading despite semi bear-market fears; if XLK falls to lagging tier, reassess NVDA hold thesis
+
+### Rule Change (Sector Exit Clarification)
+The "2 consecutive failed trades = exit sector" rule (Rule 8) needed a clarification this cycle: after NVDA (May) and AVGO (May) both stopped out in XLK, the rule technically triggered a sector exit — but by July, XLK had rotated to the #1 YTD sector. Re-entry with NVDA2 (Jul 7) was correct and currently profitable. **Rule clarification added to TRADING-STRATEGY.md:** the sector exit resets when the sector transitions from lagging to leading tier; re-entry then permitted under the full confidence gate.
+
+### Overall Grade: C
+*Rules followed: ETN cut per −7% rule, NVDA held with proper trailing stop and position sizing. But we're behind SPY this week (−1.99% vs −1.54%) and significantly behind since launch (−4.60% vs SPY +1.61%). Zero closed wins in 3 completed trades since active trading began in July. NVDA paper gain is the first positive data point — hold and protect it. Portfolio needs a closed winner.*

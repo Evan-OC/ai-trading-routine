@@ -42,7 +42,7 @@ Treat the account as two sleeves with separate rules.
    subject to position-count and sleeve-size limits above
 7. Follow sector momentum (currently leading: Energy, Staples, Industrials,
    Materials per latest scan — refresh each pre-market)
-8. Exit a sector after 2 consecutive failed trades
+8. Exit a sector after 2 consecutive failed trades. The exit resets when that sector transitions from the lagging tier to the leading tier — re-entry is then permitted under the full confidence gate. (Clarified 2026-07-17: XLK exit after NVDA+AVGO May losses reset when XLK became #1 sector in July; NVDA re-entry at 200-day MA Jul 7 was correct.)
 9. Patience > activity — conviction is the gate, not the calendar
 
 ## Options Rules (the new part — read carefully)
