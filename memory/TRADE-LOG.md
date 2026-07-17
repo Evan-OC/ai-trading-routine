@@ -109,3 +109,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 17 — EOD Snapshot (Day 49, Friday)
+**Portfolio:** $95,395 | **Cash:** $76,572 (80.3%) | **Day P&L:** −$1,101 (−1.14%) | **Phase P&L:** −$4,605 (−4.60%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| ETN | 46 (sold) | $417.77 | $382.44 | −3.49% | −$1,625 realized | — |
+| NVDA | 93 | $191.90 | $202.40 | −2.41% | +$977 (+5.47%) | $192.43 |
+
+**Notes:** ETN manually cut at market open ($382.44) after gapping below the −7% cut level ($388.53 = entry $417.77 × 0.93); ETN trailing stop (HWM $419, stop $377.10) was canceled and market sell placed at 9:38 AM ET. ETN recovered intraday to ~$400 post-exit — rules followed correctly regardless. Realized loss: −$1,625 (−8.46%) on 11-day hold (bought Jul 6 @ $417.77). NVDA declined −2.41% amid broad semiconductor selloff driven by AI-capex concern (chipmakers moving toward bear-market territory; S&P 500 −1.01% on the day). NVDA trailing stop at $192.43 (HWM $213.81, 10% trail) intact with ~5% cushion from $202.40 close. Portfolio 80.3% cash, NVDA 19.7% of equity by market value. Phase P&L: −$4,605 (−4.60%) vs SPY ~+1.6% since launch. Trades today: 1 (ETN sell). Trades this week (Mon–Fri): 1. Weekend watch: monitor semiconductor sector and AI-capex narrative; if NVDA stays above stop on Monday open, hold; if chipmaker selloff deepens, be ready to cut at −7% from entry ($178.47 hard floor). Look for new high-conviction XLI/XLP entry with named catalyst once NVDA picture clarifies.
