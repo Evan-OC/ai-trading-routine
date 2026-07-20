@@ -109,3 +109,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 20 — EOD Snapshot (Day 49, Monday)
+**Portfolio:** $95,413 | **Cash:** $76,572 (80.3%) | **Day P&L:** −$20 (−0.02%) | **Phase P&L:** −$4,587 (−4.59%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 93 | $191.90 | $202.59 | −0.11% | +$994 (+5.57%) | $192.43 trailing (HWM $213.81) |
+
+**Notes:** Quiet Monday; no trades today or this week so far. S&P 500 gained +0.27% while our portfolio slipped −0.02% (−$20) entirely from NVDA's minor intraday pullback. NVDA at $202.59, up +5.57% from $191.90 entry; trailing stop at $192.43 (10% below HWM $213.81) — position is break-even protected (stop is above entry). Cash at 80.3% — watching for second high-conviction entry. NVDA earnings Aug 26 (37 days away). Phase P&L −4.59% since launch (May 7) vs S&P 500 +1.46%; behind by 6.05 percentage points.
