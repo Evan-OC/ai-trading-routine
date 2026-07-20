@@ -858,3 +858,96 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-20 — Pre-Market Research (Day ~54, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,880.78 |
+| Cash | $76,572.12 (79.9%) |
+| Buying Power | $360,352.73 (4× paper margin) |
+| Open Positions | 1 — NVDA (93 shares @ $191.90 avg, current ~$207.63, unrealized +$1,456 / +8.16%) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC (HWM $213.81, stop $192.43) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$447.33 (+0.47%) vs last equity $95,433.45 (Jul 17 close).
+Phase P&L since launch (May 7, 2026): −$4,119 (−4.12%).
+SPY intraday: +0.67% (from $743.28 Jul 17 close to $748.28 current). We lagged by 0.20 pts ⚠️
+SPY since launch: +2.29% (May 7 anchor ~$731.50). We trail SPY by 6.41 pts since launch ⚠️
+
+**NOTE — Backfill:** RESEARCH-LOG and TRADE-LOG have a gap from Jul 8 through Jul 19 (no pre-market entries recorded). Key events during the gap: NVDA was bought Jul 7 (93 shares @ $191.90); ETN was sold Jul 17 (46 shares @ $382.44, realized loss −$1,625). Both entries backfilled in TRADE-LOG.
+
+### Market Context
+- **WTI / Brent:** WTI ~$83–84/bbl; Brent ~$88/bbl — briefly touched $90/bbl overnight on US-Iran war escalation (Iran intercepted 4 Hormuz vessels, 9th consecutive day of US strikes); pulling back from the spike as markets digest the news ([Fortune](https://fortune.com/article/price-of-oil-07-20-2026/), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-20-2026))
+- **S&P 500:** +0.5% post-open, recovering from Friday −1.01%; Nasdaq +0.8% (chip bounce); Dow +0.3% ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-july-20-dow-sp-500-nasdaq-111429441.html))
+- **VIX:** ~15 — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **Today's catalysts:**
+  1. **AMD +4.5% pre-market** — Microsoft Helios AI systems deal (AMD confirmed as chip supplier); specific named catalyst; chip stocks broadly bouncing after last week's sector rotation sell-off
+  2. **US-Iran military escalation** — 9th consecutive day of US airstrikes; Iran intercepting Hormuz vessels; ceasefire declared collapsed; oil spiked to $90 overnight; defense spending narrative strong (LMT, NOC, RTX in focus)
+  3. **Heavy earnings week: GOOG + TSLA (Wed Jul 22), INTC (Thu Jul 23), LMT (this week)** — AI monetization thesis will be tested; sector binary risk for XLK names
+  4. **FOMC July meeting (this week):** ~76-82% probability of hold; Kevin Warsh data-dependent; Fed funds 3.50–3.75% unchanged
+  5. **Weak June NFP (57k vs 113k est)** — labor market softening; limits Fed's room to hike; mild equity tailwind
+- **Earnings today (Jul 20):** No major macro-relevant reports before open
+- **Economic calendar:** FOMC rate decision expected this week (hold); no CPI/PPI this week
+- **Sector momentum (as of Jul 20):**
+  - Leading: XLK Technology (+33% YTD) — chip rebound today; AMD, NVDA bouncing ✅
+  - Solid: XLI Industrials (+20% YTD) — defense bid on Iran escalation ✅
+  - Underperforming: XLP Consumer Staples, XLB Materials, XLC Communications
+  - Mixed: XLE Energy — oil elevated ($83–84) but XLE momentum uncertain vs May peak
+
+### NVDA Position Review (existing hold)
+- 93 shares @ $191.90 avg entry (bought Jul 7, 2026)
+- Current: $207.63 → unrealized +$1,456 (+8.16%)
+- Trailing stop: 10% GTC | HWM $213.81 | stop $192.43
+- −7% manual cut level: $178.47 — well below stop; no action needed
+- Stop tighten thresholds: +15% from entry = $220.69 (→ 7%); +20% = $230.28 (→ 5%) — neither reached
+- Trend: pullback_in_uptrend (below MA50 $209.89, above MA200 $192.49); RSI 52.3 (bullish_momentum)
+- Next earnings: NVDA Q2 FY27 est. late August 2026 — well outside 5-day pre-earnings window ✅
+- Action: **HOLD**. No stop adjustment needed. Thesis intact.
+- Risk: GOOG/TSLA earnings Wed — if GOOG misses on AI monetization, XLK could sell off and NVDA could test stop at $192.43
+
+### Trade Ideas
+
+1. **AMD — XLK Technology / Microsoft Helios AI deal [WATCH — DO NOT CHASE GAP]**
+   - Catalyst: Microsoft Helios AI systems deal (AMD confirmed supplier) — specific, named ✓ ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-20-2026))
+   - Sector: XLK Technology LEADING (+33% YTD) ✓
+   - Problem: +4.5% gap open today → do not chase gaps per strategy rules; wait for VWAP pullback
+   - Next earnings: Likely early August (Q2; Q1 reported April 29) — confirm before entering options
+   - Gate: Catalyst ✓ | Sector ✓ | Entry discipline FAIL (gap-up) | R:R: TBD at pullback level
+   - Action: **WATCH** — best new setup on board but gap-up disqualifies today; reassess if pulls back toward prior close
+
+2. **LMT (Lockheed Martin) — XLI Industrials / US-Iran escalation [WATCH — EARNINGS RISK]**
+   - Catalyst: 9th consecutive day of US strikes; Iran intercepting Hormuz vessels; defense spending accelerating ✓ ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-20-2026))
+   - Sector: XLI Industrials LEADING (+20% YTD) ✓
+   - Earnings: LMT may report Q2 this week (historically mid-to-late July) — confirm date before entry; stock pre-earnings gap risk; options forbidden if within 5-day window
+   - Action: **WATCH** — strong thesis + right sector; blocked by potential imminent earnings; confirm date and reassess Tuesday
+
+3. **GOOG (Alphabet) — XLK Technology / Q2 AI monetization [AVOID — PRE-EARNINGS]**
+   - Catalyst: Reports Wednesday July 22; 20%+ EPS/rev growth expected; AI monetization thesis
+   - Options: FORBIDDEN (within 5-day pre-earnings window — today is 2 trading days before)
+   - Stock: Not rule-forbidden but binary pre-earnings risk; concentration risk alongside NVDA
+   - Action: **PASS today** — reassess post-earnings Wednesday; strong beat could re-rate XLK and improve NVDA exit or entry conditions
+
+### Risk Factors
+- **GOOG + TSLA Wednesday earnings (Jul 22)** — binary XLK sector events; NVDA currently held in XLK; adding more XLK names pre-earnings creates concentrated downside risk
+- **NVDA stop proximity** — if GOOG/TSLA disappoint and XLK sells off, NVDA could drop from $207 toward stop at $192.43 (−7.3% drop would fire stop)
+- **AMD gap disqualifies entry** — +4.5% gap; chasing is disciplined against; wait for pullback
+- **LMT earnings timing uncertainty** — could be reporting as soon as Tuesday; stock cannot be initiated without knowing date
+- **US-Iran binary** — Iran ceasefire may revive or collapse further; oil at $83–84 could spike to $90+ on full Hormuz blockade, rotating market away from tech
+- **VIX ~15 (low)** — complacency; geopolitical escalation could spike vol sharply if Iran response intensifies
+- **Week macro-heavy** — GOOG, TSLA, INTC, LMT, FOMC all in 5 days; hold dry powder for post-print clarity
+
+### Decision
+**HOLD — No new positions today.**
+- **NVDA:** Hold. Trailing stop valid at $192.43. No adjustment (below +15% tighten threshold). Monitor GOOG Wed as binary risk.
+- **AMD:** Strongest new setup (named catalyst + leading sector) but +4.5% gap-up today disqualifies entry; reassess on pullback to prior close range
+- **LMT:** Compelling thesis but earnings date uncertain; confirm and reassess Tuesday
+- **GOOG:** Options forbidden, stock binary pre-earnings; pass until post-Wednesday print
+- **Cash:** 79.9% preserved through heavy earnings week — correct positioning; deploy post-GOOG/TSLA clarity
+- **Weekly trade count:** 0 trades this week (new week, max 3 per rules)
+
+---

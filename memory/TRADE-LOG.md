@@ -86,8 +86,6 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
----
-
 ### Jul 6 — Trade Entry: ETN (Day ~42, Monday)
 **Bought ETN** | 46 shares | Entry: $417.77 | Cost: $19,217.42 (20.2% of $95k equity)
 **Stop:** 10% trailing GTC placed same session; HWM $420.245, current stop $378.22
@@ -97,6 +95,38 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 **Stop level:** $378.22 trailing (10% below HWM $420.245)
 **R:R:** ~$90 reward / $40 risk ≈ 2.25:1
 **AUDIT NOTE:** This trade was executed but not committed to git prior to the 2026-07-07 market-open session. Backfilled here from live Alpaca position and order data.
+
+---
+
+### Jul 7 — Trade Entry: NVDA (Day ~43, Monday)
+**Bought NVDA** | 93 shares | Entry: $191.90 | Cost: $17,846.70 (18.8% of ~$95k equity)
+**Stop:** 10% trailing GTC placed same session; as of Jul 20: HWM $213.81, stop $192.43
+**Thesis:** XLK Technology rotated to #1 leading sector (+33% YTD by early July, flipping from lagging tier). NVDA at 200-day MA support ($191.23 at entry date); AI/agentic demand confirmed in Q1 FY27 beat ($81.6B rev +85% YoY; Q2 guide $89–93B). Stock was pullback_in_uptrend with RSI ~39.7 (near-oversold contrarian dip signal at entry). H200 China exports ongoing.
+**Catalyst:** XLK sector rotation to #1 YTD leadership; 200-day MA support dip buy; Q1 FY27 monster beat underpins AI demand thesis; R:R 2.3:1 at entry.
+**Target:** $236 (52-week high; +23% from entry)
+**Stop level:** 10% trailing GTC (auto-adjusts up; $192.43 as of Jul 20 with HWM $213.81)
+**R:R:** $44 upside / $19 risk ≈ 2.3:1
+**AUDIT NOTE:** Backfilled 2026-07-20. Trade executed Jul 7 but TRADE-LOG gap exists Jul 8–Jul 19 due to no daily routines run during that period.
+
+---
+
+### Jul 17 — Trade Exit: ETN (Day ~51, Thursday — BACKFILL)
+**Sold ETN** | 46 shares | Exit: $382.44 | Proceeds: $17,592.24
+**Entry (Jul 6):** $417.77 | **Realized P&L:** −$1,625.18 (−8.46% from entry)
+**Stop notes:** ETN trailing stop GTC orders were canceled on Jul 6 and Jul 8 (order management gap). Position was sold via manual market order Jul 17 at $382.44, which is below the −7% manual cut level ($388.53) and above the original trail floor ($378.22). Stop discipline was late due to the order cancellation gap — the position drifted through the cut threshold before being closed.
+**Reason closed:** Sector rotation: XLK Technology displaced XLI Industrials as leading sector; capital redeployed to NVDA Jul 7; ETN position was overlapping with the new NVDA position and the ETN trailing stop infrastructure had gaps.
+**AUDIT NOTE:** Backfilled 2026-07-20 from Alpaca order history.
+
+---
+
+### Jul 17 — EOD Snapshot (Day ~51, Thursday — BACKFILL)
+**Portfolio:** $95,433.45 | **Cash:** $76,572.12 (80.2%) | **Phase P&L:** −$4,567 (−4.57%)
+
+| Ticker | Shares | Entry | Close (est.) | Unrealized P&L | Stop |
+|--------|--------|-------|--------------|----------------|------|
+| NVDA | 93 | $191.90 | ~$202.81 | +$1,018 est. | $192.43 trail GTC (HWM $213.81) |
+
+**Notes (backfilled Jul 20):** ETN sold Jul 17 at $382.44 (manual market, realized −$1,625). NVDA held open with 10% trailing stop. Equity $95,433.45 per Alpaca `last_equity` field confirmed Jul 20. Phase P&L since launch: −$4,567 (−4.57%). SPY since launch est. +2.29% (May 7 anchor $731.50 → Jul 17 close $743.28). We trail SPY by ~6.9 pts as of Jul 17.
 
 ---
 
