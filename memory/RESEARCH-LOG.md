@@ -858,3 +858,62 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-20 — Pre-market Research (Day ~52, Monday)
+
+### Account
+- Equity: $95,687.34 | Cash: $76,572.12 (80.0% of portfolio) | Buying Power: $359,811.10
+- Open positions: 1 (NVDA — 93 shares @ $191.90 avg entry, current $205.54 premarket, unrealized +$1,268.52 / +7.11%)
+- Open orders: 1 (NVDA 10% trailing stop GTC; HWM $213.81, current stop $192.43)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Phase P&L since launch (May 7): −$4,312.66 (−4.31%)
+- Note: TRADE-LOG not current in this clone; NVDA position confirmed live via Alpaca API (ETN exited between Jul 7–Jul 20; NVDA entered ~$191.90)
+
+### Market Context
+- **Oil (WTI/Brent):** WTI $83–84, Brent ~$88; +14% this week on resumed US-Iran military escalation; Strait of Hormuz supply disruption fears. Range today: WTI $82.93–$84.59.
+- **S&P 500 futures (premarket):** +0.5%; Nasdaq-100 +1.0%; Dow +0.4%. Risk-on tone as Trump comments ("Iran very badly damaged") imply possible de-escalation.
+- **VIX:** ~18.77 (Jul 17 close); elevated but under 25 threshold — all strategy rules active. Watch for upward drift if escalation resumes.
+- **Earnings this week:** Heavy calendar. Jul 21: NOC, HAL, GM, 3M, Danaher (pre-open). Jul 22: Alphabet (GOOGL), Tesla, Intel. Jul 23: RTX (pre-open). Key: GOOGL AI capex guidance critical for AI trade.
+- **FOMC:** July 29 meeting (next week) — rate hike still possible. No economic data this week.
+- **Sector momentum YTD (2026):** XLK +33% (leading), XLE +21% (oil surge this week), XLI +20%.
+
+### NVDA Position Review (existing hold)
+- 93 shares @ $191.90 entry; premarket $205.54 (+7.11% unrealized); cost basis $17,846.70 (18.65% of portfolio ✅ under 20% cap)
+- Signals: trend=pullback_in_uptrend (below MA50 $209.89, above MA200 $192.39); RSI 48.2 (neutral)
+- Trailing stop: HWM $213.81, stop $192.43 (10% trail) — no adjustment needed
+- Next earnings: Aug 26, 2026 (after close) — 37 days away; no pre-earnings restriction
+- Risks: SOX semiconductor index in bear market (−20% from highs); Chinese DeepSeek building own AI chip; US-Iran oil spike may pressure tech multiples via inflation fears
+- Thesis intact: AI data-center infrastructure demand; FY26 revenue $215.94B (+65% YoY); Rubin GPU architecture ahead of schedule; Japan AI partnerships (Noetra Vera Rubin AI factory)
+- Action: HOLD. Stop at $192.43 functioning correctly. No add to position at current levels.
+
+### Trade Ideas
+1. **NVDA — HOLD** (existing position; see above)
+2. **CVX (Chevron) — WATCH / NO ENTRY TODAY**
+   - Catalyst: US-Iran escalation driving WTI +14% to $83-84; direct oil producer beneficiary
+   - Signals: trend=strong_uptrend; MA50 $181.86, MA200 $173.43; price $187.35 above both; RSI 63.7 (bullish_momentum); 52-week range 59.9% (mid); ATR $3.79 (2.02%)
+   - Next earnings: July 31, 2026 (before open) — 11 days away; event risk approaches hold window
+   - R:R fails gate at current levels: with 10% stop ($168.62), target 52-week high $214.65 = +14.6% reward / 10% risk = 1.46:1 — below 2:1 minimum requirement
+   - Volume: 0.60× normal (below-normal) — weaker conviction signal
+   - Watch level: pullback to $165–175 (near MA200 $173.43) improves R:R to ≥2:1
+   - Action: NO ENTRY TODAY. Flag for watchlist.
+3. **RTX (Raytheon) — POST-EARNINGS WATCH**
+   - Catalyst: Q2 2026 earnings July 23 (before open); air-defense / missile demand from Iran conflict; defense backlog
+   - DO NOT buy ahead of earnings (3 trading days out; gap risk; within 5-day pre-earnings window for options)
+   - Watch for post-announcement reaction Thursday July 24; clean entry if beat on defense spend
+
+### Risk Factors
+- **Earnings gap risk all week:** NOC, RTX, GOOGL, Tesla, Intel — any miss = sector-wide gap risk. Stay in cash for non-NVDA holdings.
+- **FOMC July 29:** Rate hike on the table (9 officials projected hike). Market may de-risk into meeting.
+- **US-Iran volatility:** Oil +14% this week; ceasefire announcement could snap energy back and boost tech; escalation could spike VIX above 25 (triggers stop tighten to 7% on all stocks).
+- **NVDA SOX bear market:** If SOX continues declining, NVDA could test $192.43 stop. 200d MA ($192.39) ≈ stop level — critical support confluence.
+- **VIX ~18.8:** Elevated. Under 25 but watch.
+
+### Decision
+**HOLD — no new positions today.**
+- NVDA: hold; thesis intact; stop at $192.43.
+- CVX: fails 2:1 R:R gate at current levels.
+- RTX: 3 days from earnings — no entry.
+- Patience > activity. Earnings week + FOMC approaching = heightened gap risk.
