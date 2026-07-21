@@ -858,3 +858,80 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-21 — Pre-market Research (Day ~55, Tuesday)
+
+### Account
+- Equity: $95,712.96 | Cash: $76,572.12 (80.0%) | Buying Power: $359,882.84
+- Open positions: 1 (NVDA — 93 shares, avg entry $191.90, current ~$205.82, unrealized +$1,294.14 / +7.25%)
+- Open orders: 1 (NVDA 10% trailing stop GTC — HWM $213.81, stop $192.429)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: ETN position (bought July 6) is no longer in account — stopped out at trailing stop between July 7–21. Exact fill date/price not confirmed from this session; backfill needed.
+
+### Market Context
+- WTI: $82.43/bbl | Brent: ~$89.93/bbl — recovering from Q2 lows; Iran peace-deal progress capping upside
+- S&P 500 futures: +0.45–0.50% (risk-on; chip stocks leading; Iran ceasefire signal boosting equities)
+- VIX: 18.65 (July 20 close) — normal range (15–20); no VIX overrides triggered; all strategy rules active
+- FOMC: July 28–29 next week; 79.5% odds of no change at 3.50–3.75%; rate hold priced in. No CPI/PPI/jobs today.
+- Economic release today: Existing Home Sales (June) 4.09M (-2.4% MoM), median price $440,600.
+- Earnings BMO: GM, 3M, Halliburton (EPS beat: $0.55 vs $0.54 est, rev $5.7B), Northrop Grumman, Novartis, Charles Schwab, Danaher, D.R. Horton
+- Earnings AMC: Capital One (missed — EPS $4.42 vs $4.50 est; rev $15.23B vs $15.35B est, +52.3% YoY boosted by Discover acquisition)
+
+### Sector Momentum (June 26 → July 20, last ~25 sessions)
+- XLE Energy:      +7.6%  — bouncing_off_lows; WTI recovery; not yet sustained uptrend
+- XLF Financials:  +4.7%  — strong_uptrend; RSI bullish_momentum; JPM/GS record Q2; SpaceX IPO fees
+- S&P 500 (SPY):   +1.8%  — benchmark
+- XLP Staples:     +0.2%  — strong_uptrend; RSI bullish_momentum; defensive rotation
+- XLI Industrials: -1.7%  — strong_uptrend (long-term MA); recent pullback; HON/CAT in XLI
+- XLK Technology:  -2.8%  — downtrend; AI capex ROI doubts; NVDA outperforming sector
+
+### NVDA Position Review (existing hold)
+- 93 shares @ $191.90 avg entry; cost basis $17,846.70 (18.6% of equity ✅)
+- Current: ~$205.82 (+7.25%); trailing stop HWM $213.81, stop $192.429 (~breakeven on entry)
+- Trend: pullback_in_uptrend — below MA50 ($209.81), above MA200 ($192.47)
+- RSI: 48.7 — neutral; no extreme readings
+- Sector XLK: DOWNTREND ⚠️ — stock-specific thesis outweighs sector drag
+- Thesis intact: AI GPU dominance; US resumed H20 chip exports to China (key market reopened); Nvidia denied Kyber NVL144 delay; Goldman calls 21.7x "compelling"; Deutsche Bank PT $220; analyst avg PT $302.31
+- Next earnings: August 26, 2026 (~36 days) — no pre-earnings restriction yet; no options premium restriction
+- Stop tighten thresholds: +15% = $220.69 (trail → 7%); +20% = $230.28 (trail → 5%); at +7.25% today, no adjustment needed
+- Volume: 0.75x normal (prior: 3.55M vs avg 4.73M) — below-normal conviction
+- Action: HOLD. Trailing stop is active protection. Thesis intact.
+
+### Trade Ideas
+
+1. **HON (Honeywell) — WATCH / post-earnings setup**
+   - Catalyst: Q2 2026 earnings July 23 BMO; consensus EPS $1.81. If beats, post-earnings reaction is the entry.
+   - Signals: trend=strong_uptrend; MA50 $223.67, MA200 $217.33; price $226.20 above both; RSI 51.8 (bullish_momentum); 52w $186.80–$252.00, range_pct 60.4%; ATR $6.89 (3.04%)
+   - Volume: 0.46x yesterday (93.1K vs avg 202.9K) — very light; pre-earnings caution
+   - Next earnings: July 23, 2026 (2 days) — IN pre-earnings window; NO options premium buying
+   - Entry: WAIT. If beats, buy pullback to $215–220 post-earnings
+   - Stop: 10% trailing (~$194–198 from $215–220 entry)
+   - Target: $252 (52w high) from $220 entry → R:R = (252–220)/(220–198) = 32/22 = 1.45:1 — FAILS 2:1 gate
+   - Decision: WATCH. Do not enter before earnings. Re-evaluate Thursday post-earnings reaction. R:R needs better entry price.
+
+2. **CAT (Caterpillar) — WATCH / oversold bounce candidate**
+   - Catalyst: None specific today. Near-oversold RSI (37.9) in XLI sector; potential technical bounce.
+   - Signals: trend=pullback_in_uptrend; MA50 $927.73, MA200 $721.98; price $864 (below 50MA); RSI 37.9; 52w $406.03–$1,073.46, range_pct 68.6%; ATR $40.98 (4.74%)
+   - Volume: 0.75x yesterday (104.5K vs avg 139.7K) — below normal
+   - Next earnings: August 4, 2026 (14 days)
+   - Entry: Needs specific catalyst AND 50MA reclaim above ~$928
+   - Stop: 10% trail from entry (~$835 from $928 entry)
+   - Target: $1,050 from $928 entry → R:R = (1050–928)/(928–835) = 122/93 = 1.31:1 — FAILS 2:1 gate
+   - Decision: WATCH. Confidence gate fails — no catalyst, R:R below 2:1, below 50MA. Pass today.
+
+### Risk Factors
+- FOMC July 28–29: Rate hold expected but any hawkish surprise reprices growth stocks; NVDA most exposed. Keep ≥60% cash.
+- NVDA sector drag: XLK downtrend; stock outperforming on AI thesis but stop at $192.429 could be tested on broad tech selloff.
+- COF AMC earnings miss today: may pressure XLF names tomorrow; XLF watchlist stays on hold.
+- Iran peace deal uncertainty: if deal collapses, oil surges → industrial margin pressure, no benefit to our book.
+- Post-holiday thin volume (July 4 was recent): light conditions can amplify moves both ways.
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: hold; thesis intact; stop active at $192.429
+- HON: watch; review Thursday post-earnings
+- CAT: watch; no catalyst; fails 2:1 R:R gate
+- 80% cash heading into FOMC week is correct posture; patience > activity
