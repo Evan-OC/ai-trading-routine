@@ -858,3 +858,82 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-21 — Market-Open Research (Day ~57, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $95,814.75 (LIVE) |
+| Cash | $76,572.12 (79.9% of portfolio) |
+| Buying Power | $360,167.84 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (93 shares, avg entry $191.90) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC (HWM $213.81, stop $192.43) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$337.59 (+0.35%) vs yesterday close $95,477.16
+Phase P&L since launch (May 7, 2026): −$4,185.25 (−4.19%)
+SPY intraday: +0.47% (prior close $742.15 → current $745.61)
+SPY since launch (May 7 ~$731.50 anchor): +1.93%
+We lag SPY by 6.12 points since launch.
+
+### NVDA Position Review
+- 93 shares @ $191.90 avg entry | Current $206.89 | Unrealized +$1,394 (+7.81%)
+- Trend: pullback_in_uptrend (below MA50 $209.71, above MA200 $192.57)
+- RSI: 51.8 (bullish_momentum) | ATR: $7.14 (3.45%)
+- Trailing stop: HWM $213.81 → stop $192.43 (10% below HWM) ✅
+- Stop-tighten threshold (−7% at +15%): entry $191.90 × 1.15 = $220.69 — not reached yet
+- Next earnings: August 26, 2026 (Q2 FY27, AC) — 36 days out; options still permitted today
+- Action: HOLD. No stop adjustment needed. Thesis intact.
+
+### Market Context
+- **VIX:** 18.65 (−0.64% from prior close 18.77) — moderate, trending lower; below 25 threshold; all rules normal ✅
+- **S&P 500 / Nasdaq futures:** Nasdaq 100 +1.33-1.49%, S&P +0.45-1.28% — risk-on. 95% Polymarket implied probability of up open.
+- **Drivers:** (1) Iran ceasefire mediation (10-day proposal) reducing geopolitical risk premium; (2) NVDA disclosed 9.3% passive stake in Nebius Group (NBIS) → broad AI/chip sympathy rally; (3) Strong earnings: GM beat ($3.57 vs $3.19 est), 3M beat ($2.40 vs $2.27 est, raised FY guide); (4) TSMC 10% chipmaking price hike signal — bullish demand read; (5) Memory chip rebound (SNDK, WDC, MU) snapping 3-day Korean pension selloff
+- **WTI / Brent:** ~$76 WTI / ~$80 Brent — pulling back on ceasefire talk; Iran conflict (Hormuz) still active but fear premium deflating
+- **Powell testimony (9:30 AM ET):** Fed Chair testifying before Senate Banking Committee — primary macro risk; tone on rate path critical given sticky CPI context; hawkish surprise could pressure equities
+- **Earnings today pre-open:** GM (beat), 3M/MMM (beat, +5.8% PM), Novartis
+- **Economic calendar:** Initial claims (8:30 ET), Philly Fed Manufacturing, June Industrial Production (9:15 ET)
+
+### Sector Momentum (July 2026)
+- **YTD leaders:** XLK (Technology) +33%, XLE (Energy) +21%, XLI (Industrials) +20%
+- **Near-term rotation leaders (improving momentum):** XLP (Consumer Staples), XLI (Industrials), XLB (Materials), XLE (Energy)
+- **Near-term lagging (decelerating momentum):** XLK (Technology), XLC, XLY, XLF
+- Note: XLK leads YTD but is in the "lagging quadrant" on relative rotation — NVDA holding is fine (existing position); new XLK entries need extra scrutiny
+
+### Trade Ideas Evaluated
+
+1. **MMM (3M) — XLI Industrials / Q2 Earnings Beat [EVALUATED — SKIPPED]**
+   - Catalyst: Q2 EPS $2.40 vs $2.27 est (+5.7% surprise); organic growth +5.4% YoY; FY guide raised to $8.80-$8.95 (from $8.50-$8.70) ✓
+   - Sector: XLI (Industrials) ✅ (leading near-term and YTD +20%)
+   - Signals: price $171.85; trend=recovering; RSI=69.8 (approaching overbought ⚠️); 52-week range 85.5% (near 1-year high, $177.35 ceiling ⚠️)
+   - R:R calculation: Entry ~$172.50 (ask); 10% stop = $155.25 risk floor; target for 2:1 = $207+ (>20% above current, well above 52-week high) — **FAILS R:R gate** ❌
+   - Volume: prior session 1.49× avg (elevated) but early today only 0.40× normal (light)
+   - **Decision: SKIP** — R:R < 2:1 given proximity to 52-week high; RSI 69.8 near overbought; not enough room to run for a valid entry
+
+2. **NVDA add — Existing position at 20% cap [NOT EVALUATED]**
+   - NVDA cost basis: $17,846.70 / equity $95,814.75 = 18.6%; market value $19,242 = 20.1% ← at cap
+   - Position size rule forbids adding: would push above 20% limit ❌
+
+### Risk Factors
+- **Powell testimony (9:30 AM ET):** Hawkish surprise → broad sell-off; VIX spike; NVDA and all risk assets at risk
+- **Iran ceasefire binary:** If deal collapses, oil spikes and risk-off resumes
+- **NVDA at pullback_in_uptrend:** Below MA50; chip rally today could restore momentum or fail and press lower toward stop $192.43
+- **XLK near-term lagging:** Sector rotation headwind for tech, partially offset by today's AI/chip sympathy bid
+
+### Next Earnings (NVDA — key)
+- NVDA Q2 FY27: **August 26, 2026 (AC)** — 36 days out
+- Options 5-day pre-earnings window starts **August 19, 2026** — still clear for options through then
+- Q2 FY27 Street consensus: EPS $2.12, Revenue $93.5B (above NVDA's own $91B midpoint guide)
+
+### Decision
+**HOLD** — No new positions at market-open.
+- MMM fails R:R gate (near 52-week high, RSI 69.8); SKIP
+- NVDA at position cap — no add
+- Other gapping names (NBIS, TSM, MU, SNDK): chasing gap opens at open violates discipline; no prior research to support conviction entry
+- Powell at 9:30 ET is the day's primary risk; initiating new positions into that binary is imprudent
+- NVDA thesis intact; stop functioning; hold with 79.9% cash as dry powder
+- Watch for: post-Powell clarity; MMM pullback to ~$158-162 (50-day MA) for re-evaluation with better R:R; XLB opportunities (FCX, Newmont) if sector data strengthens
