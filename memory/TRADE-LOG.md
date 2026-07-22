@@ -109,3 +109,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 22 — EOD Snapshot (Day ~54, Wednesday)
+**Portfolio:** $96,350 | **Cash:** $76,572 (79.5%) | **Day P&L:** +$499 (+0.52%) | **Phase P&L:** −$3,651 (−3.65%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 93 | $191.90 | $212.66 | +2.59% | +$1,931 (+10.8%) | $192.95 (10% trail, HWM $214.39) |
+
+**Notes:** NVDA rose +2.59% on above-normal volume (1.28× avg, 5.8M shares). Portfolio gained +$499 (+0.52%) on the day; S&P 500 +0.89%, so we lagged by 0.37 pts (heavy cash drag — 79.5% cash uninvested). Phase P&L since launch −$3,651 (−3.65%) vs SPY +2.18% since May 7. No trades today; no trades this week (Mon–Wed). AUDIT NOTE: ETN position (bought Jul 6, Day ~42) was replaced by NVDA 93 shares @ $191.90 — transition undocumented in TRADE-LOG due to logging gap Jul 7–Jul 21. NVDA next earnings Aug 26 (35 days; no pre-earnings restriction yet). Trailing stop: $192.95 (10% trailing, HWM $214.39). Trend: strong_uptrend — price $212.66 above MA50 $209.66 and MA200 $192.69. RSI 56.2 — healthy momentum. Hold.
