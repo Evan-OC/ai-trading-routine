@@ -858,3 +858,87 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-22 — Pre-market Research (Market-Open Inline)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $95,782.20 |
+| Cash | $76,572.12 (80.0% of portfolio) |
+| Buying Power | $360,076.70 (4× margin) |
+| Daytrade Count | Unknown (API not returning field) |
+| Open Positions | 1 — NVDA (93 shares) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC |
+| API Status | LIVE ✅ |
+
+Day/Intraday P&L: −$67.89 (−0.07%) vs last equity $95,850.09.
+Phase P&L since launch (May 7, 2026): −$4,217.80 (−4.22%).
+SPY today (partial): $747.34; prior close $748.155 → SPY intraday −0.11%.
+SPY since launch (May 7 baseline ~$731.50): +2.17%.
+We trail SPY by 6.39 points since launch.
+
+### NVDA Position Review (held)
+- 93 shares @ $191.90 avg entry | Current $206.82 | Unrealized +$1,367 (+7.66%)
+- Trailing stop GTC: HWM $213.81 → stop $192.43 (10% below HWM, active)
+- Intraday: −0.33% (Nasdaq futures down, chip stocks cooling)
+- Trend: pullback_in_uptrend (below 50d MA $209.55, above 200d MA $192.66)
+- RSI 51.8 — bullish_momentum
+- Next earnings: **August 26, 2026** (35 days; pre-earnings window starts Aug 21)
+- Stop-tighten thresholds: 7% at +15% ($220.69); 5% at +20% ($230.28) — not reached yet
+- Kyber NVL144 delay rumor DENIED by NVIDIA; Goldman: "compelling at 21.7x fwd P/E"
+- KeyBanc PT raised $190 → $215; avg Wall Street PT $302.73 (68 analysts)
+- Action: HOLD. Thesis intact. Do not adjust stop.
+
+### Market Context
+- **WTI / Brent:** WTI ~$82–84/bbl; Brent ~$95.47 — Iran war Day 10 (US on 10th consecutive day of strikes); tanker struck near Hormuz; Dallas Fed calls it "largest geopolitical oil supply disruption in history." Oil recovery from July lows ($69). ([Fortune](https://fortune.com/article/price-of-oil-07-22-2026/), [Dallas Fed](https://www.dallasfed.org/~/media/documents/research/papers/2026/wp2609.pdf))
+- **S&P 500 / Futures:** S&P +0.89% yesterday (7,509.20 close); futures −0.3% today. Nasdaq futures −1.26% — chip stocks cooling. Dow futures −0.1%. ([Benzinga](https://www.benzinga.com/markets/equities/26/07/60600025/stock-market-today-sp-500-nasdaq-100-futures-fall-as-chip-stocks-cool-down-and-tesla-alphabet-gear-up-for-earnings-super-micro-adtran-capital-one-in-focus))
+- **VIX:** 18.65 (July 21 close) — below 25 threshold; options sleeve technically permitted; options actively discouraged given FOMC risk. ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/))
+- **FOMC July 28–29 (6 days away):** Rate hike is LIVE. BofA projects 3 additional 25bps hikes (Sep, Oct, Dec). PCE 3.6%, Core PCE 3.3%. Fed has "completely flipped" focus to inflation under Chair Warsh. Binary risk event. ([Intellectia AI](https://intellectia.ai/blog/fed-interest-rate-decision-july-2026-analysis), [Forbes](https://www.forbes.com/sites/investor-hub/article/fed-meeting-tracker-interest-rate-strategy/))
+- **Today's catalysts:** (1) **GOOG (Alphabet) earnings AC** — $100B+ AI capex narrative test; Google Cloud +63% last quarter; (2) **TSLA (Tesla) earnings AC** — 480,126 Q2 deliveries (+13.5 GWh storage); options pricing 7.6% swing; (3) **SMCI named top mover** — AI server buildout; (4) **MU (Micron)** named key mover today.
+- **Earnings before open:** No macro-relevant BMO reports identified today.
+- **Economic calendar:** No CPI, PPI, or NFP today. FOMC July 28–29 = primary week event.
+- **Sector momentum YTD:** Leading — XLK Technology (+33%), XLE Energy (+21%), XLI Industrials (+20%); Lagging — XLP, XLRE, XLC. ([ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/))
+
+### Trade Ideas
+
+1. **MU (Micron) — XLK Technology / HBM3E AI memory demand [WATCH]**
+   - Catalyst: Named key mover July 22; HBM3E memory directly tied to NVDA Blackwell demand; XLK = #1 sector YTD (+33%); strong earnings growth trajectory
+   - Barrier: Nasdaq futures −1.26% (chip stocks cooling); no SPECIFIC named catalyst today; FOMC July 28–29 = rate hike live = binary risk in 6 days
+   - Gate check: Catalyst weak (no dated event TODAY) ✗ | Sector = XLK ✓ | IV rank unknown | FOMC risk ⚠️
+   - Action: **WATCH** — need a specific catalyst event (earnings, analyst upgrade with target, product launch) to clear gate; FOMC proximity argues against new positions this week
+
+2. **CAT (Caterpillar) — XLI Industrials / AI data center construction + mining [WATCH]**
+   - Catalyst: AI data center construction boom driving equipment demand; global mining equipment upgrade cycle on higher commodity prices; XLI +20% YTD; dual catalyst thesis
+   - Entry: Need live price and full gate check; VWAP retest post-open
+   - Gate check: Catalyst ✓ (structural) | Sector = XLI ✓ | No specific dated event today ⚠️ | FOMC risk ⚠️
+   - Action: **WATCH** — structural thesis is solid but lacks a specific dated event trigger; better post-FOMC once rate path clarity emerges
+
+3. **NVDA (existing position) — no action needed**
+   - Currently +7.66% unrealized; trailing stop active; below tightening thresholds
+   - Earnings Aug 26 = options pre-earnings window opens Aug 21 (29 days away)
+   - Action: HOLD. Let it run.
+
+### Risk Factors
+- **FOMC July 28–29 (6 days, critical):** Rate hike probability elevated; BofA sees 3 more hikes; opening new positions now creates binary policy risk inside the trade window
+- **Nasdaq −1.26% premarket:** Chip stocks specifically cooling — wrong environment to add XLK exposure
+- **GOOG + TSLA earnings AC today:** Sentiment binary; if miss, Nasdaq could gap down materially tomorrow; do not pre-position
+- **Iran escalation (Day 10):** US strikes continuing; Hormuz partial disruption ongoing; oil bid elevated
+- **NVDA drawback risk:** Price $206.82 is 7.5% below HWM $213.81; stop at $192.43; if Nasdaq selloff accelerates, could approach stop territory
+- **88% S&P earnings beat rate:** Bullish backdrop BUT futures still negative on macro headwinds (oil, FOMC)
+
+### Decision
+**HOLD** — No new positions.
+- No specific named catalyst clearing the confidence gate for any new trade today
+- Nasdaq futures −1.26% + FOMC in 6 days = wrong environment for new XLK entries
+- GOOG/TSLA earnings after close = wait for tomorrow's tape before adding risk
+- NVDA (existing): hold, thesis intact, stop active at $192.43
+- Options: No gate-clearing setup; IV rank unknown; FOMC uncertainty; VIX rising trend; PASS
+- Patience > activity. The next high-conviction window is post-FOMC (July 29–30) once rate path is clear.
+
+### Next earnings dates (key watchlist)
+- NVDA: August 26, 2026 (AC)
+- GOOG: July 22, 2026 (AC — tonight)
+- TSLA: July 22, 2026 (AC — tonight)
