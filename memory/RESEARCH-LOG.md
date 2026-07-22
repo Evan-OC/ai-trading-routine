@@ -858,3 +858,68 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-22 — Pre-market Research (Day ~57, Wednesday)
+
+### Account
+- Equity: $95,604.57 | Cash: $76,572.12 (80.1%) | Buying Power: $359,579.34
+- Open positions: 1 (NVDA — 93 shares, avg entry $191.90, current $204.65, unrealized +$1,185.75 / +6.64%)
+- Open orders: 1 (NVDA 10% trailing stop GTC at $192.43, HWM $213.81)
+- Daytrade count: 0
+- ETN: no longer held (stopped out or cut between Jul 7–21; current positions confirm only NVDA)
+
+### Market Context
+- WTI crude: $84.42/bbl — bouncing off June lows on Middle East tensions; US carried out 11th consecutive night of Iran strikes; Brent above $92 (wide spread)
+- S&P 500 futures: -0.2% to -0.33% premarket (jittery ahead of GOOG + TSLA earnings tonight)
+- VIX: 18.65 — normal; below 25 threshold; all strategy rules active
+- Big event today: GOOG (Alphabet) + TSLA (Tesla) earnings after close; FOMC July 29 (next week)
+- Earnings before open today: AT&T (T), Philip Morris (PM), GE Vernova (GEV — BEAT: rev $11.1B +22% YoY, EPS $2.47, backlog $176B, raised 2026 guidance), Moody's (MCO), others
+- Economic calendar: No major releases today; next CPI Aug 12; FOMC July 28-29
+- Sector momentum (YTD 2026): XLK Technology #1 (~+33%) | XLI Industrials outperformer | XLE Energy laggard
+- Q2 earnings season: 88% of S&P 500 reporters beating estimates — broad bullish tailwind
+- SPY: last $748.15, MA50 $744.85, MA200 $697.45 — strong_uptrend, RSI 52.4
+
+### NVDA Position Review (held since ~Jul 7, 2026)
+- 93 shares @ $191.90 avg entry | Current: $204.65 | P&L: +$1,185.75 (+6.64%)
+- Trend: pullback_in_uptrend (MA50 $209.72, MA200 $192.57 — below 50d but well above 200d)
+- RSI: 52.2 (bullish_momentum)
+- Stop: 10% trailing GTC at $192.43 (HWM $213.81) — stop is 5.97% below current; intact
+- ATR: $7.14 (3.44%) | Prior session volume: 3,037,338 vs 30d avg 4,564,918 = 0.67× (below-normal)
+- Next earnings: August 26, 2026 (35 days away) — no pre-earnings options restriction until ~Aug 19
+- Thesis intact: AI GPU market leader, H20 China export licenses restored, Kyber on schedule
+- Action: HOLD. Not at +15% threshold yet; no stop tightening needed. Position at 19.9% cap — cannot add.
+
+### Trade Ideas (Evaluated)
+
+1. **GEV (GE Vernova) — XLI, post-earnings [WATCH — DO NOT ENTER TODAY]**
+   - Catalyst: Q2 2026 earnings reported THIS MORNING — revenue $11.1B (+22% YoY BEAT), adj EBITDA $1.25B, EPS $2.47, backlog $176B, raised 2026 guidance; 20 GW gas turbine Q3 target
+   - Signals: trend=strong_uptrend (MA50 $1,036, MA200 $822); RSI 52.5 (bullish_momentum); 52w range 82.6% ($530–$1,193); ATR $58.33 (5.41%); prior session volume 0.82×
+   - Entry would be ~$1,060–1,085 at open
+   - Stop: 10% trailing = ~$970 (risk $108/share)
+   - Upside to 52w high $1,193: +10.7% → R:R at current price = 1.07:1 ❌ FAILS 2:1 gate
+   - Verdict: WATCH. Catalyst is strong. If stock breaks above $1,193 post-open with volume, R:R opens up. Revisit for entry only then.
+   - Next earnings: Q3 2026 est. Oct–Nov (just reported; no near-term earnings risk)
+
+2. **AMD (Advanced Micro Devices) — XLK, AI GPU momentum [PASS — R:R + EARNINGS RISK]**
+   - Catalyst: Microsoft Azure Helios rack partnership (announced Jul 20); YTD +150%; AI inference demand
+   - Signals: trend=strong_uptrend (MA50 $503, MA200 $300); RSI 54.8 (bullish_momentum); 52w range 90.8% ($149–$585); ATR $37.08 (6.81%); prior session volume 1.17×
+   - Entry ~$540–550; stop 10% trailing = ~$490 (risk $54/share)
+   - Upside to 52w high $584.62: +7.3% → R:R = 0.74:1 ❌ FAILS 2:1 gate
+   - Earnings: August 4, 2026 (13 days) — within 21-day time stop window; options blocked
+   - Verdict: PASS. Both R:R and earnings proximity fail. Re-evaluate after August 4 earnings clarity.
+
+### Risk Factors
+- GOOG + TSLA earnings after close today — could move XLK ±2-5%; NVDA may gap on tech sentiment
+- Oil spike to $84+ (Iran strikes): inflation narrative could weigh on rate-cut expectations; bad for growth stocks
+- FOMC July 29: one week away; no new large positions before Fed decision
+- NVDA trailing stop at $192.43 — if stock drops 5.97% from current ($204.65), stop fires; monitor if tech sells off on GOOG/TSLA earnings
+
+### Decision
+**HOLD — No new positions today.**
+- NVDA: hold; thesis intact; stop at $192.43 properly placed; position at cap, no add possible
+- GEV: WATCH; catalyst strong but R:R fails at current price vs 52w high
+- AMD: PASS; R:R fails AND earnings in 13 days
+- Cash 80.1% ($76,572) — intentional; holding through GOOG/TSLA earnings tonight and FOMC July 29
+- Options: VIX 18.65 (permissible), but no setup clears all gates; no options today
