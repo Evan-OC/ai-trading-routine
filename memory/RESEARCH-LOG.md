@@ -858,3 +858,97 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-23 — Pre-market Research (Day ~57, Thursday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,118.40 |
+| Cash | $76,572.12 (79.7%) |
+| Buying Power | $76,572.12 |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (93 shares) |
+| Open Orders | 1 — NVDA trailing stop GTC |
+| API Status | LIVE ✅ |
+
+### NVDA Position Status (existing)
+- 93 shares @ $191.90 avg entry | Current: $210.175 | Unrealized: +$1,699.58 (+9.52%)
+- Trailing stop GTC: HWM $214.39 → stop $192.951 (10% trail) ✓ correctly placed
+- −7% manual-cut trigger: $178.47 — well above stop; no action needed
+- +15% tighten trigger (trail → 7%): $220.69 — NOT yet reached ($210.175 < $220.69)
+- +20% tighten trigger (trail → 5%): $230.28 — not reached
+- Next earnings: August 26, 2026 (Q2 FY27) — 34 days away; no pre-earnings options restriction yet
+- Action: **HOLD. No stop adjustment needed.**
+
+### Market Context
+- **VIX:** ~18.65 — elevated but below 25 threshold; all strategy rules active normally; options technically permitted
+- **S&P 500:** Risk-off open ~−1.1%; GOOG and TSLA post-earnings capex concerns + Middle East escalation driving sell-off
+- **SPY:** Last close Jul 22 = $747.49 | Intraday = $741.24 (−0.84%); trend=pullback_in_uptrend, RSI 46.7 (neutral)
+- **WTI:** $88.17 (+1.54%) — Middle East conflict widening is the driver
+- **Brent:** ~$90–91 (estimated; ~$2–3 premium to WTI)
+- **10Y Treasury:** Elevated; Warsh hawkish Fed backdrop unchanged
+- **Sector momentum YTD (Benzinga Jul 20–22):**
+  - LEADING: XLB (Materials), XLP (Consumer Staples), XLI (Industrials), XLE (Energy — oil spike adding momentum today)
+  - LAGGING: XLK (Technology — rotated back to lagging after GOOG/TSLA capex drag), XLC, XLY, XLF
+  - Note: XLK was briefly #1 sector in early July; has re-entered lagging tier on tech capex concerns. Existing NVDA position held via trailing stop (no new XLK entries).
+
+### Today's Catalysts
+1. **GOOG + TSLA (reported after-close Jul 22):** Capex spending outlook disappointing; dragging Nasdaq −1.1% at open; sentiment risk for broader tech/AI narrative
+2. **Middle East widening:** WTI $88 (+1.54%); XLE bid but market risk-off overall
+3. **Earnings today BMO:** NDAQ (Financials/XLF), DOW Inc. (Materials/XLB)
+4. **No major macro data:** No Fed events, CPI, PCE, or jobs data today
+
+### NVDA Fundamental Update (since Jul 7 last research)
+- **H20 China licenses:** Washington resumed issuing licenses for H20 chip sales to China — key market re-opening (bullish, unpriced catalyst at time of entry)
+- **Kyber NVL144:** NVIDIA denied delay reports; on track (bullish)
+- **Blackwell:** Sold out through mid-2026 — supply-constrained, not demand-constrained
+- **Goldman Sachs:** Called 21.7× forward multiple "compelling" after recent pullback
+- **Agentic AI:** Agent Toolkit updated with Omniverse libraries for physical AI agents
+- **NVDA signals today:** trend=strong_uptrend, RSI 54.7 (bullish_momentum), price $210.67 above MA50 $209.48 and MA200 $192.80
+- **Next earnings: August 26, 2026** (confirmed)
+
+### Trade Ideas
+
+1. **NVDA (existing) — HOLD**
+   - Thesis intact; +9.52% unrealized; stop correctly placed at $192.95
+   - XLK back to LAGGING but existing position held on trailing stop (exit gate only, no new entry gate needed)
+   - No stop adjustment needed (not yet at +15% trigger of $220.69)
+   - Next earnings Aug 26 — 34 days away; no pre-earnings restriction yet
+
+2. **XOM (ExxonMobil) — PASS**
+   - Catalyst: WTI $88 (+1.54%), Middle East widening, XLE leading YTD
+   - **GATE FAIL:** XOM Q2 earnings expected late July (around Jul 25–28) — likely within 21-day window; binary event risk on top of already-elevated oil
+   - Market risk-off (−1.1%): chasing an oil spike in a down market is not high-conviction
+   - Action: PASS — earnings timing uncertain; market conditions unfavorable; revisit if risk-off clears and earnings date confirmed > 21 days
+
+3. **DOW Inc. (XLB) — WATCH**
+   - Catalyst: Reporting BMO today; XLB is leading sector YTD
+   - Action: WATCH — if DOW beats strongly and tape confirms post-open, assess R:R; no pre-built thesis; secondary priority only
+
+### Portfolio Scoreboard Inputs (for ClickUp if needed)
+- Portfolio value: $96,118.40
+- Yesterday equity estimate: $76,572.12 + 93 × $212.06 = $96,293.70
+- Intraday %: (96,118.40 − 96,293.70) / 96,293.70 = **−0.18%**
+- Since-launch %: (96,118.40 − 100,000) / 100,000 = **−3.88%**
+- SPY launch price (May 7): $731.50 (anchor from Jun 25 TRADE-LOG)
+- SPY current: $741.24
+- SPY intraday %: (741.24 − 747.49) / 747.49 = **−0.84%**
+- SPY since-launch %: (741.24 − 731.50) / 731.50 = **+1.33%**
+
+### Risk Factors
+- **NVDA stop vulnerability:** Stop at $192.95; if market tanks further (risk-off day), NVDA could approach stop; would result in ~+0.5% gain from entry — still profitable
+- **Middle East escalation:** VIX 18.65 rising; if VIX crosses 25, halt all new entries and tighten stock stops to 7%
+- **XLK sector rotation back to lagging:** No new XLK entries; existing NVDA held on trailing stop mechanism
+- **GOOG/TSLA capex concerns:** Could temporarily weigh on AI narrative; NVDA fundamental demand story (Blackwell, agentic AI) distinct from capex sentiment, but sentiment can pull price
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: hold, thesis intact, stop placed correctly. No tightening needed.
+- XOM: PASS — earnings timing risk + risk-off market
+- DOW Inc.: WATCH only — no pre-built thesis; reassess if tape confirms post-open
+- Market down 1.1% at open; patience > activity; no setup passes all confidence gates today
+- Cash: 79.7% of portfolio ($76,572); dry powder preserved for next clean setup
+- Trades this week (Jul 21–25): 0

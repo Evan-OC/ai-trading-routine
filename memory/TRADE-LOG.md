@@ -88,6 +88,24 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Jul 7 — Trade Entry: NVDA (Day ~43, Tuesday)
+**Bought NVDA** | 93 shares | Entry: $191.90 avg | Cost: $17,846.70 (18.6% of ~$96k equity)
+**Stop:** 10% trailing GTC (order ID 959f1c47); HWM $214.39 as of Jul 23, current stop $192.951
+**Thesis:** NVIDIA — AI infrastructure demand; XLK sector re-rated to #1 leading YTD at entry; 200-day MA support ($191.23) = technical dip entry; agentic AI demand per Jensen Huang ("parabolic"); H200 China export licenses active for 10 firms (75K chips each).
+**Catalyst:** Q1 FY27 monster beat (EPS $1.87 vs $1.78 est; Rev $81.6B vs $79.2B est; Q2 guide $89–93B vs $87.3B est); $80B buyback authorized; Kyber NVL144 on track (denial of delay reports); Blackwell sold out through mid-2026.
+**Target:** $236 (52-week high; +23% from entry)
+**Stop level:** $192.951 trailing (10% below HWM $214.39 as of Jul 23)
+**R:R:** ~$44 reward / $19 risk ≈ 2.3:1
+**AUDIT NOTE:** Order created 2026-07-07T13:54:21Z per Alpaca. Backfilled from live position and order data on 2026-07-23.
+
+---
+
+### Jul 7 — ETN Exit (trailing stop hit, ~Day 43)
+**Sold ETN** | 46 shares | Exit: ~$378.22 (10% trailing stop, HWM $420.245) | Realized Loss: ~−$1,819 (−9.5%)
+**Notes:** ETN trended lower from −5.46% on Jul 7; trailing stop GTC executed. Exact fill date between Jul 6–22; reconstructed from cash reconciliation Jul 23 (ETN absent from live positions; cash consistent with stop fill). Thesis was intact at exit (ETN Q1 fundamentals solid) — price action triggered risk management correctly.
+
+---
+
 ### Jul 6 — Trade Entry: ETN (Day ~42, Monday)
 **Bought ETN** | 46 shares | Entry: $417.77 | Cost: $19,217.42 (20.2% of $95k equity)
 **Stop:** 10% trailing GTC placed same session; HWM $420.245, current stop $378.22
