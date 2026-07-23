@@ -858,3 +858,41 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-23 — Midday Addendum (Day ~57, Thursday)
+
+### Position Check at ~1:00pm ET
+- **NVDA**: 93 shares @ $191.90 avg entry | Current: $209.12 | Unrealized: +$1,602 (+8.98%)
+- **Stop**: 10% trailing GTC, HWM $214.39, current stop $192.95
+- **Account equity**: $96,031 | Cash: $76,572 (79.7%) | Intraday P&L: ~−$263 (−0.27%)
+
+### Market Context (1pm ET)
+- SPY: $738.03, down −1.27% intraday (prior close $747.49) — broad selloff
+- SPY vs S&P since launch (May 7 close $731.53 → $738.03): +0.89%
+- Us vs S&P since launch: −3.97% → behind SPY by 4.86 pts ⚠️
+- Us vs S&P intraday: −0.27% vs −1.27% → beating market by 1.0 pt ✅ (NVDA holding better than tape)
+
+### Macro Drivers Today
+- **Oil shock**: Brent crude +7.5% to ~$101/barrel — Houthi strikes on Saudi tankers in Red Sea + ongoing U.S.-Iran conflict. Major inflationary shock compressing growth multiples.
+- **Fed hawkishness**: Futures pricing ~34% chance of rate hike at July FOMC (up from 10% one week ago). Fed Chair Warsh hawkish tone. Higher-for-longer narrative resurfacing.
+- **AI capex skepticism**: Recurring sentiment overhang on whether AI capex pays off — contributing to megacap tech selling.
+
+### NVDA Thesis Check
+- **Pullback_in_uptrend**: $209.12 price is below 50d MA ($209.45) but well above 200d MA ($192.79). RSI 53.5 (bullish_momentum). Mid-range at 52W 62.5%.
+- **Near-term catalysts intact**: Blackwell and first-gen Rubin shipping on schedule to AWS/Azure/Google Cloud this fall. China H20/H200 export licenses restored.
+- **Kyber (2028 product) delay reported by SemiAnalysis; Nvidia disputes it** — affects 2028 roadmap only, not current product cycle. Not a thesis break.
+- **DOJ/FTC antitrust probe expanding** (CUDA lock-in, retaliatory pricing allegations) — multi-year overhang, not acute. No complaint filed yet.
+- **Foxconn cautionary language** on Q3 Blackwell supply (geopolitical risk) — no volume cuts confirmed.
+- **Verdict**: Thesis pressured but NOT broken. Today's selling is macro-driven (oil + Fed), not NVDA-specific implosion. Revenue guidance strong.
+
+### Actions Taken
+- **NONE** — no cuts (NVDA at +8.98%, well above −7% threshold); no stop tightening (not yet at +15%); thesis intact.
+- Trailing stop at $192.95 remains valid and in force (GTC order confirmed).
+- Will monitor through close; EOD summary at 4pm will provide full recap.
+
+### Watch for Rest of Day
+- FOMC meeting July 30-31: market pricing rising probability of hike — could extend this week's pressure
+- Oil above $100/barrel: persistent inflationary pressure if sustained; watch VIX for any breach of 25 (would require tightening stops to 7%)
+- NVDA holding $205 support important — if it breaks below with volume, revisit thesis integrity
