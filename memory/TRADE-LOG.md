@@ -109,3 +109,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | AVGO | 50 (sold) | $382.96 | $373.02 | — | −$497 realized | — |
 
 **Notes:** Both trailing stops (10% GTC) triggered today. NVDA filled at $192.564 avg (HWM $213.99, trail hit $192.591); AVGO filled at $373.022 avg (HWM $414.63, trail hit $373.167). Portfolio fully in cash at $96,044. Day P&L −$1,070 (−1.10%); S&P 500 +0.10% today — we lagged by 1.20 pts. Phase P&L since launch (May 7): −$3,956 (−3.96%) vs SPY +0.25%. No open positions. NVDA thesis eroded by GPU pricing collapse (B200 compute rates fell $6.11→$4.22/hr) and $410.6M in insider selling over 3 months; AVGO thesis broke on June 3 AI guidance miss ($16B vs $17.2B est) plus SK Hynix HBM slowdown (June 23). Trades today: 2 (NVDA trailing stop, AVGO trailing stop). Trades this week (Mon–Thu): 2. All 5 completed trades since launch have been losses — trailing stops functioning correctly, but no sustained winner yet. Watching for new high-conviction entry in leading sectors (XLI, XLB, XLP); XLK still lagging — sector gate fails for tech re-entry.
+
+---
+
+### Jul 23 — EOD Snapshot (Day ~55, Thursday)
+**Portfolio:** $96,060 | **Cash:** $76,572 (79.7%) | **Day P&L:** −$233 (−0.24%) | **Phase P&L:** −$3,940 (−3.94%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 93 | $191.90 | $209.55 | −1.18% | +$1,641 (+9.20%) | $192.95 (10% trail, HWM $214.39) |
+
+**Notes:** HOLD day. No trades today. Market sold off sharply: SPY −1.26% ($738.06), Nasdaq −2.15%+, driven by Alphabet (−7%) and Tesla (−14%) earnings flagging AI capex payoff concerns, plus Brent crude spiking above $100/bbl (Middle East escalation) pushing Treasury yields to 2026 highs. NVDA held well at −1.18% vs broader Nasdaq. Day P&L −$233 (−0.24%) vs SPY −1.26% — we beat the market by 1.02 points today ✅. Phase P&L since launch (May 7): −3.94% vs SPY +0.90% — behind by 4.84 points ⚠️. Trailing stop intact at $192.95 (HWM $214.39). NVDA earnings Aug 26 (34 days); no options restriction yet. AUDIT GAP: TRADE-LOG records ETN bought Jul 6, but live Alpaca position is NVDA (93 sh @ $191.90 avg, cost_basis $17,846.70). ETN sale and NVDA re-entry between Jul 7–23 are unlogged; backfill required from order history.
