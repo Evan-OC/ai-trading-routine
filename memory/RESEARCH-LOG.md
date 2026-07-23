@@ -858,3 +858,87 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-23 — Pre-market Research (Day ~55, Thursday)
+
+### Account
+- Equity: $96,122.58 | Cash: $76,572.12 (79.7%) | Buying Power: $76,572.12
+- Open positions: 1 (NVDA — 93 shares, avg entry $191.90, pre-market $210.22, unrealized +$1,703.76 / +9.55%)
+- Open orders: 1 (NVDA 10% trailing stop GTC at $192.951, HWM $214.39)
+- Daytrade count: 0
+- API status: LIVE ✅
+- ETN audit gap: ETN (46 shares @ $417.77, bought Jul 6) no longer in positions — must have been stopped or cut between Jul 7 and Jul 23; exit not logged in TRADE-LOG (needs backfill)
+
+### Market Context
+- WTI crude: ~$87-88/bbl (+3.5-4%) | Brent: ~$94-98/bbl (+4%) — Iran tanker attacks off Saudi coast + Trump Iran strike threats
+- S&P 500 futures: SPY pre-market $745.57 (-0.25%); QQQ -0.21% — dragged by GOOGL and TSLA Q2 earnings mix
+- VIX: ~16.9 — well below 25 threshold; all normal rules apply ✅
+- Economic releases today: Initial Jobless Claims 8:30 AM ET (prior 208k, below est 217k — labor market resilient); no GDP or FOMC
+- Earnings before open: HON, RTX, LMT, TMUS, TMO, UNP, BX, FCX, INTC, CMCSA — heavy slate
+- SMCI: +17% pre-market on $60B Q4 new orders + SpaceX AI data center deal — AI infra demand alive
+- 10-yr Treasury yield: ~4.63% (near 2-month high) — headwind for growth/tech
+
+### Sector Momentum (YTD)
+- Leading: Energy +22.3% ✅, Consumer Staples +16.0% ✅, Materials +15.7% ✅, Industrials ~+12% ✅
+- Lagging: Technology -3.8% ❌, Consumer Discretionary -4.6% ❌, Financials -5.7% ❌
+- Notable: >60% of individual S&P 500 stocks beating the index — broad participation
+
+### Current Position — NVDA Review
+- 93 shares @ $191.90 avg, pre-market $210.22 (−$1.84 / −0.87% pre-market)
+- Unrealized: +$1,703.76 (+9.55%) — stop is now above entry price ($192.951 > $191.90); can't lose on this trade
+- Approaching tighten threshold: tighten to 7% trail at +15% = $220.69; not there yet
+- Trailing stop: GTC at $192.951 (HWM $214.39)
+- Next earnings: Aug 27, 2026 (35 days out) — no pre-earnings options restriction triggered yet
+- Signals: strong_uptrend (price $210.22 > MA50 $209.66 > MA200 $192.69); RSI 56.2 (bullish_momentum)
+- Pre-market weakness: GOOGL/TSLA drag on Nasdaq — not NVDA-specific
+- Positives: China H20 chip licenses resumed; Goldman Sachs "21.7x forward earnings compelling"; Kyber NVL144 delay rumor denied by Nvidia
+- Action: HOLD — thesis intact, no stop adjustment needed
+
+### ETN Audit Note
+- Bought Jul 6 @ $417.77 (46 shares); Jul 7 research: price $394.95 (−5.46%)
+- No longer in positions — stopped or cut between Jul 7 and Jul 23
+- Trailing stop was at $378.22; manual cut level was $388.53 (−7%)
+- Exit not logged in TRADE-LOG; needs backfill from Alpaca order history
+
+### Trade Ideas
+1. **OXY (Occidental Petroleum) — CONDITIONAL WATCH [Energy/Iran oil spike]**
+   - Catalyst: WTI +4% on Iran tanker attacks (Gulf of Saudi Arabia) + Trump Iran strike threats; OXY is a direct oil producer — every $1/bbl increase flows to earnings; Berkshire Hathaway owns >28% of OXY
+   - Signals: trend=strong_uptrend (price $57.50 > MA50 $55.00 > MA200 $49.82); RSI 64.5 (bullish_momentum — not overbought); ATR $1.58 (2.75%); 52-week range 65.3% (mid range)
+   - Volume: prior session 534,596 vs avg 716,593 = 0.74x (below normal — pre-catalyst; watch today)
+   - Entry: ~$57-58 if oil holds at open
+   - Stop: 10% trailing GTC (initial floor ~$51.75)
+   - Target: $69-70 (+20%, requires oil sustaining $87+)
+   - R:R: $11.50 reward / $5.75 risk = 2:1 — marginal; target is above 52-week high ($67.45), a resistance level
+   - OXY next earnings: TBD — likely early August 2026; MUST verify before entering
+   - Action: CONDITIONAL — all four must be true: (a) WTI ≥ $85 at open, (b) OXY shows above-normal volume, (c) R:R ≥ 2:1 at fill price, (d) earnings ≥ 10 trading days out; if any fails → skip
+
+2. **HON (Honeywell) — WATCH post-earnings [Industrials XLI]**
+   - Reporting before open today
+   - If beats + raises guidance: Industrials momentum entry; evaluate 30-60 min after open once gap settles
+   - Next earnings: TODAY (reporting pre-market Jul 23)
+   - Action: No pre-market action — wait for reaction
+
+### Risk Factors
+- Iran/oil reversal: geopolitical catalyst = fast reversal risk on any peace move
+- GOOGL/TSLA earnings drag pulling Nasdaq; NVDA sympathy selling risk
+- HON earnings: miss would cool Industrials thesis
+- NVDA earnings Aug 27 (35 days): entering the approaching-earnings window
+- Rising 10-yr yield (~4.63%): headwind for growth names and leveraged positions
+
+### Decision
+**HOLD (primary). OXY CONDITIONAL (secondary).**
+- NVDA: Hold all 93 shares. Stop at $192.951 (locked above entry — no loss possible). No tighten yet (need +15%).
+- OXY: Watch at open — four conditions must clear before entering. Do not chase a gap.
+- HON: Post-earnings watch; no pre-market action.
+- Options: No setup clears all gates today (no IV rank data, earnings event slate, 10yr yield risk).
+- Cash 79.7%: preserved for disciplined entry; patience > activity.
+
+### SPY Scoreboard Data
+- SPY May 7 close (launch day): $731.53
+- SPY Jul 22 close: $747.49
+- SPY since-launch %: +2.18%
+- SPY pre-market Jul 23: ~$745.57 (-0.25% intraday)
+- Our since-launch: -3.88% (equity $96,122.58 vs start $100,000)
+- Our intraday: -0.18% (NVDA pre-market weakness -$171.12 vs yesterday close equity $96,293.70)
