@@ -858,3 +858,72 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-24 — Pre-market Research (Day ~53, Thursday)
+
+### Account
+- Equity: $95,943.09 | Cash: $76,572.12 (79.8%) | Buying Power: $360,527.20
+- Open positions: 1 (NVDA — 93 shares, avg entry $191.90, current $208.29, unrealized +$1,524.27 / +8.54%)
+- Open orders: 1 (NVDA 10% trailing stop GTC at $192.951, HWM $214.39)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: ETN position (46 shares opened Jul 6 per TRADE-LOG) no longer in Alpaca positions — closed between Jul 7 and today (stop or cut triggered; git commit gap means exact exit not logged). NVDA entered Jul 7 per RESEARCH-LOG conditional decision ($190+ at open, filled avg $191.90, confirmed by order timestamp 2026-07-07T13:54:21).
+
+### Market Context
+- WTI / Brent: WTI ~$90.65, Brent ~$97.04 (pulling back from >$100 spike) — Houthi attacks on Saudi tankers in Red Sea driving oil bid; elevated but off yesterday's peak ([Fortune](https://fortune.com/article/price-of-oil-07-24-2026/), [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/))
+- S&P 500 futures: +0.2% (Dow +0.4%, Nasdaq +0.1%) — tentative recovery after Thursday's tech-led selloff; Alphabet -7%, Tesla -14% post-earnings weighing on AI sentiment ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-july-24-dow-sp-500-nasdaq-081854465.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-07-23/stock-market-today-dow-s-p-live-updates))
+- VIX: 18.70 (closed Jul 23, up +12.4% from prior 16.64) — nervous/elevated; still below 25 threshold; options permitted but caution warranted ([Yahoo Finance ^VIX](https://finance.yahoo.com/quote/%5EVIX/))
+- Today's catalysts: (1) Q2 GDP Advance Estimate 8:30 AM ET — expected +8.0% ann. vs +6.4% Q1; MAJOR market mover (2) Initial Jobless Claims 8:30 AM ET — expected 390k vs prior 419k (3) Alphabet/Tesla AI capex ROI skepticism spreading to sector (4) FOMC July 28–29 next week — hold expected but uncertainty elevated
+- Earnings before open: VZ, AXP, NEE, CHTR, SLB, BAH, HCA — no major NVDA-adjacent names ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260724/1))
+- Economic calendar: Q2 GDP Advance + Jobless Claims 8:30 AM ET; Pending Home Sales 10:00 AM ET; FOMC July 28–29 decision July 29
+- Sector momentum YTD (approximate, from S&P Global/Novel Investor): Leading — XLI Industrials ~+19.5%, XLC Communications ~+18%, XLV Healthcare ~+15%; Cooling — XLK Technology ~+12%; Lagging — XLE Energy (negative YTD), XLY Consumer Discretionary
+
+### NVDA Position Review (existing)
+- 93 shares @ $191.90 avg; entered Jul 7 per research decision
+- Current: $208.29 (last price Jul 23); unrealized +$1,524.27 (+8.54%)
+- Trend: pullback_in_uptrend (below 50d MA $209.44; above 200d MA $192.79)
+- RSI: 52.9 (bullish_momentum)
+- Stop: 10% trailing GTC at $192.951 (HWM $214.39); 7.4% cushion from current
+- Tighten stop rule: +15% = $220.69 → not yet ($208.29 current); monitor daily
+- Next earnings: August 26, 2026 (33 days) — no options restriction for stock; plan to reassess near 21 DTE
+- AI capex concern: ALPH/TSLA post-earnings pressure; NVDA is picks-and-shovels (infrastructure supplier, not buyer) — less exposed to ROI skepticism but sentiment spillover risk
+- Analyst consensus: Strong Buy, avg PT ~$302 (44-48% upside); [StockAnalysis](https://stockanalysis.com/stocks/nvda/forecast/)
+- Action: HOLD; thesis intact; no stop adjustment needed
+
+### Trade Ideas
+1. **HON (Honeywell) — XLI leader — WATCH, no entry today**
+   - Catalyst: XLI Industrials leading sector YTD ~+19.5%; HON in strong_uptrend; elevated prior-session volume (1.48x); aerospace + industrial automation + defense/AI integration thesis
+   - Signals: trend=strong_uptrend; MA50 $224.88, MA200 $217.72; price $246.06; RSI 69.1 (bullish_momentum, near overbought); 52w range 90.9% (near 1-year high); ATR $7.71 (3.13%); vol 1.48x (elevated)
+   - Entry: prefer pullback to $232–238 (RSI 69 is extended; near 52w high at $252)
+   - Stop: -10% trailing (~$209–214)
+   - Target: $268–275 (prior resistance)
+   - R:R: ~1.5:1 at current; improves to ~2.2:1 at $232 entry — does NOT qualify at $246; need pullback
+   - Next earnings: research before any entry
+   - Action: WATCH — do not enter today; RSI extended, GDP binary risk, FOMC next week
+
+2. **KO (Coca-Cola) — defensive flight-to-safety — WATCH**
+   - Catalyst: XLP defensive bid on VIX uptick; rotation if GDP disappoints or AI sentiment softens
+   - Signals: trend=pullback_in_uptrend; MA50 $81.32, MA200 $75.48; price $81.09 (just below 50d MA); RSI 46.4 (neutral); 52w range 77.5%; ATR $1.66 (2.04%); vol 0.78x (below-normal)
+   - Entry: above $81.50 (breakout of 50-day with volume) or dip to $79–80 with GDP-confirmed bid
+   - Stop: -10% trailing (~$73)
+   - Target: $92–95 (near 52w high $85.67)
+   - R:R: borderline; improve with pullback entry
+   - Action: WATCH — below-normal volume is a caution flag; no entry into GDP uncertainty
+
+### Risk Factors
+- **Q2 GDP Advance (8:30 AM ET):** Expected +8.0% ann. vs +6.4% Q1. Hot print → Fed hawkish risk; miss → risk-off. Binary event — no new positions before data settles.
+- **FOMC July 28–29:** Rate hold expected but GDP strength could shift language hawkishly. Keep ≥75% cash through July 29 decision.
+- **Tech AI capex ROI skepticism:** Alphabet -7%, Tesla -14% post-earnings drag AI sentiment; NVDA exposed to contagion even as infrastructure play.
+- **VIX at 18.70 (+12%):** Approaching the elevated zone; if moves past 25, all stops tighten to 7% and no new options. Monitor.
+- **Oil at $97 Brent:** Houthi attacks sustaining energy bid; inflationary pressure complicates Fed path.
+
+### Decision
+**HOLD** — No new positions today.
+- GDP at 8:30 AM ET is a major binary risk; do not enter ahead of unknown outcome
+- NVDA: hold, thesis intact, +8.54% unrealized, stop at $192.95 gives adequate protection
+- HON: best new candidate (XLI leader, strong uptrend) but extended at RSI 69 / 90.9% 52w range; need pullback
+- FOMC July 28–29: preserve ≥75% cash through next week's decision
+- Next earnings: VZ, AXP today (no portfolio impact); NVDA earnings Aug 26 (33 days)
+- Patience is the edge; let GDP settle, then re-evaluate at market-open workflow
