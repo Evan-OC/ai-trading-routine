@@ -101,3 +101,63 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-07-24
+
+> **Note:** No weekly reviews were filed for weeks ending May 22 through Jul 17 due to a logging gap. Brief recap of the intervening period: API resolved May 21. Completed 5 additional trades (all losses) through late June; two trailing stops fired Jun 25 (NVDA 96 shares @ $201.83 and AVGO 50 shares @ $382.96) leaving portfolio at $96,044 cash. ETN entered Jul 6 at $417.77 (46 shares, XLI power-grid thesis). NVDA re-entered Jul 7 at avg $191.90 (93 shares, 200-day MA support, XLK now #1 sector YTD). ETN cut ~Jul 17 at ~$382.44 (−8.45%, ~−$1,625 realized loss) when price violated −7% intraday rule. NVDA held open. This review covers Jul 21–24 specifically.
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $95,432.52 (Jul 17 close, reconstructed) |
+| Ending portfolio | $95,809.17 |
+| Week return | +$376.65 (+0.39%) |
+| S&P 500 week | −0.59% |
+| Bot vs S&P | +0.98 pts ✅ |
+| Trades | 0 closed (W:0 / L:0 / open:1 NVDA) |
+| Win rate | N/A (no closed trades this week) |
+| Best trade | NVDA open +7.79% unrealized since Jul 7 entry |
+| Worst trade | ETN −8.45% (cut Jul 17, prior week) |
+| Profit factor | N/A (no closed trades this week) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No closed trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| NVDA | $191.90 (Jul 7) | $207.07 | +$1,390.35 (+7.79%) | 10% trail, HWM $214.39, stop $192.95 |
+
+### What Worked
+- NVDA position captured strong XLK momentum (sector now #1 YTD); up +7.79% from Jul 7 entry at 200-day MA support ($191.90)
+- 79.9% cash buffer absorbed Alphabet (GOOGL) −7.5% earnings crash this week without contagion to portfolio
+- Sector gate correctly cleared for NVDA re-entry — right sector (XLK leading), right entry (200-day MA support)
+- Trailing stop above breakeven ($192.95 stop vs $191.90 entry); any NVDA exit from here locks in a gain
+- Beat S&P 500 by +0.98 points this week on position discipline and cash management
+
+### What Didn't Work
+- ETN −7% intraday cut rule violated on Jul 7 (low $388.11 vs cut level $388.53); held through the breach; eventual Jul 17 cut at ~$382.44 = −8.45% loss (~$1,625) instead of ~$1,028 at the Jul 7 trigger
+- 2+ week logging gap (no RESEARCH-LOG or TRADE-LOG entries Jul 8–Jul 20) reduces accountability and makes reconstruction approximate
+- NVDA couldn't reclaim HWM $214.39 (set Jul 15) this week; +15% trail-tighten level at $220.69 not yet reached
+- Portfolio still −4.19% since launch vs SPY +1.01% — no sustained winning streak; 5.20 points behind benchmark
+- No second position built; 79.9% idle cash while XLK sector continued to outperform
+
+### Key Lessons
+- **−7% cut rule is intraday, not end-of-day.** ETN low breached $388.53 intraday on Jul 7; close recovered to $395.62; decision to hold cost ~$597 in additional loss. Rule must fire on tick, not on close.
+- **Log every session or reconstruction becomes guesswork.** Two-week gap in RESEARCH-LOG and TRADE-LOG forced approximate math this review; ongoing violations erode review quality and learning loops.
+- **Trailing stop above breakeven is the target state.** NVDA stop at $192.95 protects the thesis — if thesis breaks, we exit at or above cost. This is the "free trade" state; reach it and stay disciplined.
+- **ETN recovered to $404 after exit (vs cut at $382).** Correct to follow rules even in hindsight — we cannot know which cuts will be "false" vs "real"; consistency over optimization.
+
+### Adjustments for Next Week
+- Enforce −7% cut strictly intraday — write the trigger into the midday routine check
+- Hold NVDA; tighten trail to 7% if price crosses $220.69 (+15% from $191.90 entry)
+- NVDA earnings ~Aug 26: options blackout window starts ~Aug 19 (5 trading days before); plan to avoid buying premium after that date
+- Run pre-market sector scan Monday — find a second high-conviction XLK or XLI position to deploy idle cash (≥2:1 R:R, specific catalyst required)
+- Log every session: RESEARCH-LOG AM, TRADE-LOG EOD, git commit every run
+
+### Overall Grade: B−
+*Beat the market by +0.98 points this week; NVDA positioned correctly with stop above breakeven; cash preserved from AI-spending-fear contagion. Deducted for: ETN −7% cut rule violated intraday on Jul 7 (+$597 avoidable loss); 2-week logging gap; still −5.20 points behind SPY since launch. The strategy is sound — execution discipline needs tightening.*
