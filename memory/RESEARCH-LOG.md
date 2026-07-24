@@ -858,3 +858,104 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-24 — Pre-market Research (Market-Open Inline, Day ~60, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $95,910.54 |
+| Cash | $76,572.12 (79.8% of portfolio) |
+| Buying Power | $360,436.06 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (93 shares) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC (stop $192.951, HWM $214.39) |
+
+Day P&L (intraday): −$76.26 (−0.08%) vs yesterday's close $95,986.80.
+Phase P&L since launch (May 7, 2026): −$4,089.46 (−4.09%).
+SPY yesterday close: $738.06; SPY early today: $739.30 (+0.17% intraday).
+SPY since launch (May 7 anchor ~$731.50): +1.07%.
+We trail SPY by 5.16 points since launch.
+
+**NVDA position detail:**
+- 93 shares @ $191.90 avg entry | Current ~$207.00 | Unrealized +$1,401 (+7.9%)
+- Trend: pullback_in_uptrend (above MA200 $192.90, below MA50 $209.19) | RSI 52.4 (bullish_momentum)
+- Trailing stop (GTC): HWM $214.39 → stop $192.951 (10% below HWM)
+- Stop headroom from current: ~6.8% ($207 − $192.95)
+- Next earnings: **August 26, 2026** (33 days away; well outside 5-day pre-earnings options window)
+
+### Market Context
+- **WTI / Brent:** Brent >$100/bbl — surged ~38% in July on Houthi attacks on Saudi oil tankers in Red Sea; new oil supply disruption narrative replacing Hormuz/Iran theme
+- **S&P 500 today:** Tentative stabilization after Thursday's sharp selloff (S&P −1.21%, Nasdaq −2.15%, Dow −0.97%). Magnificent Seven shed ~$800B market cap Thursday on AI capex ROI fears. Friday tone: flat / slight recovery attempt.
+- **VIX:** ~18.97 (+1.44%) — elevated post-selloff but well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **10Y Treasury:** Elevated (30Y previously at 5.198%); Warsh hawkish Fed overhang; persistent headwind for growth multiples
+- **Today's catalysts:**
+  1. **GOOGL −7.1% (Thu):** Q2 capex guide raised to $195–205B for 2026; FCF turned negative (−$5.9B vs +$25B YoY); investors punishing AI spending without visible near-term ROI — dominant theme this earnings season
+  2. **TSLA −14.5% (Thu):** Q2 miss; FCF −$1.1B; raised AI/robot spend; consumer demand pressure
+  3. **3M (MMM) +9% today (BMO):** Q2 beat EPS $2.40 vs $2.24 est; raised FY guidance $8.80–$8.95; XLI sector catalyst
+  4. **GM +5% today (BMO):** Q2 beat EPS $3.57 vs $3.20 est; Rev $48.03B vs $47.01B est
+  5. **Oil/Brent >$100:** Red Sea disruptions re-escalating via Houthi attacks; new supply-chain risk
+  6. **AI capex narrative shift:** Market moving from "AI spend = growth" to "AI spend = ROI scrutiny" — structural headwind for XLK/megacap tech this cycle
+- **Earnings before open:** 3M (MMM, BMO beat +9%), General Motors (GM, BMO beat +5%); earnings season continuing through end of July/early August
+- **Economic calendar:** No major macro releases today; tariffs in effect (new tranche took effect Friday per research)
+- **NVDA next earnings:** August 26, 2026 (confirmed); Strong Buy consensus, avg PT $302.83
+
+### Sector Momentum (live Alpaca signals, July 24 AM)
+| Sector | ETF | Trend | RSI | Status |
+|--------|-----|-------|-----|--------|
+| Industrials | XLI | strong_uptrend | 56.8 bullish | LEADING ✅ |
+| Financials | XLF | strong_uptrend | 59.6 bullish | LEADING ✅ |
+| Consumer Staples | XLP | pullback_in_uptrend | 47.4 neutral | MODERATE ⚠️ |
+| Energy | XLE | bouncing_off_lows | 70.2 overbought | MODERATE ⚠️ |
+| Technology | XLK | **downtrend** | 45.5 neutral | LAGGING ❌ |
+| Materials | XLB | **downtrend** | 46.3 neutral | LAGGING ❌ |
+
+**KEY CHANGE:** XLK has flipped from #1 leading sector (Jul 7) to downtrend — both MA50 ($183.34) and MA200 ($184.96) are ABOVE current price ($177.79). AI capex ROI fears (GOOGL/TSLA) have accelerated this rotation. NVDA's existing position is managed by stop; strategy does not force exit on sector rotation alone.
+
+### Trade Ideas
+
+1. **3M (MMM) — XLI / Q2 beat catalyst [EVALUATED — SKIP]**
+   - Catalyst: Q2 EPS beat $2.40 vs $2.24 (+7%), FY guidance raised — named, dated ✅ | Sector = XLI ✅
+   - Issue: Stock already +9% at open (gap-up). At post-gap price ~$152 (est), target $165: reward $13 vs risk $15.20 (10% stop) = R:R **0.85:1 — FAILS ≥2:1 gate**
+   - Do not chase an earnings gap. Entry discipline > FOMO.
+   - Action: **SKIP** — revisit on pullback/VWAP retest in a future session
+
+2. **GE Vernova (GEV) — XLI / AI data center power infrastructure [WATCH — no entry today]**
+   - Thesis: AI data center buildout requires massive power infrastructure; GEV is a direct electrical hardware beneficiary — insulated from software AI capex ROI debate
+   - Catalyst: Structural (power demand growing) but **no specific named dated catalyst today** — gate requires named catalyst ✗
+   - Action: **WATCH** — strongest XLI candidate if a specific catalyst emerges (e.g., earnings beat, utility partnership announcement, regulatory approval)
+
+3. **XLF names (Financials) — strong_uptrend [WATCH — no entry today]**
+   - XLF near 52-week high (88.3% of range), RSI 59.6 bullish — sector gate clears
+   - No specific bank earnings beat identified for today in financial sector with sufficient gate detail
+   - Action: **WATCH** — build watchlist for next session with specific names and gate checks
+
+4. **NVDA (existing) — HOLD with trailing stop**
+   - Entry: $191.90 | Current: ~$207 | Unrealized: +$1,401 (+7.9%)
+   - Sector XLK in downtrend (FAILS new-entry gate) but existing position managed by stop
+   - Stop at $192.951 (HWM-based) — $14+ cushion from current price; well-protected
+   - Earnings Aug 26 — not yet in 5-day pre-earnings window
+   - Action: **HOLD** — do not add to position (XLK sector gate fails); do not tighten stop (below +15% threshold); let trailing stop manage the exit
+
+### Risk Factors
+- **AI capex ROI narrative shift (primary risk):** GOOGL −7% + TSLA −15% signals the market is now scrutinizing AI spending vs returns; NVDA could be next to face this scrutiny (Aug 26 earnings); data center order visibility is key
+- **XLK sector downtrend:** NVDA's sector now in formal downtrend (both MAs above price); this means NVDA is fighting sector headwind; trailing stop at $192.95 is protection
+- **Oil re-escalation (Brent >$100):** Red Sea Houthi attacks renewed; geopolitical event risk into weekend; not currently in energy names (correct)
+- **VIX 18.97 and rising:** Not at 25 threshold but trending up post-selloff; watch for acceleration above 20
+- **Friday + elevated VIX:** Weekend risk + selling pressure after Thursday's rout = avoid initiating new longs; stabilization not confirmed
+- **No specific catalyst for XLI/XLF names:** Without a dated named catalyst, no new position passes the confidence gate
+
+### Decision
+**HOLD — No new positions. Manage existing NVDA with trailing stop.**
+- No trades fired today. Confidence gate requires: specific named catalyst + leading sector + R:R ≥ 2:1 + stop identified. Zero new ideas clear all gates.
+- 3M (MMM): ✅ catalyst, ✅ sector — but ❌ R:R (9% gap-up compresses reward vs risk below 2:1)
+- GEV: ✅ sector — but ❌ no specific named catalyst today
+- NVDA (existing): Hold; trailing stop at $192.951 provides defined exit; add only if XLK re-enters leading tier
+- Cash: $76,572 (79.8%) — dry powder preserved for next high-conviction setup
+- Strategy: Patience > activity. Friday + elevated VIX + sector disruption = not an initiation day
+
+### Earnings Calendar — Upcoming (next 5 trading days)
+- NVDA earnings: **August 26, 2026** (well outside 5-day window through July 31)
+- Watch Q2 earnings season for XLI/XLF beats with clean entries next week
