@@ -858,3 +858,73 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-27 — Pre-market Research
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $95,967.27 |
+| Cash | $76,572.12 (79.8% of portfolio) |
+| Buying Power | $360,594.90 |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (93 shares, avg entry $191.90, unrealized +$1,548 / +8.68%) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC at $192.95 (HWM $214.39) |
+
+Day P&L: +$159.03 (+0.17%) vs last_equity $95,808.24 (Jul 24 close).
+Phase P&L since launch (May 7, 2026): −$4,032.73 (−4.03%).
+SPY since launch: $731.53 (May 7) → $738.90 (Jul 24 close) = +1.01%.
+We trail SPY by 5.04 pts since launch.
+
+### Market Context
+- **WTI / Brent:** WTI ~$84/bbl (−7–8% today); prior close ~$92. US-Iran military pause announced over the weekend → Hormuz fear premium rapidly evaporating; Iran sanctions easing expected to add supply. Largest oil single-day decline since May 20 drop. ([FX Daily Report](https://fxdailyreport.com/wti-crude-oil-price-analysis-for-july-27-2026/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-07-26/oil-tumbles-as-us-and-iran-pause-military-strikes-markets-wrap))
+- **S&P 500 futures:** ES +0.79–0.90% premarket; 88% probability of an "Up" open per prediction markets. Relief rally on ceasefire + oil drop. ([Benzinga](https://www.benzinga.com/markets/equities/26/07/60688523/stock-market-today-sp-500-dow-jones-futures-rise-as-us-iran-halt-retaliatory-strikes-microchip-technology-amd-nucor-in-focus), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-july-27-dow-sp-500-nasdaq-080412540.html))
+- **VIX:** Not directly confirmed this session; estimated ~16–18 range based on prior sessions (Jul 24 context); well below 25 threshold; no VIX-triggered restrictions. ([CBOE](https://www.cboe.com/tradable-products/vix/))
+- **Today's catalysts:** (1) US-Iran military pause over weekend → oil −7%, global risk-on; (2) June Durable Goods Orders (today); (3) Fed rate decision (mid-week); (4) Q2 GDP + Core PCE (Thursday Jul 31); (5) Mega-cap tech earnings: MSFT, META, AMZN (Wed–Thu), AAPL (later); (6) Nucor (NUE) + ~5 others reporting BMO today. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-07-26/oil-tumbles-as-us-and-iran-pause-military-strikes-markets-wrap), [CNBC](https://www.cnbc.com/2026/07/24/stock-market-next-week-outlook-for-july-27-31-2026.html))
+- **Earnings before open:** Nucor (NUE) confirmed; ~6 reports total; no other macro-relevant names before open. MSFT, META, AMZN, KO, BA, Ford later this week.
+- **Economic calendar:** June Durable Goods Orders (today); Fed rate decision (mid-week); Q2 GDP + Core PCE Thursday Jul 31 (PCE est. +0.1% MoM, easing from +0.3%); Weekly jobless claims Thursday. ([LiteFinance](https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-27072026-02082026/), [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar))
+- **Sector momentum (YTD 2026):** Leading — XLK (Technology) +33% #1; XLI (Industrials) +20%; XLE (Energy) +21% YTD but losing momentum as oil crashes. ([ETF Trends](https://www.etftrends.com/sector-investing-content-hub/top-performing-sector-spdrs-xlk-xle-xli-top-the-list/))
+
+### Held Position Review: NVDA
+- 93 shares @ $191.90 avg | Current $208.55 | Market value $19,395 (20.2% of portfolio) | Unrealized +$1,548 (+8.68%)
+- Trailing stop GTC: $192.95 (HWM $214.39, 10% trail) — 7.4% cushion from current price
+- Trend: pullback_in_uptrend (below 50d MA $209.17, above 200d MA $192.90)
+- RSI 51.3 — bullish_momentum (50–70 range), healthy
+- Next earnings: August 26, 2026 (30 days away); no pre-earnings restrictions until ~Aug 21
+- Fresh catalyst: SK Group + NVIDIA announced $500B+ AI infrastructure partnership ([Wedbush/Yahoo Finance](https://finance.yahoo.com/news/wedbush-says-nvidia-only-second-154536580.html))
+- This week: MSFT/META/AMZN earnings = direct AI capex read-through for NVDA GPU demand
+- Action: HOLD. No stop adjustment needed (HWM $214.39 auto-trails). Cannot add — at 20% position cap.
+
+### Trade Ideas
+1. **NVDA — HOLD existing position (20.2% of portfolio, at cap)**
+   - Catalyst: SK Group $500B+ AI infrastructure partnership; MSFT/META/AMZN earnings Wed–Thu = AI capex validation or risk
+   - Action: HOLD; trailing stop $192.95 protects gains; watch HWM $214.39 for automatic stop ratchet
+   - Risk: Big tech earnings disappoint on AI capex → NVDA demand thesis challenged → stop executes
+   - Next earnings: August 26, 2026
+
+2. **ETN (Eaton Corporation) — WATCH; re-entry candidate post-July 31 BMO earnings**
+   - Q2 2026 earnings: July 31, 2026 BMO (4 days away) — within implied pre-earnings caution window; do not buy today
+   - Prior thesis: Power grid / AI data-center electrical infrastructure; Q1 record $7.5B rev +17% YoY; raised FY organic growth to +10%
+   - ETN signals: trend=strong_uptrend (above both 50d $403.85 and 200d $373.90); RSI 49.1 neutral; 52w range 73.9% (mid range); ATR $15.47 (3.83%); volume ratio 0.84× (about-normal)
+   - Gate: Sector = XLI ✓ (leading +20% YTD); Catalyst = Q2 print; R:R TBD post-print; earnings binary = WAIT
+   - Entry zone: Evaluate post-print only; need beat + raised guide; stock entry ~$400–410 if confirmed; 10% trail
+   - Next earnings: July 31, 2026 BMO — ⚠️ EVENT RISK INSIDE 5-DAY WINDOW for options; stock entry also defer to post-print
+   - Action: WATCH ONLY — evaluate Friday pre-market after Q2 print
+
+### Risk Factors
+- **Fed rate decision mid-week:** Hawkish surprise → risk-off; NVDA high multiple is most exposed to rate compression
+- **Q2 GDP + PCE Thursday:** Below-expectations print signals recession risk; broad sell-off potential
+- **Big tech earnings (MSFT, META, AMZN) Wed–Thu:** Disappointing AI capex guidance = direct hit to NVDA demand narrative; trailing stop is protection
+- **NVDA at 20% position cap:** Cannot add even if thesis strengthens; concentration risk real
+- **Oil −7% today:** XLE will sell hard; energy sector momentum fading; correct to hold no energy longs
+- **Relief rally "buy the rumor, sell the news" risk:** Futures +0.84% pre-open — Iran ceasefire may already be priced in; reversal risk post-open
+
+### Decision
+**HOLD** — No new positions.
+- NVDA: Hold existing position. Trailing stop $192.95 provides 7.4% cushion. Thesis supported by SK Group partnership + big-tech AI capex reads coming mid-week.
+- New positions: Pause until after Fed decision (mid-week) and MSFT/META/AMZN clarity — too much binary event risk to deploy dry powder now.
+- ETN: Watch July 31 BMO print. Re-entry only if beat + raised guidance. Do not buy ahead of earnings binary.
+- Options: No gate-clearing setups. VIX below threshold but Fed uncertainty + earnings volatility argue for no options premium exposure.
+- Patience > activity. $76,572 cash (79.8%) preserved for clean post-catalyst entry.
