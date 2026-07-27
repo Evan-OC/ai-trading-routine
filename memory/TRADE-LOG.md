@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 27 — EOD Snapshot (Day 54, Monday)
+**Portfolio:** $94,865 | **Cash:** $76,572 (80.7%) | **Day P&L:** −$943 (−0.98%) | **Phase P&L:** −$5,135 (−5.13%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 93 | $191.90 | $196.70 | −4.90% | +$446 (+2.50%) | $192.95 GTC trail (HWM $214.39) |
+
+**Notes:** No trades today (Monday Jul 27, Day 54). NVDA fell −4.90% after WSJ reported Nvidia is in talks to provide ~$250B in financing guarantees (lease/construction debt + chip purchase financing) for OpenAI's planned 10-GW data center campus in Ohio. The scale of contingent liabilities on Nvidia's balance sheet — far outside its typical chip-seller role — spooked investors and pushed NVDA below $200. SPY finished essentially flat (−0.01%) as broader market gained on US-Iran war pause (oil −$6, airlines and consumer names rallied) but tech/NVDA dragged the Nasdaq. We lagged the S&P 500 by 0.97 pts today. Phase P&L since launch (May 7): −$5,135 (−5.13%) vs SPY since-launch +1.00% (SPY: $731.53 on May 7 → $738.85 today); behind by 6.13 pts. CRITICAL ALERT: NVDA stop at $192.95 is now only $3.75 (1.9%) below current price $196.70. The 200-day MA sits at $192.96 — same level as the trailing stop. A break below $193 triggers both technical support failure AND mechanical stop execution. RSI 42.5 (neutral, weakening). Volume 1.47× average (above-normal selling pressure). Next earnings Aug 26 (30 days; pre-earnings options window closes ~Aug 5). AI thesis intact but OpenAI balance-sheet risk is a new overhang. No manual action required today; trailing stop handles exit if price drops to $192.95. Trades today: 0. Trades this week (Mon Jul 27): 0.
