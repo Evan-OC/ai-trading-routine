@@ -858,3 +858,37 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-27 — Midday Addendum
+
+### NVDA Position Monitoring (midday scan, ~1pm ET)
+
+**Account state:**
+- Equity: $94,988.91 | Cash: $76,572.12 (80.7%) | Intraday P&L: −$819 (−0.86%)
+- Open position: NVDA — 93 shares @ $191.90 avg entry | Current $198.08 | Unrealized +$571 (+3.2%)
+- Trailing stop: $192.951 GTC (HWM $214.39, 10% trail) — $5.13 buffer (2.6%) above current price
+
+**Why NVDA is down −4.25% today:**
+- Bloomberg published a report this morning: NVDA is in talks to provide ~**$250B in financing guarantees** for OpenAI's planned 10GW AI data center campus in Ohio (SoftBank project). Combined with $500B+ in other recent commitments = **$750B in total deal flow** tied to NVDA.
+- Market concern: **"circular AI financing"** — if NVDA is backstopping the debt of its own customers to fund purchases of its own chips, the organic quality of AI demand comes into question. Critics are calling this an inflated demand loop.
+- Volume today: 3,762,585 vs 30d avg 4,570,204 = **0.82× (below normal)** — the selling lacks panic-level conviction.
+- ([Bloomberg](https://www.bloomberg.com/news/articles/2026-07-27/nvidia-s-750-billion-deals-revive-fear-of-ai-circular-financing), [TipRanks](https://www.tipranks.com/news/nvidia-stock-nvda-is-down-over-4-today-july-27-what-happened))
+
+**Thesis check: NOT BROKEN — HOLD.**
+- The AI demand thesis (GPU demand from hyperscalers, agentic AI acceleration) is not in question. The $750B deal flow actually *confirms* demand is massive. What the market is repricing is balance-sheet/financial risk, not product relevance.
+- No new competitive threats (AMD Helios remains a slow-burn risk, no new announcement today).
+- No regulatory changes.
+- NVDA still above 200d MA ($198.08 vs MA200 $192.96) and above trailing stop ($192.951).
+- Decision: **HOLD. No thesis-based cut.** Trailing stop provides downside protection if narrative deteriorates.
+
+**Catalysts this week (NVDA-relevant):**
+- Amazon, Apple, Meta, Microsoft all reporting earnings this week — positive AI capex guidance from these names would be direct tailwinds for NVDA thesis.
+- Big Tech AI capex commentary will either validate or further pressure the circular-financing narrative.
+
+**SPY context:**
+- SPY intraday: $738.12 (−0.11% from yesterday's close $738.90). We are lagging SPY by ~0.75 pts today.
+- SPY since launch (May 7, $731.53): +0.90%. We are at −5.01%. Behind by 5.91 pts since launch.
+
+**Actions taken this midday scan: none.** NVDA not at −7% loss, not at +15/+20% gain. Thesis intact. No ClickUp message sent (protocol: silent if no action taken).
