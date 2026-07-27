@@ -858,3 +858,83 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-27 — Pre-market Research (Day 55, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $95,698.97 |
+| Cash | $76,572.12 (79.9% of portfolio) |
+| Buying Power | $359,843.65 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (93 shares) |
+| Open Orders | 1 — NVDA trailing stop GTC $192.951 (HWM $214.39, 10% trail) |
+
+Day P&L (intraday): −$109.27 (−0.11%) vs Jul 24 close $95,808.24.
+Phase P&L since launch (May 7, 2026): −$4,301.03 (−4.30%).
+
+**NVDA position detail:**
+- 93 shares @ $191.90 avg entry | Current $205.87 | Unrealized +$1,277.90 (+7.16%)
+- Intraday: −0.58% (−$111.52) — NVDA soft while broader market rips on Iran ceasefire
+- Trailing stop (GTC): HWM $214.39 → stop $192.951 (10% below HWM)
+- Tighten-trail trigger (−7% to +15% profit): entry + 15% = $220.69 — NOT yet reached
+- Manual cut threshold: not applicable (position is profitable)
+- Next earnings: **August 26, 2026** (Q2 FY27) — 30 days away; no pre-earnings options window until ~Aug 15
+
+### Market Context
+- **WTI / Brent:** WTI ~$84.91 (−4.93%); Brent ~$87.64 (−4.41%) — US-Iran airstrike pause over the weekend triggered sharp oil selloff; ceasefire back on the table; Hormuz risk premium deflating ([247wallst.com](https://247wallst.com/investing/2026/07/27/stock-market-live-july-27-2026-sp-500-spy-rallying-on-u-s-iran-war-pause/), [Benzinga](https://www.benzinga.com/markets/equities/26/07/60688523/stock-market-today-sp-500-dow-jones-futures-rise-as-us-iran-halt-retaliatory-strikes-microchip-technology-amd-nucor-in-focus))
+- **S&P 500 / Nasdaq:** SPY +0.86% intraday ($745.28); NDX +1.34% premarket — broad risk-on driven by Iran pause; Mag 7 earnings optimism ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-july-27-dow-sp-500-nasdaq-080412540.html))
+- **VIX:** ~18.58 (last close) — elevated vs prior week but well below 25 threshold; options sleeve technically permitted; options gate requires IV rank < 50 per-ticker check ([StreetStats](https://streetstats.finance/markets/volatility))
+- **This week's catalysts (HIGH CONVICTION):**
+  1. **Fed decision Wednesday** — consensus: rates held at current level; market watching language for 2026 cut/hike signals; primary volatility event
+  2. **Mag 7 earnings gauntlet:** Meta (Tue AC), Microsoft (Tue AC), Amazon (Thu AC), Apple (Thu AC) — AI capex read-through; direct NVDA catalyst chain; AMD also reports this week
+  3. **June Durable Goods Orders (today)** — secondary macro signal
+  4. **NVDA indirect catalysts:** Jensen Huang signed Toyota, Fanuc, Kioxia + 5 Japanese industrials into Physical AI Coalition; $1 trillion in confirmed demand booked through 2027; SK Group multi-billion $ partnership; analyst consensus 61 Strong Buy / avg PT $302.83 (+46% from current); China H200 exports still in play ([Motley Fool](https://www.fool.com/investing/2026/07/25/big-news-for-nvidia-stock-investors/), [FX Leaders](https://www.fxleaders.com/news/2026/07/26/nvidia-stock-forecast-nvda-big-tech-earnings-week-ahead-july-27-2026/))
+- **Sector momentum (current):**
+  - Leading: XLK Technology (+33% YTD) ✅, XLI Industrials (+20% YTD) ✅, XLE Energy (+21% YTD but crude −5% today — watch for de-railing)
+  - Lagging/Risk: XLE under pressure from ceasefire; XLP Consumer Staples losing bid in risk-on environment
+  - NVDA sector gate: XLK #1 leading ✅ — no change
+
+### NVDA Signals (live)
+- **Trend:** pullback_in_uptrend — below 50d MA ($208.77) but above 200d MA ($193.00)
+- **RSI:** 50.1 — bullish_momentum (50–70 range)
+- **52-week range:** $164.07–$236.54; current 57.7% — mid range
+- **ATR:** $6.95 (3.38% typical daily move)
+- **Volume today vs avg:** today 177,246 vs 30d avg 4,570,204 = 0.04× (market just opened — use prior session); prior session 4,442,598 vs 4,570,204 avg = 0.97× (about-normal)
+
+### Trade Ideas
+
+1. **NVDA (existing) — HOLD; no action needed**
+   - Stop: $192.951 (HWM $214.39, 10% trail) — intact, 6.3% cushion below current price
+   - Tighten trail to 7%: need +15% profit (entry $191.90 → $220.69); currently at +7.16% — NOT triggered
+   - No manual cut needed (position is profitable)
+   - Action: **HOLD** — let trailing stop work; no adjustment required today
+
+2. **New position in XLK or XLI — PASS (today)**
+   - NVDA already at 20% of portfolio ($19,127 / $95,699) — adding more violates position cap
+   - Other XLK names (MSFT, META, AMD, AAPL) all reporting earnings this week → binary event risk; buying pre-earnings violates prudent risk management
+   - XLI names (HON, CAT) — no specific dated catalyst identified today that passes confidence gate
+   - Fed Wednesday = major unknown; initiating new positions into a Fed decision is low-conviction
+   - Action: **PASS** — wait for post-Mag 7 earnings clarity (Wed–Fri); reassess after MSFT/META print Tuesday AC; if AI capex confirmed → new XLK entry candidate
+
+### Risk Factors
+- **Fed Wednesday (primary this week):** Rates held expected; but language around "next move" (cut vs. hike) is binary; any hawkish surprise pressures tech/growth multiples; NVDA vulnerable to -3–5% intraday on hawkish signal
+- **Mag 7 earnings gauntlet:** Meta and MSFT report Tuesday AC; AMZN and AAPL report Thursday AC; AMD also this week. "Sell the news" risk is real — if any signal AI capex is slowing, NVDA stop at $192.95 could be tested
+- **NVDA below 50d MA ($208.77):** Trend is pullback_in_uptrend — needs to reclaim $208.77 to restore strong_uptrend. If Mag 7 earnings confirm AI capex, reclaim is likely; if disappoint, test of 200d MA ($193) / stop ($192.95) is plausible
+- **Iran ceasefire binary:** Oil −5% today on pause; if fully resolved, energy stocks flash-crash; if collapses, VIX spikes and risk-off hits tech. NVDA more correlated to tech sentiment than oil
+- **VIX 18.58 — trending elevated:** Well below 25 threshold but above recent comfort zone (~15–16). Fed + Mag 7 could push toward 20–22. Monitor; no restriction until 25
+- **SPY outperforming today (+0.86% vs NVDA −0.58%):** NVDA underperforming market at open — likely profit-taking ahead of the weekly event calendar; not a fundamental signal; watch if sustained
+
+### Decision
+**HOLD** — No new positions. Existing NVDA held with no adjustments.
+
+Key reasoning:
+- NVDA at 20% position cap — cannot add more to existing position
+- Mag 7 earnings this week create binary event risk for any new XLK/tech positions; buying before MSFT/META/AMD/AAPL prints is poor timing
+- Fed Wednesday = high-uncertainty macro event; hold ≥60% cash through at least Thursday
+- No new position idea passes the full confidence gate independently (specific catalyst + leading sector + 2:1 R:R + stop identified + not within 5d of earnings)
+- Patience > activity; the right trade this week is the one placed AFTER Mag 7 AI capex is confirmed, not before
+- **Next action:** Assess post-MSFT/META prints tomorrow (Wednesday open); if AI capex reconfirmed → look for XLK dip entries; assess AMD earnings read-through for NVDA thesis
