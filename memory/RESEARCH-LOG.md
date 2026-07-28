@@ -858,3 +858,69 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-28 — Pre-market Research (Day ~54, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $94,626.21 |
+| Cash | $76,572.12 (80.9%) |
+| Buying Power | $356,839.93 (4× paper margin) |
+| Open Positions | 1 — NVDA (93 shares @ $191.90 avg entry) |
+| Open Orders | 1 — NVDA trailing stop GTC at $192.95 (HWM $214.39) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$221.34 (−0.23%) vs yesterday close $94,847.55
+Phase P&L since launch (May 7): −$5,373.79 (−5.37%)
+SPY intraday: +0.02% ($738.85 → $738.99); SPY since launch: +1.02% ($731.53 → $738.99); we trail by 6.39 pts
+
+### Market Context
+- **S&P 500 futures:** Nasdaq 100 futures −1%; SOXX (semiconductor ETF) −3.9% premarket — chip-led sell-off on AI spending jitters (DeepSeek paused $74B funding round after founder's leaked comments). Broad tech risk-off open.
+- **VIX:** ~18.96 — below 25 threshold; no VIX-triggered strategy restrictions; options technically permitted.
+- **Today's catalysts:**
+  1. **Chip sector pressure** — SOXX −3.9% premarket; NVDA among top decliners; AI capex narrative rattled by DeepSeek funding pause.
+  2. **FOMC rate decision Wednesday July 30** — week's macro anchor; no cut expected; hawkish tone likely.
+  3. **Mega-cap earnings this week:** MSFT & META report Wednesday July 29 AC; AAPL & AMZN report Thursday July 30 AC — binary events dominate the week.
+  4. **~177 earnings reports today** — no macro-relevant names before our open.
+  5. **NVDA positive note:** $5B investment in Safe Superintelligence announced (Bloomberg) — thesis-positive but not a near-term price catalyst.
+- **Earnings before open today:** No major macro-relevant names identified.
+- **Economic calendar:** Light today; FOMC Wednesday is the primary event; no CPI, PPI, or NFP this week.
+- **Sector momentum:**
+  - Leading: XLK (Technology, +33% YTD), XLI (Industrials, +20% YTD), XLE (Energy, recovering)
+  - Lagging: XLP (Consumer Staples), XLV (Healthcare, sharp rank fade), XLC (Communications)
+
+### NVDA Position Review (existing — critical ⚠️)
+- 93 shares @ $191.90 avg entry | Current $194.13 | Unrealized +$207.39 (+1.16%)
+- Trailing stop GTC: HWM $214.39 → stop price **$192.95 — only $1.18 above current price (0.61% gap)** ⚠️
+- With SOXX −3.9% premarket, stop is at extreme risk of firing at or shortly after open
+- ATR: $7.29 (3.76%) — a single normal daily move is 6× the stop gap; any dip hits it
+- Prior session volume: 6.7M vs 30d avg 4.6M = 1.45× (elevated selling pressure yesterday)
+- Trend: pullback_in_uptrend (above 200d MA $192.98, below 50d MA $207.75); RSI 40.7 (neutral, approaching oversold)
+- Next earnings: August 26, 2026 (29 days — outside 5-day pre-earnings window; no options restriction yet)
+- Action: HOLD. Let trailing stop execute. Do NOT cancel stop, do NOT add shares.
+
+### Trade Ideas
+- No new positions today.
+- FOMC Wednesday + mega-cap earnings Wed-Thu = preserve dry powder through Thursday.
+- Chip sector under pressure → no new XLK entries today.
+- VIX ~19, elevated → caution on new entries.
+- No specific named catalyst for any XLI/XLE name today (confidence gate fails).
+
+### Risk Factors
+- **NVDA trailing stop likely to fire:** Stop at $192.95 = only $1.18 below current $194.13; SOXX −3.9% premarket; stop will almost certainly hit at open or intraday.
+- **FOMC Wednesday July 30:** Hawkish tone expected; bond repricing risk; hold ≥60% cash through Thursday.
+- **Mega-cap earnings binary risk:** MSFT/META (Wed AC) and AAPL/AMZN (Thu AC) — guidance misses could compress XLK multiples further; any negative AI capex commentary (MSFT cloud, META AI infra) directly pressures NVDA thesis.
+- **AI capex jitters (DeepSeek $74B pause):** If AI spending narrative softens materially, NVDA thesis weakens; watch MSFT/META capex language Wednesday for signal.
+- **Chip sector contagion:** SOXX −3.9% premarket — sector-wide, not NVDA-specific.
+
+### Decision
+**HOLD — No new positions today. Let NVDA trailing stop manage the exit if price drops through $192.95.**
+- No new entries: FOMC + earnings week = maximum cash preservation
+- NVDA: Stop is already in place and will manage the risk; if fired, go to 100% cash and reassess Thursday-Friday after FOMC + MSFT/META/AAPL/AMZN digested
+- Next potential entry window: Thursday Jul 31 – Friday Aug 1 post-FOMC + mega-cap earnings
+- Options: No viable setups today (VIX elevated, chip sector volatile, NVDA within 30 days of earnings)
+- Trades this week: 0
