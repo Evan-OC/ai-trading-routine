@@ -120,3 +120,21 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 28 — Trade Exit: NVDA (trailing stop triggered)
+**Sold NVDA** | 93 shares | Exit: $192.89 avg | Proceeds: $17,939.37
+**Entry:** $191.90 avg (second NVDA entry, re-entered after Jun 25 stop-out)
+**Stop triggered:** 10% trailing GTC fired when NVDA hit $192.76 intraday (HWM $214.39 set Jul 22; trail level = $192.95; filled ~$192.89 with slippage)
+**Realized P&L on trade:** +$92 (+0.52% on cost) — essentially breakeven
+**Phase P&L since launch:** −$5,489 (−5.49%) at $94,511.36 total equity
+
+**Why stop triggered:**
+- Nvidia announced potential $250B debt guarantee for OpenAI's Ohio data-center campus (Bloomberg, Jul 26) — investors reacted to Nvidia absorbing credit risk for an unprofitable counterparty
+- SK Group $500B AI data-center deal (Jul 25) amplified AI-infrastructure bubble concerns
+- NVDA fell ~5.7% on Jul 27 (vol 6.7M = 1.45× avg) from $208 open to $196.56 close; stop triggered on Jul 28 continuation (open $194.95, low $192.76)
+
+**Sector note:** Two NVDA trades now closed: #1 Jun 25 −$890 (stopped), #2 Jul 28 +$92 (stopped). Net on semis/tech: −$798. Applying "exit a sector after 2 failed trades" rule — tech/semis on pause until thesis resets clearly.
+
+**Portfolio after:** $94,511.36 all cash (100%). No open positions, no open orders.
