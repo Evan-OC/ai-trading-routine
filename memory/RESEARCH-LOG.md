@@ -858,3 +858,73 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-28 — Pre-market Research
+
+### Account
+- Equity: $94,762.92 | Cash: $76,572.12 | Buying Power: $357,222.72
+- Open positions: 1 (NVDA 93 shares, avg entry $191.90, current $195.64, unrealized +$347.82 / +1.95%)
+- Open orders: 1 (NVDA 10% trailing stop GTC at $192.951, HWM $214.39)
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $82.62, Brent $86.58 (Brent −1.54%, 3rd consecutive session of losses); Trump announced "good talks" with Iran (Jul 27) — war premium unwinding as Iranian crude flow resumption priced in ([Fortune](https://fortune.com/article/price-of-oil-07-28-2026/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-07-27/latest-oil-market-news-and-analysis-for-july-28))
+- S&P 500 futures: ES −0.23% (~7,430.75); chip sector sell-off driving weakness — MU −4%+ premarket, spreading from Asia overnight; offsets geopolitical relief from US-Iran strikes pause that drove Monday's +0.98% rally ([Investing.com](https://www.investing.com/indices/us-spx-500-futures), [Bloomberg](https://www.bloomberg.com/news/articles/2026-07-27/stock-market-today-dow-s-p-live-updates))
+- VIX: 18.58 (Jul 27 close) — below 25 threshold; all strategy rules normal; options permitted by rule
+- Today's catalysts:
+  1. FOMC Day 1 of 2 (decision + Warsh press conference tomorrow Jul 29, 2:00 PM ET); markets expect hold at 3.50–3.75%; hawkish tone risk
+  2. Semiconductor sector sell-off: MU −4%+ premarket; chip sector weakness spilling from Asia into US open
+  3. Earnings BMO: KO (EPS est. $0.93, rev $13.15B), BA (est. loss $0.27, rev $23.90B), UPS, PYPL, RCL, GLW, HLT
+  4. Consumer Confidence (10:00 AM ET) — primary data release today
+  5. NVDA weekend news: $500B SK Group AI partnership + $250B OpenAI data center guarantee + $5B SSI investment announced; massive AI commitments but market sold NVDA −3.5% on balance sheet / contingent liability concerns ([TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262056230-nvidia-nvda-price-forecast-july-28-2026-openai-guarantee-sk-group-vera-rubin-tradingkey), [Investing.com](https://www.investing.com/news/stock-market-news/nvidia-slips-4-as-blockbuster-ai-spending-spree-triggers-balance-sheet-jitters-4814594))
+- Earnings before open: KO, BA, UPS, PYPL, RCL, GLW, HLT ([EarningsWhispers](https://www.earningswhispers.com/calendar/20260728/1))
+- Economic calendar: Consumer Confidence 10:00 AM ET; Richmond Fed Manufacturing 10:00 AM ET; FOMC Day 1 all day. FOMC decision + Warsh tomorrow; Q2 GDP + PCE + AAPL + AMZN earnings Thursday
+- Sector momentum (YTD 2026, updated — major revision from prior entries):
+  - Leading: XLK Technology (+33.0%), XLV Health Care (+21.4%), XLE Energy (+21.0%), XLI Industrials (+20.0%)
+  - Mid-tier: XLB Materials (~+14.9%), XLU Utilities (+9.9%), XLY Cons. Disc (+8.0%)
+  - Lagging: XLF Financials (+7.1%); XLC / XLP not confirmed; XLRE negative
+  - **REVISION: XLK (Technology) is now the leading sector YTD at +33%, reversing the lagging status from May–Jun. Semiconductor/tech sector gate now passes for XLK names including NVDA ✅**
+
+### NVDA Position Review (existing)
+- 93 shares @ $191.90 entry (bought Jul 7, 2026); current $195.64 pre-market; unrealized +$347.82 (+1.95%)
+- Trailing stop GTC: $192.951 (HWM $214.39, 10% trail)
+- **CRITICAL: Stop cushion = $195.64 − $192.95 = $2.69 (1.38%). Chip sector sell-off premarket (MU −4%+). High probability trailing stop fires at open today.**
+- 200d MA: $192.96 — essentially identical to the stop price; stop is sitting right at the 200d MA
+- If NVDA opens down >1.4% from $195.64, stop fires → auto-sell 93 shares via GTC order
+- Realized P&L if stop fires: cost basis $17,847 → sale at ~$192.95 × 93 = $17,944 → +$97 realized (near-breakeven)
+- Thesis still technically intact: Vera Rubin mass production confirmed (Jul deliveries to North American hyperscalers); XLK now leading ✅; earnings Aug 26 (29 days); stock still above 200d MA $192.96
+- Action: HOLD. Let GTC trailing stop manage. Do NOT manually cut above the stop level. Do NOT adjust stop downward (strategy rule: never move a stop down). If stop fires, reassess re-entry.
+- Next earnings: Aug 26, 2026 (after close) — EPS est. $2.08, rev ~$91.8B
+
+### Trade Ideas
+1. **KO (Coca-Cola) — post-earnings watch (XLP sector)**
+   - Catalyst: Reports today BMO (EPS est. $0.93, rev $13.15B); organic growth and volume guidance key; defensive stalwart in uncertain tape
+   - Setup: strong_uptrend; RSI 56.9 (bullish_momentum); 52-week 92.3% (near 1-year high); current $84.10, 52w high $85.67
+   - Entry: Only after earnings clear; prefer pullback to $81–82 on any "sell the news" fade; do NOT buy into the print
+   - Stop: −10% trailing (~$73–74 from entry zone)
+   - Target: $97+ (~+19% from $82 entry) → R:R ~1.6:1 — borderline; needs clean entry level to improve ratio
+   - Gate: Catalyst ✓ (earnings beat + organic guide raise) | Sector = XLP (status not confirmed this session; need fresh scan) | R:R borderline at current levels
+   - Action: WATCH only today — defer entry decision to post-FOMC (Jul 30+) if setup materializes; avoid pre-FOMC commitment
+   - Next earnings: Today, Jul 28, 2026 (reporting now BMO)
+
+2. **Cash preservation — FOMC / GDP / PCE / mega-cap earnings week**
+   - FOMC decision tomorrow (Warsh); GDP + PCE Thursday; MSFT/META tomorrow AMC; AAPL/AMZN Thursday AMC
+   - New entries today would take on binary event risk across FOMC + GDP/PCE + four mega-cap earnings
+   - 80% cash is the correct posture
+
+### Risk Factors
+- **NVDA stop at 1.38% cushion**: Chip sector −4%+ premarket; stop very likely to fire at open; Alpaca GTC order handles auto-execution
+- **FOMC (Jul 29)**: Warsh hawkish stance; any rate hike signal or tighter-than-expected dot plot pressures growth/tech names
+- **GDP + PCE (Jul 30)**: Dual major macro events; hot PCE (inflation) = hawkish Fed = growth headwind; cold GDP = recession fear
+- **Mega-cap earnings week**: MSFT/META (tomorrow), AAPL/AMZN (Thursday) — each can move market ±1-2%; binary outcomes create wide intraday swings
+- **Oil declining for 3rd session**: XLE thesis weakening; Iran "good talks" could push WTI below $80; energy sector leadership may shift
+- **NVDA balance sheet jitters**: $250B OpenAI guarantee off-balance-sheet structure — market may continue repricing over next few sessions; risk of further selling even after stop management
+
+### Decision
+**HOLD** — No new positions today.
+- FOMC tomorrow (Jul 29) is a binary rate event; entering any position today accepts event risk without sufficient catalyst edge
+- NVDA: let GTC trailing stop manage; high probability stop fires at open given chip sector sell-off; if it fires, we're near-breakeven and free to reassess
+- KO: interesting defensive setup if it beats earnings today; but R:R borderline and near 52-week high; defer to post-FOMC if level materializes
+- 80% cash is correct — patience > activity in a week stacked with FOMC + GDP/PCE + four mega-cap binary earnings
