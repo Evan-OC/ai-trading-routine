@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 28 — EOD Snapshot (Day 54, Tuesday)
+**Portfolio:** $94,511 | **Cash:** $94,511 (100%) | **Day P&L:** −$336 (−0.35%) | **Phase P&L:** −$5,489 (−5.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 93 (sold) | $191.90 | $192.90 fill | −2.9% intraday | +$93 realized | — |
+
+**Notes:** NVDA 10% trailing GTC stop triggered at 9:47 AM ET (Jul 28). NVDA dropped ~5% intraday on circular AI financing fears — Nvidia reportedly backstopping a $250B OpenAI data-center project in Ohio (part of SoftBank-linked 10-gigawatt build), reviving concern that Nvidia recycles revenue through AI financing arrangements. Stop triggered at $192.951 (HWM $214.39), filled at $192.895. NVDA then recovered to close $197.05. Realized gain: +$93 (+0.52%) on 93 shares bought Jul 7 at $191.90. Portfolio now 100% cash at $94,511. Day P&L: −$336 (−0.35%) vs SPY +0.26%; we lagged by 0.61 pts. Phase P&L since launch (May 7): −$5,489 (−5.49%) vs SPY +1.27%; we're behind by 6.76 pts. Trades today: 1 (NVDA trailing stop). Trades this week (Mon Jul 27–Tue Jul 28): 1. No open positions. Holding 100% cash through FOMC rate decision July 30 before adding any new position.
