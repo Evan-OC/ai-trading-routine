@@ -858,3 +858,70 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-29 — Pre-market Research (Day ~59, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $94,511.33 |
+| Cash | $94,511.33 (100%) |
+| Buying Power | $378,045.32 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 0 — NVDA trailing stop executed Jul 25–28 (backfilled) |
+| Open Orders | 0 |
+| API Status | LIVE ✅ |
+
+**NVDA stop fire (backfill):** Trailing stop at $192.95 (HWM $214.39) triggered between Jul 25–28. NVDA declined from $207.04 (Jul 24 close) on AMD Helios rackscale competition + broad tech rotation. Realized gain ~$98 on 93 shares. Portfolio reverted to 100% cash.
+
+### Market Context
+- **WTI / Brent:** Oil volatile — Brent fell to ~$85.87 (−11.3%) on Jul 27 US-Iran strike pause; this morning (Jul 29) Iran launched surprise attacks reversing the pause; oil climbing again intraday. Energy sector in flux — no energy longs appropriate.
+- **S&P 500 futures:** +0.18–0.20% premarket; cautious/mixed tone. Market in "wait and hold" mode ahead of FOMC at 2pm ET and META/MSFT AMC earnings.
+- **VIX:** ~18.67 (Jul 28 close) — below 25 threshold; no VIX-triggered restrictions. Options sleeve technically permitted.
+- **10Y Treasury:** 4.63% — elevated; hawkish Warsh Fed headwind on growth multiples.
+- **Today's catalysts:**
+  1. **FOMC rate decision (2pm ET)** — hold widely expected; the market mover is Fed tone/forward guidance. 9 Fed officials project rate hike before year-end. A hawkish statement would pressure high-multiple tech names (NVDA, XLK).
+  2. **META earnings (AMC ~4:30pm ET)** — consensus $7.18–7.24 EPS / $60.22B rev (+27%); real market mover = FY27 AI capex guidance. Beat + raised capex = XLK catalyst overnight.
+  3. **MSFT earnings (AMC ~5:30pm ET)** — consensus $4.22–4.24 EPS / $87.5–87.67B rev; real mover = Azure growth and AI infrastructure capex. Direct signal for NVDA demand thesis.
+  4. **Iran attack reversal** — surprise attacks this morning after Jul 27 pause; oil spiking again; elevated tail risk but no energy longs in scope.
+- **Earnings before open:** ~301 reports today; no macro-relevant BMO names identified.
+- **Economic calendar:** FOMC decision 2pm ET (primary); Q2 GDP advance + PCE tomorrow (Jul 30 — watch for overnight positioning).
+- **Sector momentum YTD (early Jul 2026):**
+  - Leading: XLK Technology (+33%), XLI Industrials (+20%), XLE Energy (+21% but retreating on Iran-deal volatility)
+  - Lagging: XLC, XLY, XLF, XLP
+
+### Trade Ideas
+
+1. **NVDA — XLK Technology / MSFT+META AI capex catalyst [#1 WATCH — NO ENTRY TODAY]**
+   - Catalyst: MSFT Azure AI capex guidance (AMC tonight) + META AI spend guidance (AMC tonight) → direct demand signal for NVDA H100/H200/Blackwell. Earnings Aug 26 (28 days; well outside 5-day pre-earnings window).
+   - Current price: $196.02 | MA50: $207.22 | MA200: $193.01 | RSI: 42.2 (neutral, approaching oversold)
+   - Trend: pullback_in_uptrend — below 50 MA, just above 200 MA support
+   - Entry: VWAP retest tomorrow (Jul 30) after MSFT/META tape digested. Prefer $193–200 if AI capex beats; do NOT chase gap-open.
+   - Stop: −10% trailing GTC (~$176–180 from entry zone)
+   - Target: $236 (52-week high; +20–25% from entry)
+   - R:R: ~2.3:1 at $196 entry — qualifies
+   - Gate: Catalyst ✓ (resolves AMC tonight) | Sector = XLK ✓ (leading) | R:R ✓ | NVDA earnings Aug 26 ✓ | IV rank: unknown; check tomorrow
+   - **WHY NO ENTRY TODAY:** Catalyst (MSFT/META AI capex) resolves AMC — entering now is pre-positioning before the signal fires. FOMC at 2pm ET creates additional binary intraday risk (hawkish tone → high-multiple growth stock like NVDA could drop through 200 MA support). Strategy mandates "specific named catalyst" with a known outcome — wait for tonight's earnings to provide the thesis confirmation.
+   - **Next earnings:** August 26, 2026
+
+2. **ETN (re-entry watch) — XLI Industrials / Power grid AI infra [#2 SECONDARY WATCH]**
+   - Prior position stopped out Jun 25 (−$1,387 realized). Thesis: AI data-center power infrastructure; Q1 record $7.5B rev (+17% YoY), raised FY guide +10% organic growth.
+   - Entry: Need fresh live signals and specific catalyst (earnings Aug 4 in 6 days — pre-earnings window approaches; no options after ~Jul 28; stock sleeve still open)
+   - Gate: No named catalyst today besides sector momentum; skip for now
+   - Action: WATCH — ETN earnings Aug 4 (6 days); could set up post-earnings entry
+
+### Risk Factors
+- **FOMC 2pm ET (primary risk today)** — hawkish tone → NVDA and all XLK names could fall 2-5%; 200 MA at $193 would be tested; entering before FOMC = carrying that binary risk
+- **MSFT/META AMC binary** — entire NVDA thesis depends on AI capex commentary tonight; miss or cautious guide → NVDA gaps down tomorrow
+- **Iran attack reversal** — oil climbing again; elevated macro uncertainty; VIX could spike if escalation worsens
+- **AMD Helios competitive concern** — NVDA stop triggered partly on rackscale competition; thesis requires MSFT/META to confirm AI infrastructure demand overwhelms competitive risk
+- **10Y at 4.63%** — persistent headwind for high-multiple XLK names; Warsh Fed no rate cuts in 2026
+
+### Decision
+**HOLD** — No new positions at market open.
+- Primary reason: FOMC at 2pm + MSFT/META AMC = two binary events that NVDA (the top candidate) is directly exposed to. Entering at 9:30am means being long through both.
+- The AI capex catalyst (the reason to own NVDA) resolves TONIGHT — it is disciplined and correct to wait for the signal before entering.
+- NVDA at 200 MA ($193) is compelling, but $196 → stop would be near $176–180 = adequate cushion only if FOMC and earnings don't gap it below 200 MA.
+- **Action for tomorrow (Jul 30):** If MSFT/META beat + raise AI capex guidance → NVDA is #1 entry at open. Enter ≤$18,902 (20% of equity) on VWAP retest. Set 10% trailing stop GTC immediately on fill.

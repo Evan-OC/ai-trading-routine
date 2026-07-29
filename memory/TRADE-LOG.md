@@ -120,3 +120,25 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 25–28 — NVDA Trailing Stop Fire (Backfill)
+**NVDA trailing stop executed** | 93 shares sold | Approx. fill: $192.95 | Realized P&L: +$98 (+0.5%)
+- Stop type: 10% trailing GTC | HWM $214.39 → stop level $192.95
+- NVDA declined from $207.04 (Jul 24 close) on continued AMD Helios competitive concern + broad tech rotation; breached trailing stop between Jul 25–28 (exact date not confirmed — confirmed from Jul 29 account check showing $94,511.33 all cash, 0 positions)
+- Proceeds: 93 × $192.95 = $17,944.35 | Cost: 93 × $191.90 = $17,846.70 | Net gain: +~$98
+- Cash after stop: ~$94,511 (100% of portfolio)
+- Phase P&L since launch: −$5,489 (−5.49%) vs SPY since-launch +1.17%
+- NVDA thesis partially intact (AI demand unbroken) but AMD Helios rackscale competition introduced new uncertainty; stop functioning correctly; re-entry watch post-MSFT/META earnings
+
+---
+
+### Jul 29 — Market-Open (Day ~59, Wednesday)
+**Portfolio:** $94,511 | **Cash:** $94,511 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$5,489 (−5.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — (cash) | — | — | — | — | — | — |
+
+**Notes:** No trades at market-open July 29. HOLD decision. FOMC rate decision at 2pm ET (hold expected but tone unknown) + META/MSFT earnings AMC = two binary events before NVDA thesis resolves. Entering NVDA at open ($196, above 200 MA $193) would mean carrying an open long position through both events with no stop cushion buffer if FOMC is hawkish. Correct move: wait for MSFT/META AI capex signal tonight, enter tomorrow if tape is constructive. Trades this week: 0.
