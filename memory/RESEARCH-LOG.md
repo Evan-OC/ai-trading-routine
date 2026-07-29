@@ -858,3 +858,85 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+- Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-29 — Pre-market Research (Day ~56, Tuesday)
+
+### Account
+- Equity: $94,511.33 | Cash: $94,511.33 (100%) | Buying Power: $378,045.32
+- Open positions: 0 — NVDA trailing stop fired (est. Jul 28); stop at $192.95 (10% trail, HWM $214.39); 93 shares × ~$192.95 ≈ $17,944 + $76,572 prior cash = $94,516 ≈ current balance ✅
+- Open orders: 0
+- Daytrade count: 0
+- Phase P&L since launch (May 7): −$5,489 (−5.49%) vs SPY +1.27% since launch — behind by 6.76 pts
+- API status: LIVE ✅
+
+### Market Context
+- WTI crude: ~$83.90/bbl | Brent: ~$90.71/bbl — climbing on Middle East tensions / Strait of Hormuz risk; energy tailwind [Forbes Advisor, Fortune, Jul 27]
+- S&P 500 futures: +0.2% (~7,480) — cautiously positive; 70% Polymarket probability of up open [Benzinga, CNBC, Jul 29]
+- VIX: 18.32 — below 20; normal range (slightly elevated); all strategy rules active; no VIX overrides triggered [ts2.tech, Investing.com, Jul 29]
+- **FOMC rate decision at 2:00 PM ET** — 64% probability hold (down from 87% two weeks ago); some rate-cut speculation building; Chair Kevin Warsh [Bloomberg, CME FedWatch]
+- After close tonight: MSFT + META earnings — AI capex guidance will reset Nasdaq expectations
+- Tomorrow (Jul 30): GDP Q2 first release + PCE deflator + Initial Jobless Claims — all 8:30 AM ET [Kiplinger, NY Fed]
+- Month-end institutional rebalancing adding intraday flows
+
+### Sector Momentum (YTD 2026)
+- XLK Technology: +26.1% YTD — top performer; but **SECTOR BLOCKED** per strategy rules (3 consecutive failed trades: NVDA round 1 + AVGO + NVDA round 2) [S&P Global]
+- XLE Energy: +22.0% YTD — strong momentum; oil tailwind; XOM earnings Jul 31 (2 days) — wait for print [Seeking Alpha]
+- XLI Industrials: sector outperform rating (no specific YTD % from search); ETN stopped out; re-evaluate with fresh names
+- Healthcare: surprise outperformer 2H 2026 — no specific name researched today
+
+### NVDA Stopped Out — Position Closed
+- Trailing stop fired est. Jul 28 at $192.95 (10% trail from HWM $214.39)
+- Current price: $197.05 — stop triggered then price bounced
+- Trade result: Entry $191.90 (93 shares, Jul ~7) → Exit ~$192.95 = +$98 realized (tiny gain; stop did job)
+- Trend: pullback_in_uptrend (below 50d MA $207.81, above 200d MA $193.00)
+- RSI: 43.0 — neutral, slight downward bias
+- 52-week range: 45.5% of 52w range ($164.07–$236.54) — mid range
+- ATR: $7.51 (3.81%) — typical daily swing
+- Prior session volume: 5.83M vs 30d avg 4.67M → 1.25× normal (above-normal)
+- Bullish catalysts: Nvidia-OpenAI $250B AI backstop (Jul 27), $80B buyback, China H200 limited approval (Jul 8), SK Group multi-billion partnership [Motley Fool, CNBC, Yahoo Finance]
+- Next earnings: August 26, 2026 (28 days) — no pre-earnings restriction for stocks
+- **SECTOR RULE: XLK has 3 failed trades (NVDA + AVGO + NVDA again). Strategy rule: exit sector after 2 failed trades. XLK blocked for new entries until formal review.**
+- Action: NO RE-ENTRY — sector blocked per rules. Must document in WEEKLY-REVIEW before considering XLK again.
+
+### XOM — ExxonMobil (Primary Post-Earnings Watch)
+- Current: $153.20 — strong_uptrend (above both 50d MA $146.63 and 200d MA $138.49)
+- RSI: 62.1 — bullish_momentum (healthy upward momentum 50–70)
+- 52-week range: 67.3% of range ($105.54–$176.40) — mid range
+- ATR: $3.33 (2.17%) — manageable daily swing
+- Prior session volume: 573,625 vs 30d avg 550,894 → 1.04× normal (above-normal, barely)
+- **⚠️ Earnings: July 31, 2026 (2 days) — binary event risk; DO NOT ENTER before print**
+- Catalysts: WTI +22% YTD; Middle East Strait of Hormuz risk; Q2 upstream earnings est. $3.5B–3.9B windfall vs Q1; chemical margin improvement +$1.0B–$1.2B; Texas redomicile complete [StockTitan, Yahoo Finance, StocksToTrade]
+- Action: PASS until earnings clear. If XOM beats and oil holds → primary entry candidate the week of Aug 3.
+- Next earnings: July 31, 2026 — 2 days
+
+### Trade Ideas
+1. **XOM (XLE) — Primary watch, post-earnings (not today)**
+   - Entry: $153–158 AFTER Jul 31 earnings print confirms beat
+   - Stop: 10% trailing GTC (~$138–$142 depending on entry)
+   - Target: $175–180 (+14-17% from $153 entry)
+   - R:R: ~2.5:1 at $153 entry (risk ~$15, target ~$25)
+   - Gate blocker today: earnings in 2 days (binary event risk)
+
+2. **XLI fresh name (HON or CAT) — Secondary watch, need fresh signals Thursday**
+   - HON was on watchlist Jul 7 (XLI strong_uptrend, RSI 57.7); no signals pulled today
+   - CAT was on watchlist Jul 7 (XLI strong_uptrend, RSI 46.4)
+   - No specific catalyst identified today; FOMC uncertainty blocks new XLI entries too
+   - Revisit Thursday after GDP/PCE data clears
+
+### Risk Factors
+- **FOMC at 2 PM ET** — if hawkish surprise, growth/tech names sell off; if cut-signal, rates-sensitive rotation
+- **MSFT + META earnings tonight** — AI capex guidance will reset tech expectations; MSFT in downtrend (below both MAs) — poor guidance could drag sector
+- **GDP + PCE tomorrow (Jul 30)** — hot PCE = higher-for-longer fear; soft GDP = recession fear; either scenario adds volatility
+- **XLK sector blocked** — 3 failed trades require weekly review before any XLK re-entry; no NVDA, no MSFT, no other XLK names
+- **XOM binary event** — strong oil thesis but elevated Q2 expectations mean any miss gaps stock down
+
+### Decision
+**HOLD all cash. No new trades today.**
+- 3 binary events in next 36 hours: FOMC (today 2 PM) + MSFT/META earnings (tonight) + GDP/PCE (tomorrow 8:30 AM)
+- XLK sector blocked per rules — no NVDA re-entry regardless of price action
+- XOM (best structural candidate) — wait for Jul 31 earnings print
+- 100% cash is the correct position for this macro gauntlet
+- Target action window: Thursday Aug 1 or Friday Aug 2, after all events clear
