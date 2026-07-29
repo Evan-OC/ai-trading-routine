@@ -120,3 +120,36 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 27 — EOD Snapshot (Day 54, Monday) [Backfill]
+**Portfolio:** $94,852 | **Cash:** $76,572 (80.8%) | **Day P&L:** −$975 (−1.02%) | **Phase P&L:** −$5,148 (−5.15%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 93 | $191.90 | $196.56 | −4.58% | +$432 (+2.42%) | $192.95 GTC trail (HWM $214.39) |
+
+**Notes:** [Backfill — routine did not run.] No trades. NVDA fell −4.58% ($207.07→$196.56) on global chip sector selloff: China announced mass production of homegrown DUV chipmaking tools, a structural threat to U.S. semiconductor makers. South Korea KOSPI hit circuit breakers. Trailing stop at $192.95 (HWM $214.39) was NOT triggered; cushion ~1.9% above stop. SPY −0.01% (flat). Us −1.02% vs SPY −0.01% — lagged by 1.01 pts ⚠️. Trades today: 0. Trades this week (Mon): 0.
+
+---
+
+### Jul 28 — EOD Snapshot (Day 55, Tuesday)
+**Portfolio:** $94,511 | **Cash:** $94,511 (100%) | **Day P&L:** −$341 (−0.36%) | **Phase P&L:** −$5,489 (−5.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 93 (sold) | $191.90 | $192.90 | — | +$93 realized (+0.52%) | — |
+
+**Notes:** NVDA 10% trailing stop triggered intraday; filled 93 shares at $192.895053 (stop $192.951, HWM $214.39). P&L: +$92.54 (+0.52%) — barely in the green. NVDA opened at $194.95, dipped to intraday low $192.76, stop at $192.951 triggered and filled at $192.895053. Stock recovered to close $197.05 — we were already out. Portfolio now 100% cash at $94,511.33. Day P&L −$341 (−0.36%); SPY +0.26% today — we lagged by 0.62 pts ⚠️. Phase P&L since launch: −$5,489 (−5.49%). NVDA ran to HWM $214.39 but never hit +15% from entry ($220.69) to trigger stop tightening. Trailing stop functioned correctly. Trades today: 1 (NVDA trailing stop). Trades this week (Mon–Tue): 1.
+
+---
+
+### Jul 29 — EOD Snapshot (Day 56, Wednesday)
+**Portfolio:** $94,511 | **Cash:** $94,511 (100%) | **Day P&L:** +$0 (0.00%) | **Phase P&L:** −$5,489 (−5.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** No positions, no trades (Jul 29, Wed). Portfolio 100% cash all session. Market dropped sharply: SPY −1.52% ($740.80→$729.57) on triple catalyst — (1) Fed held rates with 3 dissenting votes for a hike; 10-year Treasury jumped 7bps to 4.67%+ pressuring growth stocks; (2) Middle East escalation: U.S. intercepted Iranian attack, oil spiked, inflation fears resurfaced; (3) China DUV chip contagion: KOSPI circuit breakers, Dow −1,153 pts worst session since Apr 2025. Being 100% in cash today was a net positive vs benchmark: us 0.00% vs SPY −1.52% → beat by 1.52 pts ✅. Phase P&L since launch: −$5,489 (−5.49%) vs SPY since-launch −0.27% (May 7 $731.53 → today $729.57); we're behind by 5.22 pts ⚠️. Trades today: 0. Trades this week (Mon Jul 27–Wed Jul 29): 1 (NVDA trailing stop, Tue Jul 28). VIX likely elevated after today's move; check before any new entry tomorrow.
