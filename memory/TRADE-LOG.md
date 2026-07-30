@@ -112,6 +112,16 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Jul 29 — Trade Exit: NVDA (trailing stop triggered)
+**Sold NVDA** | 93 shares | ~$192.95 (trailing stop) | Proceeds ~$17,944
+**Stop details:** HWM $214.39 → 10% trail → stop $192.95; triggered Jul 28–29 on tech sector selloff (SK Hynix miss + 30yr yield >5.2% → XLK −2.36% session)
+**Realized P&L:** ~+$98 (93 × ($192.95 − $191.90) = +$1.05/share; essentially breakeven)
+**Phase P&L after exit:** −$5,489 (−5.49%) vs starting capital $100,000
+**Cash after:** ~$94,511 (100% cash)
+**Notes:** Trailing stop functioned correctly. NVDA trend deteriorated from pullback_in_uptrend (Jul 24) to weakening (below both MA50 $206.50 and MA200 $193.03) by Jul 30. XLK sector also reversed from leading to weakening — thesis sector eliminated. No re-entry until XLK returns to leading tier with specific catalyst.
+
+---
+
 ### Jul 24 — EOD Snapshot (Day 53, Friday)
 **Portfolio:** $95,827 | **Cash:** $76,572 (79.9%) | **Day P&L:** −$160 (−0.17%) | **Phase P&L:** −$4,173 (−4.17%)
 

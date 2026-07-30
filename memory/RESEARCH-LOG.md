@@ -858,3 +858,108 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-30 — Pre-market Research (Day ~62, Thursday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $94,511.33 (live) |
+| Cash | $94,511.33 (100%) |
+| Buying Power | $378,045.32 (4× paper margin) |
+| Open Positions | 0 — NVDA trailing stop triggered ~Jul 29 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: $0.00 (0.00%) — all cash, no positions.
+Phase P&L since launch (May 7, 2026): −$5,488.67 (−5.49%).
+SPY intraday: +0.82% (from $729.57 Jul 29 close → $735.52 current).
+SPY since launch (May 7 baseline $731.53): +0.55%.
+We trail SPY by ~6.04 pts since launch.
+
+**NVDA stop-out (unrecorded event, ~Jul 29):**
+- 93 shares entered $191.90; HWM $214.39; trailing stop $192.95 GTC
+- Stop triggered Jul 28–29 as tech sold off on SK Hynix miss + 30yr yield spike
+- Proceeds: 93 × ~$192.95 = ~$17,944; realized gain ≈ +$98 (essentially breakeven)
+- Confirmed: $76,572 (Jul 24 cash) + $17,944 = $94,516 ≈ $94,511 ✓
+
+### Market Context
+- **WTI / Brent:** WTI recovering after recent declines; Hormuz substantially normalized; OPEC+ increasing output; no energy thesis active
+- **S&P 500:** Yesterday (Jul 29) −1.52% (S&P closed ~7,316) on: (1) Fed held rates, read as insufficiently hawkish; (2) 30yr Treasury surged above 5.2% (19-year high); (3) SK Hynix disappointing earnings → chip/AI demand fears; (4) Middle East escalation. Futures today Jul 30 +0.18% — stabilizing on Microsoft Azure beat (reported AC Jul 29, beat estimates). SPY: $735.52 (+0.82% intraday from $729.57 close)
+- **VIX:** 20.66 (Jul 29 close) — BELOW 25 threshold; all strategy rules active normally; elevated but not restriction-triggering
+- **30Y Treasury:** >5.2% (19-year high since 2007) — persistent headwind for growth/tech; positive for bank NIM
+- **Today's catalysts:** (1) **APPLE (AAPL) earnings after close** — EPS est. $1.89 (+20.4% YoY), rev est. $108.89B (+15.8%); creates binary market risk all session; (2) **Meta (META) / Amazon (AMZN) earnings this week** — AI capex narrative binary; (3) Microsoft Azure beat (overnight) positive for AI infrastructure broadly but XLK technically broken
+
+- **Sector momentum — MAJOR SHIFT from Jul 7 entry:**
+
+| Sector | Trend | RSI | Notes |
+|--------|-------|-----|-------|
+| XLP Consumer Staples | strong_uptrend ✅ | 54.9 (bullish) | Leading — 71.6% of 52w range |
+| XLF Financials | strong_uptrend ✅ | 60.8 (bullish) | Leading — 90.7% of 52w range, near ATH |
+| XLV Healthcare | strong_uptrend ✅ | 57.2 (bullish) | Leading — 87.5% of 52w range |
+| XLI Industrials | pullback_in_uptrend ↩️ | 44.3 (neutral) | Secondary — 77.6% of 52w range |
+| XLE Energy | bouncing_off_lows 🔄 | 58.7 (bullish) | Mixed — 30.1% of 52w range |
+| XLB Materials | bouncing_off_lows 🔄 | 55.4 (bullish) | Near 52w LOW (17.0%) |
+| XLK Technology | weakening ⚠️ | 43.1 (neutral) | LAGGING — below both MAs, 25.6% of 52w range |
+| XLC Comm Services | downtrend 📉 | 39.5 (neutral) | LAGGING — near 52w LOW (6.9%) |
+| XLY Consumer Disc | downtrend 📉 | 42.8 (neutral) | LAGGING — near 52w LOW (4.9%) |
+
+**Key: XLK completely reversed from #1 sector (Jul 7) to weakening.** XLF and XLV are now the strongest sectors technically.
+
+### NVDA Detail (former position)
+- Price: $192.09 | MA50: $206.50 | MA200: $193.03
+- Trend: weakening (below both MAs now — deterioration from Jul 24 pullback_in_uptrend)
+- RSI: 40.2 (neutral, approaching oversold)
+- 52w range: 38.7% (mid range, not extreme)
+- Sector XLK = weakening → stock sleeve gate FAILS
+- Next earnings: Aug 26, 2026 (confirmed; 27 days away)
+- No pre-earnings options restriction yet, but XLK sector gate fails; stock gate fails
+
+### Trade Ideas
+
+1. **XLF sector names (JPM, BAC) — Financials / High-yield NIM tailwind [WATCH]**
+   - Catalyst: 30yr Treasury >5.2% → bank net interest margin expansion; XLF strong_uptrend near 52-week high; Fed hawkish posture sustains yield environment through 2026
+   - Entry: Need specific stock and confirmed pullback entry; XLF at $56.67 near ATH — not a clean dip entry today
+   - Gate: Sector ✓ | Macro catalyst ✓ | Specific dated single-stock catalyst: None confirmed today
+   - Action: **WATCH** — sector thesis valid but no specific stock breakout or dip-entry catalyst today; AAPL risk makes today a poor day to initiate anything
+
+2. **XLV sector names (LLY, ABBV, JNJ) — Healthcare / Defensive rotation [WATCH]**
+   - Catalyst: Defensive bid into high-VIX environment; XLV strong_uptrend, RSI 57.2, 87.5% of 52w range near ATH
+   - Entry: Need specific earnings or FDA catalyst; none confirmed for today
+   - Gate: Sector ✓ | Specific catalyst: None today
+   - Action: **WATCH** — strongest technical sector after XLF; revisit tomorrow if AAPL/META prints clear uncertainty
+
+3. **AVGO (Broadcom) — XLK / AI custom silicon [SKIP]**
+   - Sector: XLK = weakening → gate FAILS immediately
+   - Catalyst: Microsoft Azure beat; META/AMZN pending; AVGO hyperscaler customer thesis intact
+   - Gate: Sector ✗ (XLK weakening) → no entry regardless of other factors
+   - Action: **SKIP**
+
+### Risk Factors
+- **AAPL earnings AC today** — binary market-wide event; tech weighting makes it SPY-level risk; wrong session to initiate new positions
+- **META/AMZN still pending this week** — AI capex narrative unresolved; two more binary events
+- **30yr yield >5.2%** — 19-year high; structural compression of growth/tech multiples; XLK headwind likely continues
+- **VIX 20.66 and rising** — below 25 threshold but elevated; approaching threshold; monitor closely
+- **XLK sector reversal** — NVDA, AVGO, MU, ETN (XLI) thesis sectors all deteriorating or lagging; need to pivot to XLF/XLV/XLP for new entries
+- **SK Hynix miss** — HBM/AI memory demand fears; AI capex uncertainty overhang on semis
+
+### Decision
+**HOLD** — No new positions.
+- AAPL earnings after close = binary market risk; incorrect to initiate positions with this unresolved
+- No specific named, dated single-stock catalyst in XLF/XLV/XLP that clears the confidence gate today
+- XLK sector gate fails for NVDA, AVGO, and any other tech name
+- VIX elevated at 20.66; market just bounced from −1.52% — need confirmation of direction
+- Dry powder ($94,511 cash) = optionality for next high-conviction setup; preserve it
+- Tomorrow: reassess after AAPL/META results; look for entry in XLF (JPM, BAC) or XLV (LLY) if clean catalyst emerges
+- **Patience > activity. Conviction is the gate.**
+
+### Earnings Watchlist (This Week)
+| Ticker | Date | Notes |
+|--------|------|-------|
+| AAPL | Jul 30 AC | EPS $1.89 est; creates event risk today |
+| META | Jul 30/31 | AI capex commentary critical for sector |
+| AMZN | Jul 31 | AWS AI demand signal |
+| NVDA | Aug 26 | Confirmed; 27 days away |
