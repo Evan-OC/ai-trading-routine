@@ -858,3 +858,84 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-30 — Pre-Market Research (Day 54, Thursday)
+
+### Account
+- Equity: $94,511.33 | Cash: $94,511.33 (100%) | Buying Power: $378,045.32
+- Open positions: 0 — NVDA trailing stop fired on or around Jul 28-29
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### NVDA Stop-Out Note
+- NVDA 93 shares: Entry $191.90/share, trailing stop GTC at $192.95 (HWM $214.39, 10% trail)
+- Stop triggered Jul 28-29 as NVDA fell on AI-ROI "circular financing" concerns (reported $250B OpenAI backstop deal)
+- Approximate fill: $192.95 → P&L ~+$97 (essentially breakeven on this trade)
+- NVDA now at $190.10, trend = WEAKENING (price $190 below both MA50 $207.10 and MA200 $192.98; 50d still above 200d)
+- XLK sector = DOWNTREND. Sector gate FAILS for re-entry. No NVDA trade today.
+
+### Market Context
+- WTI crude: ~$84.48/bbl — spiked +6.2% on US military strikes against ~12 Iranian targets overnight (Reuters)
+- S&P 500 futures: +0.4% pre-market; SPY ~$731.78 (+0.30%). Prior session SPY −1.52% following Fed hold on Jul 29.
+- VIX: 20.66 (+13.45% vs prior close) — elevated/nervous; approaching 25 trigger but not there yet; all strategy rules active
+- 30-year Treasury yield: ~5.24% (multi-decade high) — bond market in revolt post-FOMC hold
+- FOMC: Held rates steady Jul 29; no surprise but bond market sold off hard
+- Today's data (8:30 AM ET): Q2 GDP (first estimate), PCE deflator (June), weekly jobless claims — MAJOR binary event
+- Earnings before open today: Mastercard (MA), Shell (SHEL), Anheuser-Busch InBev (BUD), Bristol-Myers Squibb (BMY), Altria (MO)
+- After-close tonight: Amazon (AMZN), Apple (AAPL) — two largest S&P 500 weights
+- Pre-market mover: META −8.51% on mixed Q2 earnings
+
+### Sector Snapshot
+| Sector | Trend (signals) | RSI | Gate Status |
+|--------|-----------------|-----|-------------|
+| XLK Tech | downtrend | 34.1 neutral | ❌ Gate fails |
+| XLE Energy | bouncing_off_lows | 59.2 bullish_momentum | ⚠️ Borderline (not leading tier) |
+| XLI Industrials | pullback_in_uptrend | 41.6 neutral | ⚠️ Pullback phase |
+| SPY | pullback_in_uptrend | 38.6 neutral | — |
+
+YTD performance (approximate, from ETF data): XLK +33%, XLE +21%, XLI +20%
+Note: XLK's YTD gain is a historical artifact — it's now in technical downtrend after a sharp correction.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil)** — WATCH ONLY [Energy / strong_uptrend, earnings TOMORROW]
+   - Catalyst: WTI spike to $84.48 (+6.2%) from US Iran military strikes; direct upstream beneficiary
+   - Trend: strong_uptrend; price $156.86 above MA50 $146.61 and MA200 $138.71 ✅
+   - RSI: 67.1 — bullish_momentum (approaching overbought at 70) ⚠️
+   - R:R at current price: entry $157, stop $141 (10%), target needs $189 for 2:1 → above 52w high $176.40 → R:R FAILS ❌
+   - **GATE BLOCKER: Earnings July 31 (TOMORROW) — binary event risk blocks any stock entry today**
+   - Next earnings: July 31, 2026 (Q2 report, before open) — event risk inside potential hold window ⚠️
+   - Action: WATCH — revisit post-earnings if oil holds and R:R improves from pullback entry
+
+2. **CVX (Chevron)** — WATCH ONLY [Energy / strong_uptrend, earnings TOMORROW]
+   - Catalyst: Same oil/Iran catalyst as XOM; CVX has more room to 52w high
+   - Trend: strong_uptrend; price $192.02 above MA50 $182.83 and MA200 $174.93 ✅
+   - RSI: 62.0 — bullish_momentum ✅
+   - R:R at current price: entry $192, stop $173 (10%), target needs $230 for 2:1 → 52w high $214.65 → falls short → R:R borderline ⚠️
+   - **GATE BLOCKER: Earnings July 31 (TOMORROW) — binary event risk blocks any stock entry today**
+   - Next earnings: July 31, 2026 (Q2 report) — event risk inside potential hold window ⚠️
+   - Action: WATCH — if Q2 beats + oil remains elevated, Monday entry with cleaner R:R possible
+
+3. **Hold cash and reassess Friday/Monday** — After AMZN/AAPL digest, XOM/CVX earnings, and GDP/PCE print, the landscape may offer cleaner setups without binary risk.
+
+### Risk Factors
+1. **GDP/PCE at 8:30 AM** — Hot PCE = hawkish yield spike (bad for equities); soft GDP = recession fear (bad); only "Goldilocks" print (moderate growth + cool inflation) is bullish. Hold cash until print clears.
+2. **Iran geopolitical risk** — Oil spike can reverse quickly on any ceasefire signal; energy longs are headline-driven
+3. **VIX 20.66 and rising** — Approaching 25; if breached, must tighten stock stops to 7% and halt new options
+4. **XOM/CVX earnings tomorrow** — Cannot hold overnight into binary event; reinforces HOLD today
+5. **AMZN/AAPL after close tonight** — Massive market cap reporters; any miss could cascade
+6. **META contagion** — −8.5% pre-market drags mega-cap sentiment; AI capex scrutiny building
+7. **30-year yield 5.24%** — Financial conditions tightening; headwind for all equity multiples
+
+### Decision
+**HOLD** — No new positions today.
+- Both energy names (XOM, CVX) fail confidence gate: earnings tomorrow + R:R < 2:1 at current price
+- XLK sector = downtrend; no tech re-entry (NVDA gate fails)
+- XLI/XLE not in clear leading tier (pullback / bouncing)
+- Massive binary events today (GDP/PCE) and tonight (AMZN/AAPL)
+- VIX 20.66 elevated and trending higher
+- 100% cash is the correct allocation ahead of this event stack
+- Revisit Friday: after XOM/CVX earnings, AMZN/AAPL results, and GDP/PCE absorbed
