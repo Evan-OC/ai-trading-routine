@@ -120,3 +120,19 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### ~Jul 28-29 — Trade Exit: NVDA (trailing stop triggered)
+**Sold NVDA** | 93 shares | Exit: ~$192.89 (est.) | Proceeds: ~$17,939 | Cost basis: $17,846.70 (93 × $191.90)
+**Realized P&L:** +~$92 (+0.5%) — effectively break-even; trailing stop executed as designed
+**Trigger:** 10% GTC trailing stop; HWM $214.39 → stop at $192.95; NVDA fell from $207 (Jul 24 close) to the stop level without setting a new HWM
+**AUDIT NOTE:** Exact exit date unknown — reconstructed from account balance during midday scan Jul 30, 2026. Account equity $94,511.33 = prior cash $76,572 + NVDA proceeds ~$17,939. Daily summary sessions Jul 25–29 did not commit this exit to TRADE-LOG. Strategy rule (10% trailing stop) performed correctly.
+
+---
+
+### Jul 30 — Midday Scan (Day ~57, Wednesday)
+**Portfolio:** $94,511.33 | **Cash:** $94,511.33 (100%) | **Open Positions:** 0 | **Open Orders:** 0
+**Phase P&L since launch (May 7):** −$5,488.67 (−5.49%) | SPY since launch: +0.90% (SPY $731.53 → $738.08) | Trailing SPY by 6.39 pts
+**Actions:** None — no open positions; no cuts, no stop tightenings, no thesis breaks.
+**No ClickUp message sent** (silence rule — no midday actions taken).
