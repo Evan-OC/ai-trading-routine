@@ -120,3 +120,23 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 28–29 — Trade Exit: NVDA (Trailing Stop, Day 55–56)
+**Sold NVDA** | 93 shares | Entry: $191.90 | Exit: ~$192.89 (GTC trailing stop) | **Realized gain: +$92 (+0.52%)**
+**Stop level:** $192.95 trailing (HWM $214.39, 10% trail) — triggered during Jul 28–29 AI chip sector selloff
+**Why triggered:** AI chip sector lost ~$1 trillion in market cap over two sessions. Catalyst: fears about circular financing in a $250B OpenAI data center deal (concerns that hyperscalers are papering AI spend with each other's money rather than real revenue) plus broader AI capex-peak anxiety. NVDA fell from $207.04 (Jul 24 close) → ~$197 intraday Jul 28 → $190.01 close Jul 29. Trailing stop at $192.95 hit on Jul 28 intraday or Jul 29.
+**Outcome:** Position closed at ~$192.89/sh. Realized gain +$92 (+0.52%); paper gain of +$1,408 at Jul 24 peak largely evaporated. Portfolio 100% cash at $94,511.
+**AUDIT NOTE:** GTC stop executed automatically. Exit not logged in real-time; backfilled from account balance reconciliation on Jul 30.
+
+---
+
+### Jul 30 — EOD Snapshot (Day 57, Wednesday)
+**Portfolio:** $94,511 | **Cash:** $94,511 (100%) | **Day P&L:** $0 (+0.00%) | **Phase P&L:** −$5,489 (−5.49%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 57 (Wed Jul 30). No positions; fully in cash since the NVDA trailing stop on Jul 28–29. Today SPY recovered +1.65% (Fed held rates steady + MSFT/Meta earnings beats) — we sat in cash and lagged by 1.65 pts. Phase P&L since launch (May 7): −$5,489 (−5.49%) vs SPY +1.38%; behind by 6.87 pts. Trades today: 0. Trades this week (Jul 28–30): 0. NVDA closed at $190 (below our old entry $191.90 and stop $192.95); AI circular-financing thesis disruption warrants waiting for a cleaner setup. No high-conviction new entry identified; watching for fresh named catalyst + sector momentum confirmation before re-deploying cash.
