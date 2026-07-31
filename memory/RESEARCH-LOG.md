@@ -858,3 +858,89 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-31 — Market-Open Research (Day ~57, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $94,511.33 |
+| Cash | $94,511.33 (100%) |
+| Buying Power | $378,045.32 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 0 — NVDA trailing stop executed ~Jul 29 at ~$192.95 |
+| Open Orders | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L intraday: $0 (no positions). Phase P&L since launch: −$5,489 (−5.49%).
+SPY intraday: +0.59% ($741.63→$745.99). SPY since launch: +1.98% ($731.53→$745.99).
+We trail SPY by 7.47 pts since launch.
+
+### Market Context
+- **SPY:** $745.99 | strong_uptrend | RSI 52.4 (bullish_momentum) | 89.8% of 52w range
+- **VIX:** ~17.09 — pulled back from 20.66 peak on Jul 29; well below 25 threshold; no restrictions
+- **AMZN:** +12–13% on AWS cloud +37% YoY beat — dominant Nasdaq catalyst (Nasdaq futures +1.11%)
+- **AAPL:** −7–8% on Q4 revenue guidance miss; drag on XLK
+- **Economic calendar:** ECI (8:30 AM ET, released); UMich Sentiment (10 AM); PCE/GDP already out Jul 30
+- **FOMC meeting:** completed this week; PCE running ~3.65% — still above 2% target
+- **Tape:** Month-end/quarter-end mechanical bid; overall risk-on tone
+
+### Sector Snapshot (as of market open)
+| Sector | Trend | RSI | 52w Range % | Gate |
+|--------|-------|-----|-------------|------|
+| XLI (Industrials) | strong_uptrend | 49.8 neutral | 83.3% | ✅ LEADING |
+| XLF (Financials) | strong_uptrend | 61.5 bullish | 92.6% | ✅ LEADING |
+| XLV (Healthcare) | strong_uptrend | 53.0 bullish | 83.2% | ✅ LEADING |
+| XLP (Consumer Staples) | strong_uptrend | 49.2 neutral | 62.3% | ✅ LEADING |
+| XLE (Energy) | bouncing_off_lows | 60.7 bullish | 31.0% | ⚠️ RECOVERING |
+| XLK (Technology) | weakening | 49.4 neutral | 28.7% | ❌ LAGGING |
+| XLB (Materials) | downtrend | 46.3 neutral | 14.6% | ❌ LAGGING |
+| XLY (Consumer Disc.) | downtrend | 53.3 bullish | 7.6% | ❌ LAGGING |
+
+### Today's Key Earnings (BMO / pre-market)
+1. **ETN (Eaton Corp):** Revenue $8.53B vs $8.0B est (beat +$530M, +21% YoY, 14% organic). EPS $3.15 vs $3.08 est (Q2 record). FY 2026 EPS raised to $13.40–$13.60. Analyst PT revisions: Citi $471 (Buy), JPM $445 (OW), WFC $425 (EW). Consensus avg: $423. Stock gapped +7.5% to $416 at open, pulled back to ~$404.
+2. **ABBV (AbbVie):** Revenue $16.99B vs $16.77B est (beat). EPS $3.65 vs ~$3.62 est. BUT: FY EPS guidance cut to $13.87–$14.07 (vs consensus $14.12) on Apogee acquisition. Stock −3–4% to ~$248. BofA cut PT $223→$200; Wolfe downgraded → **PASS.**
+
+### Trade Ideas Evaluated
+
+**1. ETN (XLI / Industrials) — SKIPPED: R:R gate fails at current price**
+- Catalyst: Record Q2, +21% YoY revenue, organic growth +14%, FY guidance raised ✅
+- Sector: XLI strong_uptrend ✅
+- Trend: strong_uptrend ✅ (price $404 > MA50 $403 > MA200 $374)
+- RSI: 51.2 (bullish_momentum) ✅
+- Entry zone attempted: ~$404 (pullback from $416-$419 open high)
+- Stop: −10% = $363.60 | Risk: $40.40/share
+- Best analyst PT (Citi $471): R:R = ($471−$404)/$40.40 = **1.66:1 ❌** (< 2:1 required)
+- Consensus PT ($423): R:R = ($423−$404)/$40.40 = **0.47:1 ❌**
+- Entry price needed for 2:1 with $471 target: ≤$392.50 (not reached today; low $403.73)
+- **Watch ETN for pullback to $385–$392 range in coming sessions**
+
+**2. ABBV (XLV / Healthcare) — SKIPPED: guidance cut, thesis broken**
+- Beat on rev + EPS but FY guidance cut on Apogee acquisition costs
+- Stock −3–4% despite beat = distribution signal; BofA/Wolfe bearish reaction
+- No entry until guidance uncertainty resolves
+
+**3. JPM (XLF) / HON (XLI) / LLY (XLV) — NOT EVALUATED in depth**
+- JPM: 89.2% of 52w range; no 20%+ upside for 2:1 R:R → PASS
+- HON: 82.8% of 52w range; no specific catalyst today → PASS
+- LLY: pullback_in_uptrend (below MA50); R:R fails → PASS
+
+**4. AMZN (+12%) / NVDA — SKIPPED: sector gate fails**
+- AMZN in XLY (downtrend ❌)
+- NVDA in XLK (weakening ❌)
+
+### Risk Factors
+- All leading-sector stocks near 52-week highs → R:R gate hard to clear with 10% stop
+- FOMC uncertainty + PCE above target → rate-hike tail risk persists
+- 100% cash is well below target stock sleeve (70–85%); opportunity cost if market continues higher
+- ETN trail: need meaningful pullback (−3–4% from today's open) to unlock re-entry
+
+### Decision
+**HOLD** — No new positions.
+- ETN is the highest-conviction watchlist name; strong beat confirmed; thesis intact; sector gate clear
+- Cannot enter at $404 — R:R only 1.66:1 at best-case analyst PT; gate requires 2:1
+- Watch ETN ≤$392 for next entry; also watch XLF names if Fed signals shift creates new catalyst
+- ABBV: pass until guidance clarity post-Apogee close
+- Trades this week (Jul 28–31): 0 new positions
