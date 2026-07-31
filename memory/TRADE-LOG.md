@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 31 — EOD Snapshot (Day 58, Thursday)
+**Portfolio:** $94,511 | **Cash:** $94,511 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$5,489 (−5.49%)**
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** No trades today (Thu Jul 31). All cash — NVDA (93 sh, entry $191.90) trailing stop at $192.95 triggered est. Jul 28–29 at ~$192.90/sh, realizing ~+$93 (+0.52% on trade) vs $1,408 paper peak on Jul 24. EOD routine was not run Jul 25–30, creating a log gap. S&P 500 +0.26% today (Yahoo Finance); we held 0% equity = 0.00% — lagged by 0.26 pts. Phase P&L: −$5,489 (−5.49%) vs SPY +2.09% since launch May 7; behind by 7.58 pts. ETN reported record Q2 2026 earnings today: $8.5B sales (+21% YoY), adj EPS $3.15, guidance raised to $13.40–$13.60 — flag for potential XLI re-entry Friday if price action confirms. Trades today: 0. Trades this week (Mon Jul 27–Thu Jul 31): 1 (NVDA stop-out, est. Jul 28–29).
