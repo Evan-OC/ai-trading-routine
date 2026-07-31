@@ -858,3 +858,77 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-07-31 — Pre-market Research (Day 58, Friday)
+
+### Account
+- Equity: $94,511.33 | Cash: $94,511.33 (100%) | Buying Power: $378,045.32
+- Open positions: 0
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- **NVDA trailing stop note:** Stop (GTC at $192.95, HWM $214.39) triggered between Jul 24–Jul 30. Realized exit at ~$192.95 — approximately breakeven from $191.90 entry (~$98 gain on 93 shares). Account returned to 100% cash. Last portfolio snapshot prior to stop: $95,827 (Jul 24 EOD); now $94,511 — difference reflects the tiny gain on NVDA stop fill vs Jul 24 paper value at $207.
+
+### Market Context
+- WTI crude: ~$83.87/bbl (-0.70% yesterday); Brent: ~$92.27/bbl — unusually wide $8.40 spread driven by Hormuz supply disruption affecting Brent-priced barrels
+- S&P 500 futures: +0.48% pre-market — risk-on tone; Amazon Q2 blowout (+12% AH) is the dominant driver; Nasdaq futures +1.11%
+- VIX: 18.01 (Jul 30 close, -12.83% on day) — retreating from Jul 29 spike of 20.66; normal range (15–20); all strategy rules active; no overrides triggered
+- FOMC concluded Jul 28–29: no rate action; markets digesting Powell's tone post-meeting
+- **Key event today: ECI (Employment Cost Index) at 8:30 AM ET** — Q2 wage inflation read; a hot print could revive rate-hike expectations and overwhelm Amazon's positive tape
+- Month-end (July 31): institutional rebalancing flows and profit-taking amplify intraday volatility
+- Amazon Q2 beat: AWS cloud revenue blowout → stock +12% AH; validates AI infrastructure demand thesis
+- Apple Q2: beat EPS but issued supply-chain warnings → stock -7.3% AH; partial offset to risk-on tone
+- Earnings today (selected): 69 companies reporting; notable pre-market reporters include AbbVie (ABBV), Eaton (ETN)
+- Sector momentum YTD: Materials +22% (leading), Industrials ~+18% (est.), Energy ~+14% (est.), Staples ~+11% (est.); XLK Technology recovering after Amazon-led +5% session Jul 30 but still YTD lagging
+
+### NVDA Position Update (stop-out between Jul 24–Jul 30)
+- Entry: $191.90 (93 shares, cost $17,847)
+- Stop fired: ~$192.95 (GTC trailing stop, HWM $214.39)
+- Realized gain: ~$98 (near-breakeven)
+- Current NVDA: $195.04 | MA50: $206.56 | MA200: $193.04 | trend: pullback_in_uptrend | RSI: 43.1 (neutral)
+- Signals: 52w range 42.7% (mid range); ATR $7.45 (3.82%); volume 1.09× normal
+- Next earnings: August 26, 2026 (26 days away)
+- Status: WATCH ONLY — XLK sector gate fails (still YTD lagging despite one strong day)
+
+### Trade Ideas
+
+1. **ETN (Eaton Corporation) — XLI / Q2 Earnings Beat [PRIMARY WATCH, NOT ACTIONABLE TODAY]**
+   - Q2 reported today pre-market: adj. EPS beat $3.08 consensus; FY 2026 adj. EPS guidance raised to $13.40–$13.60 (prior: $13.05–$13.50); FY organic growth raised to 11–13% (prior: 9–11%); Q3 guide: $3.46–$3.56 adj. EPS on 13.5–15.5% organic growth; data center orders +240% YoY
+   - Pre-market reaction: +5.4% to ~$408 from $387.13 close Jul 30
+   - Signals (Jul 30 close): trend=pullback_in_uptrend (price $387.13, MA50 $402.59, MA200 $374.10); RSI 45.4 (neutral); 52w range 60.3% (mid range); ATR $17.77 (4.59%); prior session volume 185,891 vs 30d avg 125,767 (1.48× — elevated)
+   - Analyst PTs: consensus avg $455–$463 (27 analysts); Raymond James raised to $415 (Outperform), BofA $410 (Buy)
+   - Pre-market price ~$408 puts it above 50d MA $402.59 — if holds, trend may shift to strong_uptrend at open
+   - Gate check: XLI sector ✅ | Catalyst (Q2 beat) ✅ | Trend ✅ | RSI not overbought ✅ | VIX 18 ✅
+   - **R:R gate FAILS at $408 entry:** 10% stop = $367 → need target $489 for 2:1; consensus avg PT $460 gives only 1.27:1 R:R
+   - Better entry at $380–385: 10% stop $342–$346 → target $462 (consensus PT) → R:R ~2.0–2.1:1 ✅
+   - Next earnings: Already reported (Q2). Next: Q3 est. late October 2026.
+   - Action: **WATCH for pullback. Do not chase the pre-market gap. Enter only at $380–$385 if market dips post-ECI and R:R clears 2:1 vs consensus PT.**
+
+2. **NVDA (Nvidia) — XLK Technology / Amazon AI Validation [SECONDARY WATCH, NOT ACTIONABLE TODAY]**
+   - Amazon's AWS cloud beat (+12%) is an indirect NVDA catalyst — validates AI infrastructure demand
+   - China H200 chip approval (limited volumes) adds directional positive
+   - Signals: trend=pullback_in_uptrend (price $195.04, MA50 $206.56, MA200 $193.04); RSI 43.1 (neutral); 52w range 42.7% (mid range); ATR $7.45 (3.82%); volume 1.09× normal; prior session 5.2M vs 30d avg 4.76M
+   - R:R at $195 entry: 10% stop $175.50 (-$19.50); target $235 (near 52w high $236.54) = +$40 reward → R:R 2.05:1 ✅ (barely passes)
+   - But: XLK sector gate FAILS — XLK still YTD lagging; one strong session does not confirm sector rotation
+   - Concerns: analyst note on circular AI compute financing → potential revenue quality risk; trend still below 50d MA
+   - Next earnings: August 26, 2026 (26 days away)
+   - Action: **WATCH ONLY. Enter only after XLK confirms multi-session sector recovery (2–3 days above key moving averages) AND NVDA reclaims 50d MA $206.56. Not today.**
+
+### Risk Factors
+- **ECI 8:30 AM ET**: Wage inflation data; hot print could revive rate-hike talk and reverse Amazon-driven risk-on tape before market open
+- **Month-end flows (Jul 31)**: Institutional rebalancing, profit-taking, and index-level window dressing amplify intraday swings; price action noisy
+- **Apple supply-chain warning**: -7.3% AH; if supply constraints broaden, could signal tech headwinds that undermine XLK recovery narrative
+- **VIX rebound risk**: Spiked to 20.66 on Jul 29; retreated to 18.01 on Jul 30; one negative macro print (e.g., hot ECI) could push back above 20
+- **ETN ATR**: $17.77 (4.59%) per day — nearly half the 10% trailing stop in a single normal session; wide patience required and favorable entry price critical
+- **NVDA circular financing concern**: Analyst report flagged potential revenue quality issues with AI compute deal structures; watch for confirmation or denial
+
+### Decision
+**HOLD — no new trades today.**
+- ETN R:R gate fails at current pre-market price ($408); need pullback to $380–$385 for 2:1 R:R at consensus PT
+- NVDA XLK sector gate fails; watch for multi-session confirmation
+- HON too near 52-week high ($241 vs $252 high); R:R insufficient with 10% stop
+- ECI at 8:30 AM is binary event risk — 100% cash is the correct pre-ECI posture on month-end Friday
+- Watchpoints: ETN at $380–$385 post-ECI dip; NVDA holding 200d MA $193.04 with improving XLK sector momentum
+- Patience > activity; no setup clears all gates today
