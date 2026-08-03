@@ -120,3 +120,23 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 25–31 — NVDA Trailing Stop Fired (backfilled from account reconciliation)
+**Sold NVDA** | 93 shares | Stop price: ~$192.95 trailing GTC (HWM $214.39, 10% trail)
+**Realized P&L:** (192.95 − 191.90) × 93 = +$97.65 (+0.5% on cost)
+**Proceeds:** ~$17,944 → cash brought to $94,511.33 (all-cash, confirmed Aug 3 account pull)
+**Notes:** NVDA trailing stop (GTC, 10%) fired between Jul 25–Jul 31 as the stock declined from the Jul 24 close of $207.04 down through the stop level of $192.95. AMD's Helios rackscale platform continued to weigh on NVDA sentiment the following week. Overall NVDA position (Jul 7 entry $191.90 → Jul 25–31 exit ~$192.95): small winner on cost basis but gave back the $1,408 paper gain visible at Jul 24 close. AUDIT NOTE: Exact stop-fire date not confirmed; backfilled Aug 3 from zero-position/all-cash account state ($94,511.33).
+
+---
+
+### Aug 3 — Trade Entry: AVGO (Day ~69, Monday)
+**Bought AVGO** | 47 shares | Entry: $377.555 avg | Cost: $17,745.11 (18.8% of $94,511 equity)
+**Stop:** 10% trailing GTC placed same session; HWM $375.64, current stop $338.08
+**Thesis:** Broadcom — AI semiconductor XPU & networking chip leader. Samsung signed $200B AI chip deal through 2030; Apple multi-year agreement expected to exceed $30B; management reiterated $100B+ AI semiconductor revenue for FY2027 (+50%+ YoY). XLK sector is #1 YTD performer (+33.5%).
+**Catalyst:** (1) Samsung $200B AVGO AI chip deal through 2030; (2) Apple $30B+ custom AI silicon multi-year agreement; (3) $100B+ FY2027 AI semiconductor revenue guidance reiterated; (4) XLK sector leadership (#1 YTD, +33.5%)
+**Target:** $495 (52-week high; +31.1% from entry)
+**Stop level:** $338.08 trailing (10% below HWM $375.64)
+**R:R:** ~$117 reward / ~$40 risk ≈ 2.9:1
+**Next earnings:** September 3, 2026 (31 days out)

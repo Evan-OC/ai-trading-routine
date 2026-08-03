@@ -858,3 +858,71 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-03 — Pre-market Research (Day ~69, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $94,511.33 (all cash — NVDA trailing stop fired Jul 25–31) |
+| Cash | $94,511.33 (100%) |
+| Buying Power | $378,045.32 (4× paper margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$79.10 (−6.58% today); Iran de-escalation — Trump called off planned strikes, new talks begin Aug 3; oil in technical head-and-shoulders breakdown. Energy thesis fully dead.
+- **S&P 500 futures:** +0.63% premarket — risk-on; Iran talks removing tail risk; market up broadly.
+- **VIX:** ~16.0 (closed 15.99 on Jul 31; range past 30d 14.96–20.88) — well below 25 threshold; no VIX restrictions; options permitted.
+- **10Y Treasury:** ~4.7–4.8% — elevated but stable; Warsh hawkish Fed posture unchanged.
+- **Michigan consumer sentiment:** 55.2 (5-month high); 1-yr inflation expectations 4.2%.
+
+### Sector Momentum YTD (as of Aug 3)
+- **Leading:** XLE +36.6% (but selling off today on oil drop; momentum fading), XLK +33.5% (tech firmly #1 in momentum), XLI +18.3% (Industrials solid), XLB +15.0% (Materials)
+- **Lagging:** XLP +6.6% (Consumer Staples rotated out; well below SPY YTD +~18%), XLRE, XLC, XLF
+- **SPY YTD:** ~+18.2%
+
+### This Week's Catalysts
+- **Monday Aug 3:** Iran de-escalation (oil repricing), risk-on open
+- **Tuesday Aug 4:** AMD earnings (report after close); SpaceX first public earnings
+- **Wednesday Aug 5:** Palantir earnings (AC); Eli Lilly earnings (AC); SanDisk earnings; Fed speakers (Cook, Daly)
+- **Friday Aug 7:** July NFP (Jobs Report) — primary macro event of the week; ~15% S&P 500 still reporting
+
+### Trade Ideas
+
+1. **AVGO — XLK Technology / Samsung + Apple AI chip deals [#1 — EXECUTED]**
+   - Catalyst: (1) Samsung $200B AI chip deal through 2030; (2) Apple $30B+ custom AI silicon multi-year agreement; (3) $100B+ FY2027 AI semiconductor guidance reiterated; (4) XLK sector #1 YTD
+   - Entry: $377.555 avg (47 shares, market order at open)
+   - Stop: 10% trailing GTC placed; HWM $375.64, stop $338.08
+   - Target: $495 (52-week high; +31.1% from entry)
+   - R:R: 2.9:1
+   - Gate: Catalyst ✓ | Sector = XLK ✓ (leading, +33.5% YTD) | R:R ✓ | Stop ✓ | Earnings Sept 3 (31 days) ✓ | Position size 18.8% ✓
+   - **Next earnings: September 3, 2026**
+   - **ACTION: EXECUTED — trade placed and stop live**
+
+2. **NVDA — XLK Technology / Watch [SKIPPED — R:R 1.85:1 at open price]**
+   - Price ~$199; target $236 (52w high) = +18.5% vs 10% stop = 1.85:1 R:R — fails 2:1 gate
+   - AMD reports tomorrow evening — semiconductor sector overhang risk
+   - PASS unless price falls to ~$196.50 to improve R:R to 2:1
+
+3. **ETN — XLI Industrials / Post-earnings re-entry [SKIPPED — R:R <2:1]**
+   - ETN reported record Q2 on Jul 30-31 (organic growth raised); strong_uptrend, RSI 54.5
+   - Price $415.19; target $490 analyst PTs = +18.1% vs 10% stop = 1.81:1 — fails 2:1 gate
+   - Near 52w high (82.8%) limits upside; PASS
+
+### Risk Factors
+- **AMD earnings Tuesday** — semiconductor sector volatility; AVGO could whipsaw on AMD print
+- **NFP Friday** — strong jobs = inflation risk, potential rate hike repricing; could compress multiples
+- **Oil selloff** — WTI −6.58% today; energy sector headwind; reinforces our zero energy exposure (correct)
+- **AVGO volume below normal** — prior session 0.79× average; watch for volume confirmation
+
+### Decision
+**AVGO ENTERED.** One trade today; hold remaining 81.3% cash through AMD/Palantir/NFP volatility this week before sizing further.
+- AVGO: 47 shares @ $377.555, stop $338.08, target $495, R:R 2.9:1 — LIVE
+- NVDA / ETN: R:R gates fail at current prices; PASS
+- No options trades: AMD/PLTR/LLY all reporting this week — IV elevated across XLK names; options gate fails broadly
+- Patience rule: one clean, gated entry beats forcing the watchlist
