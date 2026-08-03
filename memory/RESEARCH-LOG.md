@@ -858,3 +858,53 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-03 — Midday Scan (Day ~65, Monday)
+
+> **NOTE:** Pre-market research log entry for Aug 3 is missing — the market-open session ran and placed trades but did not commit documentation to git. This midday entry reconstructs current state.
+
+### Account (as of ~1pm ET)
+- Equity: $95,021.96 | Cash: $76,766.22 (80.8%) | Buying Power: $358,180.95
+- Open positions: 1 — AVGO (47 shares, entered today at market-open)
+- Open orders: 1 — AVGO 10% trailing stop GTC (stop $350.43, HWM $389.37)
+- Daytrade count: 0
+
+### Portfolio Scoreboard (Intraday)
+- **Intraday:** +$510.63 / +0.54% (vs prior close $94,511.33)
+- **Since launch:** −$4,978.04 / −4.98% (vs $100,000 start)
+- **SPY intraday:** +1.24% (from $746.79 Jul 31 close → $756.04)
+- **SPY since launch:** +3.35% (from $731.53 May 7 → $756.04)
+- **Vs SPY today:** We +0.54% vs SPY +1.24% — lagging by 0.70 points (AVGO underperforming a strong up day)
+- **Vs SPY since launch:** We −4.98% vs SPY +3.35% — behind by 8.33 points
+
+### AVGO Position Review
+- 47 shares @ $377.56 (entered today Aug 3 at market-open); current $388.42
+- Unrealized: +$510.63 / +2.878% — well above −7% cut threshold; below +15% tighten threshold
+- Stop: 10% trail, HWM $389.37, stop $350.43 (9.8% below current price)
+- Rule checks: No cut (≥−7% ✓), No tighten needed (<+15% ✓), Thesis intact ✓
+
+### Thesis Check — AVGO
+- No new negative catalyst today. Stock −0.22% vs SPY +1.24% — underperformance is valuation drag (post-Q2 earnings drift), not a fresh thesis break.
+- Apple supply agreement through 2031 (>$30B) and Samsung AI collaboration deal intact — structural AI demand thesis holds.
+- Analyst consensus: Strong Buy, avg PT ~$520 (+38% upside from entry).
+- Trend: pullback_in_uptrend (below MA50 $394.68, above MA200 $366.15) — standard within-uptrend dip.
+- RSI: 51.1 (bullish_momentum), no overbought risk.
+- Volume today (partial session): 225,683 vs 30d avg 670,198 = 0.34× (very light — typical for early session, not alarming).
+
+### ⚠️ Upcoming Risk: AVGO Earnings ~Sep 3, 2026 (~31 days)
+- Pre-earnings options window opens ~Aug 25 (5 trading days prior) — no new options premium buying after that date.
+- Existing stock position is fine to hold through earnings per rules.
+- Watch for thesis risk: another guidance miss on AI chip outlook could trigger −10%+ move.
+
+### Market Context
+- SPY: strong_uptrend, RSI 58.7 (bullish momentum), 96.9% of 52-week range — near 52-week highs
+- VIX: not pulled today but SPY strength implies no spike; no VIX-triggered restrictions expected
+- No cuts, no tightens, no thesis breaks — no ClickUp message sent per midday rules
+
+### Decision
+**HOLD AVGO.** No action taken at midday.
+- Position at +2.88% with intact thesis; stop appropriately set
+- AVGO earnings Sep 3 on radar — monitor for pre-earnings window
+- Daily summary at 4pm ET will capture full-day P&L

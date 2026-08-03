@@ -120,3 +120,18 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Jul 25 – Aug 2 — Log Gap (NVDA exit undocumented)
+
+> **AUDIT NOTE:** NVDA (93 shares @ $191.90 avg entry, trailing stop at $192.95 on HWM $214.39) was open as of the Jul 24 EOD snapshot. The position is no longer present in Alpaca as of Aug 3 market-open — it was closed between Jul 24 and Aug 3 via trailing stop (exact date undocumented). Market-open sessions during this window ran trades but did not commit documentation to git. Estimated realized P&L: ~$0–$100 gain (stop triggered near entry; HWM $214.39 → stop $192.95 → slight gain vs $191.90 entry).
+
+---
+
+### Aug 3 — Trade Entry: AVGO (Re-Entry, Day ~65, Monday)
+**Bought AVGO** | 47 shares | Avg Entry: $377.555532 | Cost: $17,745.11 (18.7% of ~$95k equity)
+**Stop:** 10% trailing GTC placed at 9:42 AM ET; HWM $389.37, current stop $350.43
+**Thesis (partially reconstructed at midday — market-open session did not commit):** Broadcom (AVGO) — AI custom silicon and networking infrastructure. XLK (Technology) sector leading YTD. Key catalysts: Apple supply agreement renewed through 2031 (>$30B, FBAR filters + custom AI chips); Samsung $200B AI chip collaboration deal. Stock pulled back ~18% from ATH $480.77 (Jun 2) after Q2 earnings — creating re-entry opportunity. Analyst consensus Strong Buy, avg PT ~$520 (~+38% upside from entry).
+**Next earnings:** ~Sep 3, 2026. Pre-earnings options window opens ~Aug 25 (5 trading days prior).
+**AUDIT NOTE:** Market-open session executed this trade but failed to commit TRADE-LOG entry to git. Entry details partially reconstructed from Alpaca live position + order data during midday scan.
