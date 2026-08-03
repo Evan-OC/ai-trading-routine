@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 3 — EOD Snapshot (Day 59, Monday)
+**Portfolio:** $95,207 | **Cash:** $76,766 (80.6%) | **Day P&L:** +$695 (+0.74%) | **Phase P&L:** −$4,793 (−4.79%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $392.32 | +3.92% | +$695 (+3.92%) | $353.34 GTC trail (HWM $392.61) |
+
+**Notes:** AVGO (Broadcom) entered today at market open, avg $377.56 (47 shares, $17,745 cost = 18.6% of equity). Catalyst: Apple multi-year agreement with Broadcom exceeding $30B + AI semiconductor revenue guide $16B next quarter (+200%); XLK sector at #1 YTD. Trailing stop placed at open: 10% GTC, HWM $392.61, current stop $353.34. Next earnings Sep 3, 2026 (31 days — no pre-earnings restriction yet). Day P&L: +$695 (+0.74%); SPY: +1.46% today — we lagged by 0.73 pts ⚠️. Phase P&L since launch: −$4,793 (−4.79%) vs SPY +3.58%; behind by 8.37 pts ⚠️. Trades today: 1 (AVGO buy). Trades this week (Mon Aug 3 only): 1. AUDIT NOTE: TRADE-LOG gap Jul 27–31 (Days 54–58) — no EOD commits were made for those sessions. NVDA trailing stop (HWM $214.39, stop $192.95) triggered sometime Jul 24–31; Alpaca confirmed Jul 31 equity $94,511 (all cash), consistent with NVDA exit at ~$192.95 stop = realized P&L ≈ +$98 on 93 shares. Sessions Jul 27–31 did not generate git commits.
