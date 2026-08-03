@@ -858,3 +858,77 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-03 — Pre-Market Research
+
+### Account
+- Equity: $94,511.33 | Cash: $94,511.33 (100%) | Buying Power: $378,045.32 (4× paper margin)
+- Daytrade Count: 0 | Open Positions: 0 | Open Orders: 0
+- API Status: LIVE ✅
+- **Context:** Both prior positions closed via trailing stops between Jul 7–31. ETN stop ($378.22) fired during July pullback; NVDA stop ($192.95, HWM $214.39) fired near Jul 31 as price touched 200d MA. Portfolio fully in cash since ~Jul 31.
+
+### Market Context
+- **WTI:** ~$79.41 (−6.21%) | **Brent:** ~$83.24 (−5.11%) — Trump halted planned Iran strikes; new peace talks announced Monday, triggering sharp oil sell-off. WTI had surged >20% in July on Hormuz disruptions. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-aug-3-2026-dow-futures-climb-as-oil-slides-on-renewed-iran-talks), [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/))
+- **S&P 500 futures:** +0.63% premarket; Dow and Nasdaq 100 also green; 86% Polymarket implied probability of up open. Driver: Iran de-escalation + oil decline = risk-on. ([Benzinga](https://www.benzinga.com/markets/prediction-markets/26/08/60863465/stock-market-will-sp-500-open-up-or-down-today-12))
+- **VIX:** ~15.99 (−6.44%) — calm; well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **Today's catalysts:** (1) Iran de-escalation — primary driver; (2) S&P Final US Manufacturing PMI 9:45 AM ET; (3) Earnings season continues (MCD, KHC today) ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-august-3-dow-sp-500-nasdaq-092516872.html))
+- **Earnings before open:** No major macro-relevant names BMO today. AMD reports TOMORROW (Aug 4) after close — creates XLK sector binary risk.
+- **Economic calendar:** PMI Manufacturing (9:45 AM ET); **Jobs/NFP Friday Aug 7** = week's primary macro risk event; CPI Aug 12 (next week); no FOMC this week
+- **Sector momentum YTD 2026:** Leading — XLK Technology (+33%), XLI Industrials (+20%), XLB Materials; Fading — XLE Energy (oil down sharply on Iran deal); Lagging — XLP, XLC ([ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/), [Alaric Securities](https://alaricsecurities.com/blog/sp500-sector-performance-2026/))
+
+### ETN Q2 2026 Results (reported July 31 — CLEARED)
+- EPS: $3.15 actual vs $3.08 est (+2.3% beat) ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/eatons-q2-earnings-beat-strong-145700229.html))
+- Revenue: $8.53B actual vs $8.01B est (+6.6% beat, +21% YoY — record quarter) ([StockTitan](https://www.stocktitan.net/news/ETN/eaton-reports-record-second-quarter-2026-results-with-strong-organic-ne21clabijtb.html))
+- FY2026 guidance raised: Adj. EPS midpoint $13.50 ($13.40–$13.60); organic growth guide raised 200bps to ~12% midpoint
+- Data center demand cited as primary growth driver; strong execution across all segments
+
+### Signals (as of Jul 31 close)
+| Ticker | Price | MA50 | MA200 | Trend | RSI | 52w% | ATR% | Prior Vol | Vol Ratio | Earnings |
+|--------|-------|------|-------|-------|-----|------|------|-----------|-----------|----------|
+| ETN | $415.36 | $403.46 | $374.30 | strong_uptrend | 54.5 bullish | 83.0% | 4.52% | 266k | 2.04× ⚡ | Jul 31 ✅ CLEARED |
+| NVDA | $200.74 | $206.16 | $193.11 | pullback_in_uptrend | 48.3 neutral | 50.6% | 3.69% | 5.63M | 1.17× | Aug 26 (23d) |
+| AMD | $476.03 | $512.09 | $311.79 | pullback_in_uptrend | 45.2 neutral | 75.1% | 8.39% | 707k | 0.98× | Aug 4 ❌ TOMORROW |
+
+### Trade Ideas
+
+1. **ETN (Eaton) — Industrials / Post-Q2 Beat Continuation [#1 PRIORITY]**
+   - Catalyst: Record Q2 beat (EPS $3.15 vs $3.08 est, Rev $8.53B vs $8.01B est, +21% YoY); FY guide raised 200bps to +12% organic; data center/AI electrical infrastructure thesis intact and strengthening; earnings cleared as of Jul 31
+   - Entry: $405–415 (prefer dip toward 50d MA $403.46 for best R:R); current $415.36
+   - Stop: −10% trailing GTC
+   - Target: $500 (prior analyst PT consensus; +20% from entry zone)
+   - R:R: At $415 entry: $84.64 upside / $41.54 risk = 2.04:1 ✓; at $405 entry: 2.35:1 ✓
+   - Gate: Catalyst ✓ | Sector = XLI ✓ (leading +20% YTD) | Earnings cleared ✓ | R:R ≥ 2:1 ✓ | Volume ✓ (2.04× unusual post-earnings institutional buying)
+   - **Next earnings:** Q3 estimated ~Oct 30, 2026 (>85 days — well outside hold window)
+   - Action: **CONDITIONAL WATCH** — strongest setup on board; prefer $405–415 entry; risk-on day may push it higher at open (wait for tape confirmation, VWAP retest)
+
+2. **NVDA — XLK Technology / 200d MA Support [#2 SECONDARY]**
+   - Catalyst: XLK = #1 sector YTD (+33%); risk-on environment; BofA Buy $220 PT, broader consensus up to $304; AI demand intact (Q1 $81.6B, Q2 guide $89–93B); earnings Aug 26 (23 days — still outside 5-day window)
+   - Entry: $193–196 ONLY (near 200d MA $193.11); current $200.74 does NOT qualify (R:R fails at market price)
+   - Stop: −10% trailing GTC (~$175)
+   - Target: $236 (prior ATH) → R:R at $195 entry: $41 / $19.5 = 2.1:1 ✓
+   - Gate: Catalyst ✓ | Sector = XLK ✓ | R:R ✓ at $193–196 only; ✗ at current price
+   - **Next earnings:** August 26, 2026 (23 days; options blackout starts ~Aug 19)
+   - Action: **WATCH** — wait for meaningful pullback to $193–196; today's risk-on likely pushes NVDA higher from entry zone
+
+3. **AMD — PASS**
+   - Earnings TOMORROW (Aug 4 AC): pre-earnings blackout for options; overnight binary risk for stock
+   - ATR 8.39% = extreme volatility around earnings; do not enter
+   - Revisit post-print if results are positive and XLK sector gate holds
+
+### Risk Factors
+- **AMD earnings tomorrow (Aug 4 AC)** — binary XLK sector event; miss + weak guide drags NVDA and all AI/semi names; don't add new XLK exposure today
+- **Jobs/NFP Friday (Aug 7)** — primary macro risk; hot jobs = rates-higher-longer, growth multiples compress; argues for patience or half-position sizing on new entries
+- **Oil −6% = XLE unwind** — energy stocks dropping hard; ETN has some industrial client exposure to energy capex but core thesis is power grid / data center (less sensitive)
+- **VIX 15.99 = complacency risk** — very low; Iran deal surprise collapse or NFP shock could spike VIX to 20+
+- **ETN near 52-week high ($436.58)** — R:R deteriorates if price runs further without pullback; entry discipline essential
+
+### Decision
+**HOLD** — No new positions at the open. Two conditional watches:
+- **ETN:** Enter $405–415 on any pullback toward 50d MA; strongest gate-clearing setup (record Q2, raised guide, XLI leading, 2.04:1 R:R, earnings cleared). Max ~19% position (~$18k). 10% trailing stop GTC immediately on fill. Document in TRADE-LOG before placing order.
+- **NVDA:** Wait for $193–196. Do not chase above $200.
+- **AMD:** PASS — earnings tomorrow.
+- Default: Jobs Friday + AMD binary + Iran surprise risk counsel patience. Reassess after AMD report (Aug 4) for cleaner entry timing.
+
+---
