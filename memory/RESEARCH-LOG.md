@@ -858,3 +858,63 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-04 — Pre-Market Research (Day ~63, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,029.40 |
+| Cash | $76,766.21 (79.9%) |
+| Buying Power | $361,001.76 (4× paper) |
+| Open Positions | 1 — AVGO (47 shares) |
+| Open Orders | 1 — AVGO 10% trailing stop GTC ($369.73 stop, HWM $410.81) |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI $76.66 (−4.58%) — Trump canceled Iran strikes, announced resumed talks; oil dropped sharply; Hormuz fear-premium deflating
+- **S&P 500:** Aug 3 close +1.48% → 7,600; Aug 4 futures positive (+0.6% NDX); approaching all-time highs
+- **VIX:** ~15.99 — very low; well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **ISM Manufacturing PMI (July):** 55.6 vs 54.0 est (beat) — strongest factory expansion since May 2022; direct bullish signal for XLI/XLB
+- **Sector momentum YTD (as of Aug 4):** Leading — XLB Materials (+22%), XLI Industrials, XLP Consumer Staples, XLE Energy (volatile on oil drop); Lagging — XLK Technology, XLC, XLY, XLF
+- **FOMC:** Wednesday Aug 6 (no rate change expected; 76% probability of September hike)
+- **NFP / Jobs Report:** Friday Aug 7
+
+### AVGO Position Review (existing)
+- 47 shares @ $377.555 avg entry (bought approx. Aug 3, 2026 — AUDIT NOTE: entry trade not committed to git; NVDA exit also uncommitted)
+- Current: ~$409 (+8.36% unrealized); up +4.52% intraday today
+- **Catalyst:** Apple $30B+ multi-year chip deal confirmed (primary); AI chip demand (secondary)
+- **Trailing stop GTC:** HWM $410.81, stop $369.73 (10% below HWM) — correctly in place
+- **Next earnings:** September 2, 2026 (29 days) — no pre-earnings window
+- **Risk:** XLK sector classified as lagging in current rotation; Goldman removed from conviction list (maintained Buy); hyperscaler insourcing (Google/Meta custom chips) = longer-term headwind
+- **Action:** HOLD. Not yet at +15% threshold for stop tightening. Trailing stop handles exit.
+
+### Trade Ideas
+
+1. **CAT (Caterpillar) — XLI Industrials / Q2 Earnings Beat [#1 WATCH → SKIP AT OPEN]**
+   - Catalyst: Q2 EPS beat +8% pre-market; ISM Manufacturing 55.6 (strongest since May 2022) validates industrial expansion; XLI = leading sector
+   - Entry: VWAP retest only — gap-open +8% is NOT chaseable (strategy rule)
+   - Stop: −10% trailing GTC from entry
+   - Target: +15–20% on XLI leadership continuation
+   - Gate: Catalyst ✓ | Sector = XLI ✓ (leading) | Gap = ✗ (do not chase) | R:R: TBD post-open
+   - **Next earnings:** Q3 Oct 2026 (well outside pre-earnings window)
+   - Action: **SKIP at 9:30 AM open**; reassess midday if price resets to VWAP
+
+2. **GWW, CMI, DD** — All reporting today; results unknown; no pre-position (binary risk)
+   - Action: WATCH post-results; assess midday if clear beats emerge
+
+### Risk Factors
+- **FOMC Wednesday Aug 6:** Any hawkish surprise → rate-higher-longer → compress multiples
+- **NFP Friday Aug 7:** Jobs data can spike VIX; hold dry powder through this event
+- **Oil bounce-back:** WTI -4.58% on Iran talks; if talks collapse, WTI reverses toward $85+ → energy volatility
+- **AVGO hyperscaler risk:** Google/Meta accelerating custom AI chip programs to reduce Broadcom ASIC dependence; medium-term earnings headwind
+- **XLK sector lagging:** AVGO held on individual catalyst, but sector headwind means no additional XLK entries
+
+### Decision
+**HOLD — No new positions at open.**
+- **CAT:** Skip at 9:30 AM (gap-chase rule); highest-conviction new entry candidate; reassess midday
+- **AVGO:** Hold with existing trailing stop; thesis intact; no stop adjustment needed
+- **Options:** No viable gate-clearing setup; FOMC + NFP uncertainty this week counsels patience
+- VIX ~16 + ISM beat = constructive tape; but discipline on gap-chase rule is non-negotiable
