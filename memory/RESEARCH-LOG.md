@@ -858,3 +858,48 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-04 — Midday Addendum (1:00 PM ET)
+
+### Account Snapshot (Intraday)
+| Field | Value |
+|-------|-------|
+| Equity | $96,335.84 |
+| Cash | $76,766.21 (79.7%) |
+| Day P&L | +$1,134.82 (+1.19%) |
+| Phase P&L since launch | −$3,664.16 (−3.66%) |
+| Open Positions | 1 — AVGO (47 shares) |
+
+### Portfolio Scoreboard (Intraday)
+- **Intraday:** Us +1.19% vs SPY +1.43% — lagging by 0.24 pts today ⚠️
+- **Since launch (May 7):** Us −3.66% vs SPY +5.07% — trailing by 8.73 pts
+- SPY launch anchor: $731.53 (May 7, 2026); current $768.57
+
+### AVGO Position Review
+- 47 shares @ $377.555 avg entry | Current $416.38 | Unrealized +$1,824.51 (+10.28%)
+- Intraday: +6.16% (+$24.15/share) — sharp move; researched below
+- Trailing stop: HWM $416.66 → stop $374.994 (10% trail) — intact, 9.9% below current price ✅
+- -7% cut threshold: $351.13 — well above; NO manual cut needed ✅
+- Stop tightening: +10.28% unrealized → NO tightening (trigger at +15%; next threshold $434.19 from entry) ✅
+
+### AVGO Intraday Research (Reason for +6% move)
+- **Apple $30B+ multi-year supply deal:** Apple CEO Tim Cook announced a new multi-year agreement with Broadcom expected to exceed $30 billion — a major renewal of their chip supply partnership. Direct revenue catalyst for Broadcom's semiconductor segment. Thesis-strengthening. ([TradingKey](https://www.tradingkey.com/news/market-movers/262073799-market-movers-avgo-20260804))
+- **Goldman Sachs conviction list removal (noise):** Goldman removed AVGO from its US Conviction List in a monthly rebalance but maintained a Buy rating. Not thesis-breaking — conviction-list changes are process-driven, not fundamental.
+- **Sector context:** Technology Equipment sector +3.09% today; AVGO +4–6% (outperforming sector). Broad tech strength supports position.
+- **Next earnings: September 2, 2026** (Q3 FY2026 ending August). That is 29 days away. Pre-earnings options window opens Aug 28 (5 trading days before). No new options on AVGO from Aug 28 onward. Stock sleeve: monitor stop through earnings.
+  - Q3 guidance: $29.4B revenue, $16B AI semiconductor revenue (+200%+ YoY) — management bar is high.
+
+### Midday Actions
+- **NO cuts** — AVGO +10.28%, well above -7% cut level
+- **NO stop tightening** — not yet at +15% (+$56.63/share from current to trigger at $434.19)
+- **NO thesis break** — Apple deal is a strong positive; fundamental thesis intact
+- **NO ClickUp message** — no actions taken; daily summary will cover at 4pm
+
+### Signals — AVGO (midday snapshot)
+- Trend: strong_uptrend (above 50-day $394.80 and 200-day $366.49)
+- RSI: 61.1 — healthy upward momentum (50–70)
+- 52-week range: 63.1% (mid-range)
+- ATR: $17.08 (4.10%) — typical daily swing
+- Volume today: 408,915 vs 30d avg 663,993 = 0.62× — below-normal; move is somewhat conviction-light volume-wise, likely driven by the Apple deal headline rather than broad institutional buying
