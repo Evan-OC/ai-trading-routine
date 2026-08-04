@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 4 — EOD Snapshot (Day 60, Tuesday)
+**Portfolio:** $96,267 | **Cash:** $76,766 (79.8%) | **Day P&L:** +$1,066 (+1.12%) | **Phase P&L:** −$3,733 (−3.73%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $414.92 | +5.79% | +$1,756 (+9.90%) | $379.86 GTC trail (HWM $422.07) |
+
+**Notes:** No trades today (Tuesday Aug 4, Day 60). AVGO +5.79% intraday on broad AI sentiment rally — Palantir beat-and-raise Q2 sparked relief rally across AI infrastructure names; S&P 500 +1.77% (SPY) / +1.9% (index), surpassed 7,700 intraday record. We lagged the market by 0.65 pts today (Us +1.12% vs SPY +1.77%) because only 20% of portfolio is invested; 79.8% cash dampens headline return. AVGO HWM updated to $422.07 intraday; trailing stop at $379.86 (10% below HWM). Phase P&L since launch (May 7): −$3,733 (−3.73%) vs SPY +5.41% (SPY: $731.53 on May 7 → $771.11 today); behind by 9.14 pts. AVGO next earnings September 2, 2026 (29 days; no pre-earnings restriction yet; options window closes ~Aug 26). Trades today: 0. Trades this week (Mon Aug 3–Tue Aug 4): 1 (AVGO buy Aug 3). NOTE: TRADE-LOG has documentation gap from Jul 24 to Aug 4 — intermediate trades (NVDA exit, AVGO re-entry Aug 3 at $377.56 avg) not individually recorded; Alpaca positions and orders are authoritative.
