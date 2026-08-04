@@ -858,3 +858,73 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-04 — Pre-market Research (Day ~63, Tuesday)
+
+### Account
+- Equity: $95,683.71 | Cash: $76,766.21 | Buying Power: $360,033.84
+- Open positions: 1 (AVGO — 47 shares, avg entry $377.555, pre-market $402.50, unrealized +$1,172 / +6.61%)
+- Open orders: 1 (AVGO 10% trailing stop GTC at $353.34, HWM $392.605 — will auto-update to ~$362 when AVGO opens above HWM in regular session)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- **WTI crude**: ~$76.66/bbl, −4.6% today (Iran/US de-escalation progress reducing supply-risk premium)
+- **S&P 500 futures**: +0.21% pre-market (risk-on; strong Monday close carrying through; PLTR +16% pre-mkt)
+- **VIX**: 15.83 — calm, well below 25 threshold; all strategy rules active normally
+- **Earnings today before open**: CAT, MCD, PFE, MRK, BP, MPC, FIS, CMI (heavy earnings morning)
+- **Earnings after close**: AMD (key AI/GPU demand read for semiconductor sector)
+- **Economic calendar**: JOLTS (June) 10:00 AM ET; ISM Services Wednesday; NFP/Unemployment Friday Aug 7
+- **Sector momentum (YTD approx)**: Energy +30% (#1); Industrials +12% (#2); Consumer Staples +9% (#3); S&P 500 +3.6% since May 7 launch; Technology mixed/lagging
+
+### AVGO Position Review (existing hold)
+- 47 shares @ $377.555 avg entry | Pre-market: $402.50 (+2.62%) | Unrealized: +$1,172 (+6.61%)
+- Trailing stop: $353.34 GTC (10% trail, HWM $392.605) — will auto-update during regular session
+- Next earnings: **September 2, 2026** (~29 days — well outside options-premium caution window)
+- Signals: pullback_in_uptrend (price above 200d $366.17 ✓; approaching 50d $394.76); RSI 52.7 bullish_momentum
+- Analyst PT consensus: ~$520–528 (Strong Buy, 84% bullish) — ~30% upside from current
+- Recent news:
+  - Goldman Sachs removed AVGO from conviction list (Aug 1) — near-term selling pressure risk
+  - Samsung signed $200B AI chip development deal with Broadcom through 2030 — major long-term positive
+  - Q2 FY2026 revenue $22.19B, +48% YoY — record; AI infrastructure demand driving beat
+- **Action: HOLD** — Thesis intact. Goldman de-listing is a headwind but Samsung deal + record fundamentals support. Technical structure recovering (above 200d MA). No invalidation level breached.
+
+### Trade Ideas
+1. **LRCX (Lam Research)** — XLK semiconductor equipment [WATCH ONLY]
+   - Catalyst: Semiconductor equipment cycle inflecting on AI chip demand; EPS estimates +15% in 60 days
+   - Signals: pullback_in_uptrend; RSI 44.0 neutral; price $294.68 vs 50d $337.95 (−12.8% below); ATR 8.89% (HIGH)
+   - ATR WARNING: 8.89% daily range is nearly the full 10% trailing stop — extreme volatility
+   - Gate check: FAILS — price well below 50-day MA → uptrend confirmation gate not met
+   - Next earnings: TBD — confirm before any entry
+   - Action: **WATCH** — only enter if price recovers above $338 (50d MA) with volume
+
+2. **VRT (Vertiv Holdings)** — XLI AI data-center infrastructure [WATCH ONLY]
+   - Catalyst: AI data-center power/cooling demand; infrastructure spend accelerating; XLI sector momentum
+   - Signals: pullback_in_uptrend; RSI 42.7 neutral; price $263.11 vs 50d $304.69 (−13.6% below); ATR 8.29%
+   - ATR WARNING: similar to LRCX; significant pullback in progress
+   - Gate check: FAILS — price significantly below 50-day MA; not in confirmed uptrend
+   - Next earnings: TBD — confirm before any entry
+   - Action: **WATCH** — only enter if price recovers above $305 (50d MA) with volume confirmation
+
+3. **COST (Costco)** — XLP Consumer Staples [DISQUALIFIED]
+   - Signals: trend=downtrend (below both MAs: 50d $957.35, 200d $957.89); RSI 52.2
+   - **Disqualified**: downtrend = entry gate fails outright; no new long entries in downtrend names
+
+### Risk Factors
+- **Goldman de-listing AVGO** (Aug 1): conviction-list removals can trigger institutional selling for days; watch for increased volume on AVGO downside
+- **AMD earnings after close** (today): AI/GPU demand read will move semiconductor sector broadly — could affect AVGO and LRCX thesis
+- **JOLTS at 10am ET**: if job openings weaker than expected, market may re-price Fed cut expectations; potential intraday volatility
+- **NFP Friday Aug 7**: bigger jobs risk event; holding meaningful dry powder (80%+) is appropriate through Friday
+- **Oil −4.6%**: energy names continue to weaken; correct to hold no energy exposure
+- **LRCX / VRT pullbacks**: both trade ideas sitting 13%+ below 50d MAs; not ready for entry
+
+### Decision
+**HOLD** — No new positions today.
+- AVGO: Hold, thesis intact, trailing stop in place; pre-market strength (+2.62%) is encouraging
+- LRCX: WATCH, gate fails (below 50d MA). Check signals again if AMD earnings tonight spark a semiconductor sector rally
+- VRT: WATCH, gate fails (below 50d MA). Strong long-term thesis but needs technical recovery first
+- COST: Disqualified on downtrend
+- Options: No gate-clearing setup; VIX at 15.83 is fine but no underlying meets full confidence gate
+- AMD earnings after close is the key catalyst to watch — could reshape sector sentiment for Wed open
