@@ -858,3 +858,75 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-05 — Pre-market Research (inline, market-open session)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,590.58 |
+| Cash | $76,766.21 (79.5% of portfolio) |
+| Buying Power | $362,573.06 (4× paper margin) |
+| Open Positions | 1 — AVGO (47 shares) |
+| Open Orders | 1 — AVGO 10% trailing stop GTC (HWM $426.88, stop $384.19) |
+| Daytrade Count | N/A (PDT does not apply; equity > $25k) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$170.85 (+0.18%) vs yesterday close $96,419.73.
+Phase P&L since launch (May 7, 2026): −$3,409.42 (−3.41%) vs SPY since-launch +6.03% (SPY: $731.50 May 7 → $775.65 today). We trail SPY by 9.44 pts since launch.
+
+### Market Context
+- **VIX:** 16.5 (+4.04%) — below 25 threshold; no VIX-triggered restrictions; all strategy rules apply normally
+- **S&P 500:** SPX closed 7,736.52 (+1.79%) yesterday; 87% Polymarket probability of positive open today; Barchart 100% Buy technical rating
+- **SPY intraday:** $775.65 (+0.59% from prior close $771.11)
+- **Earnings BMO today:** Disney (DIS), Uber (UBER), Eli Lilly (LLY), Novo Nordisk (NVO), Shopify (SHOP) — no pre-market beats that clear all sector/R:R gates for new stock sleeve entries
+- **Yesterday movers (do not chase):** Palantir (PLTR) +30%, Arista Networks (ANET) +14% on AI demand beats — gap already closed; chasing violates R:R discipline
+- **Macro:** US-Iran deal progress easing oil prices; Q2 earnings season 86% EPS beat rate (strongest since 2021), blended +47.4% YoY growth
+- **Sector momentum YTD:**
+  - Leading: Energy (XLE +32.1%), Technology (XLK +30.7%), Industrials (XLI +25.2%)
+  - Neutral: Financials (+9.8%), Retail (+4.2%)
+  - Lagging: Services (−1.3%), Consumer Discretionary (−4.3%)
+- **XLK context:** Pulled back −8% in July before recovering; today continuing bounce; semiconductor ETFs +99% YTD despite July volatility; AI buildout narrative intact (Arista guide, PLTR beat)
+
+### AVGO Position Review (existing)
+- 47 shares @ $377.56 avg entry | Current ask $430, bid $423.20 | Unrealized: +$2,079 (+11.72%)
+- Trailing stop GTC: HWM $426.88 → stop $384.19 (10% trail, active)
+- **+15% tighten trigger:** $434.19 — approaching; will tighten trail to 7% when hit (midday scan monitors)
+- **+20% trigger:** $452.07 — 7% trail tightens to 5%
+- **Catalyst:** Apple announced $30B+ multi-year domestic silicon partnership with Broadcom; AI revenue +143% YoY; Goldman removed from conviction list (still Buy — noise, not thesis change)
+- **Next earnings:** September 2, 2026 (28 days); pre-earnings options blackout begins ~Aug 26
+- **Action:** HOLD, trail active, no manual adjustments needed yet
+
+### Trade Ideas
+1. **PLTR — AI government contracts beat (+30% yesterday) [PASS]**
+   - Already gapped +30%; chasing today violates R:R discipline (entry above VWAP = poor risk structure)
+   - Wait for pullback to post-earnings base (~$50–55 range) if confirmed support
+   - Action: **PASS** — do not chase gap
+
+2. **ANET — AI infrastructure beat (+14% yesterday) [PASS]**
+   - Same issue as PLTR; gap already happened; XLK leading ✅ but entry is a chase
+   - Action: **PASS** — do not chase
+
+3. **LLY — Eli Lilly BMO today [WATCH — secondary]**
+   - Healthcare sector not confirmed in leading tier; pharmaceutical = XLV
+   - Gate: Sector momentum for XLV unclear; without clear leading-sector classification, stock sleeve gate is uncertain
+   - Action: **WATCH** — assess print quality; revisit tomorrow if XLV establishes momentum leadership
+
+### Risk Factors
+- **August seasonal weakness:** Early-August historically soft for SPY; 87% Polymarket higher is bullish but seasonality argues for caution on new entries
+- **AVGO approaching +15% tighten trigger ($434.19):** If hit today, midday scan will tighten trail to 7%; this is healthy management, not a risk
+- **Goldman removed AVGO from conviction list:** Minor headwind; thesis intact (Apple deal, AI +143%); monitor for institutional distribution
+- **PLTR/ANET gap-and-fill risk:** If AI sentiment cools, these names flush; not in portfolio, no exposure
+- **Iran deal uncertainty:** Oil easing on deal progress; no energy longs in portfolio (correct positioning)
+- **VIX rising (+4%):** Still at 16.5, well below 25; watch for further acceleration
+
+### Decision
+**HOLD** — No new positions today.
+- No pre-planned research entry for Aug 5; running inline at market-open
+- AVGO thesis intact and strengthening (Apple deal); trail stop active and healthy
+- PLTR/ANET: both gapped; R:R does not support chasing entries after +14–30% moves
+- LLY/other BMO names: sector gate unclear for Healthcare (XLV)
+- Confidence gate requires documented catalyst + leading sector + R:R ≥ 2:1; no new name clears all gates cleanly today
+- Patience > activity; 79.5% cash preserved; watch AVGO approach +15% tighten level
