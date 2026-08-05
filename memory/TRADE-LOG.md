@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 5 — EOD Snapshot (Day 61, Tuesday)
+**Portfolio:** $96,437.59 | **Cash:** $76,766.21 (79.6%) | **Day P&L:** +$18 (+0.02%) | **Phase P&L:** −$3,562 (−3.56%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $418.54 | +0.09% | +$1,926 (+10.86%) | $384.30 GTC trail (HWM $427.00) |
+
+**Notes:** No trades today (Tuesday Aug 5). AVGO up +$0.38 (+0.09%) while SPY fell −0.17% (intraday touched 52-week ATH $776.81 before fading to close $769.79). We outperformed SPY by +0.19 pts today ✅. Phase P&L since launch (May 7): −$3,562 (−3.56%) vs SPY since-launch +5.23% (SPY: $731.53 on May 7 → $769.79 today); we trail by 8.79 pts ⚠️. AVGO in strong_uptrend: above both 50d MA ($394.92) and 200d MA ($366.82); RSI 61.8 (bullish momentum); entered ~$377.56 avg late Jul; trailing stop at $384.30 (HWM $427, 8.2% cushion). Next AVGO earnings Aug 29 (24 days). Trades today: 0. Trades this week (Mon–Tue): 0. Cash 79.6%; AVGO only position at 18.4% of portfolio. NOTE: TRADE-LOG gap Jul 25–Aug 4 — NVDA was closed and AVGO was entered during this period; transactions not yet backfilled from live position data.
