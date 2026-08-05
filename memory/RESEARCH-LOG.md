@@ -858,3 +858,77 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-05 — Pre-market Research
+
+### Account
+- Equity: $96,318.21 | Cash: $76,766.21 (79.7%) | Buying Power: $361,810.44
+- Daytrade count: 0
+- Open positions: 1 (AVGO — 47 shares, avg entry $377.556, current ~$418, unrealized +$1,807 / +10.18%)
+- Open orders: 1 (AVGO 10% trailing stop GTC: stop $379.86, HWM $422.065)
+- Note: Trade log has gap Jul 24 – Aug 5. NVDA (Jul 24 holder) no longer in positions; AVGO re-entered ~Aug 3–4. Missing trade entries for this period need to be backfilled.
+
+### Market Context
+- WTI: $76.01/bbl (+0.32%); Brent ~$80.37; US-Iran peace deal making progress → Strait of Hormuz reopening "very soon" (Trump statement) → oil supply tailwind, inflation pressure lower
+- S&P 500 futures: +0.3% pre-market; S&P closed 7,737 (+1.79%) Aug 4; Nasdaq +3.3%; SOXX (semis ETF) +6% Aug 4
+- VIX: 16.5 — calm/normal territory (15–20); all strategy rules nominal (no VIX overrides)
+- Today's catalysts: Iran/Hormuz peace deal (dominant macro driver); AI earnings blitz — Arista Networks +14% on above-consensus Q3 guidance; Palantir strong Q2 = AI chip demand read-through; oil <$75 lowers fed-hiking odds
+- Earnings BMO (Aug 5): LLY, DIS, UBER, SHOP, NVO, CVS, APP, SNDK, WDC — high intraday volatility risk
+- Economic calendar: ISM Services PMI (this week); July Jobs Report (NFP) Friday Aug 7 — key binary event; no CPI/PPI/FOMC this week
+- Sector momentum (YTD 2026, as of latest available data):
+  - Leading: Energy +22.3%, Materials +22.0%, Industrials +11.9%
+  - Neutral/improving: Utilities +6.3%, Real Estate ~+2%, Staples ~+1%
+  - Lagging: Financials -5.7%, Consumer Discretionary -4.6%, IT/XLK -3.8%, Comms -5%
+  - XLK caveat: Recent surge (Nasdaq +3.3%, SOXX +6% Aug 4) likely improving XLK YTD ranking — may be exiting lagging tier
+
+### AVGO Position Review (existing)
+- 47 shares @ $377.556 avg entry; yesterday close $418.16; unrealized +$1,807 / +10.18%
+- Trailing stop GTC: $379.86 (10%), HWM $422.065; stop tightening trigger at +15% = $434.19 (not yet reached)
+- Thesis: Broadcom AI ASIC + networking chip demand; AI revenue +143% YoY; strong_uptrend (above MA50 $394.83 and MA200 $366.50); RSI 61.6 (bullish momentum)
+- Next earnings: Sep 2, 2026 AMC (28 days away); 5-day pre-earnings options restriction window starts ~Aug 26
+- Risk: Goldman removed AVGO from Conviction List (kept Buy); mild negative signal; XLK technically lagging YTD though improving
+- Action: HOLD. Thesis intact. No stop adjustment needed. Monitor HWM — tighten to 7% trail when unrealized P&L reaches +15% (~$434)
+
+### Trade Ideas
+
+1. **HON (Honeywell, XLI) — WATCH, no entry today**
+   - Catalyst: XLI 3rd leading sector YTD (+11.92%); industrial automation + AI data-center power/HVAC infrastructure demand
+   - Signals: trend=strong_uptrend; RSI 66.5 (bullish_momentum); 52w range 95.2% (near 1-year high, $252 high); ATR $6.99 (2.81%); volume 0.58× avg (below normal — weaker conviction)
+   - Entry: Not today — extended near 52w high ($249 vs $252 high) with below-normal volume. Wait for pullback to $230–240 with volume tapering, or confirmed breakout above $252 on ≥1.5× volume
+   - Stop: 10% trailing GTC from entry (floor ~$207–216 from a $230–240 entry)
+   - Target: $280–300 (+17–25% from a $240 entry)
+   - R:R at $240 entry: ($280–$240) / ($240–$216) = $40/$24 = 1.7:1 — better at $235 entry (2:1+)
+   - Next earnings: Verify before entry (Q3 likely late October 2026 based on HON calendar)
+   - Decision: WATCH — needs better entry or catalyst
+
+2. **ANET (Arista Networks, XLK) — WATCH, no entry today**
+   - Catalyst: Reported Q2 Aug 4 with above-consensus Q3 revenue guidance; +14% yesterday; AI networking infrastructure demand confirmed
+   - Signals: trend=strong_uptrend; RSI 62.4 (bullish_momentum); 52w range 95.3% (near 1-year high, $194.30 high); ATR $10.18 (5.34%); volume 1.96× avg (elevated post-earnings)
+   - Entry: Only if ANET pulls back to $170–175 on declining volume; chasing $190 after +14% gap is too risky
+   - Issues: Post-earnings gap = extended entry; adding ANET = two XLK positions (AVGO already 20.3% of portfolio); XLK sector concentration risk
+   - Next earnings: Recently reported — Q3 likely November 2026
+   - Decision: PASS today — too extended, XLK concentration risk; revisit on pullback
+
+3. **NEM (Newmont, XLB) — PASS**
+   - Trend: DOWNTREND (price $97.76 < MA50 $98.34 < MA200 $104.28) — automatic disqualification
+
+### Risk Factors
+- **Jobs report Friday Aug 7**: NFP is binary — weak print = VIX spike, risk-off, trailing stop risk on AVGO. Keep 70%+ cash through Friday.
+- **Earnings volatility today**: LLY, DIS, UBER, SHOP all BMO — unexpected misses could pull sectors lower intraday
+- **XLK concentration**: AVGO is 20.3% of portfolio at market value. No room for another XLK name under sleeve rules.
+- **AVGO pre-earnings window**: Sep 2 earnings — options restriction starts ~Aug 26. No premium buying on AVGO inside that window; reassess stock position thesis ahead of earnings.
+- **HON entry timing**: Near 52w high with below-normal volume; bad jobs data Friday could send XLI lower and provide better entry.
+- **Iran peace deal tail risk**: If deal collapses, oil spikes → inflation narrative returns → risk-off. Low probability but monitor.
+
+### Decision
+**HOLD** — No new positions today.
+- AVGO: hold, thesis intact (+10.18% unrealized), trailing stop at $379.86 protecting gains
+- HON (XLI): best candidate for 2nd position but too extended at $249; wait for pullback or better catalyst
+- ANET: pass — too extended post-earnings gap, would create excessive XLK concentration
+- VIX 16.5: all rules nominal; options technically permitted but no clean setup meets confidence gate
+- Jobs report Friday: preserve 79.7% cash through NFP; don't commit capital 2 days before a binary macro event
+- Patience > activity; nothing clears the confidence gate at current prices
+
+---
