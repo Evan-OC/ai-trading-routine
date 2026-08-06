@@ -120,3 +120,33 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### [Gap: Jul 25 – Aug 2] — Trade Log Not Committed
+**AUDIT NOTE:** Daily routines ran Jul 25–Aug 2 but memory files were not committed/pushed. Live Alpaca data recovered on Aug 6 midday scan shows:
+- NVDA (93 shares, $192.95 trailing stop) was **exited** between Jul 24 and Aug 3. Exact exit date/price unknown from git history; trailing stop at $192.95 (HWM $214.39) was the live exit mechanism.
+- AVGO was **re-entered** on or around Aug 3, 2026 (trailing stop GTC placed 2026-08-03T13:42 UTC). Entry price $377.555532 avg, 47 shares.
+
+---
+
+### ~Aug 3 — Trade Entry: AVGO (Backfilled)
+**Bought AVGO** | 47 shares | Entry: $377.5555 avg | Cost: $17,745.11 (~18.4% of ~$96.4k equity)
+**Stop:** 10% trailing GTC placed ~Aug 3; HWM $427.58, current stop $384.822
+**Thesis:** Broadcom — AI networking/semiconductor infrastructure demand. XLK now #1 leading sector (flipped from lagging in Jul, now +33% YTD per Jul 7 research log). Re-entry after Jun 25 stop-out at loss; thesis re-qualified as XLK reclaimed leading status. AI capex buildout (hyperscaler networking, custom silicon) = direct Broadcom beneficiary.
+**Catalyst:** XLK sector re-rating to leading (confirmed Jul–Aug); Palantir Aug 4 blowout earnings reinforced AI demand thesis across infrastructure names (+7.1% AVGO on Aug 4 as read-through).
+**Target:** ~$490–495 (prior ATH zone; +30% from entry)
+**Stop level:** $384.822 trailing (10% below HWM $427.58)
+**R:R:** ~$115 reward / $38 risk ≈ 3.0:1 (estimated)
+**AUDIT NOTE:** Exact entry date, prior session research, and intraday context not recoverable from git history. Backfilled Aug 6 from live Alpaca position and order data.
+
+---
+
+### Aug 6 — Midday Scan (Day ~64, Thursday)
+**Portfolio:** $96,686.22 | **Cash:** $76,766.21 (79.4%) | **Intraday P&L:** +$260.85 (+0.27%) | **Phase P&L:** −$3,313.78 (−3.31%)
+
+| Ticker | Shares | Entry | Now | Unrealized P&L | Stop | Status |
+|--------|--------|-------|-----|----------------|------|--------|
+| AVGO | 47 | $377.56 | $423.83 | +$2,174.90 (+12.26%) | $384.82 GTC trail (HWM $427.58) | 📈 No action |
+
+**Midday scan actions:** None. AVGO +12.26% from entry — above −7% cut threshold ✅; below +15% tighten threshold (tighten to 7% trail triggers at +15%). Trailing stop HWM $427.58, current stop $384.822 = 9.2% cushion below current price. Thesis intact: strong_uptrend, RSI 63.4 (bullish momentum), XLK sector leading. Goldman removed AVGO from Conviction List but maintained Buy rating — not a thesis break. Intraday move is consolidation after Aug 4 Palantir-driven surge (+7.1%). No thesis breach. SPY intraday −0.18% vs us +0.27% — beating market by 0.45 pts today. Since launch: us −3.31% vs SPY +5.04%; trailing SPY by 8.35 pts. No ClickUp message sent (no action taken; daily summary at 4pm covers the day).
