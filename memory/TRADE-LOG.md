@@ -120,3 +120,25 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 03 — Trade Entry: AVGO (Day 59, Monday)
+**Bought AVGO** | 47 shares | Entry: $377.56 | Cost: $17,745.11 (18.4% of ~$96k equity)
+**Stop:** 10% trailing GTC placed same session; HWM $427.79, current stop $385.01
+**Thesis:** Broadcom re-entry — XLK now #1 sector YTD; AI networking/custom silicon demand (AVGO's ASIC and networking rev +46% YoY in Q2); prior stop-out was a sector-gate issue, not a thesis failure. Re-entered at lower price with improved R:R.
+**Catalyst:** XLK sector flipped to #1 (confirmed in Jul 7 research); Broadcom AI custom-chip pipeline (Apple, Google, Meta orders); semiconductor names (NVDA, MU, AVGO, MRVL) driving sector leadership.
+**Target:** ~$450–470 (+19–24% from entry)
+**R:R:** ~$80 reward / $38 risk ≈ 2.1:1
+**AUDIT NOTE:** Trade executed Aug 3 but not committed to git prior to this Aug 6 EOD session. Backfilled here from live Alpaca position and order data. ETN exit (between Jul 24 and Aug 3) also unlogged — ETN was exited at unknown date/price prior to AVGO re-entry; position not reflected in Alpaca at time of this snapshot.
+
+---
+
+### Aug 06 — EOD Snapshot (Day 62, Thursday)
+**Portfolio:** $96,576 | **Cash:** $76,766 (79.5%) | **Day P&L:** +$151 (+0.16%) | **Phase P&L:** −$3,424 (−3.42%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $421.49 | +0.77% | +$2,065 (+11.64%) | $385.01 GTC trail (HWM $427.79) |
+
+**Notes:** No trades today (Thursday Aug 6, Day 62). AVGO gained +0.77% today (+$150.87 intraday unrealized) while SPY fell −0.15% — we beat the market by 0.31 pts. Phase P&L since launch (May 7): −$3,424 (−3.42%) vs SPY since-launch +5.07% (SPY: $731.53 on May 7 → $768.64 today); we're behind by 8.49 pts. AVGO technical structure strong: price $421.49 above 50-day MA $394.89 and 200-day MA $367.18; RSI 62.5 (healthy upward momentum, 50–70); trailing stop at $385.01 (HWM $427.79, 10% trail) = 8.7% cushion below current price. AVGO next earnings ~Aug 29, 2026 (~23 days; pre-earnings options window begins ~Aug 22 — 5 trading days before). Trades today: 0. Trades this week (Mon Aug 3–Thu Aug 6): 1 (AVGO bought Aug 3). Cash 79.5% — watching for second high-conviction entry in XLK or leading sector; no clean setup identified today.
