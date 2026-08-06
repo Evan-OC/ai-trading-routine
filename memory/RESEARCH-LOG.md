@@ -858,3 +858,85 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-06 — Pre-market Research (Market-Open Inline)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,280.38 |
+| Cash | $76,766.21 (79.7%) |
+| Buying Power | $361,704.50 (4× paper margin) |
+| Open Positions | 1 — AVGO (47 shares, avg $377.56) |
+| Open Orders | 1 — AVGO 10% trailing stop GTC (HWM $427, stop $384.30) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$75.16/bbl, Brent ~$79.67/bbl — 3-day losing streak; Iran-Oman Strait of Hormuz deal "in final stages" (Trump said deal "could happen today"); Hormuz fear premium fully unwinding
+- **S&P 500 futures:** ES +0.1%; Nasdaq-100 futures -0.6% — tech-specific softness premarket
+- **VIX:** 15.48 (−6.18%) — very low, risk-on; all strategy rules nominal; no VIX-triggered restrictions
+- **Dow:** Hit record high Tuesday Aug 4; holding near records
+- **Fed:** Warsh Fed on hold at 3.50–3.75%; hawkish hold; no rate cuts expected in 2026
+- **Today's catalysts:**
+  1. **Strait of Hormuz deal (highest impact):** Iran-Oman framework agreed; Trump: deal "could happen today"; oil -10%+ over 3 days on unwinding fear premium ([Bloomberg](https://www.bloomberg.com/news/articles/2026-08-05/latest-oil-market-news-and-analysis-for-aug-6), [Irish Times](https://www.irishtimes.com/business/markets/2026/08/06/oil-holds-losses-as-iran-and-oman-reach-agreement-over-hormuz/), [CNBC](https://www.cnbc.com/2026/08/05/us-iran-war-trump-hormuz-bessent-iran-deal-close.html))
+  2. **Weekly Jobless Claims** (8:30 AM ET) — labor market read in context of Warsh hawkish hold
+  3. **Earnings BMO (notable):** PH (Parker-Hannifin, XLI), DDOG (Datadog, XLK/AI infra), COP (ConocoPhillips, energy), BDX (Becton Dickinson, healthcare); 572 total reports today
+  4. **AI capex narrative:** NQ futures −0.6% premarket; AI monetization debate ongoing; AMD and SpaceX reported earlier this week with mixed reactions
+- **Sector momentum YTD (Aug 2026):**
+  - Leading: XLK (Technology, +33% YTD), XLE (Energy, +26–27% YTD — headwind from Hormuz deal), XLI (Industrials — broke out to new highs)
+  - Building: XLB (Materials — MACD fresh buy signal per Equityclock Aug 5)
+  - Lagging: XLF (Financials, ~−5% YTD), XLC (Communications — 81% of stocks trail S&P), XLY, XLRE
+
+### Current Position Review
+**AVGO (Broadcom) — XLK Technology / AI Infrastructure (bought Aug 3, 2026)**
+- 47 shares | Avg entry $377.56 | Current ~$415 | Unrealized +$1,769 (+9.97%)
+- Trend: strong_uptrend | RSI 59.9 (bullish_momentum)
+- MA50: $394.78 | MA200: $367.15 | Price above both ✓
+- 52-week range: 62.4% (mid range; not overextended)
+- ATR: $16.37 (3.95%)
+- Trailing stop: HWM $427, stop $384.30 (10% trail, GTC) — $30.70 below current (~7.4%); >3% away ✓
+- **Stop tightening check:** +15% trigger at $434.19; current +9.97% — not reached. No adjustment yet.
+- **Next earnings:** Aug 29, 2026 (23 days; pre-earnings options window starts ~Aug 22)
+- **Analyst PTs:** Baird $630 (Buy), Bernstein $525, J.P. Morgan $500 (Overweight)
+- **Action:** HOLD — thesis intact, no adjustment needed
+
+### Trade Ideas Evaluated
+
+1. **PH (Parker-Hannifin) — XLI / BMO earnings catalyst**
+   - Catalyst: Beat BMO today; XLI = leading sector; power/motion tech
+   - Entry looked: ~$1,088–1,134 (gapping up at open)
+   - GATE FAILS: RSI 75.6 (overbought ✗) | 52-week range 97.7% — near 52-week high $1,096 (limited upside ✗) | R:R at current prices < 2:1 ✗
+   - Action: **SKIP** — overbought entry, limited identifiable upside above 52-week high territory
+
+2. **DDOG (Datadog) — XLK / BMO earnings catalyst**
+   - Catalyst: BMO today; XLK = leading sector; AI infrastructure/observability
+   - Entry looked: gapping DOWN (quote bid $223 vs prior close $238 = −6.2%)
+   - GATE FAILS: Negative earnings reaction ✗ | Trend: pullback_in_uptrend (below 50-day MA pre-reaction)
+   - Action: **SKIP** — never buy into a gap-down earnings reaction; revisit if stabilizes tomorrow
+
+3. **HON (Honeywell) — XLI / strong uptrend**
+   - Sector: XLI (leading) ✓ | Trend: strong_uptrend ✓ | RSI 66.1 (bullish_momentum) ✓
+   - GATE FAILS: No specific named catalyst today ✗ | 52-week range 95.5% (near high $252, limited upside) ✗
+   - Action: **SKIP** — no catalyst; wait for a pullback or catalyst event
+
+4. **ETN (Eaton) — XLI / strong uptrend**
+   - Sector: XLI (leading) ✓ | Trend: strong_uptrend ✓ | RSI 62.1 (bullish_momentum) ✓
+   - GATE FAILS: No fresh catalyst (earnings Aug 4 already processed) ✗ | 52-week range 95.1% (near high $453.27, limited upside) ✗
+   - Action: **SKIP** — past catalyst, near 52-week high; wait for pullback to improve R:R
+
+### Risk Factors
+- **Hormuz deal binary:** Full reopening is XLE bearish — correct to hold zero energy longs; could free macro capital for growth stocks
+- **NQ −0.6% premarket:** Tech-specific caution; watch AVGO intraday; broad AI-capex selloff could pressure position
+- **AVGO earnings Aug 29:** Pre-earnings options window starts ~Aug 22; review AVGO position Aug 20 for any options decisions; stock can hold with trailing stop through earnings
+- **XLI names near 52-week highs:** PH, HON, ETN all at 95%+ of 52-week range — limited upside for new entries; patience for pullbacks
+- **VIX 15.48:** Very low; complacency risk; don't chase elevated-RSI names
+
+### Decision
+**HOLD** — No new positions.
+- AVGO: thesis intact (+9.97% unrealized); trailing stop active; no tightening needed until +15% trigger at $434.19
+- All evaluated names failed gate checks (overbought RSI, gap-down earnings, no catalyst, or limited upside near 52-week highs)
+- Trades this week: 1 (AVGO buy Aug 3)
+- Patience > activity; watch for XLI pullback and/or DDOG stabilization post-earnings for future setups
