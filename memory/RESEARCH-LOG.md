@@ -858,3 +858,63 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-06 — Pre-market Research (Day ~63, Thursday)
+
+### Account Snapshot
+- Equity: $96,459.21 | Cash: $76,766.21 (79.6%) | Buying Power: $362,205.24
+- Open positions: 1 (AVGO — 47 shares, avg entry $377.56, current $419, unrealized +$1,948 / +10.98%)
+- Open orders: 1 (AVGO 10% trailing GTC stop at $384.30, HWM $427.00)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: TRADE-LOG has gap from Jul 24 → Aug 6; live data shows NVDA was exited and AVGO entered ~Aug 3 (stop order created 2026-08-03 13:42 UTC). Backfill entry needed.
+
+### Market Context
+- WTI: ~$75.69/bbl (fell from ~$80 Aug 4; Brent ~$81.77/bbl, -2% in 24hrs). Iran/Oman Hormuz strait talks ongoing — geopolitical risk easing but deal also means more supply = mixed for oil prices.
+- S&P 500 futures: +0.1% (Dow futures +0.2%, Nasdaq-100 futures -0.6% — SpaceX lockup drag)
+- VIX: ~15.86 — calm; no strategy restrictions triggered (threshold: 25 for no new options, 30 for no new positions at all)
+- Today's catalysts:
+  1. SpaceX post-IPO lockup expiration — 911.5M shares (~$101B) eligible to trade today; SPCE -14% pre-market. Major Nasdaq headwind.
+  2. Strait of Hormuz Iran/Oman talks — geopolitical risk easing; broad market tailwind, oil mixed.
+  3. Heavy earnings day: 577 total reports. WBD before open. PTON beat Q4 EPS but weak revenue guidance → -15% pre-market. After close: ABNB, LYFT, NET.
+- Economic calendar: Clean today — no CPI, PPI, FOMC. **Jobs report (NFP + unemployment rate) TOMORROW Aug 7 at 8:30 AM ET — key macro risk ahead of weekend.**
+- Sources: TheStreet, Yahoo Finance, Benzinga, CNBC
+
+### Sector Momentum (YTD 2026, approximate)
+- Leading: XLE Energy (+34.5% YTD; +12% in July alone — sharp rotation); XLK Technology (+33% YTD but rotating OUT in July −8%); XLI Industrials (+6% YTD, still leading quadrant); XLP Consumer Staples (defensive rotation bid)
+- Lagging: XLF Financials (−9.7% Q1, slowly recovering); XLC Communications
+- Key shift: July 2026 = Energy momentum accelerating; Tech momentum decelerating. Sticky inflation + rising oil driving rotation from growth (XLK) to real assets (XLE) and defensives (XLP/XLI).
+
+### AVGO Position Review (existing)
+- 47 shares @ $377.56 avg entry (cost basis $17,745); entered ~Aug 3, 2026
+- Current: $419 (prior close $418.28; +$0.72 today +0.17%)
+- Unrealized P&L: +$1,948 (+10.98%) — stop tightening triggers: +15% at $434.20 (avg×1.15), +20% at $453.07
+- Trend: strong_uptrend ✅ — price $419 > MA50 $394.92 > MA200 $366.82
+- RSI: 61.8 — bullish_momentum (50–70)
+- 52-week range: $281.89–$495 (range 64.1%) — mid range
+- ATR: $16.91 (4.04%); typical daily move about $17
+- Trailing stop: $384.30 GTC (HWM $427.00, 10% trail = stop 8.3% below current; adequate cushion)
+- Position size: $19,693 = 20.4% of portfolio (slightly above 20% cap due to appreciation from $17,745 entry, not over-sizing; no trim needed)
+- Next earnings: September 2, 2026 (27 days) — stock hold rules unaffected; no new options on AVGO after ~Aug 26 (5 trading days pre-earnings window)
+- Thesis: AVGO custom AI ASICs (hyperscaler demand), networking silicon (Ethernet switching). Aug 4 rally +6.1% on Palantir earnings read-through — AI hardware demand confirmed. Goldman maintains Buy; consensus PT $493 (+17.7% from current $419).
+- Volume (prior session vs 30d avg): 502K vs 660K avg = 0.76× below-normal — weaker conviction on yesterday's session.
+- Action: HOLD. Let trailing stop manage exit. Thesis intact.
+
+### Trade Ideas
+1. **AVGO — HOLD** (existing, 20.4% of portfolio, thesis intact, stop at $384.30)
+2. **XOM (ExxonMobil) — WATCH** — XLE energy leading YTD (+34.5%); Hormuz deal geopolitical tailwind; XLE/XLI in momentum leadership. But WTI falling ($80→$75.69); Hormuz reopening = more supply = mixed for oil prices. Need signals verification + earnings date. Skip today — NFP tomorrow.
+3. **No new positions today** — NFP jobs report tomorrow (Aug 7, 8:30 AM ET) creates binary macro risk. Confidence gate requires specific named catalyst with high conviction; NFP uncertainty suppresses edge for new entries.
+
+### Risk Factors
+- NFP tomorrow Aug 7: Jobs data could spike VIX, re-price growth expectations, move markets sharply. Add no new positions today.
+- SpaceX lockup: 911.5M shares unlocked today — Nasdaq headwind, possible modest AVGO pressure.
+- AVGO earnings Sept 2 (27 days): Stock hold unaffected. No new AVGO options after ~Aug 26.
+- Oil contradiction: Energy sector +34.5% YTD but WTI declining from $80→$75.69. Hormuz deal = both catalyst and supply headwind. Conviction gate fails for new energy long without clearer oil direction.
+
+### Decision
+**HOLD** — No new positions today.
+- AVGO: Hold. Trailing stop protects gains. No action until +15% trigger ($434.20) tightens stop.
+- New trades: Skip. NFP tomorrow is a known macro event. Patience > activity.
+- Options: No gate-clearing setup. VIX permits but no confirmed catalyst + IV rank data.
