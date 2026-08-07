@@ -858,3 +858,61 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-07 — Pre-market Research (Day ~64, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,835.93 (intraday; yesterday close $96,532.77; day +$303 / +0.31%) |
+| Cash | $76,766.21 (79.3% of portfolio) |
+| Buying Power | $363,260.07 (4× paper margin) |
+| Open Positions | 1 — AVGO (47 shares @ $377.56 avg, current ~$427.11, +$2,319.66 / +13.07%) |
+| Open Orders | 1 — AVGO trailing stop 10% GTC (HWM $430.82, stop $387.74) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$77.75–78.75/bbl — significantly off May/June highs; OPEC+ output increases and Iran peace deal normalization continuing to weigh on oil
+- **S&P 500 / SPY:** SPY $771.13 (+0.32% intraday from $768.64 prior close); S&P ~7,704, essentially flat on the session; coming off best week since April
+- **VIX:** ~15.15 (−4.2% today) — very calm; well below 25 threshold; no VIX-triggered restrictions
+- **Today's catalysts:** (1) **July NFP: −23,000 jobs vs +83,000 expected** (massive miss); unemployment held at 4.1%; largest miss in years; fueling Sept FOMC rate cut speculation ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-7-2026)); (2) Fed held at 3.50%–3.75% on Jul 29 in 9-3 split vote (most divided since 2016) — hawkish bloc still present but NFP miss tips balance toward cut; (3) July CPI on Aug 12 and July PPI on Aug 13 — primary event risk next week
+- **Sector momentum YTD (early Aug 2026):** Leading — Energy (+52% YTD, electricity/AI demand), Technology (XLK +51% YTD, AI infrastructure), Industrials (+49% YTD); some rotation fatigue in capital goods/basic materials ([Benzinga, Aug 4](https://www.benzinga.com/etfs/sector-etfs/26/08/60906125/leading-and-lagging-sectors-august-4-2026))
+
+### AVGO Position Review (existing hold)
+- **47 shares @ $377.56 avg entry** | Current $427.11 | +$2,319.66 / +13.07% unrealized
+- **Trailing stop 10% GTC:** HWM $430.82, stop at $387.74 — active and in place ✓
+- **Tightening rule check:** +15% from entry = $434.19 (not yet reached); current stop stays at 10%
+- **Thesis:** AI infrastructure demand (GPU clusters require custom ASICs/network chips); **Google assembled ~$200B Anthropic financing program with TPU buildout — AVGO is key TPU partner ([StockAnalysis](https://stockanalysis.com/stocks/avgo/))**; **Apple renewed chip supply agreement through 2031 (~$30B+)** — multi-year revenue visibility
+- **Trend:** strong_uptrend (above both 50-day MA $395.00 and 200-day MA $367.57)
+- **RSI:** 64.5 — bullish_momentum (50–70 range); healthy, not overbought
+- **52-week range:** 68.1% — mid-to-upper range (52w low $281.89, high $495)
+- **ATR:** $16.39 (3.84%) — meaningful daily swing; normal for AVGO
+- **Volume (prior session):** 434,497 vs 30d avg 644,719 = 0.67× — below-normal volume (weaker conviction but not alarming on a summer Thursday)
+- **Next earnings:** ~Aug 29 – Sep 8, 2026 (est. Q3 FY2026; no official date yet; ~22–32 days away — approaching pre-earnings options blackout window; stock hold is fine)
+- **Action: HOLD.** Trailing stop in place; thesis strengthening (new Google + Apple catalysts); +13% unrealized; do not touch stop.
+
+### Trade Ideas
+1. **No new trade candidates today — HOLD**
+   - Sector gates: XLK ✓ (leading, +51% YTD); XLE ✓ (+52% YTD); XLI ✓ (+49%)
+   - Blocker: Friday (light volume, wide spreads, gap-and-fill risk; strategy favors patience on Fridays)
+   - Blocker: CPI Aug 12 + PPI Aug 13 — do not load up ahead of binary events; preserve dry powder
+   - Blocker: NFP −23k is bullish for rate cuts but uncertain until CPI confirms; "bad news is good news" dynamic can reverse quickly
+   - Blocker: No specific named catalyst with confirmed sector-gate-clear setup for any new ticker beyond AVGO already held
+   - **Priority watchlist for next week:** (1) AI infrastructure names (tech sector leading; rate cut catalyst reinforces growth multiples); (2) Industrials (defense spending / electrification still strong); (3) Reassess AVGO earnings date — if confirmed Aug 29, options window closes Aug 8 (tomorrow); no options on AVGO
+
+### Risk Factors
+- **CPI Aug 12 / PPI Aug 13** — if inflation re-accelerates, rate cut narrative collapses and market sells off broadly; holding 79% cash is correct ahead of this
+- **AVGO earnings risk (~Aug 29)** — if confirmed, pre-earnings options blackout applies; stock position fine to hold through earnings (trailing stop is protection)
+- **NFP reversal risk** — if the "bad news is good news" rate-cut interpretation fades and market sees the job losses as recession signal, equities could reverse
+- **VIX complacency** — VIX 15 feels calm; any surprise policy/geopolitical event (Iran ceasefire collapse, Fed hawkish surprise) spikes vol and hits positions
+- **AVGO +13% approaching stop-tightening zone** — at +15% must tighten to 7%; watch intraday; current HWM $430.82 is only $3.71 from triggering tightening at $434.19
+
+### Decision
+**HOLD** — No new positions today.
+- AVGO position is thesis-intact, well-positioned, trailing stop active; no action needed
+- Friday + pre-CPI/PPI = no new entries; patience is the rule
+- 79.3% cash is the correct posture heading into next week's inflation prints
+- Revisit Monday Aug 10 pre-market with fresh sector scan; primary target: AI infrastructure names in XLK on any pullback
