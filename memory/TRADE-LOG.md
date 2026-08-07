@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 7 — EOD Snapshot (Day ~63, Friday)
+**Portfolio:** $96,842 | **Cash:** $76,766 (79.3%) | **Day P&L:** +$310 (+0.32%) | **Phase P&L:** −$3,158 (−3.16%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $427.15 | +1.57% | +$2,331 (+13.1%) | $387.74 GTC trail (HWM $430.82) |
+
+**Notes:** No trades today (Friday Aug 7, end of week). AVGO closed +1.57% on broad market rally (+$310 day gain); SPY +0.59% — we lagged by 0.27 pts (most equity in cash). Phase P&L since launch (May 7): −$3,158 (−3.16%) vs SPY since-launch +5.69% (SPY: $731.53 May 7 → $773.16 today); we're behind by 8.85 pts. AVGO in strong_uptrend: price $427.15 above 50d MA $395.01 and 200d MA $367.57; trailing stop at $387.74 (HWM $430.82, 10% trail) = 9.2% cushion below current price; RSI 64.7 (bullish momentum). Next earnings: est. Sept 3–8, 2026 (~27–31 days; pre-earnings options window kicks in ~Aug 29). Trades today: 0. Trades this week (Mon Aug 3–Fri Aug 7): 0. **TRADE-LOG GAP NOTE:** Between Jul 24–Aug 7, NVDA position was closed and AVGO was entered at $377.56 avg (47 sh, cost $17,745); trailing stop GTC placed Aug 3 at $387.74 (HWM $430.82). Exact trade dates/prices not logged — backfilled from live Alpaca data.
