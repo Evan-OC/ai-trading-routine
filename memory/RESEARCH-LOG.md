@@ -858,3 +858,92 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-10 — Pre-market Research (Day ~65, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,934.38 |
+| Cash | $76,766.21 (79.2% of portfolio) |
+| Buying Power | $363,535.72 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — AVGO (47 shares) |
+| Open Orders | 1 — AVGO 10% trailing stop GTC (HWM $432, stop $388.80) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$63.45 (+0.065%) vs Friday close $96,870.93.
+Phase P&L since launch (May 7, 2026): −$3,065.62 (−3.07%).
+SPY today (intraday): $773.01 vs Friday close $773.16 = −0.02%.
+SPY since launch (May 7 anchor $731.50 → $773.01): +5.67%.
+We trail SPY by 8.74 pts since launch.
+
+**AVGO position detail:**
+- 47 shares @ $377.555 avg entry | Current $429.44 | Unrealized +$2,423 (+13.66%)
+- Cost basis: $17,745.11 (18.3% of equity at entry — within 20% cap)
+- Trailing stop (GTC): HWM $432 → stop $388.80 (10% below HWM, placed Aug 3)
+- 15% tighten trigger: entry × 1.15 = $434.19 (+$4.75 from current → not yet reached)
+- Next earnings: estimated Sept 3–8, 2026 (~24–29 days away; 5-day pre-earnings options ban starts ~Aug 29)
+
+### Market Context
+- **WTI / Brent:** WTI $79.30/bbl (+1.43%); Brent $84.18/bbl (+0.75%) — Hormuz de-escalation (Iran-Oman talks ongoing) dragged oil from $107 peak; supply disruption risk premium still embedded but declining ([Forbes](https://www.forbes.com/advisor/investing/oil-prices-today/))
+- **S&P 500 futures:** ES +0.6% (~7,785); Nasdaq 100 futures +0.38% (~29,896) — risk-on tone following Friday's record close S&P 7,757.64 and weak jobs data pulling Fed rate-hike bets lower ([Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-tick-101955732.html), [CNBC](https://www.cnbc.com/2026/08/06/stock-market-today-live-updates.html))
+- **VIX:** 15.45 (+3.69% today) — well below 25 threshold; 30-day range 14.77–20.88; options sleeve fully permitted; no VIX-triggered restrictions ([Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/))
+- **10Y Treasury:** ~4.60–4.65% (fell ~7bps Friday after weak jobs report; holding Monday premarket) — pulling back = P/E expansion supportive for growth/tech ([TradingEconomics](https://tradingeconomics.com/united-states/government-bond-yield))
+- **Today's catalysts:** No CPI/FOMC/NFP today; SPG earnings BMO (not relevant); market tone driven by Friday weak jobs + Hormuz de-escalation narrative; **KEY EVENT: CPI Wednesday Aug 12** — week's primary swing factor
+- **Earnings before open:** Simon Property Group (SPG) — not macro-relevant
+- **Economic calendar:** Light today; CPI Wed Aug 12 is primary; PPI Thu Aug 13; Retail Sales + Michigan Sentiment Fri Aug 14; AMAT earnings Thu; NVDA next earnings ~Aug 26
+- **Sector momentum YTD (Aug 10):**
+  - Leading: XLK (Technology) +32–33% ← #1 | XLE (Energy) +26–27% | XLI (Industrials) +20%
+  - Mid-tier: XLB (Materials) +13–15% | XLP (Consumer Staples) +6.6% | XLY (Consumer Discretionary) +4.9%
+  - Lagging: XLC (Communication Services) +0.8% | XLF (Financials) — conflicting data; classify as lagging
+  ([Sector ETF review — annacoulling.com](https://www.annacoulling.com/stock-trader-tips/sector-etf-review-june-1-2026-beaten-down-opportunities-strong-performers-and-what-may-lie-ahead/))
+
+### AVGO Position Review (existing hold)
+- Q2 AI revenue: $10.8B (+143% YoY); Q1 AI revenue: $8.4B (+106% YoY) — acceleration intact
+- Custom XPU customers: now 6 named (Google, Anthropic, Meta, OpenAI + 2 unnamed hyperscalers); management >$100B AI rev by 2027
+- VMware infrastructure software: $6.8B (43% of total revenue), growing double digits — provides recurring stability
+- Q2 total revenue: $22.2B (+48% YoY); Q1: $19.31B (+29% YoY) — accelerating, not plateauing
+- Analyst consensus: Strong Buy (26–48 analysts); avg PT $501–528 (+17–24% upside from $429); High target $675 (Evercore ISI)
+- XLK sector: #1 leading YTD +32% — sector gate CLEARED ✅
+- Thesis intact; stock ~11% off $480.77 ATH (June 2) = potential catch-up vs sector
+- ([Futurum Q2 recap](https://futurumgroup.com/insights/broadcom-q2-fy-2026-vmware-stability-supports-ai-led-semiconductor-expansion/), [StockAnalysis PTs](https://stockanalysis.com/stocks/avgo/forecast/))
+
+**AVGO signals (live 9:30am):**
+- Trend: strong_uptrend (price $429.44 > MA50 $395.07 > MA200 $368.00)
+- RSI: 65.3 — bullish_momentum (50–70, healthy)
+- 52-week range: 69.2% ($281.89–$495) — mid-to-upper range
+- ATR: $15.55 (3.62%) — normal daily swing range
+- Next earnings: ~Sept 3–8 (est. from pattern; confirm when announced)
+- Prior session volume: 543,933 vs avg_30d: 639,936 = 0.85× (about-normal)
+
+### Trade Ideas
+1. **AVGO (existing) — HOLD**
+   - Thesis intact; AI revenue acceleration accelerating; XLK sector #1; analyst PT $501–528
+   - Stop: 10% trailing GTC at $388.80 (HWM $432); auto-updates as price rises
+   - Tighten trigger at +15%: $434.19 — not yet reached (+$4.75 away)
+   - Action: HOLD; monitor for $434.19 crossing to tighten trail to 7%
+
+2. **New positions — PASS today**
+   - CPI Wednesday Aug 12 = binary market event; initiating new swing trades Mon/Tue creates event risk
+   - No specific named catalyst for any new ticker with sufficient conviction gate
+   - Confidence gate requires named, dated catalyst — absent for all new candidates today
+   - XLK names (NVDA): NVDA earnings ~Aug 26 = 16 days away; approaching pre-earnings caution zone; NVDA options forbidden within 5 trading days of earnings announcement date
+   - Patience > activity — sit on 79.2% cash and wait for CPI clarity Wednesday
+
+### Risk Factors
+- **CPI Wednesday Aug 12** — hot print → rates higher → XLK sells off; inline/soft → green light; do not add risk Monday/Tuesday
+- **AVGO approaching 15% tighten threshold** ($434.19) — be ready to modify trailing stop to 7% when breached
+- **AVGO earnings ~Sept 3–8** — starts entering radar; options ban kicks in 5 trading days before announced date; continue monitoring for official announcement
+- **10Y at 4.60–4.65%** — fell from 5.20% highs (positive for tech) but CPI could reverse; structural headwind if inflation re-accelerates
+- **Hormuz de-escalation** — tail risk for energy thesis (already avoided); if Hormuz fully reopens, XLE could flash-crash; no energy longs (correct)
+- **VIX rising today (+3.69%)** — still 15.45, well below 25 threshold; no restrictions; flag for monitoring if CPI surprises
+
+### Decision
+**HOLD** — No new positions. No trades at market-open.
+- AVGO: hold; thesis strongest of all watchlist names; XLK sector #1 leading; analyst PT implies +17–24% upside; manage via existing 10% trailing stop; tighten to 7% when price reaches $434.19
+- New trades: no named catalyst today; CPI Wednesday prevents responsible new swing entries; conviction gate fails for all watchlist candidates
+- NVDA: watch post-CPI and check if it clears entry conditions (16 days to earnings = getting close to caution zone)
+- Cash 79.2%: preserve dry powder through Wednesday CPI; reassess Wednesday/Thursday for next entry
