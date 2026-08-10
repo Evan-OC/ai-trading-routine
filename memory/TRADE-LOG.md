@@ -120,3 +120,26 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### AUDIT NOTE — Logging Gap: Jul 24 → Aug 3, 2026
+
+ETN position (opened Jul 6 at $417.77, 46 shares) was closed between Jul 7 and Jul 24 — exact date and fill price not recoverable from current memory; no exit logged in real-time.
+
+NVDA re-entry (opened ~Jul 7 at $191.90, 93 shares) was closed between Jul 24 and Aug 3 — exact date and fill price not recoverable; no exit logged in real-time.
+
+These represent a logging gap; Alpaca order history would be needed to reconstruct exact fills and P&L.
+
+---
+
+### Aug 3 — Trade Entry: AVGO re-entry (Day ~71, Monday)
+**Bought AVGO** | 47 shares | Entry: $377.56 | Cost: $17,745.11 (18.3% of ~$96.8k equity)
+**Stop:** 10% trailing GTC placed same session; HWM $432.73 as of Aug 10; current stop $389.46
+**Thesis:** Broadcom semiconductor AI infrastructure play in XLK (leading sector — #1 YTD since early July). AVGO re-entered after prior position stopped out Jun 25. Q2 FY2026 results (Jun 3): Revenue $22.2B +48% YoY; AI semiconductor revenue $10.8B; FY2026 AI guidance raised to $56B; FY2027 guided >$100B. Long-term Google TPU supply agreement secured through 2031.
+**Catalyst:** XLK sector gate re-cleared; AVGO recovered from Jun guidance-miss sell-off; AI semiconductor demand intact.
+**Target:** $493 (analyst consensus PT); +30% from entry
+**Stop level:** $389.46 trailing (10% below HWM $432.73)
+**R:R:** ~$115 reward / $38 risk ≈ 3:1
+**Next earnings:** August 29, 2026 (~26 days at entry)
+**AUDIT NOTE:** Trade executed but not logged in real-time; backfilled from live Alpaca position data during Aug 10 midday scan.

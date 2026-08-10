@@ -858,3 +858,33 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-10 — Midday Scan (~1:00 PM ET, Day ~95)
+
+### Account Snapshot
+- Equity: $96,818.53 | Cash: $76,766.21 (79.3%) | Last equity (Aug 7 close): $96,870.93
+- Intraday P&L: −$52.40 (−0.05%)
+- Open positions: 1 — AVGO (47 shares, avg entry $377.56, current $426.59, +13.02%)
+- Open orders: 1 — AVGO 10% trailing stop GTC (HWM $432.73, stop $389.46)
+
+### Scoreboard
+- Intraday: Us −0.05% vs SPY +0.10% — lagging by 0.15 pts
+- Since launch (May 7): Us −3.18% vs SPY +5.80% (SPY $731.53 → $773.93) — behind by 8.98 pts
+
+### AVGO Position Check
+- trend=strong_uptrend | RSI 64.1 (bullish_momentum)
+- 52-week range $281.89–$495, at 67.9% (mid range, biased toward high)
+- ATR $15.79 (3.70%) | Today volume: 201,134 (0.31× avg — light, normal for midday)
+- Prior session volume: 543,933 vs 30d avg 639,936 = 0.85× (about-normal)
+- Unrealized: +$2,310.73 (+13.02%) — well above −7% cut threshold; below +15% tighten threshold
+
+### Decisions
+- **No cuts**: AVGO +13.02% — well above −7% trigger ($351.13)
+- **No stop tightening**: +13.02% — below +15% threshold; below +20% for 5% trail
+- **Thesis check**: INTACT — no new negative events today; Q2 revenue+AI guidance solid; XLK still leading sector; Google TPU contract through 2031 intact; no regulatory or competitive developments today
+- **Earnings flag**: AVGO next earnings Aug 29 — 19 days away. Pre-earnings options window closes ~Aug 22 (5 trading days prior). Stock sleeve: hold through earnings unless thesis breaks. No options on AVGO.
+- **ClickUp**: SILENT — no action taken; daily summary at 4pm covers the day
+
+### No action taken.
