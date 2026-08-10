@@ -858,3 +858,63 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-10 — Pre-market Research (Day ~69, Monday)
+
+### Account
+- Equity: $96,972.45 | Cash: $76,766.21 (79.2%) | Buying Power: $363,642.31
+- Open positions: 1 (AVGO — 47 shares @ avg $377.56, last close $429.92, unrealized +$2,461 / +13.87%)
+- Open orders: 1 (AVGO 10% trailing stop GTC — stop $387.74, HWM $430.82)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$78.31/bbl | Brent: ~$83.55/bbl — elevated on Middle East Strait of Hormuz tensions [Forbes Advisor, Fortune, OilPrice.com]
+- S&P 500 futures: ES ~7,780 (+0.6% premarket) — risk-on; weak July NFP (−23,000) keeping rate-cut hopes alive [TheStreet, Yahoo Finance]
+- VIX: 14.90 (Aug 7 close) — calm; well below 25 threshold; all strategy rules fully active [Investing.com]
+- Today: No major economic releases. **CPI Wednesday Aug 12** is the week's key event. PPI Thursday Aug 13; Retail Sales Friday Aug 14.
+- Earnings today (BMO): MNDY, SE, ONON, CAH, FERG — no market-moving names in our watchlist [EarningsWhispers]
+- Sector momentum (leading): XLP Consumer Staples, XLI Industrials, XLB Materials, XLE Energy
+- Sector momentum (lagging): XLK Tech, XLC Communications, XLF Financials, XLY Discretionary
+
+### AVGO Position Review (existing hold)
+- 47 shares @ $377.56 avg (entered Aug 3, 2026); last close $429.92; unrealized +$2,461 (+13.87%)
+- Cost basis: $17,745 (18.3% of portfolio) — within 20% cap
+- Trailing stop: $387.74 GTC (10% below HWM $430.82)
+- Next earnings: est. Sep 3–8, 2026 (~24 days away, ~17 trading days) — no options premium restriction yet (window begins ~Aug 27)
+- Stop-tightening threshold: +15% from entry = $434.19; approaching (currently +13.87%); watch intraday
+- Thesis: AI custom ASIC demand; Q2 rev +48% YoY to $22.2B; analyst avg PT $501.58 [CNBC, Yahoo Finance, Motley Fool]
+- Action: HOLD. No stop adjustment. If $434.19 hit intraday, tighten trail to 7% immediately.
+
+### Trade Ideas
+
+1. **HON (Honeywell) — XLI Industrials — WATCH (no entry today)**
+   - Thesis: AI factory automation + aerospace recovery; XLI #2 leading sector YTD; confirmed uptrend
+   - Signals: strong_uptrend; RSI 60.0 (bullish_momentum); 91.0% of 52-week range; ATR $6.99 (2.84%); vol 0.74× normal
+   - Entry: Post-CPI pullback near $240–244. Current $246.15 near highs with below-normal volume.
+   - Stop: −10% trailing (~$220); Target: $270+ (+10%); R:R ~1.9:1 (improves at pullback entry)
+   - Gate fails today: no specific named catalyst; volume below average; CPI Wednesday is the named catalyst — wait
+   - Next earnings: Not confirmed; likely late October 2026
+
+2. **NUE (Nucor) — XLB Materials — WATCH (no entry today)**
+   - Thesis: Cooling inflation (CPI catalyst) → steel demand recovery; XLB sector leadership
+   - Signals: strong_uptrend; RSI 69.2 (approaching overbought); 95.1% of 52-week range; ATR $7.71 (2.83%); vol 0.55× (very light)
+   - Entry: Wait for RSI pullback below 60, or $255–260 support retest post-CPI
+   - Stop: −10% trailing; Target: $300+ (+10%); R:R ~1.8:1
+   - Gate fails today: RSI near overbought; very thin volume; no specific catalyst today — pass
+
+### Risk Factors
+- **CPI Wednesday (Aug 12):** Re-acceleration → VIX spike, broad selloff; do not add positions before print
+- **AVGO earnings window:** ~24 days to est. Sep 3–8 earnings; options premium restriction begins ~Aug 27
+- **AVGO stop-tightening:** One ATR move ($16.39, 3.83%) could push through the +15% trigger ($434.19); watch intraday
+- **Oil volatility:** WTI $78 / Brent $83.55 on Hormuz tensions; no energy longs — correctly positioned
+- **Market at highs:** SPY 97.5% of 52-week range; NUE 95.1%; HON 91.0% — stretched broad market
+
+### Decision
+**HOLD** — No new positions before CPI Wednesday. Patience > activity.
+- AVGO: Hold. Thesis intact. Stop at $387.74. Watch $434.19 for 7% trail tightening.
+- HON: Best new setup in the watchlist; wait for post-CPI entry at $240–244.
+- NUE: RSI near overbought + very thin volume → secondary watch; skip for now.
+- Cash: 79.2% — ample dry powder ready for post-CPI deployment.
