@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 10 — EOD Snapshot (Day 64, Monday)
+**Portfolio:** $96,622 | **Cash:** $76,766 (79.5%) | **Day P&L:** −$249 (−0.26%) | **Phase P&L:** −$3,378 (−3.38%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $422.47 | −1.24% | +$2,111 (+11.90%) | $389.46 GTC trail (HWM $432.73) |
+
+**Notes:** No trades today (Monday Aug 10, Day 64). AVGO pulled back −1.24% ($427.76 → $422.47) on below-normal volume (0.66× avg); S&P 500 +0.11% today — we lagged by 0.37 pts at the portfolio level. Phase P&L since launch (May 7): −$3,378 (−3.38%) vs SPY since-launch +5.67% (SPY: $731.53 May 7 → $773.02 today); behind by 9.05 pts. AVGO in strong_uptrend above both 50d MA ($394.93) and 200d MA ($367.97); RSI 61.7 (bullish_momentum). Trailing stop GTC at $389.46 (HWM $432.73; AVGO at $422.47 is 7.8% above stop). Next earnings est. Sept 3–8 (~24–29 days); no pre-earnings restriction active. Trades today: 0. Trades this week (Mon): 0. NOTE: EOD snapshots for Days 54–63 (Jul 27–Aug 7) were not committed; NVDA exited (exact date unknown, stop likely hit late Jul) and AVGO entered ~Aug 3 per trailing stop order creation date; AVGO trailing stop HWM $432.73 set at session high.
