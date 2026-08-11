@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 11 — EOD Snapshot (Day 65, Tuesday)
+**Portfolio:** $96,328 | **Cash:** $76,766 (79.7%) | **Day P&L:** −$291 (−0.30%) | **Phase P&L:** −$3,672 (−3.67%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $416.20 | −1.47% | +$1,816 (+10.24%) | $389.46 GTC trail (HWM $432.73) |
+
+**Notes:** No trades today (Tue Aug 11). AVGO fell −1.47% on light volume (0.68× normal), while SPY fell −0.32%. We edged the market by 0.02 pts today (−0.30% vs −0.32%). Phase P&L since launch (May 7): −$3,672 (−3.67%) vs SPY +5.33% (SPY: $731.53 on May 7 → $770.52 today); behind by 9.00 pts. AVGO trailing stop at $389.46 (HWM $432.73, 10% trail) = 6.4% cushion below current $416.20; RSI 58.3 (bullish momentum); strong_uptrend confirmed. Earnings est. Sep 3–8 (~23–28 days); options pre-earnings blackout begins ~Aug 27 (5 trading days before). Trades today: 0. Trades this week (Mon Aug 10–Tue Aug 11): 0. TRADE-LOG gap note: last snapshot was Jul 24 with NVDA; NVDA was exited (trailing stop triggered or manual cut) and AVGO entered (stop order dated Aug 3); backfill entries needed for NVDA exit and AVGO buy.
