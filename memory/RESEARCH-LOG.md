@@ -858,3 +858,109 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-11 — Pre-market Research (Day ~67, Tuesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $96,501.75 (live) |
+| Cash | $76,766.21 (79.5% of portfolio) |
+| Buying Power | $362,324.34 (4× paper margin) |
+| Open Positions | 1 — AVGO (47 shares, avg $377.56, unrealized +$1,993 / +11.23%) |
+| Open Orders | 1 — AVGO 10% trailing stop GTC (HWM $432.73, stop $389.46) |
+| Daytrade Count | 0 |
+| Trades this week (Mon–Tue) | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: −$117.26 (−0.12%) vs yesterday's close $96,619.01.
+Phase P&L since launch (May 7, 2026): −$3,498.25 (−3.50%).
+SPY intraday: +0.05% (773.37 vs 773.02 prior close).
+SPY since launch (May 7 baseline $731.50): +5.72%.
+We trail SPY by 9.22 points since launch.
+
+### Market Context
+- **WTI / Brent:** WTI $81.99/bbl (−0.17%); Brent ~$87.90/bbl (pulled back from overnight spike near $92) — oil erasing gains on Iran/Hormuz optimism; Pakistan mediating ceasefire; Trump "only semi-negotiating" with Iran; uncertainty sustains some bid but fear premium deflating ([Fortune](https://fortune.com/article/price-of-oil-08-11-2026/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-11/us-stock-futures-rise-as-oil-erases-gains-on-iran-optimism))
+- **S&P 500 Futures:** +0.2%; Nasdaq 100 futures +0.4% — constructive tone; weak July jobs (−23k) reducing rate-hike fear; oil pullback easing inflation worry ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-11-2026))
+- **VIX:** ~15.81 — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted ([Macrotrends](https://www.macrotrends.net/2603/vix-volatility-index-historical-chart))
+- **10Y Treasury:** 4.73% (+0.02) — elevated; CPI tomorrow is key rate-path catalyst ([TradingEconomics](https://tradingeconomics.com/united-states/government-bond-yield))
+- **Today's catalysts:**
+  1. **July CPI (TOMORROW, Aug 12, 8:30 AM ET)** — primary risk event for the week; Brent $88 + hawkish Hammack (Cleveland Fed, "some number" of additional hikes may be needed) = material hot-print risk
+  2. **CoreWeave (CRWV) earnings AC today** — highest-profile AI infrastructure report of the week; AI bellwether; directional data not available until after market close
+  3. **SMCI (Super Micro Computer) earnings BMO** — AI server hardware; secondary AI read-through
+  4. **July Payrolls (reported Mon Aug 10):** −23,000 — negative jobs print reduces immediate rate-hike fear but signals economic softening
+  5. **Hormuz / Iran:** Ceasefire "on life support"; Pakistan mediating; oil pulled off highs on optimism but no deal signed; binary outcome risk remains
+- **Earnings before open:** SMCI (AI servers), Cardinal Health (CAH), Sea Limited (SE) — no macro-relevant read-throughs vs our watchlist
+- **Earnings after close:** CoreWeave (CRWV) — highest priority watch
+- **Economic calendar:** Light today; CPI tomorrow (Aug 12) = primary event; PPI + Initial Claims Thursday (Aug 14); no FOMC
+- **Sector momentum YTD (as of Aug 11):**
+  - Leading (above SPY +13.96%): XLE +36.4%, XLK +26.1%, XLB +15.9%, XLI ~+12%
+  - Lagging (below SPY): XLP ~+7%, XLF +6.5%, XLY low-single digits, XLC ~flat/−1%, XLV ~−3%
+  - Note: XLK has recovered strongly (was lagging through May–Jun); now #2 sector YTD
+  - XLE is #1 YTD but XLE technical: "recovering" (50d $56.76 below 200d $59.86); Iran-optimism softening catalyst intraday
+  ([Seeking Alpha Sector Outlook](https://seekingalpha.com/article/4918414-my-s-and-p-500-prediction-on-sector-outperformers-and-underperformers-for-2h2026))
+
+### AVGO Position Review (existing hold)
+- 47 shares @ $377.56 avg entry | Current $419.83 | Unrealized +$1,993 (+11.23%)
+- Today: −0.58% intraday
+- Trend: strong_uptrend (MA50 $394.37, MA200 $368.37 — price above both) ✅
+- RSI: 60.3 (bullish_momentum) ✅
+- 52-week range: $281.89–$495.00 at 64.7% (mid range)
+- ATR: $15.48 (3.69%)
+- Trailing stop: HWM $432.73, stop $389.46 (10% GTC) — still appropriate, no adjustment needed
+- +15% tighten-to-7% trigger: entry $377.56 × 1.15 = $434.19 — NOT yet triggered (current +11.23%)
+- **Next earnings: ~Sep 2, 2026 (AC)** — 22 calendar days away; options blackout starts ~Aug 26 (5 trading days before)
+- Stock sleeve action: HOLD; thesis intact (XLK leading +26.1%, AI custom ASIC demand strong)
+
+### Trade Ideas
+
+1. **NVDA — XLK / AI demand continuation [SKIP TODAY]**
+   - Catalyst: CoreWeave (AI infrastructure proxy) earnings AC tonight; SMCI earnings BMO; AI demand thesis intact; XLK #2 sector YTD (+26.1%)
+   - Signals: trend=strong_uptrend; MA50 $206.30, MA200 $194.35; RSI 59.8 (bullish_momentum); price $220.22 at 77.5% of 52-week range; ATR $7.35 (3.34%); prior session volume 4,587,296 vs avg 4,808,493 = 0.95× (about-normal)
+   - Entry zone: ~$218–222 (near VWAP)
+   - Stop: −10% trailing GTC (~$198)
+   - Target: $270 (AI cycle continuation; +22.6% upside)
+   - R:R: ($270 − $220) / ($220 − $198) = 2.27:1 — QUALIFIES if price holds
+   - Earnings: Aug 26, 2026 — within 15 calendar days; options blackout starts Aug 19 (5 trading days before)
+   - **Gate fails today:**
+     - CPI tomorrow (Aug 12) = binary risk; hot print = tech selloff; entering position 24h before eliminates conviction
+     - CoreWeave earnings AC tonight = directional clarity unavailable until after close
+     - We already hold AVGO (XLK) — adding NVDA doubles sector concentration ahead of CPI
+   - **Action: SKIP today. Re-evaluate Wed Aug 12 post-CPI + post-CoreWeave read. If CPI benign + CRWV beat = enter NVDA Thu morning.**
+
+2. **XLE (Energy ETF) — XLE / Hormuz sustained closure [SKIP]**
+   - Catalyst: Hormuz still partially closed (WTI $82, Brent $88); XLE #1 YTD sector (+36.4%)
+   - XLE signals: trend=recovering (MA50 $56.76 BELOW MA200 $59.86 — 50d not yet above 200d); RSI 61.9 (bullish_momentum); 52w range $43.77–$92.90 at 33.7% (low range); ATR $1.30 (2.15%)
+   - **Gate fails:**
+     - XLE trend = "recovering" (not strong_uptrend); 50d still below 200d = no clean momentum confirmation
+     - Iran-optimism TODAY is pulling oil DOWN from intraday highs — catalyst is softening as we evaluate
+     - CPI tomorrow = additional binary event for energy via inflation expectations
+   - **Action: SKIP. Watch for XLE to return to strong_uptrend (50d crossing above 200d) before considering entry.**
+
+3. **AVGO options (LEAPS — contingent) [SKIP TODAY]**
+   - Rationale: Hold stock already; LEAPS could add leveraged upside exposure
+   - **Gate fails:**
+     - Earnings Sep 2, 2026 (22 days away; blackout starts Aug 26, only 15 days)
+     - CPI tomorrow elevates IV across the board — buying premium ahead of CPI violates IV discipline
+     - AVGO at 64.7% of 52-week range; not a deeply discounted entry for LEAPS
+   - **Action: SKIP. Evaluate LEAPS after Sep 2 earnings if thesis intact and IV normalizes.**
+
+### Risk Factors
+- **CPI tomorrow (Aug 12, 8:30 AM ET)** — Brent $88 + Hammack hawkish signal = material hot-print risk; hot CPI → rate-hike fears → tech/semis selloff → AVGO position takes heat; trailing stop ($389.46) is the line
+- **CoreWeave earnings AC today** — if miss or weak guide: AI infrastructure sentiment weakens; NVDA/AVGO could gap down; directional unknown until tonight
+- **Iran binary** — any Hormuz deal headlines flash-crash energy; any breakdown spikes oil and refuels inflation narrative; binary in both directions
+- **10Y yield 4.73%** — high and rising; structural headwind for all equity multiples
+- **AVGO approaching earnings (~22 days)** — if options blackout arrives and stock hasn't hit profit-taking levels, evaluate exit vs hold
+- **July jobs −23k** — weak labor market adds economic slowdown risk on top of inflation risk; stagflation scenario would be worst case for equities
+
+### Decision
+**HOLD — No new positions today.**
+- CPI tomorrow (Aug 12, 8:30 AM) is the single most important reason to wait; entering any new position the day before a potential market-moving inflation print violates the patience doctrine
+- NVDA is the best-setup candidate but the timing is wrong; re-evaluate tomorrow post-CPI
+- XLE fails the sector trend gate (recovering, not strong_uptrend) + catalyst weakening today
+- AVGO already open with +11.23% gain and trailing stop in place — hold
+- Trades this week so far: 0 | Trades needed: none today; conviction gate requires CPI clarity first
+
+---
