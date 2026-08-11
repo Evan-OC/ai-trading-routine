@@ -858,3 +858,69 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-11 — Pre-market Research (Day ~65, Tuesday)
+
+### Account Snapshot
+- Equity: $96,760.48 | Cash: $76,766.21 (79.4%) | Buying Power: $363,048.80
+- Open positions: 1 (AVGO — 47 shares @ $377.56 avg, current $425.41, unrealized +$2,249 / +12.68%)
+- Open orders: 1 (AVGO 10% trailing stop GTC at $389.457, HWM $432.73)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$82.19/bbl; Brent: $92.54 (+$4.99) — Strait of Hormuz traffic at ~6 ships/day vs usual 11; US-Iran talks stalled; supply-risk bid
+- S&P 500 futures: +0.1%; Nasdaq futures: +0.4% — mild risk-on; soft July payrolls (−23K jobs) reduced rate-hike risk
+- VIX: 15.46–15.81 — calm, normal regime; all strategy rules active (below 25/30 thresholds)
+- Today's calendar: No major economic releases
+- Tomorrow (Aug 12): CPI report 8:30 AM ET — primary macro event this week
+- Earnings BMO today: SMCI (Q2, EPS est. $0.86), Cardinal Health (Q4, EPS est. $2.42), CoreWeave
+- Sector leadership: XLE Energy (oil spike today), XLB Materials (+22% YTD), XLI Industrials, XLP Consumer Staples leading; XLK Tech lagging
+- Sources: [Fortune oil spike](https://fortune.com/article/price-of-oil-08-11-2026/), [TheStreet market today](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-11-2026), [FactSet Aug 7 earnings update](https://insight.factset.com/sp-500-earnings-season-update-august-7-2026)
+
+### AVGO Position Review (existing)
+- 47 shares @ $377.56 avg entry (bought Aug 3, 2026)
+- Current: $425.41; yesterday's close $422.40; unrealized +$2,249 (+12.68%)
+- HWM: $432.73; trailing stop GTC: $389.457 (10% below HWM — within rules)
+- Trend: strong_uptrend (price $422 above MA50 $394.93, MA200 $367.97)
+- RSI: 61.7 — bullish_momentum; ATR $16.08 (3.81%); 52-week range 65.9% (mid range)
+- **Next earnings: August 29, 2026 (est., ~18 days) — event risk approaching**
+- Thesis: Broadcom custom AI chip business guiding $100B+ in 2027; analyst consensus Buy (26 analysts), PT $493; Aug 6 VMware vDefend AI upgrades drove +9.9% single-day surge
+- Stop tightening: +15% from entry = $434.19; not yet reached (currently +12.68%); monitor
+- Action: HOLD — no stop adjustment; thesis intact; trailing stop protects downside through earnings
+- Sources: [Motley Fool AVGO Aug 4](https://www.fool.com/investing/2026/08/04/why-broadcom-stock-rallied-today/), [MarketBeat AVGO forecast](https://www.marketbeat.com/stocks/NASDAQ/AVGO/forecast/), [AVGO earnings dates Nasdaq](https://www.nasdaq.com/market-activity/stocks/avgo/earnings)
+
+### Trade Ideas
+
+1. **AVGO — HOLD [EXISTING POSITION]**
+   - Continuing to hold; strong_uptrend; trailing stop at $389.46; earnings Aug 29 (~18 days)
+   - Stop tightening trigger: $434.19 (not yet hit); monitor intraday
+   - Options: approaching pre-earnings window; no new AVGO options; restriction begins ~Aug 22 (5 trading days before earnings)
+
+2. **EOG Resources (EOG) — Energy sector / Oil spike catalyst [SECONDARY WATCH]**
+   - Catalyst: WTI $82.19, Brent $92.54 (+$5 today) on Iran/Strait of Hormuz standoff (traffic 6 vs 11 ships/day); XLE Energy = leading sector
+   - Signals: trend=strong_uptrend, RSI 53.1 (bullish_momentum, not overbought), MA50 $137.51, MA200 $124.93, price $142.22; ATR $4.31 (3.03%); 52-week range 81.0% (near 1-year high); prior session volume 267,886 vs 30d avg 146,523 = 1.83× (elevated — meaningful interest)
+   - **Next earnings: ~early November 2026 (~12 weeks) — no event risk in typical hold window**
+   - Entry: $138–143 (do NOT chase above $143; prefer pullback toward $140 for R:R)
+   - Stop: 10% trailing GTC (~$127–129 at entry)
+   - Target: $170 (+20% from ~$142 entry)
+   - R:R: at $140 entry → $30 reward / $14 risk = 2.14:1 ✅
+   - Gate check: Catalyst ✓ | Sector XLE leading ✓ | Trend strong_uptrend ✓ | Earnings 12 weeks away ✓ | RSI 53 (not overbought) ✓ | R:R ✓ (at $140 entry) | Volume elevated 1.83× ✓
+   - Risk: Geopolitical oil moves historically short-lived; CPI tomorrow adds uncertainty
+   - Action: **CONDITIONAL WATCH** — pull at 9:30am open; enter only on pullback to $138–143 with oil holding $80+; CPI tomorrow argues for patience
+   - Sources: [Fortune oil spike](https://fortune.com/article/price-of-oil-08-11-2026/), [EOG Q2 2026 results](https://investors.eogresources.com/2026-08-04-EOG-Resources-Reports-Second-Quarter-2026-Results), [Nasdaq EOG earnings](https://www.nasdaq.com/market-activity/stocks/eog/earnings)
+
+### Risk Factors
+- **CPI tomorrow (Aug 12, 8:30 AM ET):** Hot CPI (oil pass-through) → rate hike expectations rise → equity selloff; prefer holding cash until after this release
+- **AVGO earnings Aug 29 (~18 days):** Event risk growing; trailing stop at $389.46 is protection; no new AVGO options
+- **Oil spike reversal:** Iran/Hormuz geopolitical moves can reverse on single headline; don't enter EOG without confirming oil holds $80+ at open
+- **SMCI earnings today BMO:** Disappointing AI server results could weigh on AI/data-center sentiment → watch AVGO correlation
+
+### Decision
+**HOLD — No new positions today.**
+- AVGO: hold, thesis intact, stop $389.46, earnings 18 days
+- EOG: attractive if oil holds; pull signals at 9:30am; enter only on pullback to $138–143; CPI risk tomorrow argues for patience
+- Options: no clean setup; AVGO pre-earnings options restriction begins ~Aug 22
+- Patience > activity; CPI tomorrow is the gating macro event this week
