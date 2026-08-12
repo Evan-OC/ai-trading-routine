@@ -858,3 +858,67 @@ We trail SPY by 7.49 points since launch.
 - New trades: confidence gate requires specific named catalyst — none identified for any watchlist name today
 - Pattern: Nasdaq tech rotation DOWN, Industrials/Staples cyclical holding UP — confirms existing XLI leadership; but not a strong enough edge to enter without a specific catalyst
 - Patience > activity; revisit tomorrow with fresh sector scan and earnings calendar
+
+---
+
+## 2026-08-12 — Pre-market Research (Day ~67, Wednesday)
+
+### Account
+- Equity: $96,567.31 | Cash: $76,766.21 (79.5%) | Buying Power: $362,507.92
+- Open positions: 1 — AVGO 47 shares @ $377.56 avg entry, current $421.30 (+$5.22 intraday, +1.26%), unrealized P&L +$2,056 (+11.59%)
+- Open orders: 1 — AVGO 10% trailing stop GTC, stop $389.46, HWM $432.73 (order created 2026-08-03)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: $82.87 / $88.63 — both down ~0.3–0.4% on session; geopolitical support from Red Sea / Gulf of Oman shipping attack concerns that briefly spiked prices earlier. Sources: [CNBC](https://www.cnbc.com/2026/08/12/oil-prices-today-wti-brent-red-sea.html), [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/)
+- S&P 500 futures: +0.2% (ES=F) pre-market. Nasdaq-100 futures (NQ=F): +0.6%, outperforming. Dow futures flat. Market in wait-and-see mode ahead of 8:30am CPI. Sources: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-12-2026), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-august-12-dow-sp-500-nasdaq-cpi-report-091555133.html)
+- VIX: ~15.3 — calm (well below 20 threshold); no strategy overrides triggered. Sources: [Investing.com](https://www.investing.com/indices/volatility-s-p-500), [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/)
+- Today's catalyst #1: **July CPI at 8:30 AM ET** — consensus 3.4% YoY vs 3.5% prior; session-defining event. Soft print would accelerate Fed rate-cut bets. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-11/stock-market-today-dow-s-p-live-updates)
+- Today's catalyst #2: Cisco (CSCO) reports Q4 FY2026 after close — key enterprise IT / AI demand read-across. Est. EPS $1.17, rev $16.83B. Sources: [TipRanks](https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-august-12-2026)
+- Earnings before open: Performance Food Group (PFGC). No large-cap market-moving names before open.
+- Economic calendar: July CPI (8:30am ET) dominant. No FOMC, no PPI, no jobs today.
+- Sector momentum (YTD 2026): Energy (XLE) +22.3% ▶ Staples (XLP) +16.0% ▶ Industrials (XLI) +11.9% ▶ Healthcare (XLV) outperforming ▶ | Lagging: Tech (XLK) -3.8%, Banks (XLF) -5.7%, Discretionary (XLY) -4.6%. Source: [S&P Global SPDJI](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf)
+
+### Current Position Review
+**AVGO (Broadcom) — 47 shares @ $377.56 avg entry (bought ~Aug 3, 2026)**
+- Current: $421.30 (+11.59% unrealized, +$2,056)
+- Trailing stop GTC: $389.46 (10% trail, HWM $432.73)
+- Signals: trend=strong_uptrend | RSI 58.3 (bullish_momentum) | MA50 $394 | MA200 $368 | 52w range 62.9% | ATR $15.86 (3.81%)
+- Stop tighten watch: +15% open profit triggers 7% trail at AVGO $434.19 (from $377.56 entry). HWM currently $432.73 — just $1.46 below trigger. If AVGO exceeds $434.19 today and sets new HWM, cancel 10% trail and place 7% trail GTC.
+- Thesis: AI custom chip acceleration (Q2 FY2026 revenue $22.2B, +48% YoY); Apple chip supply deal renewed through 2031 (~$30B); post-earnings momentum (Q2 reported Aug 3).
+- Thesis risk: Google reportedly diversifying TPU suppliers away from AVGO; AI guidance came in below peak market expectations at Q2 report.
+- Next earnings: **~Sept 2, 2026** (21 days). Stock hold fine. No new options on AVGO after ~Aug 26 (5-day pre-earnings window).
+- Action: HOLD. Thesis intact. Stop at $389.46 limits downside to −7.8% from current.
+
+### Trade Ideas
+
+1. **AVGO — HOLD (existing position)**
+   - Already at 20.5% of portfolio (market value $19,801 / $96,567) — at the 20% cap. No room to add.
+   - Only action: tighten stop to 7% trail if HWM exceeds $434.19 today.
+   - Gate status: all criteria met; position active.
+
+2. **XOM (Exxon Mobil) — WATCH, no entry today**
+   - Catalyst: Energy sector leading YTD (+22.3%), WTI $82.87 with geopolitical bid, XOM in strong_uptrend
+   - Signals: trend=strong_uptrend | RSI 64.9 (bullish_momentum) | MA50 $147 | MA200 $141 | price $159.78 | 52w range 76.6% | ATR $3.82 (2.39%)
+   - R:R issue: entry $160, stop 10% = $144 risk $16. Target (52-week high $176.40) = reward $16.62. R:R ≈ 1:1 — FAILS 2:1 gate.
+   - Next earnings: unknown — research before any entry. (Would need to find via WebSearch prior to trade.)
+   - Conclusion: Compelling sector, wrong R:R. Watch for a pullback toward $145-148 where 2:1 clears with $176+ target. Not actionable today.
+
+3. **XLE (Energy ETF) — SKIP**
+   - trend=recovering (MA50 $56.77 < MA200 $59.86 — 50-day still below 200-day). Fails confirmed-uptrend gate for options; stock entry possible but individual names preferred over ETF.
+
+### Risk Factors
+- **CPI hot print (3.6%+)**: Rates spike → growth/tech sell-off → AVGO pressure. Would NOT trigger our trailing stop (stop at $389.46, price at $421, 7.5% cushion) but unrealized gains would erode.
+- **AVGO near-earnings risk**: Sept 2 earnings 21 days away. Stock hold is fine; no options.
+- **Google TPU diversification**: Ongoing competitive headwind for AVGO's custom AI chip revenue. Watch for any new announcements.
+- **Cisco earnings after close**: AI/enterprise demand commentary will move the sector — read-across to AVGO (networking chips).
+- **Position concentration**: 100% of equity sleeve is AVGO at 20.5%. Zero diversification in stock sleeve — ideally 2-3 positions for the portfolio.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 15.3: all rules active (no restrictions).
+- AVGO: hold, thesis intact, monitor stop-tighten trigger at $434.19.
+- No new position meets the 2:1 R:R gate at current prices.
+- CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
+- Patience > activity: one great position running, hold it cleanly.
