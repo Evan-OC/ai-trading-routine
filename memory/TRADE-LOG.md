@@ -120,3 +120,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+
+---
+
+### Aug 12 — EOD Snapshot (Day 67, Wednesday)
+**Portfolio:** $96,305 | **Cash:** $76,766 (79.7%) | **Day P&L:** −$17 (−0.02%) | **Phase P&L:** −$3,695 (−3.69%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $415.73 | −0.09% | +$1,794 (+10.11%) | $389.46 GTC trail (HWM $432.73) |
+
+**Notes:** No trades today (Aug 12, Wednesday). AVGO closed at $415.73, down −0.09% from yesterday's $416.08, while S&P 500 gained +0.26% (SPY: $770.52 → $772.54) — we lagged by 0.28 pts today. Thesis intact: strong_uptrend, RSI 58.2 (bullish momentum), stop at $389.46 protects +$1,794 paper gain. Stop-tighten trigger ($434.19 HWM threshold) not yet hit — HWM at $432.73, just $1.46 short. Earnings est. ~Sept 2 (21 days); stock hold fine, no new options yet. Phase P&L since launch (May 7): −$3,695 (−3.69%) vs SPY since-launch +5.61% (SPY: $731.53 on May 7 → $772.54 today); we're behind by 9.30 pts. CPI print today was tame (market +0.26%) — rate-cut narrative supported. Cisco (CSCO) reported after close; results will inform AVGO read-across tomorrow. Trades today: 0. Trades this week (Mon–Wed Aug 10–12): 0. 79.7% in cash; AVGO at 20.3% of portfolio (near 20% cap).
