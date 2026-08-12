@@ -922,3 +922,10 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+### Midday Addendum (2026-08-12)
+- **CPI July:** +3.4% YoY (in-line vs 3.4% consensus); Core +2.5% YoY / +0.2% MoM. Muted market reaction — no directional catalyst. SPY +0.22% intraday. VIX ~15.3; all strategy rules active normally.
+- **AVGO ($419.32, +0.78% today):** Unrealized +11.06% ($1,963). strong_uptrend; RSI 59.5 (bullish_momentum). Trailing stop $389.46 (HWM $432.73, 10% trail). No cut needed; no tighten triggered (stop-tighten requires HWM > $434.19, which is +15% from entry $377.56 — not yet reached).
+- **AVGO yellow flag:** BofA downgraded Aug 11 on "XPV credit risks." CEO Hock Tan acknowledged Google may eventually diversify ASIC supply chain. No new diversification event today; $46B Google TPU partnership + Anthropic ASIC deals remain active. Thesis intact but worth monitoring for any concrete Google announcement.
+- **Cisco (CSCO) Q4 FY26 earnings after close** (est. EPS $1.17, rev $16.83B) — AI/enterprise demand read-across to AVGO networking chips. Monitor post-close for any guidance that affects the AI custom chip thesis.
+- **No actions taken.** AVGO: hold. No new positions meet the R:R gate. Revisit AVGO stop-tighten trigger ($434.19) in EOD summary.
