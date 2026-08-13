@@ -120,3 +120,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 13 — EOD Snapshot (Day 67, Wednesday)
+**Portfolio:** $96,431 | **Cash:** $76,766 (79.6%) | **Day P&L:** +$110 (+0.11%) | **Phase P&L:** −$3,569 (−3.57%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| AVGO | 47 | $377.56 | $418.39 | +0.56% | +$1,919 (+10.82%) | $389.46 GTC trail (HWM $432.73) |
+
+**Notes:** No trades today (Wed Aug 13, Day 67). AVGO closed +0.56% at $418.39 as S&P 500 reached a new all-time high of 7,814.88 (+0.6%) driven by cooler-than-expected July CPI and flat PPI — September FOMC hike probability fell from ~55% to ~34%. We lagged SPY by 0.58 pts today (Us +0.11% vs SPY +0.69%). Phase P&L since launch (May 7): −$3,569 (−3.57%) vs SPY since-launch +6.33% (SPY: $731.53 on May 7 → $777.84 today); we're behind by 9.90 pts. AVGO trailing stop at $389.46 (HWM $432.73, 10% trail); stop-tighten trigger at $434.19 (7% trail) remains $1.46 above current HWM — not triggered today. Next AVGO earnings Sept 2 (20 days) — stock hold fine; no new AVGO options after ~Aug 26. AVGO bought Aug 3, 2026 at $377.56 avg (47 shares, cost $17,745); NVDA trailing stop was hit Jun 25. Trades today: 0. Trades this week (Mon Aug 10–Wed Aug 13): 0. 79.6% in cash; no high-conviction new entry identified.
