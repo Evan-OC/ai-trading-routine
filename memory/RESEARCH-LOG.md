@@ -922,3 +922,65 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-13 — Pre-market Research (Day ~68, Thursday)
+
+### Account
+- Equity: $96,266.51 | Cash: $76,766.21 (79.8%) | Buying Power: $361,665.68
+- Open positions: 1 — AVGO 47 shares @ $377.56 avg entry, last close $416.05, pre-mkt ~$415.87, unrealized P&L +$1,755 (+9.89%)
+- Open orders: 1 — AVGO 10% trailing stop GTC, stop $389.46, HWM $432.73
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: $82.11 (−1.39%), Brent: ~$87.92 (−1.19%). Oil pulling back on U.S.-Iran geopolitical demand concerns. Sources: [Fortune](https://fortune.com/article/price-of-oil-08-13-2026/), [TradingEconomics](https://tradingeconomics.com/commodity/crude-oil)
+- S&P 500 futures: +0.2% (ES=F). Nasdaq-100 futures: +0.13%. Russell 2000: +0.14%. Market calm, wait-and-see ahead of 8:30am PPI. Source: [TS2 Space](https://ts2.tech/en/sp-500-futures-rise-0-2-as-a-71-point-record-gap-meets-the-ppi-test/)
+- VIX: 14.68 (−3.93%) — calm; no strategy overrides triggered. Source: [Investing.com](https://www.investing.com/indices/volatility-s-p-500)
+- Today's catalyst #1: **July PPI at 8:30am ET** — forecast +0.2% m/m, prior −0.3%. Sources: [Investing.com](https://ng.investing.com/news/stock-market-news/ppi-and-jobless-claims-highlight-economic-data-due-thursday-93CH-2656311)
+- Today's catalyst #2: **Initial Jobless Claims at 8:30am ET** — forecast 202K, prior 199K. Source: [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- Earnings pre-market: CBRS (Cerebras) missed Q2 revenue → −19% pre-market; AI hardware sector briefly rattled. Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-13-2026)
+- Sector YTD momentum: Energy +22% (top) ▶ Staples +16% ▶ Industrials +12% ▶ Healthcare outperforming ▶ | Lagging: Tech −2.43%, Financials −5.7%, Discretionary −4.6%. Sources: [S&P Global SPDJI](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [Alaric Securities](https://alaricsecurities.com/blog/sp500-sector-performance-2026/)
+
+### Current Position Review
+**AVGO (Broadcom) — 47 shares @ $377.56 avg entry**
+- Last close: $416.05; pre-mkt signal: $415.87; market value: $19,500.30 (20.3% of portfolio)
+- Unrealized P&L: +$1,755 (+9.89%); intraday yesterday: −$54 (−0.28%)
+- Trailing stop GTC: $389.46 (HWM $432.73, 10% trail); tighten to 7% if HWM clears $434.19
+- Signals: trend=strong_uptrend | RSI 58.2 (bullish_momentum) | MA50 $393.41 | MA200 $368.70 | 52w range 62.9% (mid range) | ATR $15.57 (3.74%)
+- Pre-market catalyst: VMware vDefend AI security upgrade announcement → AVGO +~2% pre-mkt; AI chip revenue Q2 +143% YoY
+- **Next earnings: September 2, 2026 (20 days)** — options blackout window now active (< 21 DTE). Stock hold fine; no new AVGO options.
+- Thesis: AI custom silicon (Apple, Google, Meta), VMware integration synergies, AI semiconductor cycle momentum.
+- Action: HOLD. Thesis intact. Watch HWM for stop-tighten trigger.
+
+### Trade Ideas
+1. **AVGO — HOLD (active position)**
+   - At position cap (20.3%). No room to add.
+   - Action: tighten stop to 7% trail only if HWM clears $434.19. Current HWM $432.73 — just $1.46 short of trigger.
+   - No new options on AVGO until after Sept 2 earnings.
+
+2. **XOM (Exxon Mobil) — WATCH, no entry today**
+   - Catalyst: Energy sector #1 YTD (+22%), WTI still historically elevated despite today's pullback.
+   - R:R issue: At ~$160, stop at −10% ($144) vs target (52w high $176.40) gives R:R ≈ 1:1 → fails 2:1 gate.
+   - Pullback to $145–148 would clear 2:1 gate ($28–32 reward vs $14–16 risk). Watch.
+   - Next earnings: unknown — look up before any entry.
+
+3. **Post-PPI conditional**
+   - Soft PPI (≤0.1%): rate-cut narrative strengthens → cyclical / growth rotation; re-evaluate XOM, KO, XLI names.
+   - Hot PPI (≥0.3%): defensive bid; hold AVGO; no new entries.
+
+### Risk Factors
+- **PPI hot print**: Rates spike → AVGO pressure; unrealized gains erode but trailing stop at $389.46 contains downside.
+- **AVGO earnings Sept 2 (20 days)**: Approaching; stock hold fine. Options window now closed for AVGO.
+- **CBRS AI miss**: Cerebras −19% pre-mkt on revenue miss — AI hardware sentiment bruised. AVGO (custom silicon, higher quality) less exposed but contagion risk modest.
+- **One-position equity sleeve**: 100% of stock sleeve in AVGO = zero diversification. Need 1–2 more names to normalize risk.
+- **Oil pullback −1.4%**: Dampens Energy sector tailwind temporarily; XOM watchlist thesis under minor pressure.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 14.68: all rules active, no restrictions.
+- AVGO: hold, thesis intact. VMware vDefend AI upgrade is a near-term positive catalyst.
+- AVGO earnings blackout: no new AVGO options until after Sept 2.
+- New positions: wait for 8:30am PPI print to assess sector tone before committing capital.
+- Patience > activity: no name clears the full 2:1 R:R + specific named catalyst gate at current prices.
