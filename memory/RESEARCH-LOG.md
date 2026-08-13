@@ -922,3 +922,87 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-13 — Pre-market Research (Day ~68, Thursday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $96,507.15 |
+| Cash | $76,766.21 (79.6%) |
+| Buying Power | $362,339.47 |
+| Open Positions | 1 — AVGO (47 shares @ $377.56 avg entry) |
+| Open Orders | 1 — AVGO 10% trailing stop GTC, stop $389.46, HWM $432.73 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$81–83/bbl (−2.0% today); Brent ~$86–87/bbl — Trump pivoting from military pressure to economic pressure on Iran, reducing supply-shock risk premium; Red Sea attacks persist but partly priced in. Sources: [Yahoo Finance](https://finance.yahoo.com/energy/articles/current-price-oil-august-13-101505695.html), [CNBC](https://www.cnbc.com/2026/08/12/oil-prices-today-wti-brent-red-sea.html)
+- **S&P 500:** SPY +0.47% intraday ($776.13 vs yesterday close $772.54); market grinding higher on dual tailwinds: soft PPI + fading September rate-hike fears. Sources: [Yahoo Finance Markets Live](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-gain-on-soft-inflation-data-earnings-100145282.html)
+- **VIX:** 14.42 (−0.89%) — very low; no VIX-triggered restrictions; all strategy rules active. Sources: [CBOE/Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/)
+- **Today's catalysts:**
+  1. **PPI (July, 8:30 AM ET — released this morning):** +0.0% MoM vs +0.2% expected — meaningful dovish surprise. Core PPI +0.2% MoM vs +0.3% expected. PPI YoY +4.7% (down from +5.5% in June). Goods −0.7%; energy −3.1%; gasoline −5.7%. September rate-hike bets fading further. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-13/us-producer-price-growth-decelerates-by-more-than-forecast), [CNBC](https://www.cnbc.com/2026/08/13/treasury-yields-wall-street-inflation-data.html)
+  2. **CPI (July, released Aug 12):** +3.4% YoY / +0.1% MoM — exactly in-line with consensus; core +2.5% YoY (down from 2.6%); no surprise. Sources: [CNBC](https://www.cnbc.com/2026/08/12/cpi-inflation-report-july-2026.html), [BLS](https://www.bls.gov/news.release/cpi.nr0.htm)
+  3. **CSCO Q4 FY2026 (reported after Aug 12 close):** Revenue $17.3B (+18% YoY); EPS $1.22 (beat); AI hyperscaler orders $9.3B for full FY2026 (4.5× prior year). FY2027 guide: revenue up ~15% to $72.8B. Stock −9% despite beat — sell-the-news; testing resistance at $124.62. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/cisco-reports-fourth-quarter-fiscal-200500620.html), [GuruFocus](https://www.gurufocus.com/news/9031230/cisco-csco-reports-strong-q4-earnings-stock-declines-despite-positive-outlook)
+  4. **Applied Materials (AMAT) — earnings after close today.** AI hardware earnings event; up 190% past year. Watch for read-across to semiconductor names. Options pricing a significant move. Cannot trade AMAT today ahead of print.
+  5. **Initial Claims (8:30 AM ET):** Ticked up week-over-week (slight labor-market softening); continuing claims fell. Net reading: neutral to slightly dovish for Fed.
+  6. **NFIB Small Business Optimism:** 99.8 (up 2.4 pts) — best since August 2025; above 52-year average 98.0. Mild positive.
+- **Sector momentum today:**
+  - Outperforming: XLI Industrials +0.41%, XLP Staples +0.38%, XLV Healthcare +0.31%, XLF Financials +0.22%
+  - Underperforming: XLK Technology (CSCO −9% + Cerebras −13% drag), XLE Energy (oil −2%)
+- **Sector momentum YTD (from S&P Global data as of Aug 12):** Leading — XLE (Energy) +22.3%, XLP (Staples) +16.0%, XLI (Industrials) +11.9%, XLV (Healthcare); Lagging — XLK (Tech) −3.8%, XLF (Banks) −5.7%, XLY (Discretionary) −4.6%.
+
+### Current Position Review
+**AVGO (Broadcom) — 47 shares @ $377.56 avg entry (bought ~Aug 3, 2026)**
+- Current: $419.50 (signal) / $420.04 (positions API)
+- Unrealized P&L: +$1,997 (+11.25%)
+- Market value: $19,742 (20.46% of equity — at the 20% cap)
+- Trailing stop GTC: $389.46 (HWM $432.73)
+- Signals: trend=strong_uptrend | RSI 59.7 (bullish_momentum) | MA50 $392.17 | MA200 $369.03 | 52w range 64.6% | ATR $15.04 (3.59%)
+- Stop tighten watch: +15% profit trigger at AVGO $434.19 (entry $377.56 × 1.15). Current price ~$420 and HWM $432.73 are both below $434.19 — **no tighten needed yet**. If AVGO sets new HWM above $434.19, cancel 10% trail and place 7% trail GTC.
+- CSCO read-across: CSCO's monster AI order data ($9.3B FY2026 AI orders, 4.5× growth) confirms hyperscaler AI infrastructure capex — directly supportive of AVGO custom-chip thesis.
+- Next earnings: **~Sept 2, 2026** (~20 days). Stock hold fine; no new options on AVGO after ~Aug 26 (5-day pre-earnings window).
+- Action: **HOLD.** Thesis intact. Stop healthy at $389.46 (7.4% below current price).
+
+### Trade Ideas
+
+1. **AVGO — HOLD (existing position)**
+   - At cap (20.46%). No room to add.
+   - Monitor stop-tighten at $434.19 HWM.
+
+2. **XOM (ExxonMobil) — SKIP**
+   - Current: $158.53 (signal); ex-div Aug 17 ($1.03)
+   - R:R: target $176.40 (52-week high) = reward $17.87; stop 10% = $15.85 risk → R:R ≈ 1.1:1 — **FAILS 2:1 gate**
+   - TD Cowen raised PT to $168 (minimal upside to new PT); oil −2% today is a direct headwind
+   - Action: **PASS** — R:R gate fails; wait for pullback toward $143–148 where 2:1 restores
+
+3. **ETN (Eaton, XLI Industrials) — WATCH, not today**
+   - Catalyst: AI data center power grid / electrical infrastructure theme; Q2 2026 earnings already reported Aug 4 (exact results not confirmed in today's research); XLI leading sector YTD
+   - Gate issue: Specific dated catalyst not confirmed for today (Q2 earnings already digested ~9 trading days ago); need a fresh catalyst or pullback-to-entry to initiate
+   - Action: **WATCH** — sector gate passes (XLI leading); need to confirm Q2 beat and find a specific entry catalyst or oversold dip to re-enter cleanly
+
+4. **Healthcare (XLV) — Sector gate passes, no specific name today**
+   - XLV is a leading sector (+0.31% today; sector momentum supportive)
+   - PPI soft print / fading rate hike fears = tailwind for rate-sensitive healthcare valuations
+   - Names considered: Danaher (DHR), AbbVie (ABBV), Eli Lilly (LLY), JNJ — no specific dated catalyst identified today for any of these
+   - Action: **WATCH** — revisit pre-market tomorrow with earnings calendar scan; confidence gate requires specific named catalyst
+
+### Risk Factors
+- **AMAT earnings after close today** — AI hardware sector event; read-across risk for AVGO if disappoints; monitor after hours
+- **CSCO sell-the-news pattern** — confirms "priced for perfection" risk in AI-adjacent names; AVGO could see sympathy pressure
+- **AVGO near-earnings risk** — Sept 2 earnings ~20 days away; options window closes Aug 26; stay long stock but watch carefully
+- **Oil −2% today** — reduces energy thesis momentum; if WTI breaks below $80, XLE momentum shifts negative
+- **AVGO at 20% cap** — portfolio is not diversified (100% of stock sleeve in one name); adding a second position in XLI or XLV would improve risk distribution but requires a clean setup
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 14.42: all strategy rules active (no restrictions).
+- AVGO: hold, thesis intact, stop at $389.46 (healthy cushion), monitor $434.19 tighten trigger.
+- XOM: R:R gate fails (~1.1:1); skip.
+- ETN: sector gate passes but no specific dated catalyst confirmed today; watch for Q2 beat confirmation and clean re-entry.
+- Healthcare: sector gate passes (XLV leading), but no specific catalyst for any individual name today; patience.
+- PPI soft print is fundamentally supportive for equities but doesn't unlock a specific gated setup today.
+- Trades this week (Mon Aug 10 – Thu Aug 13): 0.
+- **Priority for tomorrow pre-market:** (1) Confirm AMAT earnings result and AVGO read-across; (2) Scan for ETN Q2 beat confirmation + fresh catalyst; (3) Review XLV names with earnings catalyst calendar.
