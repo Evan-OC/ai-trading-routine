@@ -922,3 +922,70 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+## 2026-08-14 — Pre-market Research (Day ~69, Friday)
+
+### Account
+- Equity: $96,456.86 | Cash: $76,766.21 (79.6%) | Buying Power: $362,198.66
+- Open positions: 1 — AVGO 47 shares @ $377.56 avg entry, current $418.95, unrealized P&L +$1,946 (+10.96%)
+- Open orders: 1 — AVGO 10% trailing stop GTC, stop $389.46, HWM $432.73
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI oil: ~$81-83/bbl — flat on session; geopolitical bid from Red Sea/Gulf shipping risks. [MacroTrends](https://www.macrotrends.net/2566/crude-oil-prices-today-live-chart), [Barchart](https://www.barchart.com/futures/quotes/CLQ26)
+- S&P 500 futures: flat/little changed (ES=F); Nasdaq-100 futures +0.2%. S&P 500 cleared 7,800 record high yesterday. Market pausing after soft CPI (Wed) + PPI (Thu) prints. [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-14-2026), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-august-14-dow-sp-500-nasdaq-102635519.html)
+- VIX: 14.63 — calm (below 20 threshold); no strategy overrides. [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/)
+- Today's catalyst: **July Retail Sales at 8:30 AM ET** — expected +0.1% MoM. Session-defining. Fed's Barkin speaks ~2pm ET.
+- Earnings before open: Nu Holdings (NU) +12% on Q2 net income >$1B (first ever); Globant (GLOB) -12.6% on miss. No large-cap market movers.
+- Economic calendar: Retail Sales 8:30am ET only. No FOMC. Soft CPI/PPI removed rate-hike fears; Fed on hold.
+- Sector momentum (YTD 2026): Energy (XLE) +22% ▶ S&P 500 +13.7% ▶ Healthcare (XLV, top 3, ~+15%) ▶ Industrials (XLI) +11.9% ▶ Staples (XLP, ~+10%) ▶ | Lagging: Tech (XLK) -3.8%, Banks (XLF) -5.7%, Discretionary (XLY) -4.6%. [ChartRow](https://chartrow.com/sp500/ytd), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Current Position Review
+**AVGO (Broadcom) — 47 shares @ $377.56 avg entry**
+- Current: $418.95 (+10.96% unrealized, +$1,946)
+- Trailing stop GTC: $389.46 (10% trail, HWM $432.73)
+- Signals: trend=strong_uptrend | RSI 59.0 (bullish_momentum) | MA50 $392 | MA200 $369 | 52w range 63.8% | ATR $15.39 (3.68%) | prior vol 459,823 (0.77× avg 594,174)
+- Next earnings: **September 2, 2026** (19 days). Stock hold fine; no new AVGO options after ~Aug 25 (5 trading days before Sep 2 earnings).
+- Stop-tighten trigger: +15% open profit = $434.19 entry-price ref. HWM currently $432.73 — $1.46 below trigger. Watch closely.
+- BoA downgrade (Aug 11): Cut rating on XPV credit risks → stock slipped to ~$400, recovered to $418. No change to thesis.
+- Action: HOLD. Thesis intact. Monitor for HWM to exceed $434.19 → tighten trail to 7%.
+
+### Trade Ideas
+
+1. **HON (Honeywell) — WATCH, no entry today**
+   - Catalyst: Industrials sector leadership (XLI strong_uptrend, +11.9% YTD); Honeywell building automation + industrial AI + data-center HVAC/electrical overlap
+   - Signals: trend=strong_uptrend | RSI 47.5 (neutral, not overbought ✅) | MA50 $230 | MA200 $220 | price $234 | 52w range 72.4% | ATR $7.03 (3.0%) | prior vol 96,786 (0.64× avg 150,829)
+   - Next earnings: **October 22, 2026** (69 days) — no near-term event risk ✅
+   - R:R at current price: Entry $234, 10% stop = $210.60 (risk $23.40). Target = 52-week high $252 (reward $18). R:R = 0.77:1 → FAILS 2:1 gate ❌
+   - Watch entry: pullback to ~$215-220. At $215, stop $193.50 (risk $21.50), target $252+ breakout → R:R = 1.7-2.2:1 (borderline to passing)
+
+2. **XOM (Exxon Mobil) — WATCH, no entry today**
+   - Catalyst: Energy sector leading YTD (+22%); WTI ~$82/bbl with geopolitical bid; XOM in strong_uptrend
+   - Signals: trend=strong_uptrend | RSI 62.0 (bullish_momentum) | MA50 $147 | MA200 $141 | price $158.63 | 52w range 74.9% | ATR $3.63 (2.3%) | prior vol 258,580 (0.52× avg 494,748)
+   - Next earnings: **October 23, 2026** (70 days) — no near-term event risk ✅
+   - R:R at current price: Entry $158.63, 10% stop = $142.77 (risk $15.86). Target = 52-week high $176.40 (reward $17.77). R:R = 1.12:1 → FAILS 2:1 gate ❌
+   - Volume: 0.52× normal — very light, skeptical of move
+   - Watch entry: pullback to ~$145-148 where 2:1 to $180+ becomes possible
+
+3. **UNH (UnitedHealth) — LOW CONVICTION, skip for now**
+   - Q2 beat (+55% operating income, doubled buyback, raised guidance) but trend=pullback_in_uptrend (price $399 < MA50 $415)
+   - RSI 40.2 (neutral, weakening). Legal headwinds: Medicare fraud lawsuit, derivative suit filed Aug 2026.
+   - Next earnings: ~October 2026 (well out)
+   - Fails momentum gate (below 50-day MA). Revisit if price reclaims $415.
+
+### Risk Factors
+- **Retail sales hot print (>+0.3%)**: Revives rate-hike fears; risk-off move; AVGO and growth names would sell off
+- **Market at record highs**: S&P >7,800; extended valuations increase sell-the-news risk; limited margin for error
+- **AVGO near-earnings**: Sep 2 (19 days). Stock hold fine; volatility may increase in 2-3 weeks. No new options after ~Aug 25.
+- **Portfolio concentration**: 79.6% cash, only 1 position — significantly trailing SPY (+6.33% vs our -3.54%). Prices are extended; no high-conviction 2:1 setup available today.
+- **AVGO BoA downgrade (Aug 11)**: Ongoing sentiment headwind; watch for further institutional selling near $400
+
+### Decision
+**HOLD** — No new trades today.
+- VIX 14.63: all rules active, no restrictions
+- AVGO: hold, thesis intact, monitor HWM for $434.19 stop-tighten trigger
+- HON and XOM: compelling setups, R:R fails at current prices — watchlist only
+- Retail sales at 8:30am ET is session wildcard — wait for print before committing new capital
+- If market pulls back 2-3%, revisit HON near $215-220 or XOM near $145-148 for entry
+- Patience > activity
