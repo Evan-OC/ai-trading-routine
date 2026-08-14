@@ -922,3 +922,44 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-14 — Midday Scan (~1:00 PM ET)
+
+### Account
+- Equity: $95,352.13 | Cash: $76,766.21 (80.5%) | Buying Power: $359,105.40
+- Open positions: 1 — AVGO 47 shares @ $377.56 avg entry
+- Open orders: 1 — AVGO trailing stop GTC, stop $389.46, HWM $432.73 (10% trail)
+- Daytrade count: 0 | API status: LIVE ✅
+
+### Intraday Snapshot
+- **Portfolio intraday:** $95,352.13 (−$1,051.62, −1.09% vs yesterday's $96,403.75)
+- **SPY intraday:** $776.67 (−0.15% vs yesterday's $777.84)
+- **Us vs SPY today:** −1.09% vs −0.15% — lagging by 0.94 pts ⚠️
+- **Since launch:** Us −4.65% vs SPY +6.17% (launch $731.53 → $776.67) — behind by 10.82 pts ⚠️
+
+### AVGO Position Review
+- **47 shares @ $377.56 entry** | Current $395.32 | Unrealized +$840.80 (+4.74%)
+- **Today's move:** −$22.50 (−5.36% from yesterday's close $417.82)
+- **Trailing stop:** $389.46 (HWM $432.73, 10% trail) — NOT triggered; $5.86 cushion above stop
+- **-7% cut level:** $351.13 — current $395.32 well above; no manual cut needed
+- **+15% tighten trigger:** $434.19 — not reached; no stop tighten
+- **Trend:** strong_uptrend (price $395 > MA50 $390.46 > MA200 $369.19) — still bullish structure
+- **RSI:** 47.5 (neutral) — no overbought/oversold signal
+
+### Why AVGO down today
+- Pre-earnings profit taking ahead of Q3 FY2026 (earnings Sept 2, 2026 — 19 days away)
+- Valuation math concern: AI revenue must account for ~72% of next quarter's growth to justify multiples
+- No fundamental thesis break: no Google TPU diversification news, no customer loss, no regulatory action
+- Analysts maintain Buy consensus (26 analysts); AI custom chip demand thesis intact
+- Broader semiconductor/tech profit-taking contributed
+
+### Actions Taken
+- **None.** No cuts, no stop tighten, no thesis break.
+- GTC trailing stop ($389.46) in market as backstop — will auto-execute if price falls 1.5% further.
+- No ClickUp notification sent (no action = stay silent per rule).
+- Watching into close: approaching Sept 2 earnings; options blackout window starts ~Aug 26.
+
+### Decision
+**HOLD AVGO.** Thesis intact. Stop in market. Patience > activity.
