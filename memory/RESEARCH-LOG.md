@@ -922,3 +922,95 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-14 — Pre-market Research (Day ~69, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $95,641.41 |
+| Cash | $76,766.21 (80.3%) |
+| Buying Power | $359,915.40 (4× paper margin) |
+| Open Positions | 1 — AVGO (47 shares @ $377.56 avg entry) |
+| Open Orders | 1 — AVGO trailing stop GTC $389.46 (HWM $432.73, 10% trail) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$762.34 (−0.79%) vs yesterday's close $96,403.75.
+Phase P&L since launch (May 7, 2026): −$4,358.59 (−4.36%).
+SPY today: $778.08 (+0.03% from Aug 13 close $777.84).
+SPY since launch (May 7 = $731.53): +6.36%.
+We trail SPY by 10.72 points since launch.
+
+### Market Context
+- **WTI / Brent:** WTI ~$81.24 / Brent ~$87.02 — flat; Hormuz blockade continues indefinitely (US-Iran stalemate: US will not lift naval blockade, Iran will not reopen Strait; 60-day June MOU expired and failed). IEA cut H2 2026 demand outlook ~550k bpd. US SPR below 300M bbl (lowest since Jan 1983). Oil risk premium baked in; acute flash-crash risk if deal materializes. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-13/latest-oil-market-news-and-analysis-for-aug-14), [CNBC](https://www.cnbc.com/2026/08/14/oil-prices-today-brent-wti-hormuz.html), [Wikipedia/Hormuz](https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis)
+- **S&P 500:** +0.08% Friday; S&P set new all-time record above 7,800 Thursday (Aug 13). Nasdaq +0.17%. Dow −0.13%. Market at ATH. Sources: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-14-2026), [CNBC](https://www.cnbc.com/2026/08/13/stock-market-today-live-updates.html)
+- **VIX:** 14.63 (+0.55%) — well below 25 threshold. All strategy rules active normally. New positions and options both permitted. Sources: [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/), [Macrotrends](https://www.macrotrends.net/2603/vix-volatility-index-historical-chart)
+- **Economic calendar:** Retail Sales July released today 8:30 AM ET: −0.6% miss (est. flat). Consumer showing strain from elevated energy costs and higher rates. July CPI (soft, released Aug 12) and PPI (soft, released Aug 13) provided the catalyst for Thursday's ATH. Fed now leaning dovish; no rate hike imminent. Sources: [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar), [Kraken Blog](https://blog.kraken.com/economic-brief/august-12-2026)
+- **Sector momentum YTD:** Energy (XLE) +24.3% ▶ Industrials (XLI) ▶ Healthcare (XLV, August rotation leader) ▶ | Lagging: Consumer Discretionary, Consumer Staples (retail miss weighs), Real Estate. Sources: [AlgoLab](https://algolabhk.com/en/blogs/august-sector-focus), [CountryETFTracker](https://countryetftracker.com/SectorIndustryETFs)
+- **Earnings today:** ~57 companies reporting; no large-cap market-moving names before open. Quiet earnings day.
+
+### Current Position Review
+**AVGO (Broadcom) — 47 shares @ $377.56 avg entry (bought Aug 3, 2026)**
+- Current: $401.60 (intraday −3.88% from yesterday $417.82)
+- Unrealized P&L: +$1,129.85 (+6.37%)
+- Trailing stop GTC: $389.46 (10% trail, HWM $432.73 — set Aug 10)
+- Stop cushion: $12.14 (3.02%) — within normal ATR ($15.42); stop not at risk today
+- Stop-tighten trigger (+15% from entry): $434.19 — not yet hit; remain on 10% trail
+- −7% manual cut threshold: $351.13 — far below current; no cut needed
+- Signals: trend=strong_uptrend | RSI 50.5 (bullish_momentum) | MA50 $390.60 | MA200 $369.22 | 52w range 56.5% | ATR $15.42 (3.83%) | Prior session volume 459,823 vs 30d avg 594,174 = 0.77× (below-normal volume — weaker conviction behind the pullback)
+- Thesis: AI custom chip acceleration (Q2 FY2026 revenue +48% YoY), Apple chip supply deal through 2031 (~$30B), AVGO's AI revenue growth rate highest in the chip sector
+- Thesis risks: Google diversifying TPU suppliers; AI guidance light vs. peak expectations at Q2
+- **Next earnings: September 2, 2026 (confirmed)** — 13 trading days away. Stock hold fine; no new options on AVGO after Aug 26 (5-day pre-earnings window).
+- Action: **HOLD.** Thesis intact. Pullback on below-normal volume is not alarming. Stop at $389.46 limits further downside.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — Energy leading sector, R:R FAILS**
+   - Signals: trend=strong_uptrend | RSI 64.9 | price ~$160 | 52w high $176.34 | analyst consensus PT $166–$168 (TD Cowen raised to $168 Aug 7)
+   - Entry $160 | stop $144 (−10%) | risk $16/share | need 2× target $192
+   - Best available analyst target: $185 → R:R ~1.5:1 — FAILS 2:1 gate
+   - Catalyst: Hormuz/WTI premium, TD Cowen raise Aug 7, Q2 beat — valid but stock priced in most upside (YTD +28.88%)
+   - **PASS** — sector gate ✓, uptrend ✓, catalyst ✓, **R:R ✗**
+
+2. **CVX (Chevron) — Energy leading sector, R:R FAILS**
+   - Est. price ~$195 | analyst consensus PT $214.87 | bull-case $225
+   - Entry $195 | stop $175.50 (−10%) | risk $19.50 | need 2× target $234
+   - Best analyst target $225 → R:R ~1.5:1 — FAILS 2:1 gate
+   - Specific catalyst: 20-year 2.67 GW power deal with Microsoft (AI energy demand, dated)
+   - **PASS** — sector gate ✓, uptrend ✓, catalyst ✓, **R:R ✗**
+
+3. **OXY (Occidental) — Energy leading sector, catalyst insufficient**
+   - Signals: trend=strong_uptrend | RSI 58.7 (bullish_momentum) | price $58.30 | MA50 $54.48 | MA200 $50.99 | 52w high $67.45 | ATR $1.62 (2.77%)
+   - Entry $58.30 | stop $52.47 (−10%) | risk $5.83 | need 2× target $69.96
+   - 52w high $67.45 < $69.96 target — stock would need to go above 52w ATH; possible but requires strong catalyst
+   - No specific dated catalyst beyond general Hormuz/WTI premium (same sector tailwind as XOM/CVX)
+   - **PASS** — catalyst gate ✗ (no specific dated event), 2:1 requires above-ATH move
+
+4. **LLY (Eli Lilly) — Healthcare August leader, R:R FAILS**
+   - Signals: trend=strong_uptrend | RSI 49.3 (neutral) | price $1,176.01 | MA50 $1,169.48 | MA200 $1,043.20 | 52w high $1,248.53 (at 87.8% of range) | ATR $38.56 (3.28%)
+   - Entry $1,176 | stop $1,058.41 (−10%) | risk $117.60 | need 2× target $1,411
+   - 52w high $1,248.53 is only 6.1% above current; need 20% upside for 2:1 → **FAILS**
+   - Catalyst: Q2 FY2026 beat +47.7% YoY / $22.97B / Foundayo (donanemab) commercial ramp — strong catalyst, but stock near 52w high already pricing it in
+   - **PASS** — catalyst ✓, uptrend ✓, **R:R ✗** (near-ATH; need well above 52w high for 2:1)
+
+### Risk Factors
+- **AVGO pullback (-3.88% today):** Normal within the trailing stop buffer; HWM $432.73, stop $389.46, current $401.60 = 3.02% cushion. Not alarming. Below-normal volume (0.77×) suggests lack of conviction in selling — not a collapse.
+- **AVGO earnings Sept 2 (19 days):** Stock hold fine; no new options on AVGO after Aug 26.
+- **Google TPU supplier diversification:** Ongoing risk to AVGO's custom AI chip revenue pipeline. Monitor.
+- **Hormuz flash-crash risk (energy names):** Any deal/ceasefire headline could flush XLE 5–15%. Correct to hold no energy longs.
+- **S&P at ATH + Friday:** Lower volume day, wider spreads, gap risk. Not a session to chase entries. Conviction gate blocks appropriately.
+- **Retail sales miss (−0.6%):** Consumer weakness signals; avoid new consumer discretionary or staples longs.
+- **Position concentration:** 100% of equity sleeve in AVGO. Cash is 80.3%. Ideal to add 1–2 more positions when R:R gate clears, but forcing entries violates strategy.
+
+### Decision
+**HOLD — No new positions. Hold AVGO.**
+
+- VIX 14.63: all rules active, no restrictions.
+- AVGO: HOLD. Thesis intact. Trailing stop at $389.46 handles downside. No stop adjustment needed today.
+- New entries: ALL evaluated names fail the 2:1 R:R gate. Energy names (XOM, CVX, OXY) have run +25–37% YTD and are priced near or above analyst targets. Healthcare (LLY) near 52w high; R:R fails.
+- Friday + S&P ATH + retail sales miss = wrong tape to force entries. Patience is the strategy.
+- **Next watch:** Energy pullback (Hormuz-driven volatility could create $10–15 entry discount on XOM/CVX); LLY on pullback from 52w high; any new Healthcare/Industrials name with a specific named catalyst and room to run to 2:1 R:R.
+- Trades this week (Aug 11–14): 0
