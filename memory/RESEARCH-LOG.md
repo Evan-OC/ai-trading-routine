@@ -922,3 +922,45 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-17 — Midday Addendum (Midday Scan ~1pm ET)
+
+### Portfolio State
+| Field | Value |
+|-------|-------|
+| Equity | $95,413.86 |
+| Cash | $58,071.15 (60.9%) |
+| Intraday P&L | +$355.01 (+0.37%) |
+| Since-launch P&L | −$4,586.14 (−4.59%) |
+| SPY intraday | −0.14% (prior close $776.30 → $775.18) |
+| SPY since launch | +5.97% ($731.53 on May 7 → $775.18) |
+| vs S&P intraday | We +0.37% vs SPY −0.14% — beat by 0.51 pts ✅ |
+| vs S&P since launch | We −4.59% vs SPY +5.97% — behind by 10.56 pts ⚠️ |
+
+### Open Positions — Midday Check
+| Ticker | Shares | Entry | Now | Unrealized | Stop | Status |
+|--------|--------|-------|-----|------------|------|--------|
+| MU | 18 | $1,013.35 | $1,025.32 | +$216.79 (+1.19%) | $932.52 GTC (HWM $1,036.13) | 📈 Strong uptrend |
+| NVDA | 83 | $225.86 | $227.54 | +$138.61 (+0.74%) | $205.09 GTC (HWM $227.88) | 📈 Strong uptrend |
+
+### Actions Taken
+**None.** No positions triggered the −7% manual-cut rule. Neither position has reached +15% or +20% open profit to trigger stop tightening.
+
+### MU Research (+5.53% today — sharp move investigated)
+- **Driver confirmed:** Dual analyst target raises today — New Street Research initiated Buy @ $1,250; UBS reaffirmed Buy, raised target to $1,625. Both cite AI memory supercycle and tight HBM supply through 2027.
+- **Fundamental backdrop:** Q3 2026 EPS $25.11 vs $20.28 est (+23.8% beat); revenue $41.46B vs $35.25B est; gross margins 84.6%; Q4 guide ~$50B. Management called conditions "exceptional."
+- **Thesis intact — strengthened.** 46-analyst consensus Strong Buy, avg target $1,502. No negative catalysts.
+- **Volume note:** MU volume today is light (0.44× 30d avg) — typical for midday; not unusual for a catalyst-driven gap.
+- **Risk:** Stock up ~240% YTD; elevated expectations; Samsung/SK Hynix HBM ramp could surprise supply-side. Next earnings likely September (pre-earnings options window watch).
+
+### NVDA Note
+- No major catalyst today (+1.05%). Strong uptrend intact.
+- **CRITICAL: NVDA earnings Aug 26 (9 trading days away).** Pre-earnings options blackout begins Aug 19 (2 trading days). No new NVDA options may be opened after Aug 18 close.
+- Stock sleeve hold is fine through earnings.
+
+### Decision — No Change
+- HOLD both positions. Rules not triggered; thesis intact.
+- Monitor MU for stop update: if price sets new HWM above $1,036.13, stop auto-updates; no manual action needed unless +15% threshold hit ($1,165.35).
+- Monitor NVDA approaching Aug 26 earnings; stock hold is permitted.
