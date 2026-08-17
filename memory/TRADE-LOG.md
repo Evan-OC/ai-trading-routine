@@ -120,3 +120,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+### Aug 17 — EOD Snapshot (Day 69, Monday)
+**Portfolio:** $94,952 | **Cash:** $58,071 (61.2%) | **Day P&L:** −$106 (−0.11%) | **Phase P&L:** −$5,048 (−5.05%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $225.04 | −0.05% | −$68 (−0.36%) | $205.09 GTC trail (HWM $227.88) |
+| MU | 18 | $1,013.35 | $1,011.23 | +4.07% | −$38 (−0.21%) | $932.52 GTC trail (HWM $1,036.13) |
+
+**Notes:** Deployed capital into two new positions today: NVDA (83 shares @ $225.86) and MU (18 shares @ $1,013.35), totaling $36,987 (39% of portfolio). Account was all-cash ($95,058) entering the day — AVGO trailing stop had triggered prior to this session. NVDA thesis: Blackwell GPU platform ramping; Q1 FY27 revenue $81.6B (+85% YoY); Q2 FY27 earnings Aug 26 (9 days, stock hold fine, no options). MU thesis: AI memory supercycle — HBM supply "very tight" through 2027 per management; $250M Paradigm Fund launched for AI ecosystem; UBS price target $1,625. Both entered with 10% trailing GTC stops. NVDA HWM $227.88 → stop $205.09; MU HWM $1,036.13 → stop $932.52. Both pulled back slightly from intraday highs into the close — normal first-day noise. SPY closed −0.47% ($776.30 → $772.62); we fell −0.11% — beat SPY by +0.36 pts today. Since launch (May 7): Us −5.05% vs SPY +5.62%, behind by 10.67 pts. Trades today: 2 (NVDA buy, MU buy). Trades this week (Mon Aug 17): 2. Portfolio: 38.8% invested across 2 positions, 61.2% cash.
