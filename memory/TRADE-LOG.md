@@ -120,3 +120,33 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 93 | $191.90 | $207.04 | −0.82% | +$1,408 (+7.89%) | $192.95 GTC trail (HWM $214.39) |
 
 **Notes:** No trades today (Friday Jul 24, end of week). NVDA closed −0.82% on AMD Helios rackscale competitive announcement (AMD unveiled direct data-center challenge to Nvidia), while SPY finished +0.11%. We lagged by 0.28 pts today. Phase P&L since launch (May 7): −$4,173 (−4.17%) vs SPY since-launch +1.01% (SPY: $731.53 on May 7 → $738.90 today); we're behind by 5.18 pts. NVDA technical structure intact: price $207.04 above 200-day MA $192.90; trailing stop at $192.95 (HWM $214.39, 10% trail) = 7.3% cushion below current price; RSI 51.3 (healthy upward momentum). Next earnings Aug 26 (33 days; no pre-earnings options window until ~Aug 5). Trades today: 0. Trades this week (Mon Jul 20–Fri Jul 24): 0. 79.9% in cash; no high-conviction new entry identified this week.
+
+---
+
+> **LOG GAP — Jul 25 through Aug 16:** Additional trades occurred between Jul 24 and Aug 17 that were not committed to git (NVDA second re-entry stopped out, AVGO 47-share position opened ~Aug 3 and subsequently closed). Live Alpaca confirms account at $95,057.85 all-cash as of Aug 14 close (balance_asof: 2026-08-14). Net phase P&L since launch: −$4,942 (−4.94%) vs SPY +6.02% — behind by 10.96 pts. No open positions entering Aug 17.
+
+---
+
+### Aug 17 — Trade Entry: MU (Day ~73, Monday)
+**Bought MU** | 18 shares | Entry: $1,013.35 avg | Cost: $18,240.30 (19.2% of $95,058 equity)
+**Stop:** 10% trailing GTC placed same session; HWM $1,012.95, stop $911.66
+**Manual cut:** −7% from entry = $942.42 — cut manually if MU drops to $942 before stop fires
+**Thesis:** Micron is the primary US domestic DRAM and NAND flash supplier; direct beneficiary of Commerce Secretary Lutnick's public warning against Apple using Chinese memory (CXMT DRAM / YMTC NAND). Senate bipartisan letter demands Apple commit by Aug 21 to source-shift. AI HBM3/HBM4 demand intact. XLK sector #1 YTD (+33%).
+**Catalyst:** Commerce Secretary Lutnick statement (Aug 14–16): "great American companies shouldn't use Chinese memory." Senate letter deadline Aug 21 for Apple. HBM AI memory demand structural tailwind.
+**Target:** $1,250 (Pierre Ferragu Buy PT; 12-analyst median $1,075; broader set avg ~$1,569)
+**Stop level:** $911.66 trailing (10% below HWM $1,012.95)
+**R:R:** $236.65 reward / $101.69 risk ≈ 2.4:1
+**Next earnings:** September 23–29, 2026 (~37–43 days; no pre-earnings restrictions apply yet)
+
+---
+
+### Aug 17 — Trade Entry: NVDA (Day ~73, Monday)
+**Bought NVDA** | 83 shares | Entry: $225.86 avg | Cost: $18,746.38 (19.7% of $95,058 equity)
+**Stop:** 10% trailing GTC placed same session; HWM $225.84, stop $203.26
+**Manual cut:** −7% from entry = $210.05
+**Thesis:** Nvidia Q2 FY27 earnings Aug 26 (AI/agentic demand; "demand has gone parabolic" — Jensen Huang Q1 call); 61-analyst S&P Global consensus PT $302; XLK #1 sector YTD (+33%). Blackwell GPU ramp, H200 China export capacity, agentic AI cycle intact.
+**Catalyst:** Q2 FY27 earnings Aug 26 AC (binary event; analyst consensus $91B rev est +80% YoY). Note: "sell the news" pattern 3 of 4 prior reports — stop set; accepted earnings binary risk within strategy rules.
+**Target:** $302 (61-analyst S&P Global consensus average; Strong Buy 72% of analysts)
+**Stop level:** $203.26 trailing (10% below HWM $225.84)
+**R:R:** $76.14 reward / $22.60 risk ≈ 3.4:1
+**Next earnings:** August 26, 2026 (9 calendar days; 6 trading days) — event risk inside hold window; stock sleeve permitted; options pre-earnings window opens Aug 19 (no new options from that date)

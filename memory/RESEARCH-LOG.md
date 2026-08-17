@@ -922,3 +922,95 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-17 — Pre-market Research (Day ~73, Monday)
+
+### Account Snapshot (at market open)
+| Field | Value |
+|-------|-------|
+| Equity | $95,057.85 |
+| Cash | $95,057.85 (100% — all cash, no open positions) |
+| Buying Power | $380,231.40 (4× paper margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 (PDT does not apply; equity >$25k) |
+| API Status | LIVE ✅ |
+
+Phase P&L since launch (May 7): −$4,942 (−4.94%) vs SPY +6.02% — behind by 10.96 pts.
+Last committed equity reference: $95,057.85 (Alpaca balance_asof 2026-08-14).
+
+### Market Context
+- **WTI / Brent:** WTI ~$82.32/bbl; Brent ~$88/bbl — bouncing off support in symmetrical triangle ($76–$87 range); spring peak ~$93, July low ~$68; geopolitical bid (Middle East) supporting floor
+- **S&P 500 futures:** +0.1% (ES); Nasdaq-100 +0.5% — tech leading; Dow −0.2%; Russell 2000 −0.2%
+- **VIX:** 14.2 — 2026 YTD low; well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted by rule
+- **Today's catalysts:**
+  1. **Domestic memory chip policy (PRIMARY):** Commerce Secretary Lutnick publicly warned Apple against using Chinese memory chips (CXMT DRAM / YMTC NAND); Senate bipartisan letter (Schumer, Banks, Crapo, Shaheen, Kim, Risch) demanding Apple commit by Aug 21 to avoid Chinese memory in all products globally. Direct policy tailwind for Micron (MU).
+  2. **AMD +6.5% premarket:** $4.75B debt offering earmarked for MI450 accelerator ramp Q3 2026; validates AI chip demand cycle broadly.
+  3. **INTC:** BofA double-upgraded to $135; CEO Lip-Bu Tan disclosed purchase of 105,000+ shares at $95 (insider buying signal).
+  4. **NVDA earnings Aug 26:** Q2 FY27 report in 9 calendar days; analyst consensus ~$91B revenue (+80% YoY); 61-analyst PT consensus $302.
+  5. **Retail earnings week:** Walmart, Target, Home Depot, Lowe's, TJX — consumer health barometer; secondary macro event.
+- **Sector momentum YTD 2026:**
+  - Leading: XLE (Energy) +33%, XLK (Technology) +33%
+  - Lagging: XLF (Financials) −5%, XLV (Healthcare) −3%, XLC (Communications) −8%
+- **SPY reference:** Yesterday close $776.30; current $775.55 (intraday −0.10%). Since launch (May 7, $731.53): +6.02%.
+
+### Earnings Window Tracking
+- **MU:** Next earnings September 23–29, 2026 (~37–43 days) — no window restrictions apply
+- **NVDA:** Next earnings August 26, 2026 (6 trading days away) — options pre-earnings window opens Aug 19; stock sleeve clear today/tomorrow
+
+### Trade Ideas
+
+1. **MU (Micron) — Domestic Memory Policy Tailwind [#1 — EXECUTED]**
+   - Catalyst: Lutnick statement + Senate letter with Aug 21 deadline (specific, named, dated); Apple testing CXMT chips caught by US intelligence; domestic memory sourcing push accelerates
+   - Entry: $1,013.35 avg fill (18 shares)
+   - Stop: 10% trailing GTC; HWM $1,012.95, stop $911.66; manual cut at $942.42 (−7%)
+   - Target: $1,250 (Pierre Ferragu Buy PT; median 12-analyst $1,075)
+   - R:R: 2.4:1 ($236.65 upside / $101.69 risk)
+   - Gate: Catalyst ✓ | Sector = XLK ✓ | Trend = strong_uptrend ✓ | RSI 59.3 bullish_momentum ✓ | Earnings Sept 23–29 ✓ | Position 19.2% ✓
+   - ATR: $70.24 (6.97%) — high daily volatility; normal swings approach trailing-stop territory; discipline required
+   - Action: **EXECUTED**
+
+2. **NVDA (Nvidia) — Q2 FY27 Earnings Catalyst [#2 — EXECUTED]**
+   - Catalyst: Q2 FY27 earnings Aug 26 (agentic AI acceleration; analyst consensus $91B+ revenue); 61-analyst PT $302 (+34% upside); XLK #1 sector
+   - Entry: $225.86 avg fill (83 shares)
+   - Stop: 10% trailing GTC; HWM $225.84, stop $203.26; manual cut at $210.05 (−7%)
+   - Target: $302 (61-analyst S&P Global consensus)
+   - R:R: 3.4:1 ($76.14 upside / $22.60 risk)
+   - Gate: Catalyst ✓ | Sector = XLK ✓ | Trend = strong_uptrend ✓ | RSI 63.1 bullish_momentum ✓ | Stock sleeve clear (no earnings restriction on stocks; options window opens Aug 19) ✓ | Position 19.7% ✓
+   - Known risk: earnings binary Aug 26; "sell the news" pattern 3/4 prior reports; stop in place
+   - Action: **EXECUTED**
+
+3. **AMD — MI450 Ramp Catalyst [SKIPPED — R:R FAILS]**
+   - Catalyst: $4.75B debt raise for MI450 accelerator ramp; XLK leading
+   - Signals: strong_uptrend, RSI 53.0, 52w range 83.2%, ATR 6.00%
+   - R:R at $511: Target = 52w high $584 ($73 upside) vs risk $51 = 1.43:1 → **FAILS 2:1 gate**
+   - Action: SKIP — revisit if AMD pulls back to $450–460 range where 2:1+ clears vs $584 target
+
+4. **INTC — BofA Double-Upgrade [SKIPPED — WEAKER SETUP]**
+   - Catalyst: BofA double-upgraded to $135; CEO insider buying 105,000+ shares at $95
+   - Signals: pullback_in_uptrend (below 50d MA $109.21); RSI 51.6; 52w range 66.9%
+   - R:R: 3.84:1 to 52w high $142 — qualifies mathematically
+   - Concern: trend = pullback_in_uptrend (technically weaker than MU's strong_uptrend); both slots filled by MU and NVDA
+   - Action: WATCH — revisit if MU slot opens; INTC has a real catalyst and room to run
+
+5. **SNDK — Domestic Memory [SKIPPED — ATR EXCESSIVE]**
+   - Catalyst: Same memory policy tailwind as MU
+   - ATR 9.35% — nearly equal to 10% trailing stop; normal daily moves would fire stop routinely
+   - Action: SKIP — ATR makes trailing stop ineffective; SNDK disqualified on volatility grounds
+
+### Risk Factors
+- **NVDA earnings Aug 26 (6 trading days):** Binary ±8–13% move; "sell the news" pattern; stop $203.26 limits downside to −10%
+- **MU ATR 6.97%:** Normal daily swings approach trailing stop threshold; watch $942 manual-cut level; discipline on early position management required
+- **Policy non-binding:** No formal export control prevents Apple from buying Chinese memory yet; Aug 21 Senate deadline is pressure, not law; if Apple ignores it, MU catalyst weakens
+- **VIX 14.2 (2026 low):** Complacency risk; any macro shock (FOMC minutes hawkish, geopolitical escalation) could spike VIX toward 20+ rapidly
+- **FOMC minutes this week:** Warsh-era hawkish tone expected; could reprice rates and pressure XLK growth names
+
+### Decision
+**TRADED — MU (18 shares @ $1,013.35) + NVDA (83 shares @ $225.86).**
+- Both XLK positions; specific catalysts documented; stops placed; R:R qualifies for both
+- Combined deployed: ~$36,987 (38.9% of portfolio)
+- Cash remaining: ~$58,071 (61.1% dry powder)
+- Positions: 2 of 6 allowed
+- Trades this week (Mon Aug 17): 2
