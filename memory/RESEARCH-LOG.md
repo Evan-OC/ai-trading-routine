@@ -922,3 +922,95 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-17 — Pre-market Research (Day ~72, Monday)
+
+### Account
+- Equity: $95,057.85 | Cash: $95,057.85 (100%) | Buying Power: $380,231.40
+- Open positions: 0 (all cash)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA and ETN both stopped out since Jul 24 EOD (NVDA stop $192.95, ETN stop $378.22). Precise fill dates not in TRADE-LOG — to be reconstructed in next EOD entry.
+
+### Market Context
+- WTI: $82.77/bbl | Brent: $91.53/bbl — elevated; Strait of Hormuz disruption from Middle East conflict keeping supply-risk premium baked in; IEA warned global supply could fall ~4.3M bbl/day. Sources: [DNYUZ](https://dnyuz.com/2026/08/17/current-price-of-oil-as-of-august-17-2026/) | [Fortune](https://fortune.com/article/price-of-oil-08-17-2026/)
+- S&P 500 futures: +0.05–0.1% (ES=F 7,809.25); Nasdaq-100 futures +0.5% — cautiously higher ahead of retail earnings week. Friday's weak retail sales + consumer sentiment weighed on markets; September Fed rate-hike odds 32%. Sources: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-17-2026) | [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/08/61238641/stock-market-will-sp-500-open-up-or-down-today-17)
+- VIX: ~14.25 — calm (30-day range 14.18–20.88). No strategy overrides triggered. Sources: [Trading Economics](https://tradingeconomics.com/united-states/cboe-volatility-index-vix-fed-data.html) | [Current Market Valuation](https://www.currentmarketvaluation.com/models/vix-fear-index.php)
+- Today's events: Empire State Manufacturing Index (8:30am ET). No earnings before open. Retail earnings this week: Home Depot, Walmart, Target, Lowe's.
+- FOMC July meeting minutes due this week — key read on whether members discussed a September rate move.
+- China miss: July industrial output +4.5% (vs +4.8% est); retail sales +0.6% (vs +1.5% est). Global slowdown headwind for Materials and Industrials.
+- AI tailwind: Anthropic blowout revenue lifting semis/AI sentiment broadly. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-16/stock-market-today-dow-s-p-live-updates) | [CNBC](https://www.cnbc.com/2026/08/14/stock-market-next-week-outlook-for-aug-17-21-2026.html)
+
+### Sector Momentum — Major Rotation in August
+| Sector | ETF | YTD | Aug MTD |
+|---|---|---|---|
+| Energy | XLE | ~+37% | +12.1% 🔥 |
+| Technology | XLK | ~+32% | −8.0% ⚠️ |
+| Healthcare | XLV | ~+25% | +2.5% |
+| Industrials | XLI | ~+21% | −2.9% |
+| Financials | XLF | ~+9% | +6.2% |
+| Staples | XLP | ~+7% | +2.4% |
+| Discretionary | XLY | ~+5% | −1.0% |
+
+Key shift: XLK was YTD leader but reversed hard in August (−8% MTD). Energy is now the undisputed leader. Sources: [Alaric Securities](https://alaricsecurities.com/blog/sp500-sector-performance-2026/) | [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026) | [StockCharts](https://articles.stockcharts.com/article/best-five-stock-market-sectors-this-week-08-10-2026-78/)
+
+### Ticker Research
+
+**XOM (Exxon Mobil) — WATCH**
+- Price: $160.10 | MA50: $147.56 | MA200: $141.32 | Trend: strong_uptrend | RSI: 64.2 (bullish_momentum)
+- 52w range: $105.69–$176.40 | At 76.9% | ATR: $3.56 (2.22%) | Vol ratio: 0.91× (about-normal)
+- Next earnings: Q3 late October 2026 (~10 weeks). No near-term earnings risk.
+- R:R: Entry $160.10, stop 10% = $144.09 (risk $16.01), target 52w high $176.40 (reward $16.30) → R:R ≈ 1:1. FAILS 2:1 gate.
+- Entry trigger: XOM pullback to $150–153 AND energy sector still leading AND oil above $75. At $152: risk $15.20 (10% stop), reward $24.40 (target $176.40) → R:R ~1.6:1 (still borderline — need analyst PT upgrade to $185+ for clean 2:1).
+- Catalyst: Middle East supply constraint (Strait of Hormuz), IEA 4.3M bbl/day deficit warning, Q2 beat ($14.5B net profit), TD Cowen PT raised to $168. Today is XOM dividend record date ($1.03/share Q3). Sources: [ExxonMobil investor](https://investor.exxonmobil.com/company-information/press-releases/detail/1208/exxonmobil-announces-second-quarter-2026-results) | [Kalkine Media](https://kalkinemedia.com/us/stocks/oil-gas/exxonmobil-nysexom-stock-stirs-as-oil-markets-tighten-this-week)
+
+**CVX (Chevron) — WATCH**
+- Price: $200.02 | MA50: $183.99 | MA200: $177.33 | Trend: strong_uptrend | RSI: 64.6 (bullish_momentum)
+- 52w range: $146.51–$214.65 | At 78.5% | ATR: $4.26 (2.13%)
+- Next earnings: Q3 late October 2026. No near-term risk.
+- R:R: Entry $200, stop 10% = $180 (risk $20), target 52w high $214.65 (reward $14.65) → R:R 0.73:1. FAILS 2:1 gate. Same energy thesis as XOM, same problem.
+
+**NVDA (Nvidia) — SKIP**
+- Price: $225.16 | Trend: strong_uptrend | RSI: 62.9 (bullish_momentum)
+- Earnings: Aug 26 (9 days). Too close — stock has dropped after each of last 3 earnings reports.
+- Recent headwind: FT report on $500B OpenAI infrastructure "circular financing" knocked stock ~5% Aug 11. Sources: [Forbes](https://www.forbes.com/sites/antoniopequenoiv/2026/08/10/nvidia-stock-loses-130-billion-in-market-value-as-firm-reportedly-enters-500-billion-ai-financing-deal/) | [Motley Fool](https://www.fool.com/investing/2026/08/16/prediction-nvidia-stock-will-fall-after-aug-26-her/)
+- Sector: XLK −8% MTD — sector momentum gate fails.
+- 2 prior failed trades in tech/NVDA: Jun 25 stop-out, Jul/Aug stop-out. Caution flag.
+- Action: SKIP until post-Aug 26 earnings and XLK sector recovery. Reassess ~Sep 1.
+- Next earnings: Aug 26, 2026.
+
+**CAT (Caterpillar) — SKIP**
+- Price: $857.10 | MA50: $912.58 | MA200: $754.43 | Trend: pullback_in_uptrend (6.1% below 50-day MA)
+- RSI: 46.6 (neutral) | 52w range: $406.03–$1,073.46 | At 67.6% | ATR: $34.63 (4.04%)
+- Strong Q2 (EPS +73% YoY, backlog $72.1B) but technically broken: price below MA50. Sector (XLI) −2.9% MTD. Neither tech nor momentum gate passes.
+- Next earnings: Q3 late October. Sources: [Barchart](https://www.barchart.com/story/news/34943762/caterpillar-stock-hits-all-time-high-is-there-more-room-to-run)
+- Action: SKIP. Watch for recovery above MA50 (~$912) with XLI sector momentum return.
+
+**KO (Coca-Cola) — SKIP**
+- Price: $87.71 | Trend: strong_uptrend | RSI: 61.6 (bullish_momentum)
+- 52w range: $65.36–$90.91 | At 87.5% | ATR: $1.56 (1.78%)
+- R:R: Entry $87.71, stop 10% = $78.94 (risk $8.77), target 52w high $90.91 (reward $3.20) → R:R 0.37:1. Fails badly. Sector (XLP) +2.4% MTD — not a momentum leader.
+- Next earnings: Q3 late October.
+
+**SPY / XLE (sector read)**
+- SPY: $776.30 last close | trend=strong_uptrend | RSI 65.9
+- XLE: $61.91 | trend=recovering (MA50 $56.97 < MA200 $59.46 — 50d still below 200d) | RSI 67.4
+
+### Risk Factors
+1. China growth miss → headwind for Energy demand outlook and global cyclicals
+2. FOMC minutes this week → rate-path uncertainty; surprise hawkish read could spike VIX
+3. Retail earnings mid-week (WMT, HD, TGT, LOW) → consumer health; miss could pressure markets
+4. NVDA earnings Aug 26 → AI sector event risk; circular financing overhang
+5. Jackson Hole (Fed conference, late August) → potential volatility catalyst for rate-sensitive names
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 14.25: all rules normal; both sleeves technically open.
+- No position passes the 2:1 R:R gate at current prices.
+- Energy thesis is sound (XLE leading, oil elevated, geopolitical bid) but XOM and CVX are near 52-week highs — limited upside for the required return multiple.
+- NVDA and tech: 3 gates failing (earnings proximity, sector momentum, prior failed trades).
+- Retail earnings this week could create new opportunities mid-week — monitor.
+- Watch: XOM at $150–153 for potential energy entry on any pullback.
