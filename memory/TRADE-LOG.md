@@ -132,3 +132,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | MU | 18 | $1,013.35 | $1,011.23 | +4.07% | −$38 (−0.21%) | $932.52 GTC trail (HWM $1,036.13) |
 
 **Notes:** Deployed capital into two new positions today: NVDA (83 shares @ $225.86) and MU (18 shares @ $1,013.35), totaling $36,987 (39% of portfolio). Account was all-cash ($95,058) entering the day — AVGO trailing stop had triggered prior to this session. NVDA thesis: Blackwell GPU platform ramping; Q1 FY27 revenue $81.6B (+85% YoY); Q2 FY27 earnings Aug 26 (9 days, stock hold fine, no options). MU thesis: AI memory supercycle — HBM supply "very tight" through 2027 per management; $250M Paradigm Fund launched for AI ecosystem; UBS price target $1,625. Both entered with 10% trailing GTC stops. NVDA HWM $227.88 → stop $205.09; MU HWM $1,036.13 → stop $932.52. Both pulled back slightly from intraday highs into the close — normal first-day noise. SPY closed −0.47% ($776.30 → $772.62); we fell −0.11% — beat SPY by +0.36 pts today. Since launch (May 7): Us −5.05% vs SPY +5.62%, behind by 10.67 pts. Trades today: 2 (NVDA buy, MU buy). Trades this week (Mon Aug 17): 2. Portfolio: 38.8% invested across 2 positions, 61.2% cash.
+
+---
+
+### Aug 18 — EOD Snapshot (Day 70, Tuesday)
+**Portfolio:** $93,106 | **Cash:** $74,855 (80.4%) | **Day P&L:** −$1,853 (−1.95%) | **Phase P&L:** −$6,894 (−6.89%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $219.89 | −2.28% | −$496 (−2.65%) | $205.09 GTC trail (HWM $227.88) |
+| MU | 18 (sold) | $1,013.35 | $932.44 (exit) | −7.79% | −$1,456 realized (−7.99%) | — |
+
+**Notes:** MU trailing stop auto-triggered at 10:10 AM ET: sold 18 shares at $932.44 (stop $932.52, 10% below HWM $1,036.13). Entry $1,013.35 → exit $932.44 = −$1,456 realized (−7.99%). MU fell from yesterday's close $1,011.23 through both the manual −7% cut trigger ($942.42) and the trailing stop in the same session — rapid semiconductor selloff on PPI beat (+0.7% vs +0.4% est, rates-higher narrative) with no MU-specific catalyst. NVDA held: −2.28% on day to $219.89, unrealized −$496 (−2.65%); thesis intact (Blackwell ramp), Aug 26 earnings in 8 days. SPY −0.68% today; we lagged by 1.27 pts (Us −1.95% vs SPY −0.68%). Since launch: Us −6.89% vs SPY +4.90%, behind by 11.79 pts. Trades today: 1 (MU trailing stop auto-sell). Trades this week (Mon Aug 17 – Tue Aug 18): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue). Portfolio: 80.4% cash, 1 position (NVDA 83 sh).
