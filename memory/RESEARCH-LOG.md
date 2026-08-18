@@ -922,3 +922,71 @@ We trail SPY by 7.49 points since launch.
 - No new position meets the 2:1 R:R gate at current prices.
 - CPI at 8:30am ET is session-defining — wait for the print before committing new capital. If soft: re-evaluate XOM and energy names for afternoon entry.
 - Patience > activity: one great position running, hold it cleanly.
+
+---
+
+## 2026-08-18 — Pre-Market Research (Day 70, Tuesday)
+
+### Account
+- Equity: $93,800.19 | Cash: $58,071.14 (61.9%) | Buying Power: $332,325.90
+- Open positions: 2 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.0% of equity); MU 18 shares @ $1,013.35 avg ($18,240 cost, 19.4% of equity)
+- Open orders: 2 trailing stops GTC — NVDA stop $205.09 (HWM $227.88); MU stop $932.52 (HWM $1,036.13)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Pre-market position prices: NVDA $220.61 (−1.96% vs yesterday close $225.01); MU $967.69 (−4.36% vs yesterday close $1,011.75)
+
+### Market Context
+- WTI: ~$85.00/bbl (+0.6%); Brent: ~$90.97/bbl (+0.1%) — Iran ceasefire collapsed; Trump did not extend it; Lebanon fighting resumed, raising supply-disruption fears. Sources: [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/), [CNBC](https://www.cnbc.com/2026/08/12/oil-prices-today-wti-brent-red-sea.html)
+- S&P 500 futures: −0.41% (ES=F); Nasdaq-100 futures: −0.76% — risk-off tone. Middle East escalation + rising yields (PPI beat) weighing on sentiment. Sources: [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/08/61265010/stock-market-will-sp-500-open-up-or-down-today-18), [Charles Schwab](https://www.schwab.com/learn/story/stock-market-update-open)
+- VIX: ~14.25 — near 2026 low; calm despite risk-off expected open. No strategy overrides triggered. Source: [CNBC](https://www.cnbc.com/2026/08/17/stock-market-volatility-vix-wall-street.html)
+- Today's key data: PPI (July) +0.7% vs +0.4% expected (hot); Retail Sales (July) +0.6% vs +0.4% expected (beat — consumer resilient). Both data points suggest rates stay higher longer → headwind for tech/growth. Sources: [Nasdaq](https://www.nasdaq.com/articles/initial-claims-and-ppi-numbers-come-in-higher), [Investing.com](https://www.investing.com/economic-calendar)
+- Earnings before open: Home Depot (HD) beat Q2 ($47.86B vs $47.27B expected) — consumer spending healthy. 32 total reports scheduled today. Source: [Earnings Whispers](https://www.earningswhispers.com/calendar/20260818/1)
+- Sector momentum YTD 2026: Energy +22.3% ▶ Staples +16.0% ▶ Materials +15.7% ▶ Industrials +11.9% | Lagging: Tech (XLK) −3.8%, Financials −5.7%, Discretionary −4.6%. Source: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+- BofA fund manager survey: 49% of respondents expect stagflation over next 12 months — defensive/value rotation theme reinforced. Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-17/stock-market-today-dow-s-p-live-updates)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Pre-market: $220.61 (−1.96% vs yesterday close $225.01)
+- Unrealized P&L: −$435.75 (−2.32% from entry)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 7.1% cushion below pre-market price
+- Manual -7% cut trigger: $210.05 — current $220.61 is $10.56 above cut trigger
+- Signals: trend=strong_uptrend | RSI 62.9 (bullish_momentum) | 52w range 84.2% (near 1yr high) | ATR $6.60 (2.93%)
+- News: Nvidia investing $1.5B in SB Energy for OpenAI data-center build-out — AI infrastructure thesis intact. Source: [Investing.com](https://www.investing.com/equities/nvidia-corp)
+- Next earnings: Aug 26, 2026 (8 days) — stock hold fine; NO new options on NVDA (within 9 trading days of earnings)
+- Action: HOLD. Broad Nasdaq risk-off, not NVDA-specific. Thesis intact.
+
+**MU (Micron Technology) — 18 shares @ $1,013.35 avg entry (bought Aug 17, 2026)**
+- Pre-market: $967.69 (−4.36% vs yesterday close $1,011.75)
+- Unrealized P&L: −$821.90 (−4.51% from entry)
+- Trailing stop GTC: $932.52 (HWM $1,036.13, 10% trail) — 3.6% cushion below pre-market price ⚠️
+- Manual -7% cut trigger: $942.42 — current $967.69 is $25.27 above cut trigger
+- Signals: trend=strong_uptrend | RSI 59.6 (bullish_momentum) | 52w range 78.7% (near 1yr high) | ATR $71.44 (7.06%)
+- ALERT: MU's typical daily move is ±$71 (7.06%). Stop at $932.52 is within one normal day's move.
+- No new negative catalyst found — pullback appears to be broad Nasdaq risk-off + profit-taking after MU's 5-day +4.13% rally on Aug 17. Source: [StocksToTrade](https://stockstotrade.com/news/micron-technology-inc-mu-news-2026_08_06-2/)
+- Next earnings: likely late Sep 2026 (~Sep 24-25, Micron FY ends Aug — Q4 FY2026) — verify before any options
+- Action: HOLD but HIGH ALERT. If MU breaks $942.42 at any point today, manual cut required per -7% rule.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)** — see position review above.
+2. **MU — HOLD, monitor closely (existing position)** — see position review above.
+3. **Energy (XOM, CVX, XLE) — WATCH, no entry today**
+   - Catalyst: Iran ceasefire collapsed → WTI +0.6% to $85, geopolitical supply-disruption risk. Energy sector leading YTD (+22.3%). XOM was in confirmed strong_uptrend as of Aug 12 research.
+   - R:R issue: XOM was ~$160 in Aug 12 research with only 1:1 R:R — fails 2:1 gate. Would need pullback to $145-148 to achieve 2:1 with $176+ target.
+   - Gate status: sector ✅, trend ✅, catalyst ✅ (Iran/oil), R:R ❌ at current prices (unverified today)
+   - Conclusion: WATCH. If XOM opens down and pulls back toward $148-150, revisit with updated signals.
+
+### Risk Factors
+1. MU approaching -7% cut level: only $25 cushion ($967 vs $942 cut); ATR $71 means stop ($932) reachable in a single bad session.
+2. NVDA earnings Aug 26 (8 days): stock hold fine, no new options.
+3. PPI hot (+0.7% vs +0.4% est) → rates stay higher → headwind for tech/growth/semiconductors.
+4. Geopolitical: Iran ceasefire collapse → Middle East escalation → energy spike, equities risk-off tone.
+5. BofA stagflation concern (49% of fund managers): defensive rotation headwind for NVDA/MU if confirmed.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 14.25: all rules active, no restrictions.
+- NVDA: hold, thesis intact, 7.1% stop cushion.
+- MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
+- Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
+- Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
