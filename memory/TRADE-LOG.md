@@ -132,3 +132,13 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | MU | 18 | $1,013.35 | $1,011.23 | +4.07% | −$38 (−0.21%) | $932.52 GTC trail (HWM $1,036.13) |
 
 **Notes:** Deployed capital into two new positions today: NVDA (83 shares @ $225.86) and MU (18 shares @ $1,013.35), totaling $36,987 (39% of portfolio). Account was all-cash ($95,058) entering the day — AVGO trailing stop had triggered prior to this session. NVDA thesis: Blackwell GPU platform ramping; Q1 FY27 revenue $81.6B (+85% YoY); Q2 FY27 earnings Aug 26 (9 days, stock hold fine, no options). MU thesis: AI memory supercycle — HBM supply "very tight" through 2027 per management; $250M Paradigm Fund launched for AI ecosystem; UBS price target $1,625. Both entered with 10% trailing GTC stops. NVDA HWM $227.88 → stop $205.09; MU HWM $1,036.13 → stop $932.52. Both pulled back slightly from intraday highs into the close — normal first-day noise. SPY closed −0.47% ($776.30 → $772.62); we fell −0.11% — beat SPY by +0.36 pts today. Since launch (May 7): Us −5.05% vs SPY +5.62%, behind by 10.67 pts. Trades today: 2 (NVDA buy, MU buy). Trades this week (Mon Aug 17): 2. Portfolio: 38.8% invested across 2 positions, 61.2% cash.
+
+---
+
+### Aug 18 — Trailing Stop Exit: MU (Day 70, Tuesday — midday)
+**Sold MU** | 18 shares | Exit: ~$932.52 (10% trailing stop GTC auto-executed)
+**Cost basis:** $18,240.30 | **Proceeds:** ~$16,784 | **Realized P&L:** ~−$1,455 (−7.98% from $1,013.35 entry)
+**Exit trigger:** Trailing stop auto-executed intraday. MU fell from yesterday's close ($1,011.23) through the stop level ($932.52 = 10% below HWM $1,036.13). No manual action required — GTC order handled automatically.
+**Drivers:** (1) Broad Nasdaq risk-off: PPI July +0.7% vs +0.4% expected (rates-higher-longer narrative); Middle East escalation (Iran ceasefire collapsed). (2) MU-specific: Netlist ITC patent complaint filed Aug 12 alleging DDR5 RDIMM/MRDIMM infringement; potential U.S. import ban risk surfaced as additional selling catalyst today. UBS maintained Buy at $1,625 — underlying AI memory supercycle thesis intact.
+**Lesson:** MU's ATR of ~$72 (7.1%) placed the 10% trailing stop ($932.52) within one normal daily move of yesterday's close ($1,011). High-ATR positions need wider cushion or smaller sizing to avoid stop-sweeps on normal volatility.
+**Portfolio after exit:** $93,128 equity | $74,855 cash (80.4%) | 1 open position (NVDA)

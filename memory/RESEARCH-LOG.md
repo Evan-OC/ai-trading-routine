@@ -990,3 +990,11 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+### Midday Addendum (2026-08-18, ~1:00 PM ET)
+- **MU trailing stop triggered:** Sold 18 shares at ~$932.52 (10% trail from HWM $1,036.13). Realized loss ~−$1,455 (−7.98%). MU now trading ~$944 — bounced above stop level after execution. Stop worked as designed.
+- **MU drivers:** (1) Broad Nasdaq selloff on PPI +0.7% (hot) and Iran ceasefire collapse. (2) Netlist ITC patent complaint (filed Aug 12) alleging DDR5 RDIMM/MRDIMM infringement — potential U.S. import ban risk adding specific selling pressure. UBS maintained Buy $1,625; AI memory supercycle thesis intact long-term.
+- **NVDA (held):** Down ~−2.5% from entry ($220 vs $225.86). Drivers: Third Point hedge fund exited fully in Q2; AMD Helios/ROCm gaining AI workload traction narrative. Not thesis-breaking. Strong uptrend, RSI 57 (bullish momentum), stop at $205.09 (6.8% cushion). Earnings Aug 26 (8 days) — stock hold fine, no options.
+- **Market:** S&P 500 risk-off intraday. SPY ~$768.52 (−0.53% vs yesterday close $772.62). PPI headline driving rates-higher narrative; VIX ~14.25 (low, no overrides).
+- **Actions taken:** MU trailing stop auto-executed (no manual action). NVDA held per strategy.
+- **Portfolio:** $93,128 equity | $74,855 cash (80.4%) | 1 open position (NVDA, −2.5%).
