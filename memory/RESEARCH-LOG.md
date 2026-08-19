@@ -990,3 +990,70 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-19 — Pre-Market Research (Day 71, Wednesday)
+
+### Account
+- Equity: $93,192.71 | Cash: $74,854.69 (80.3%) | Buying Power: $350,765.22
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost); current $221.02; unrealized −$401 (−2.14%)
+- Open orders: 1 — NVDA trailing stop GTC 10%, stop $205.09, HWM $227.88 ✅ confirmed active
+- Daytrade count: 0
+- API status: LIVE ✅
+- Intraday equity change: +$99.60 (+0.107%) vs yesterday close $93,093.11
+
+### Market Context
+- VIX: ~15.84 (closed Aug 18 up 4.28%); well below 25 — all sleeves active
+- S&P 500 futures: +0.5% premarket; SPY $770.15 (+0.363% intraday from $767.365 prior close)
+- Key event today: **FOMC minutes 2:00 PM ET** (July 28–29 meeting) — 9-3 vote, three dissenters wanted a hike; minutes could reprice Sep 15–16 hike odds (~30% implied). Binary volatility risk at 2pm.
+- Retail sales (July): −0.6% MoM (first decline in 9 months, vs +0.1% expected) — consumer slowing
+- Iran/Hormuz standoff: Trump confirmed no talks with Tehran; Brent ~$91–92/bbl rising 4 consecutive sessions; 8 tanker attacks in August; supply-disruption thesis intact
+- Sector momentum YTD: Energy +22.3% ▶ Staples +16.0% ▶ Materials +15.7% ▶ Industrials +11.9% | Lagging: Tech (XLK) −3.8%, Financials −5.7%, Discretionary −4.6%
+- Sources: [Benzinga premarket](https://www.benzinga.com/markets/equities/26/08/61293924/stock-market-today-sp-500-nasdaq-100-futures-rise-as-trump-says-no-talks-are-happening-with-iran-keysight-technologies-mercury-systems-sk-hynix-in-focus), [FOMC minutes preview](https://www.interactivecrypto.com/fomc-minutes-on-august-19-set-to-clarify-fed-s-rate-path-amid-mixed-economic-signals-aug-2026)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg (bought Aug 17)**
+- Current: $221.02 (−$401 unrealized, −2.14% from entry); intraday +0.58%
+- Trailing stop GTC confirmed: $205.09 (HWM $227.88, 10% trail) — 7.2% cushion below current
+- Manual −7% cut level: $210.05 — current $221.02 is $10.97 above trigger ✅
+- Signals: trend=strong_uptrend | RSI 57.9 (bullish_momentum) | 52w range 79.0% | ATR $6.34 (2.86%)
+- Prior session volume: 4,218,191 vs 30d avg 4,486,788 = 0.94× (about-normal volume)
+- **Earnings: Aug 26 (7 trading days)**; consensus revenue $92–95B; Goldman PT $285; Vera Rubin ramp is upside wildcard
+- **NVDA options: BLOCKED** — within 5 trading days of Aug 26 earnings (Aug 19–25 window is forbidden per strategy rule)
+- Next earnings date source: WebSearch (Intellectia, TradingKey research Aug 19)
+- Action: HOLD. Thesis intact (Blackwell ramp, AI infrastructure demand). No action needed.
+
+### Energy Trade Assessment (XOM, CVX)
+
+**XOM — live signals:**
+- Price: $166.78 | RSI: 72.5 (overbought ⚠️) | Trend: strong_uptrend | 52w high: $176.40 (86.3% of range)
+- 10% trailing stop → initial stop ~$150.10 | Upside to 52w high: +5.7% | R:R: 0.58:1 ❌ FAILS gate
+
+**CVX — live signals:**
+- Price: $205.55 | RSI: 69.5 (bullish_momentum) | Trend: strong_uptrend | 52w high: $214.65 (86.7% of range)
+- 10% trailing stop → initial stop ~$185.00 | Upside to 52w high: +4.4% | R:R: 0.44:1 ❌ FAILS gate
+
+Both energy names near 52-week highs — insufficient reward vs 10% stop risk. Would need analyst-consensus targets far above 52w highs to achieve 2:1, which is not supported by available data at current prices. R:R gate fails for both. PASS — wait for pullback that restores 2:1.
+
+### Portfolio Scoreboard (intraday, 9:30 AM)
+- **Value: $93,193** — ▲ +$100 intraday (+0.11%) · ▼ −$6,807 since launch (−6.81%)
+- **vs S&P 500 intraday:** Us +0.11% vs SPY +0.36% — lagging by 0.25 pts ⚠️
+- **vs S&P 500 since launch:** Us −6.81% vs SPY +5.28% (launch $731.53 → $770.15) — behind by 12.09 pts
+- **Cash: $74,855 (80.3% of portfolio)**
+
+### Risk Factors
+1. FOMC minutes 2pm ET: hawkish read → rates spike → tech/growth headwind for NVDA
+2. NVDA earnings Aug 26 (7 days): no new options permitted; thesis must hold through print
+3. Retail sales miss (−0.6%): stagflation concern → defensive rotation away from growth
+4. 30-yr yield at near 20-year high: multiple compression headwind for NVDA (high-growth, high-multiple)
+5. Energy R:R failures: can't deploy remaining cash in top sector without chasing
+
+### Decision
+**HOLD** — No new trades at market-open.
+- NVDA: hold, thesis intact, stop confirmed at $205.09. Monitor around 2pm FOMC print.
+- Energy (XOM, CVX): catalyst ✓, sector ✓ — R:R ✗ at current prices (both <1:1). Pass until pullback restores 2:1.
+- NVDA options: blocked (pre-earnings window Aug 19–25).
+- FOMC minutes at 2pm: binary volatility event — patience > activity; do not initiate positions ahead of it.
+- Trades this week (Mon–Tue): 3 (NVDA buy, MU buy, MU trailing stop auto-fill). No weekly cap, but conviction gate is the bar — no setup clears it today.
