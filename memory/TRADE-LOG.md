@@ -144,3 +144,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | MU | 18 (sold) | $1,013.35 | $932.44 (exit) | −7.79% | −$1,456 realized (−7.99%) | — |
 
 **Notes:** MU trailing stop auto-triggered at 10:10 AM ET: sold 18 shares at $932.44 (stop $932.52, 10% below HWM $1,036.13). Entry $1,013.35 → exit $932.44 = −$1,456 realized (−7.99%). MU fell from yesterday's close $1,011.23 through both the manual −7% cut trigger ($942.42) and the trailing stop in the same session — rapid semiconductor selloff on PPI beat (+0.7% vs +0.4% est, rates-higher narrative) with no MU-specific catalyst. NVDA held: −2.28% on day to $219.89, unrealized −$496 (−2.65%); thesis intact (Blackwell ramp), Aug 26 earnings in 8 days. SPY −0.68% today; we lagged by 1.27 pts (Us −1.95% vs SPY −0.68%). Since launch: Us −6.89% vs SPY +4.90%, behind by 11.79 pts. Trades today: 1 (MU trailing stop auto-sell). Trades this week (Mon Aug 17 – Tue Aug 18): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue). Portfolio: 80.4% cash, 1 position (NVDA 83 sh).
+
+---
+
+### Aug 19 — EOD Snapshot (Day 71, Wednesday)
+**Portfolio:** $92,918 | **Cash:** $74,855 (80.6%) | **Day P&L:** −$175 (−0.19%) | **Phase P&L:** −$7,082 (−7.08%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $217.63 | −0.96% | −$683 (−3.64%) | $205.09 GTC trail (HWM $227.88) |
+
+**Notes:** No trades today (Wed Aug 19). NVDA continued its pullback — closed $217.63, down −0.96% on the day (from $219.74 yesterday). Broad market recovered: SPY +0.22% ($767.37→$769.09), snapping a three-day losing streak on Treasury buyback activity; we lagged by 0.41 pts today. NVDA thesis intact: strong_uptrend (price $217.63 > 50-day $207.10 > 200-day $195.17), RSI 54.2 (bullish momentum). Stop $205.09 (10% trail, HWM $227.88) is 5.8% below current — cushion intact. Earnings Aug 26 (7 days); stock hold fine, no new options per rules. No new positions entered. Trades today: 0. Trades this week (Mon Aug 17–Wed Aug 19): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue). Portfolio: 80.6% cash, 1 open position (NVDA 83 sh). Since launch (May 7): −7.08% vs SPY +5.13%, behind by 12.21 pts.
