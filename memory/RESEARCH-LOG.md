@@ -990,3 +990,65 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-19 — Pre-Market Research (Day 71, Wednesday)
+
+### Account
+- Equity: $93,137.37 | Cash: $74,854.69 (80.4%) | Buying Power: $350,610.25
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg entry, pre-market ~$220.27, unrealized −$463.77 (−2.47%)
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $205.09, HWM $227.88
+- Daytrade count: 0
+- API status: LIVE ✅
+- Yesterday close equity (Aug 18): $93,093.11 (Alpaca last_equity)
+
+### Market Context
+- WTI: ~$84.61/bbl (−0.4% pre-market); Brent: $91.52/bbl (+0.5%) — Iran ceasefire remains collapsed; Trump ruled out talks on Truth Social; US-Iran naval tensions and Strait of Hormuz disruption risk persist. Sources: [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/), [CNBC](https://www.cnbc.com/2026/08/18/stock-market-today-live-updates.html)
+- S&P 500 futures: −0.18% (ES=F) pre-market — chip names lagging after Tuesday selloff; Asian markets fell overnight; bond yields elevated at multidecade highs. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-18/stock-market-today-dow-s-p-live-updates), [CNBC](https://www.cnbc.com/2026/08/18/stock-market-today-live-updates.html)
+- VIX: ~15.81 (close 15.84 on Aug 18, +4.28% vs prior session) — moderate; well below 20/25 thresholds; no strategy overrides triggered. Source: [CNBC](https://www.cnbc.com/quotes/.VIX)
+- Today's catalysts: (1) Housing Starts / Building Permits 8:30 AM ET; (2) FOMC July meeting minutes 2:00 PM ET — primary event, signals Fed rate path going forward; (3) SK Hynix announced $28.6B buyback on AI-driven cash flows (memory demand signal); (4) Nvidia financing $105B OpenAI data center campus (PORTS-Pike, Ohio) — Blackwell thesis reinforcement. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-18/stock-market-today-dow-s-p-live-updates), [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- Earnings before open: 38 total reports today; no mega-cap names pre-open. Klarna Q2 EPS $0.01 vs −$0.06 estimate (beat), but cut FY26 revenue guide to $4.08B–$4.16B. No large-cap sector-moving reports before the bell.
+- Economic calendar: Housing Starts 8:30 AM ET (secondary); FOMC July minutes 2:00 PM ET (dominant today). Initial Jobless Claims is Thursday Aug 21. No CPI, PPI, or FOMC decision today.
+- Sector momentum YTD 2026: Energy +30.7% ▶ Industrials +20.1% ▶ Staples ~+16.0% ▶ Materials +15.8% ▶ | Lagging: Tech (XLK) −3.8%, Financials −5.7%, Discretionary −4.6%. Sources: [S&P Global SPDJI](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Pre-market price: ~$220.27; unrealized P&L: −$463.77 (−2.47% from cost basis $18,746)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — ~6.9% cushion below current pre-market price ✅
+- Manual −7% cut trigger: $209.95 — current $220.27 is $10.32 above cut trigger ✅ no action needed
+- Signals: trend=strong_uptrend | RSI 56.6 (bullish_momentum) | MA50 $206.92 | MA200 $195.10 | 52w range 76.8% (near 1yr high) | ATR $6.58 (3.0%) | prior session volume 4.22M vs 30d avg 4.49M (0.94× — about-normal)
+- Thesis: Blackwell GPU demand unquestionable — $500B+ combined backlog through 2026; sold out through mid-2026; Q2 FY27 earnings Aug 26 (7 days, $91B rev est +95% YoY); $105B OpenAI data center deal (SB Energy, Ohio) announced this week reinforces AI infrastructure thesis. Sources: [Motley Fool](https://www.fool.com/investing/2026/08/06/history-says-this-is-what-will-happen-to-nvidia-st/), [Investing.com](https://www.investing.com/analysis/nvidia-gpu-order-backlog-signals-long-multi-year-cycle-200670726)
+- Next earnings: **Aug 26, 2026 (7 days)** — stock hold fine per strategy rules. NO new options on NVDA (within 9 trading days of earnings = 5 trading days before Aug 26 is ~Aug 19).
+- Action: HOLD. Short-term price weakness is broad Nasdaq risk-off, not a NVDA-thesis break.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - See position review above.
+   - Gate status: trend ✅ | sector (AI infrastructure) ✅ | stop defined ✅ | thesis intact ✅
+   - Only monitoring action: no stop-tighten triggered (stop-tighten requires +15% profit = $259.74 price; current is −2.47%).
+
+2. **XOM (Exxon Mobil) — SKIP; confidence gate fails**
+   - Catalyst: Energy sector leading YTD +30.7%; WTI $84.61 with Iran tensions; XOM next earnings Oct 23, 2026 (no earnings-window risk)
+   - Signals: trend=strong_uptrend | RSI 71.3 (overbought!) | 52w range 84.7% | ATR $3.58 (2.16%) | price $165.61
+   - R:R check: entry $165.61, 10% stop = $149.05 (risk $16.56); 52w high $176.40 = reward $10.79 → R:R 0.65:1 — FAILS 2:1 gate
+   - Even with extended $185 target: R:R only 1.17:1 — still fails. RSI overbought adds entry timing risk.
+   - Conclusion: SKIP. Revisit on pullback to $145–148 where RSI resets and 2:1 clears.
+
+### Risk Factors
+1. FOMC minutes 2pm ET: if minutes signal rates-higher-longer, bond yields spike → tech/semiconductors sell-off; NVDA most exposed
+2. NVDA earnings Aug 26 (7 days): elevated options IV going into the print; price action can be volatile in the week before; no new options per rules
+3. Geopolitical: Iran ceasefire collapse / US-Iran naval tensions → Strait of Hormuz risk → oil spike → defensive rotation away from tech
+4. Broad Nasdaq semiconductor weakness: MU auto-stopped on Aug 18 (−7.99% realized); NVDA under similar Nasdaq pressure; manual cut triggers at $209.95
+5. Bond yields at multidecade highs: structural headwind for growth/tech valuation; compresses forward multiples
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.81: all rules active, no restrictions.
+- NVDA: HOLD, thesis intact (Blackwell demand thesis strongest it has been; $500B+ backlog, $105B OpenAI deal catalyst, Aug 26 earnings approaching).
+- XOM/Energy: sector compelling but gate fails — RSI overbought (71.3), R:R 0.65:1. No entry.
+- FOMC minutes at 2pm ET: binary risk for bond yields and tech; do not initiate new positions before this event.
+- $74,855 (80.4%) in cash — dry powder ready if afternoon FOMC reaction creates a clean entry opportunity.
+- Patience > activity: one position running, hold it cleanly.
