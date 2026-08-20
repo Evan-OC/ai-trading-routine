@@ -144,3 +144,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | MU | 18 (sold) | $1,013.35 | $932.44 (exit) | −7.79% | −$1,456 realized (−7.99%) | — |
 
 **Notes:** MU trailing stop auto-triggered at 10:10 AM ET: sold 18 shares at $932.44 (stop $932.52, 10% below HWM $1,036.13). Entry $1,013.35 → exit $932.44 = −$1,456 realized (−7.99%). MU fell from yesterday's close $1,011.23 through both the manual −7% cut trigger ($942.42) and the trailing stop in the same session — rapid semiconductor selloff on PPI beat (+0.7% vs +0.4% est, rates-higher narrative) with no MU-specific catalyst. NVDA held: −2.28% on day to $219.89, unrealized −$496 (−2.65%); thesis intact (Blackwell ramp), Aug 26 earnings in 8 days. SPY −0.68% today; we lagged by 1.27 pts (Us −1.95% vs SPY −0.68%). Since launch: Us −6.89% vs SPY +4.90%, behind by 11.79 pts. Trades today: 1 (MU trailing stop auto-sell). Trades this week (Mon Aug 17 – Tue Aug 18): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue). Portfolio: 80.4% cash, 1 position (NVDA 83 sh).
+
+### Aug 20 — EOD Snapshot (Day 72, Thursday)
+**Portfolio:** $92,853 | **Cash:** $74,855 (80.6%) | **Day P&L:** −$59 (−0.06%) | **Phase P&L:** −$7,147 (−7.15%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $216.85 | −0.33% | −$748 (−3.99%) | $205.09 GTC trail (HWM $227.88) |
+
+**Notes:** No trades today. NVDA drifted −0.33% to $216.85 (unrealized −$748, −3.99% from entry $225.86); trailing stop $205.09 = 5.4% cushion below current price (HWM $227.88, 10% trail). NVDA signals: strong_uptrend intact (price above both 50-day MA $207.27 and 200-day MA $195.24), RSI 53.4 (bullish_momentum), 52-week range 72.9% (mid range), volume 3.01M vs 30-day avg 4.40M = 0.69× (below-normal — no conviction behind the drift). NVDA earnings Aug 26 (6 days) — thesis check in place; stock hold remains fine, no options window. SPY closed $769.09 → $762.62 = −0.84% (Walmart −9.7% on Q2 miss the dominant tape driver, per Bloomberg). Us −0.06% vs SPY −0.84% — we beat SPY by +0.78 pts today. Since launch (May 7): Us −7.15% vs SPY +4.25% (baseline $731.53 → $762.62), behind by 11.40 pts. Trades today: 0. Trades this week (Mon Aug 17 – Thu Aug 20): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue via trailing stop). Portfolio: 80.6% cash, 1 position (NVDA 83 sh, 19.4% of equity). Watching NVDA Aug 26 earnings and Energy sector (XOM) for high-conviction entry.
+
+---
