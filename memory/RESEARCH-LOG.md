@@ -990,3 +990,65 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-20 — Pre-Market Research (Day 72, Thursday)
+
+### Account
+- Equity: $92,858.39 | Cash: $74,854.69 (80.6%) | Buying Power: $349,829.11
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.2% of equity); unrealized −$742.68 (−3.96%)
+- Open orders: 1 trailing stop GTC — NVDA stop $205.09 (HWM $227.88, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- **WTI:** ~$84.25–84.92/bbl | **Brent:** ~$93.01–$95.40/bbl — elevated on Iran/Strait of Hormuz tensions. Sources: [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/), [Barchart](https://www.barchart.com/futures/quotes/CLQ26)
+- **S&P 500 futures:** ES +0.16% pre-market — slight bullish lean; 66% probability of higher open. Major earnings day (WMT, BABA, DE, ROST before open). Sources: [CNBC](https://www.cnbc.com/2026/08/19/stock-market-today-live-updates.html), [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/08/61320693/stock-market-will-sp-500-open-up-or-down-today-20)
+- **VIX:** 15.84 (+4.28% on day) — normal zone; no strategy overrides triggered. Source: [Investing.com](https://www.investing.com/indices/volatility-s-p-500), [Barchart](https://www.barchart.com/futures/quotes/VI*0)
+- **Economic calendar:** Philly Fed Business Outlook + Weekly Jobless Claims at 8:30am ET. No CPI/PPI/FOMC today. FOMC minutes (July 28-29 meeting) released yesterday (Aug 19).
+- **Earnings pre-market today:** WMT (beat Q2 — consumer spending healthy), BABA, DE, ROST, NTES. Sources: [Seeking Alpha](https://seekingalpha.com/news/4487466-here-are-the-major-earnings-before-the-open-thursday), [EarningsWhispers](https://www.earningswhispers.com/calendar)
+- **Sector momentum YTD 2026:** Energy +32.1% ▶ Technology +30.7% ▶ Capital Goods +25.2% ▶ Healthcare +12.6% ▶ Staples +12.8% | Lagging: Consumer Discretionary −4.3%. Sources: [CSIMarket](https://csimarket.com/markets/markets_glance.php?days=ytd), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+- **Key theme:** AI capex ROI debate — Alphabet raised 2026 capex to $195–205B; bullish for NVDA data-center revenue thesis long-term, but near-term ROI narrative is a headwind.
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Last price: $216.91 | Unrealized P&L: −$742.68 (−3.96% from entry)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 5.5% cushion below current price
+- Manual −7% cut trigger: $210.05 — current $216.91 is $6.86 above cut trigger ⚠️ MONITOR AT OPEN
+- Signals: trend=strong_uptrend | RSI 54.2 (bullish_momentum) | 52w range 73.8% (mid range) | ATR $6.55 (3.01%) | prior-session volume 2.79M vs avg 4.40M = 0.63× below-normal
+- **Next earnings: Aug 26, 2026 AMC (6 days)** — stock hold fine; NO new NVDA options (inside pre-earnings blackout window per strategy rules)
+- Analyst est: Q2 FY2027 revenue ~$28.7B (+50% YoY); BofA strong buy. NVDA partnering Apollo/BlackRock/KKR/Brookfield for $500B+ AI compute financing ecosystem.
+- Action: HOLD — Blackwell ramp thesis intact; stop at $205.09 provides protection.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Signals: strong_uptrend | RSI 69.1 (near overbought at 70) | 52w range 83.5% (near 1yr high) | ATR $3.57 (2.17%) | prior-session volume 0.92× avg (normal)
+   - Catalyst: Iran ceasefire collapsed, Strait of Hormuz tension, WTI $84-85; Energy sector #1 YTD (+32.1%)
+   - Gate check: Sector ✅ | Trend ✅ | Catalyst ✅ | R:R ❌ — at $164.80, 10% trail stop = $148.32, analyst target ~$185 = only 1.22:1 (fails 2:1 minimum)
+   - RSI 69.1 — extended, approaching overbought; needs pullback to ~$145-150 for 2:1 R:R gate to open
+   - **Next earnings: late October 2026 (Q3 FY2026, approx)** — verify before any options
+   - Conclusion: WATCH. No entry until R:R gate clears on a pullback.
+
+2. **WMT (Walmart) — PASS, trend gate fails**
+   - Signals: bouncing_off_lows (price $114.40 above 50-day $114.22 but below 200-day $118.50) | RSI 52.7 (neutral-bullish)
+   - Beat Q2 earnings today — consumer spending resilient. But trend gate fails: 50-day ($114.22) < 200-day ($118.50); confirmed uptrend NOT established.
+   - **Next earnings: Q3 FY2026 approx Nov 2026** — verify before any options
+   - Conclusion: PASS. Trend structure not confirmed; watch for price to reclaim 200-day MA.
+
+### Risk Factors
+1. NVDA manual cut trigger only $6.86 away ($216.91 vs $210.05); ATR $6.55 means one volatile session hits it. Monitor closely at open.
+2. NVDA earnings Aug 26 (6 days) — event risk; no new options, no position size increase.
+3. Philly Fed + jobless claims 8:30am ET — surprise could move rates, tech headwind.
+4. Iran/Strait of Hormuz escalation — oil spike could accelerate sector rotation out of tech into energy.
+5. AI capex ROI debate — near-term narrative headwind for semiconductor names.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.84: all rules active, no restrictions.
+- NVDA: hold, Blackwell thesis intact; monitor $210.05 manual cut trigger closely at open.
+- XOM: compelling sector/catalyst setup but R:R fails at current prices (~1.22:1). Watch for pullback.
+- WMT: trend gate fails. Pass.
+- 80.6% cash ($74,855) ready to deploy when a clean 2:1 setup materializes. Patience > activity.
