@@ -990,3 +990,92 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-20 — Pre-market Research (Day 72, Thursday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,012.60 |
+| Cash | $74,854.69 (80.4%) |
+| Buying Power | $350,260.91 |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.1% of equity) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $205.09 (HWM $227.88) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+| Yesterday's equity | $92,912.17 |
+
+**NVDA position:**
+- Current: $218.755 | Unrealized: −$589.71 (−3.15%)
+- Stop: $205.09 (HWM $227.88) — cushion 6.3%
+- Manual −7% cut trigger: $210.05 — current $8.71 above trigger; NO cut needed
+- Next earnings: **Aug 26, 2026** (4 trading days away — within 5-day pre-earnings window; NO new options on NVDA)
+
+### Market Context
+- **WTI / Brent:** WTI ~$84.45/bbl; Brent ~$91.79/bbl — Trump announced Iran economic sanctions today; geopolitical bid sustaining energy prices
+- **S&P 500 futures:** ES +0.16%; Nasdaq +0.42%; flat-to-fractionally-green; Treasury buyback announcement compressing 30Y yield -10bps to 5.18%
+- **VIX:** ~14–16 (2026 low zone; hit 14.2 on Aug 16) — well below 25 threshold; no VIX-triggered restrictions
+- **SPY:** $767.54 (prior close $769.09; intraday −0.20%)
+- **Today's catalysts:**
+  1. **Iran economic sanctions (Trump)** — WTI $84.45, Brent $91.79; energy supply-disruption bid
+  2. **Treasury bond buybacks** — 10/20/30-yr; 30Y yield −10bps to 5.18%; dollar at 3-month low; equity-friendly if sustained
+  3. **Philly Fed Business Outlook Survey (8:30 AM ET)** — secondary macro signal
+  4. **Weekly Jobless Claims (8:30 AM ET)** — labor market read
+  5. **WMT earnings (BMO)** — Consumer Staples bellwether; XLP +15% YTD
+  6. **DE earnings (BMO)** — Industrials proxy; XLI +20% YTD
+
+- **Sector momentum YTD 2026 (updated):**
+  - Leading: XLK (Technology) +33%, XLE (Energy) +21%, XLI (Industrials) +20%, XLB (Materials) +17%, XLP (Consumer Staples) +15%
+  - August MTD leader: XLE +1.76%
+  - Lagging: XLU, XLY, XLF
+
+### Trade Ideas Evaluated
+
+1. **XLE (Energy ETF) — Iran catalyst, SKIP**
+   - Catalyst: Iran sanctions → WTI $84.45 / Brent $91.79; Energy sector leading YTD (+21%)
+   - Signals: trend=recovering (MA50 $57.41 < MA200 $58.97 — fails confirmed uptrend gate); RSI 74.8 (overbought — "running hot, may need a breather"); 52w range 42.4%; ATR $1.18 (1.83%)
+   - Gate fail: (1) Trend = "recovering" — not confirmed uptrend per strategy requirement; (2) RSI 74.8 = overbought; poor entry timing
+   - **Decision: SKIP** — overbought condition overrides energy catalyst
+
+2. **XOM (ExxonMobil) — Energy / SKIP**
+   - Catalyst: Same Iran/oil thesis; XOM in strong_uptrend ✅
+   - Signals: trend=strong_uptrend ✅; RSI 72.1 (overbought ⚠️); 52w range 87.0%; last $167.48; 52w high $176.40
+   - R:R: Entry $167.48, stop −10% = $150.73 (risk $16.75). Target 52w high $176.40 = reward only $8.92. R:R = **0.53:1 — FAILS 2:1 gate**
+   - Gate fail: R:R 0.53:1 (need ≥2:1) AND RSI overbought (72.1)
+   - **Decision: SKIP** — dual gate failure
+
+3. **WMT (Consumer Staples) — BMO earnings / WATCH**
+   - Catalyst: BMO earnings today; XLP +15% YTD leading; consumer health barometer
+   - Gate status: Need confirmed beat + VWAP tape confirmation; no print results in hand at market-open time
+   - **Decision: WATCH** — reassess midday if beat confirmed with constructive tape
+
+4. **DE (Industrials) — BMO earnings / WATCH**
+   - Catalyst: BMO earnings today; XLI +20% YTD leading; prior massive beat on May 21
+   - Gate status: Need confirmed beat + VWAP retest; no print in hand
+   - **Decision: WATCH** — secondary to WMT; assess at open
+
+5. **NVDA (existing) — HOLD**
+   - Pre-earnings week (Aug 26 in 4 trading days): stock hold fine; NO new options (pre-earnings window)
+   - −3.15% unrealized well above −7% cut trigger ($210.05 vs current $218.76)
+   - Thesis: Blackwell GPU ramp, AI demand acceleration — intact
+
+### Scoreboard Inputs
+- Us intraday: +0.11% (equity $93,012.60 vs yesterday $92,912.17)
+- SPY intraday: −0.20% (SPY $767.54 vs prior close $769.09)
+- Us since launch (May 7): −6.99% vs SPY +4.92% (SPY May 7 anchor: $731.53)
+
+### Risk Factors
+- **NVDA earnings Aug 26 (4 trading days)**: largest risk event for the week; stock at −3.15% from entry heading into earnings; strong beat expected but "sell the news" pattern on last 3 of 4 reports
+- **Energy overbought (RSI 74.8–72.1)**: Iran catalyst real, but both XLE and XOM are running hot — forced entry into overbought assets violates discipline
+- **VIX at 2026 low (~14)**: complacency risk if macro deteriorates; low VIX also signals limited opportunity to add alpha from fear trades
+- **30Y yield 5.18%**: still historically elevated despite today's -10bps move; structural headwind for growth multiples
+
+### Decision
+**HOLD** — No new positions at market-open.
+- XLE: RSI 74.8 (overbought) + trend=recovering — SKIP
+- XOM: R:R 0.53:1 (fails 2:1 gate) + RSI 72.1 (overbought) — SKIP
+- WMT/DE: earnings catalysts today — await confirmed prints and tape confirmation; no pre-result entry
+- NVDA: HOLD — thesis intact, −7% cut not triggered, stop at $205.09 provides cushion through earnings
+- Options: No viable gate-clearing setups; NVDA options forbidden (pre-earnings); energy overbought eliminates XLE/XOM options; all options PASS
