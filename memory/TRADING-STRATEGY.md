@@ -44,6 +44,13 @@ Treat the account as two sleeves with separate rules.
    Materials per latest scan — refresh each pre-market)
 8. Exit a sector after 2 consecutive failed trades
 9. Patience > activity — conviction is the gate, not the calendar
+10. **ATR gate (added 2026-08-21):** Before any new stock entry, confirm
+    ATR% (14-day average) vs the planned stop distance:
+    - ATR% < 7%: OK to enter
+    - ATR% 7–10%: require written override note in RESEARCH-LOG explaining
+      why the elevated daily volatility is acceptable (e.g. smaller position size)
+    - ATR% > 10%: automatic skip — a 10% trailing stop is less than 1 normal
+      daily move; the position is structurally unsound
 
 ## Options Rules (the new part — read carefully)
 1. **10% max premium-at-risk per options trade.** Position size = total debit
