@@ -144,3 +144,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | MU | 18 (sold) | $1,013.35 | $932.44 (exit) | −7.79% | −$1,456 realized (−7.99%) | — |
 
 **Notes:** MU trailing stop auto-triggered at 10:10 AM ET: sold 18 shares at $932.44 (stop $932.52, 10% below HWM $1,036.13). Entry $1,013.35 → exit $932.44 = −$1,456 realized (−7.99%). MU fell from yesterday's close $1,011.23 through both the manual −7% cut trigger ($942.42) and the trailing stop in the same session — rapid semiconductor selloff on PPI beat (+0.7% vs +0.4% est, rates-higher narrative) with no MU-specific catalyst. NVDA held: −2.28% on day to $219.89, unrealized −$496 (−2.65%); thesis intact (Blackwell ramp), Aug 26 earnings in 8 days. SPY −0.68% today; we lagged by 1.27 pts (Us −1.95% vs SPY −0.68%). Since launch: Us −6.89% vs SPY +4.90%, behind by 11.79 pts. Trades today: 1 (MU trailing stop auto-sell). Trades this week (Mon Aug 17 – Tue Aug 18): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue). Portfolio: 80.4% cash, 1 position (NVDA 83 sh).
+
+---
+
+### Aug 21 — EOD Snapshot (Day 73, Friday)
+**Portfolio:** $92,696 | **Cash:** $74,855 (80.8%) | **Day P&L:** −$158 (−0.17%) | **Phase P&L:** −$7,304 (−7.30%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $214.95 | −0.88% | −$906 (−4.83%) | $205.09 GTC trail (HWM $227.88) |
+
+**Notes:** No trades today (Fri Aug 21). NVDA slipped −0.88% on below-normal volume (0.74× avg), while SPY gained +0.40% — we lagged by 0.57 pts. Phase P&L since launch (May 7): −$7,304 (−7.30%) vs SPY +4.66%; behind by 11.96 pts. Trades today: 0. Trades this week (Aug 17–21): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue). NVDA technical structure intact: above 50-day MA $207.56 and 200-day MA $195.28; trailing stop $205.09 (HWM $227.88, 10% trail) = 4.6% cushion from close; RSI 51.0 (healthy upward momentum). Earnings Aug 26 (5 days) — stock hold fine, no new options inside window. No EOD snapshots for Aug 19/20 (routine did not run); last_equity from Alpaca API ($92,853.24) provides Aug 20 close used as yesterday's baseline.
