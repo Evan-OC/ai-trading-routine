@@ -990,3 +990,81 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-21 — Pre-market Research (Day 72, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,903.04 (live) |
+| Cash | $74,854.69 (80.6%) |
+| Buying Power | $349,954.14 (4× paper margin) |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg entry |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $205.09, HWM $227.88 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Yesterday close equity: $92,853.24. Day change: +$49.80 (+0.054%).
+Phase P&L since launch (May 7, $100,000): −$7,097 (−7.10%).
+
+### Market Context
+- **VIX:** ~15.87 (−0.87% from prior close) — 2026 low range; calm; well below 25 threshold; no VIX-triggered restrictions. ([CNBC](https://www.cnbc.com/2026/08/17/stock-market-volatility-vix-wall-street.html))
+- **S&P 500:** +0.42% early trading; Dow +0.51%; Nasdaq +0.46%; Russell 2000 −1.34% (small caps lagging on rates). Bouncing from Thursday's sell-off (SPX −0.5% on hawkish FOMC minutes). ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-21-2026))
+- **10Y Treasury:** 4.71% — elevated; FOMC minutes this week showed some officials ready to hike again; hawkish overhang persists.
+- **WTI / Brent:** WTI bounced off long-term floor; Iran ceasefire NOT extended by Trump today → supply-disruption fears re-emerging. US refiners at ATH on wide crack spreads. ([Babypips WTI Aug 21](https://www.babypips.com/analysis/premium-strategy-wti-crude-oil-us-oil-2026-08-21))
+- **US Treasury:** Doubling of long-bond buybacks announced this week → pulling 30Y yields lower; supporting equities near-term.
+- **Earnings today:** ~18 reports (Friday); no marquee macro-relevant names identified. NVDA is the week's dominant event (Aug 26 AC).
+- **Economic calendar:** Light — late-August Friday; ~38 data releases typical; no CPI, PPI, FOMC, or NFP today.
+- **Sector momentum (mid-August 2026):** Leading — Energy (refiners at ATH), Semiconductors/Tech (NVDA-led, +18% from July lows), Communications; Lagging — Healthcare, Small Caps; Rate-sensitive names under pressure from hawkish Fed. ([S&P Global Sector Dashboard](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026))
+- **NVDA earnings: August 26, 2026 AC** (confirmed) — Q2 FY2027; consensus EPS $2.07–$2.08, revenue ~$93.6B (+~2× YoY). ([NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6927195), [Watcher.guru](https://watcher.guru/news/nvidia-earnings-report-due-on-aug-26-what-to-expect))
+
+### NVDA Position Review (existing)
+- **83 shares @ $225.86 avg entry** (bought Aug 17, 2026)
+- Current: $217.41 (−3.72% unrealized, −$697 paper loss)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 5.7% cushion below current
+- Manual −7% cut trigger: $210.05 — current $217.41 is **$7.36 above** cut trigger; no cut needed
+- trend: **strong_uptrend** (price > MA50 $207.61 > MA200 $195.29) ✅
+- RSI: 54.0 (bullish_momentum)
+- 52-week range: 73.6% — upper range; near 1-year high
+- ATR: $6.05 (2.78%) — normal daily moves
+- Today volume: 204,315 (market just opened); prior session: 3,014,027 vs 30d avg 4,335,391 = 0.70× (below-normal conviction yesterday)
+- **New catalyst today:** NVDA + Safe Superintelligence (SSI) long-term partnership announced — AI infrastructure demand intact. Market cap $5.27T. ([CNBC](https://www.cnbc.com/2026/08/17/nvidias-stock-has-started-to-come-alive-heres-3-reasons-why-it-can-continue-))
+- **5-day pre-earnings window:** Aug 18–Aug 26 → **NO NEW NVDA OPTIONS** (forbidden through Aug 26)
+- Action: **HOLD** — thesis intact, new catalyst, approaching earnings; stop placed correctly.
+
+### Trades This Week
+- Aug 17 (Mon): NVDA buy, MU buy (2 trades)
+- Aug 18 (Tue): MU trailing stop auto-sell (1 trade)
+- **Total this week: 3 trades**
+
+### Trade Ideas
+
+1. **Energy / Refiners — Iran ceasefire ended [WATCH, no entry today]**
+   - Catalyst: Trump did NOT extend Iran ceasefire → supply-disruption fears re-emerging; US refiners at ATH on wide crack spreads; Energy sector leading YTD
+   - Gate check: Sector = Energy ✅ (leading) | Catalyst ✅ | R:R: **UNVERIFIED** — prior research showed XOM at ~1:1 R:R at then-current prices; need live signals to confirm 2:1 threshold
+   - Issue: Energy names have already run; verifying R:R ≥ 2:1 required before any entry; live signals not pulled today
+   - Action: **WATCH** — do not enter without verified 2:1 R:R; Iran catalyst is live but energy has been running since May
+
+2. **NVDA options post-earnings [NOT YET — forbidden until Aug 27+]**
+   - Options gate: within 5-day pre-earnings window (Aug 18–26); FORBIDDEN per strategy rules
+   - Stock position already held; no add pre-earnings
+   - Action: **FORBIDDEN UNTIL AUG 27** — reassess options (LEAPS preferred) after IV normalizes post-Aug 26 print
+
+### Risk Factors
+- **NVDA earnings Aug 26 (2 trading days)** — binary event for largest position; sell-the-news risk elevated (97% beat priced in on prediction markets); options pricing ±8–13% move; hold stock, no new options
+- **FOMC minutes hawkish this week** — some Fed officials ready to hike; rate-hike probability rising; headwind for growth/tech multiples; 10Y at 4.71%
+- **NVDA unrealized loss −3.72%** — below entry; −7% cut at $210.05; trailing stop at $205.09; watch intraday; cut immediately if $210.05 breached
+- **Prior session: MU stopped out Aug 18** — two consecutive trades resulted in losses (MU −7.99%, NVDA −3.72% unrealized); strategy rule: watch for 2 failed trades in a sector (both XLK) → may need options sleeve pause if NVDA also fails
+- **Russell 2000 −1.34%** — small caps weak; market breadth narrow; be selective
+- **Energy R:R unverified** — cannot enter energy without confirming 2:1 R:R at current prices
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: hold, thesis intact (strong_uptrend, new SSI catalyst), stop correctly placed at $205.09
+- Energy: catalyst is live but R:R unverified at current prices; patience > activity; do not chase
+- NVDA options: FORBIDDEN (within 5-day pre-earnings window through Aug 26)
+- 3 trades this week already (NVDA buy, MU buy, MU stop-sell) — no additional buys today per workflow hard-check
+- VIX 15.87 → all rules normal; no restrictions triggered
+- **Priority for next session:** (1) NVDA earnings Aug 26 AC — assess post-print for LEAPS entry if IV normalizes; (2) Energy sector entry if XOM/CVX R:R ≥ 2:1 confirmed; (3) Monitor NVDA stop and −7% cut trigger closely Monday
