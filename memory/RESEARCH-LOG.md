@@ -990,3 +990,82 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-21 — Pre-market Research (Day 71, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,950.35 |
+| Cash | $74,854.69 (80.5%) |
+| Buying Power | $350,086.61 (4× paper margin) |
+| Long Market Value | $18,095.66 |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (83 shares @ $225.86 avg) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC ($205.09, HWM $227.88) |
+
+- **Intraday P&L:** +$97.11 (+0.10%) vs yesterday's close of $92,853.24 (NVDA up slightly pre-market)
+- **Phase P&L since launch (May 7, 2026):** −$7,049.65 (−7.05%)
+- **SPY since launch:** +4.25% ($731.50 May 7 → $762.62 Aug 20 close); we trail by **11.3 pts**
+- **SPY yesterday (Aug 20):** −0.84% ($769.09 → $762.62); **SPY futures today Aug 21:** +0.25–0.30% (partial rebound)
+
+### NVDA Position Detail
+- 83 shares @ $225.86 avg | Current ~$218.02 | Unrealized −$650.72 (−3.47%)
+- Trailing stop GTC: **$205.09** (HWM $227.88, 10% trail) — 6.0% cushion below current price
+- **CRITICAL:** NVDA Q2 FY27 earnings = **August 26, 2026 (Wednesday, 2 trading days away)**
+- Inside 5-trading-day pre-earnings window → **NO NEW NVDA OPTIONS**
+- Signals: trend=strong_uptrend | RSI 53.4 (bullish_momentum) | 52w range 72.9% (mid-range) | ATR $6.38 (2.94%) | prior session volume 3,014,027 vs 30d avg 4,335,391 = **0.70× below normal**
+
+### Market Context
+- **WTI / Brent:** WTI $86.16 (+2.09%), Brent $93.01 (+1.52%) — rising on Iran sanctions fears; US Treasury preparing sweeping new economic sanctions against Iranian oil. Sources: [Fortune](https://fortune.com/article/price-of-oil-08-20-2026/), [TradingEconomics](https://tradingeconomics.com/commodity/crude-oil)
+- **S&P 500 futures:** +0.25% premarket — partial rebound after Thursday's sharp selloff (Treasury yields + oil spike + WMT earnings reaction). Sources: [ts2.tech](https://ts2.tech/en/stock-market-today-08-21-2026/), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-21-2026)
+- **VIX:** 15.81 — near 2026 low; calm despite elevated yields; no VIX-triggered restrictions. Source: [CNBC](https://www.cnbc.com/2026/08/17/stock-market-volatility-vix-wall-street.html)
+- **10Y Treasury:** 4.71% (30Y: 5.25%) — structural headwind; elevated AI-company debt issuance + federal deficit spending pushing yields higher. Source: [Federal Reserve H.15](https://www.federalreserve.gov/releases/h15/)
+- **Today's releases (Aug 21):** Existing Home Sales July (10 AM ET), Conference Board Leading Index (10 AM ET) — light day; no CPI, PPI, or FOMC
+- **Earnings before open today:** No major macro-relevant names; major prints were all Aug 20 (WMT, DE, BABA)
+- **Key Aug 20 earnings context:**
+  - **WMT** beat Q2 (EPS $0.81 vs $0.74, Rev $187.9B vs $186.75B) but fell **−8.9%** — market punishing tariff-related beat quality concerns and price investment costs. [Investing.com](https://www.investing.com/news/transcripts/earnings-call-transcript-walmart-beats-q2-2026-forecasts-shares-sink-89-93CH-4870025)
+  - **DE** raised FY2026 net-income forecast; XLI leading sector (+11.9% YTD); huge volume 3.68× avg. Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-20/stock-market-today-dow-s-p-live-updates)
+- **Sector momentum YTD 2026:** Energy (XLE) +22.3% ▶ Staples (XLP) +16.0% ▶ Materials (XLB) +15.7% ▶ Industrials (XLI) +11.9% | Lagging: XLK −3.8% YTD (from July +33% peak; sharp August rotation), XLF −5.7%, XLY −4.6%. Source: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Trade Ideas
+
+1. **DE (Deere & Co) — Industrials / Post-guidance-raise entry [#1 — CONDITIONAL]**
+   - Catalyst: Raised FY2026 net-income forecast (reported BMO Aug 20); XLI = leading sector (+11.9% YTD); strong_uptrend confirmed; massive volume 3.68× (221,977 vs 60,252 avg) = strong conviction post-print
+   - Signals: trend=strong_uptrend | RSI 55.2 (bullish_momentum) | 52w range 77.9% (near 1yr high) | ATR $17.75 (2.86%)
+   - Entry: ~$620–630 on VWAP hold at/after open; do NOT chase a gap spike above $640
+   - Stop: 10% trailing GTC (~$558–567); manual cut at −7% = ~$577–585 (effectively R floor)
+   - Target: $740+ (+19–20% from $620 entry); analyst consensus PTs support $720–760 range
+   - R:R: ~2.5:1 using −7% effective stop (risk ~$43 / reward ~$120)
+   - Gate: Catalyst ✓ | Sector = XLI ✓ (leading) | Trend ✓ | Volume conviction ✓ | Earnings passed Aug 20 ✓ (next ~Nov 2026, well outside 5-day window) | R:R ✓ | Stop ✓
+   - **Next earnings: ~November 2026 (estimate)**
+   - Position size: ≤20% portfolio → ≤$18,590 → ≤29 shares at $640
+
+2. **NVDA (current hold) — Maintain through earnings [#2 — HOLD]**
+   - Catalyst: Blackwell GPU ramp confirmed; $5.4T market cap; +18% since July 29 bottom; earnings Aug 26 = binary event
+   - Stock position: HOLD per thesis. No new adds. No new options (inside 5-day window). Let trailing stop at $205.09 manage earnings risk.
+   - Risk: Historical "sell the news" pattern (stock fell after May 2026 monster beat). A −6% move from current ~$218 = ~$205, which is exactly at the trailing stop — stop is live protection.
+   - **Next earnings: August 26, 2026 (Q2 FY27)** — 2 trading days away. Sources: [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6927195)
+
+3. **Energy sector (XLE/XOM/CVX) — WATCH ONLY [#3]**
+   - Catalyst: WTI $86 (+2.09%) driven by Iran sanctions fears (Iran peace deal collapsed; Treasury preparing new sanctions round); Energy YTD leading (+22.3%)
+   - Gate concern: R:R unverified at current prices; prior failed trades in energy (NVDA/MU pattern); need XLE trend confirmation with volume before entry
+   - Action: WATCH. Do not enter without XLE strong_uptrend confirmation + 2:1 R:R + VWAP hold. No entry today absent full confirmation.
+
+### Risk Factors
+1. **NVDA earnings Aug 26 (2 trading days):** Sell-the-news risk is high; stock fell after last quarter's beat (May 20). Trailing stop at $205.09 = ~6% below current; if stock gaps down −8%+ on earnings, stop may slip below $205. Max additional loss from current ~$218: ~$1,080 (13 shares × $83 gap risk) — tolerable.
+2. **Treasury yields elevated (4.71% 10Y, 5.25% 30Y):** Structural multiple compression for high-PE names including NVDA. Fed minutes confirmed hawkish lean. Rate-cut hopes minimal.
+3. **WMT −8.9% despite Q2 beat:** Market penalizing "low-quality" earnings beats with guidance concerns. Consumer strain narrative; tariff cost pass-through hurting margins. Negative signal for XLP sector.
+4. **Oil $86 + Iran sanctions risk:** Could spike further → pressure on consumer spending, input costs, and margins across sectors. Energy tailwind but macro cost headwind.
+5. **VIX at 2026 low (15.81):** Complacency risk; any geopolitical or macro shock amplified in low-vol environment. Gold +3% and BTC +13% in past 2 days = diversification flows beginning.
+6. **Debt/Treasury dynamics:** US Treasury doubling long-term debt buybacks ($2B → $4B+) to contain yields — may provide temporary yield relief but signals fiscal stress.
+
+### Decision
+**CONDITIONAL TRADE** — Enter DE if VWAP holds at open; maintain NVDA with trailing stop; all others WATCH.
+
+- **DE:** Enter ≤29 shares (~$18,000, ≤20% portfolio) if holds VWAP above $620 at 9:30 AM on confirmed volume; place 10% trailing stop GTC immediately on fill; document in TRADE-LOG before order
+- **NVDA:** Hold. No new adds. No options. Trailing stop at $205.09 manages earnings risk.
+- **Energy:** Watch only — no entry without full sector gate confirmation
+- **Default:** Patience > activity; earnings binary on Aug 26 (NVDA) keeps overall risk posture conservative today
