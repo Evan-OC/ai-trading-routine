@@ -990,3 +990,64 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-24 — Pre-market Research (Day 72, Monday)
+
+### Account
+- Equity: $92,522.90 | Cash: $74,854.69 (80.9%) | Buying Power: $348,889.75
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg entry, current $212.85, unrealized −$1,079.83 (−5.76%)
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $205.09 (HWM $227.88, confirmed active)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: ~$85.65/−1.62%; ~$93.09/−1.38% — Iran sanctions news (Treasury Sec. Bessent unveiling new sanctions today); oil pulling back. Sources: [Fortune](https://fortune.com/article/price-of-oil-08-24-2026/), [CNBC](https://www.cnbc.com/2026/08/24/oil-price-today-wti-brent-us-sanctions-iran.html)
+- S&P 500 futures: ES −0.19%; Nasdaq-100 −0.60% — tech drag. Sources: [Upstox](https://upstox.com/news/market-news/us-stocks/us-markets-today-dow-s-and-p-500-futures-indicate-flat-open-while-nasdaq-futures-trade-lower-tech-stocks-in-focus/article-199147/)
+- VIX: ~15.81 — near 2026 lows; well below 25 threshold; no strategy overrides triggered. Sources: [CNBC](https://www.cnbc.com/2026/08/17/stock-market-volatility-vix-wall-street.html)
+- Today's catalysts:
+  1. Iran sanctions (Treasury): Sweeping new measures from Sec. Bessent — oil and geopolitical wildcard
+  2. US-Canada trade: Talks collapsed Friday; fresh tariffs triggered — mild risk-off
+  3. Jackson Hole week: Fed Chair Warsh speaks Friday; hawkish risk in focus
+  4. NVDA Q2 FY2027 earnings **Aug 26 AH** — week's dominant single-stock event
+- Earnings before open: No major names today (~15 reports, no macro-relevant BMO)
+- Economic calendar: Light — Chicago Fed (7:30 AM), 3-month T-bill auction (10:30 AM); no Tier-1 data. Heavy Wed: GDP 2nd estimate + PCE July + NVDA earnings AC.
+- Sector momentum YTD: Leading — Energy (+41.7% 12-mo), Materials (+22%), Healthcare (+21%), Industrials | Lagging — Technology (XLK, +7.3% YTD), Communications, Discretionary, Financials. Sources: [S&P Global](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [Algo Lab](https://algolabhk.com/en/blogs/august-sector-focus)
+
+### NVDA Position Review (⚠️ HIGH ALERT)
+- 83 shares @ $225.86 entry (bought Aug 17, 2026)
+- Current: $212.85 (−5.76% from entry; unrealized −$1,079.83)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — confirmed active
+- Manual −7% cut trigger: $210.05 — current is only **$2.80 above cut level**
+- Nasdaq futures −0.60% premarket → NVDA could open near $211–212; cut trigger at $210.05 is within reach
+- Signals: trend=strong_uptrend | RSI 49.4 (neutral) | MA50 $207.72 | MA200 $195.35 | ATR $5.95 (2.79%)
+- NVDA earnings: **Aug 26, 2026 AH** — 2 trading days away (consensus: ~$91.9B rev, ~$2.08 EPS; +~96% YoY)
+- Today is within the 5-day pre-earnings window → **NO OPTIONS on NVDA** (stock hold fine)
+- Action: HOLD, monitor at open. If NVDA breaks $210.05 intraday, cut manually per −7% rule.
+- Next earnings: **Aug 26, 2026** (2 trading days)
+
+### Trade Ideas
+1. **No new positions today** — reasoning:
+   - XLK (Technology) still LAGGING sector (+7.3% YTD) — any new tech trade fails sector gate
+   - Energy: WTI −1.6% today on Iran sanctions news; thesis uncertain
+   - Materials/Industrials/Healthcare: No specific named catalyst with a verified 2:1 R:R entry today
+   - Jackson Hole (Warsh speech Friday) = hold dry powder; don't deploy ahead of macro catalyst
+   - Nasdaq futures −0.60% = poor environment to initiate new positions
+
+### Risk Factors
+1. **NVDA approaching −7% cut** — $210.05 trigger is $2.80 below current; Nasdaq premarket −0.60% adds downside pressure
+2. **NVDA earnings binary (Aug 26 AH)** — consensus $91.9B rev / $2.08 EPS; whisper numbers likely above consensus; sell-the-news pattern (fell 3 of last 4 reports despite beats)
+3. **XLK sector still lagging** — no new tech positions qualify; NVDA hold is grandfathered
+4. **Jackson Hole Friday** — Warsh hawkish risk; don't overcommit capital into his speech
+5. **Iran sanctions** — new measures from Bessent today; oil and geopolitical wildcard
+6. **US-Canada trade tensions** — tariff escalation adds risk-off pressure to open
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.81: all rules active, no restrictions.
+- NVDA: HOLD existing position. Manual cut at $210.05 if breached intraday. Trailing stop at $205.09 is backup.
+- No new entries: no qualifying setup meets sector gate + 2:1 R:R + named catalyst in leading sector.
+- Options: None — NVDA within 5-day pre-earnings window; no other gate-clearing setup.
+- Cash 80.9% = correct positioning ahead of NVDA earnings binary and Warsh speech.
+- Next earnings note for NVDA: Aug 26, 2026 AH.
