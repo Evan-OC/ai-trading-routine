@@ -144,3 +144,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | MU | 18 (sold) | $1,013.35 | $932.44 (exit) | −7.79% | −$1,456 realized (−7.99%) | — |
 
 **Notes:** MU trailing stop auto-triggered at 10:10 AM ET: sold 18 shares at $932.44 (stop $932.52, 10% below HWM $1,036.13). Entry $1,013.35 → exit $932.44 = −$1,456 realized (−7.99%). MU fell from yesterday's close $1,011.23 through both the manual −7% cut trigger ($942.42) and the trailing stop in the same session — rapid semiconductor selloff on PPI beat (+0.7% vs +0.4% est, rates-higher narrative) with no MU-specific catalyst. NVDA held: −2.28% on day to $219.89, unrealized −$496 (−2.65%); thesis intact (Blackwell ramp), Aug 26 earnings in 8 days. SPY −0.68% today; we lagged by 1.27 pts (Us −1.95% vs SPY −0.68%). Since launch: Us −6.89% vs SPY +4.90%, behind by 11.79 pts. Trades today: 1 (MU trailing stop auto-sell). Trades this week (Mon Aug 17 – Tue Aug 18): 3 (NVDA buy Mon, MU buy Mon, MU sell Tue). Portfolio: 80.4% cash, 1 position (NVDA 83 sh).
+
+---
+
+### Aug 24 — EOD Snapshot (Day 74, Monday)
+**Portfolio:** $92,152 | **Cash:** $74,855 (81.2%) | **Day P&L:** −$525 (−0.57%) | **Phase P&L:** −$7,848 (−7.85%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $208.40 | −2.94% | −$1,449 (−7.73%) ⚠️ | $205.09 GTC trail (HWM $227.88) |
+
+**Notes:** No trades today (Mon Aug 24, Day 74). NVDA closed at $208.40, now −7.73% from entry $225.86 — past the −7% manual cut threshold ($210.05). Trailing stop intact at $205.09 (HWM $227.88, 10% trail), only $3.31 / 1.59% cushion below current price. Broad semiconductor selloff dragged NVDA lower (Micron −5.8%, AMD −3%+, Broadcom −2%+ on the day). NVDA barely holding above its 50-day MA ($207.63) — trend technically still intact but razor thin. NVDA earnings Aug 26 (2 trading days) — holding a loss position into earnings is high risk. SPY −0.28% today ($765.64→$763.46); we lagged by 0.29 pts (Us −0.57% vs SPY −0.28%). Since launch (May 7): Us −7.85% vs SPY +4.37%, behind by 12.22 pts. Trades today: 0. Trades this week (Mon Aug 24): 0. **Note:** EOD snapshots for Aug 19–21 (Days 71–73) not committed — routine failed to push those days. Portfolio: 81.2% cash, 1 position (NVDA 83 sh). ⚠️ Action required at tomorrow's open: cut NVDA at market per −7% rule, or allow trailing stop at $205.09 to act as the hard floor — do not hold through earnings from a loss position without a clear plan.
