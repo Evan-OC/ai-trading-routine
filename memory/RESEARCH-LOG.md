@@ -990,3 +990,28 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-24 — Midday Scan (no pre-market entry)
+
+### Account (midday)
+- Equity: $92,309.59 | Cash: $74,854.69 (81.1%) | Long MV: $17,454.90
+- Intraday P&L: −$366.86 (−0.40%) vs yesterday close $92,676.45
+
+### NVDA Thesis Check (CRITICAL — approaching -7% cut level)
+- NVDA: 83 sh @ $225.86 avg | Current $210.28 | Unrealized −6.89% (−$1,291.48)
+- Manual -7% cut trigger: $210.05 — current price is only $0.23 above trigger
+- Trailing stop: GTC @ $205.09 (HWM $227.88, 10% trail) — 2.48% cushion from current price
+- Signals: trend=strong_uptrend | RSI 46.3 (neutral) | volume_ratio 0.41 (very light)
+- NVDA earnings: Wednesday Aug 26 (2 days) — stock hold permitted per strategy
+- News check (WebSearch Aug 24): NO negative catalyst. Motley Fool — "NVDA Demand Fuels AI Chip Optimism" (hyperscalers raising AI infra budgets, Nvidia chips default choice). Price hike reports (+15% on AI servers) indicate Nvidia pricing power intact. Broad market headwind: Jackson Hole Fed symposium this week → rate uncertainty → growth/tech sector pressure.
+- **Thesis verdict: INTACT.** Decline is macro-driven (Jackson Hole + pre-earnings positioning), not NVDA-specific. No cut triggered.
+
+### Action Taken
+None. NVDA at −6.89%, threshold is −7.0%. Trailing stop ($205.09) provides downside protection through earnings.
+
+### Risk Going Forward
+- NVDA earnings Wednesday Aug 26: could gap +/− significantly; stop at $205.09 (−2.48% from $210.28) will trigger if earnings disappoint and stock gaps down.
+- Jackson Hole (this week): Fed commentary could accelerate growth-stock rotation.
+- If NVDA trades below $210.05 at any point, manual -7% cut rule triggers — cut immediately per strategy.
