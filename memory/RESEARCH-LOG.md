@@ -990,3 +990,58 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-24 — Pre-Market Research (Day 76, Monday)
+
+### Account
+- Equity: $92,639.10 | Cash: $74,854.69 (80.9%) | Buying Power: $349,215.11
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.2% of equity)
+- Open orders: 1 trailing stop GTC — NVDA $205.09 (HWM $227.88, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Pre-market NVDA price: $214.27 (positions endpoint); signals: $214.74
+
+### Market Context
+- WTI/Brent: Live data unavailable via proxy; prior context ~$85 range. Iran sanctions (Trump admin expected to detail new measures today) keeping supply uncertainty elevated. [Wikipedia Oil Chronology](https://en.wikipedia.org/wiki/2026%E2%80%932028_world_oil_market_chronology)
+- S&P 500 futures: Mixed/slightly lower; ~45% chance of higher open per prediction markets. Headwinds: Iran sanctions, US-Canada tariff breakdown, 10-yr Treasury near 4.74%. [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-august-24-dow-sp-500-nasdaq-080306047.html) [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/08/61374474/stock-market-will-sp-500-open-up-or-down-today-22)
+- VIX: ~15.13 (range 15.08–15.88) — calm; no strategy overrides. [Investing.com](https://www.investing.com/indices/volatility-s-p-500)
+- Today's releases: No major US data scheduled (quiet Monday)
+- Big week: Nvidia Q2 FY27 earnings Wed Aug 26 AMC; GDP preliminary + July PCE Wed Aug 26; Jackson Hole Fed Symposium Aug 27-29 (Fed Chair Warsh keynote); NFP annual revision Fri Aug 29. [Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-calendar---24th-28th-august-2026) [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- Earnings before open today: No major reporters (~38 small-caps total today) [EarningsWhispers](https://www.earningswhispers.com/calendar)
+- Sector momentum YTD 2026: Energy +22.3% ▶ Staples +16.0% ▶ Materials +15.7% ▶ Industrials +11.9% | Lagging: Tech (XLK) −3.8%
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Pre-market: $214.27 | Unrealized P&L: −$961.97 (−5.13%)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 4.3% cushion below pre-market price
+- Manual −7% cut trigger: $210.05 — current $214.27 is only $4.22 above cut trigger (2.0% cushion ⚠️)
+- Signals: trend=strong_uptrend | RSI 51.0 (bullish_momentum) | 52w range 69.9% (mid range) | ATR $6.22 (2.90%)
+- Next earnings: **August 26, 2026 (2 days)** ⚠️ — stock hold fine per rules; NO new options (within 5-day pre-earnings window)
+- Thesis: Blackwell GPU platform ramp; ~$1T in orders for 2026-2027; Q2 FY27 earnings Wednesday. YTD +21% but underperforming PHLX Semis (+63%) — some skepticism priced in. [Yahoo Finance](https://finance.yahoo.com/markets/article/nvidia-earnings-and-jackson-hole-what-to-watch-this-week-100000082.html) [Motley Fool](https://www.fool.com/investing/2026/08/21/prediction-nvidia-stock-will-go-parabolic-after-aug-26-here-are-2-3-trillion-reasons-why/)
+- Action: HOLD. If NVDA breaks $210.05 intraday, cut immediately per −7% rule.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)** — see position review above; high alert on cut trigger proximity
+2. **Energy (XOM, CVX, XLE) — WATCH, no entry today**
+   - Catalyst: Iran sanctions (new Trump admin measures today) → WTI supply disruption risk. Energy sector leading YTD (+22.3%)
+   - Gate check: sector ✅, trend likely ✅ (prior Aug 12 scan: XOM strong_uptrend), catalyst ✅ (Iran), R:R ❌ unverified today (signals not pulled)
+   - Decision: WATCH. Too much event risk (Nvidia earnings + Jackson Hole + PCE all start Wednesday) to deploy capital today. If XOM pulls back to $148-150 at midday and signals confirm 2:1 R:R, revisit then.
+3. **No options this week** — NVDA earnings block (within 5 days); Jackson Hole/PCE macro uncertainty; VIX permissible but event risk too elevated
+
+### Risk Factors
+1. NVDA approaching −7% manual cut level: only $4.22 / 2.0% cushion at current price; ATR $6.22 = one normal day's swing could breach it
+2. NVDA earnings Aug 26 (2 days): large post-earnings move expected in either direction
+3. Jackson Hole (Aug 27-29): Fed Chair Warsh keynote; yields at 4.74%; rate-surprise risk
+4. GDP + PCE Wednesday: simultaneous with NVDA earnings — double macro event risk Wednesday
+5. Geopolitical: Iran sanctions + US-Canada tariff breakdown → broad risk-off at open
+6. NVDA YTD underperformance vs semis (+21% vs PHLX +63%) — suggests market skepticism
+
+### Decision
+**HOLD** — No new trades today.
+- VIX 15.13: all rules active, no restrictions
+- NVDA: hold but HIGH ALERT — manual cut at $210.05; watch at open
+- No new entries: NVDA earnings block on options; energy needs R:R check; Jackson Hole/PCE uncertainty argues for patience
+- NVDA next earnings: **August 26, 2026** (confirmed via WallStreetZen / TipRanks)
