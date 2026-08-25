@@ -990,3 +990,56 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-25 — Pre-Market Research (Day 75, Monday)
+
+### Account
+- Equity: $92,376 | Cash: $74,855 (81.0%) | Buying Power: $348,478
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($17,521 market value, 19.0% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $205.09 (HWM $227.88, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Pre-market price: NVDA $211.10 (+1.26% vs Aug 24 close $208.48)
+
+### Market Context
+- WTI: ~$85.36/bbl; Brent: ~$92.10/bbl — oil declining on Trump admin Iran sanctions expansion (reduced supply-disruption risk). Sources: [CNBC](https://www.cnbc.com/2026/08/24/oil-price-today-wti-brent-us-sanctions-iran.html), [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/)
+- S&P 500 futures: +0.12–0.20% (ES=F); Nasdaq-100 futures: +0.70% — risk-on recovery. Prediction market: 68% chance of higher open. Sources: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-25-2026), [Benzinga](https://www.benzinga.com/markets/equities/26/08/61401802/stock-market-today-dow-jones-sp-500-futures-advance-as-scott-bessent-expands-sanctions-on-iran)
+- VIX: 15.85 (+4.76% on the day) — below 20, no strategy overrides triggered. Source: [Rio Times](https://www.riotimesonline.com/global-economy-briefing-august-25-2026/)
+- Today's key events: (1) Jackson Hole Fed Symposium — new Fed Chair Kevin Warsh's first major speech; macro wildcard all day. (2) NVDA Q2 FY27 earnings tomorrow after close (Aug 26) — dominant sector focus. No major data prints scheduled today. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-august-25-dow-sp-500-nasdaq-080527092.html), [Fed Calendar](https://www.federalreserve.gov/newsevents/calendar.htm)
+- Earnings before open today: ~5 reports per EarningsWhispers; no major market-movers identified. Source: [EarningsWhispers](https://www.earningswhispers.com/calendar/20260825/1)
+- Sector momentum YTD (as of early Aug 2026): Tech +7.3% ▶ Materials +6.1% ▶ Industrials +3.3% ▶ Discretionary +2.8% | Lagging: Energy −3.3%, Utilities −1.4%, Real Estate −0.5%. Sources: [S&P DIJI Dashboard](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+- New U.S. trade measures on Canada also in play (Treasury Sec. Bessent). Source: [Benzinga](https://www.benzinga.com/markets/equities/26/08/61401802/stock-market-today-dow-jones-sp-500-futures-advance-as-scott-bessent-expands-sanctions-on-iran)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg (bought Aug 17, 2026)**
+- Pre-market: $211.10 (+1.26% vs Aug 24 close $208.48)
+- Unrealized P&L: −$1,225.07 (−6.54% from entry $225.86)
+- ⚠️ CRITICAL: Only $1.05 above the -7% manual cut trigger ($210.05). ATR $6.35 means a normal intraday swing could breach it.
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 2.84% cushion below pre-market
+- Signals: trend=strong_uptrend (price $211 > MA50 $207.63 > MA200 $195.33) | RSI 44.7 (neutral, slight downward bias) | 52w range 61.3% (mid range, $164–$236) | ATR $6.35 (3.05%)
+- Prior session volume: 3.33M vs 30d avg 4.17M (0.80× — about normal)
+- Next earnings: **Aug 26, 2026 after close (TOMORROW)** — stock hold fine per rules; NO new options (within 5-day pre-earnings window)
+- News: Q2 FY27 consensus $92.07B revenue (~95% YoY); guided $91B ±2%. Strong historical beat pattern. Hyperscaler AI capex anxiety weighing pre-earnings. Sources: [Motley Fool](https://www.fool.com/investing/2026/08/24/will-nvidia-stock-soar-after-aug-26-here-s-what-history-shows/), [TipRanks](https://www.tipranks.com/news/nvidia-nvda-is-about-to-report-its-q2-earnings-tomorrow-here-is-what-to-expect)
+- Action: HOLD. Do NOT cut unless price hits $210.05 intraday. Thesis intact (Blackwell ramp, AI infra). Trailing stop $205.09 provides backstop through binary event.
+
+### Trade Ideas
+1. **NVDA — HOLD** (existing position). Hard cut line: $210.05 intraday. Watch for Jackson Hole volatility.
+2. **No new entries today** — Jackson Hole (new Fed Chair Warsh's first speech = unknown macro signal) + NVDA earnings tomorrow after close = two binary events. Hold 81% cash as dry powder.
+3. **Post-earnings watchlist (review tomorrow, Aug 26 after close)**: If NVDA beats + strong guide → trail stop up to lock in recovery. If miss → trailing stop $205.09 is backstop; re-evaluate cash deployment after clarity.
+
+### Risk Factors
+1. **NVDA near -7% cut line**: $1.05 cushion ($211.10 current vs $210.05 cut). ATR $6.35 = one normal day's move can breach. Required action if breached: manual sell.
+2. **Jackson Hole speech**: New Fed Chair Kevin Warsh's first policy signal. Hawkish surprise = market selloff; dovish = rally. Completely unknown stance.
+3. **NVDA earnings (Aug 26 after close)**: Binary event. Down 6.5% on the position. Stock hold permitted per rules; trailing stop is backstop.
+4. **VIX rising**: 15.85 (+4.76%). Below 20 — no overrides. But direction is cautionary.
+5. **Canada trade measures**: New Bessent trade actions; could weigh on sentiment if broad.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.85: below 20, all rules active.
+- NVDA: hold, thesis intact; hard cut at $210.05; trailing stop $205.09 is backstop.
+- Cash 81%: hold dry powder. Two binary events today/tomorrow (Jackson Hole + NVDA earnings) — deploy after clarity.
+- Patience > activity: no conviction entry meets full gate under current uncertainty.
