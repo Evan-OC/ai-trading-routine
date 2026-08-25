@@ -990,3 +990,61 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-25 — Pre-market Research (inline, market-open session)
+
+### Account
+- Equity: $92,428.28 | Cash: $74,854.69 (81.1%)
+- Buying power: $348,624.81 (4× paper margin)
+- Daytrade count: 0 (PDT does not apply; equity >$25k)
+- Open positions: 1 (NVDA 83 shares)
+- Open orders: 1 (NVDA trailing stop GTC $205.09, HWM $227.88)
+
+### Market Context
+- VIX: ~15.85 (+4.76% intraday) — below 25 threshold; options permitted; stock stops stay at 10%
+- S&P 500: +0.41% at open; SPY $766.55 (+0.40% vs yesterday $763.46); constructive tape
+- SPY since launch (May 7, $731.53): +4.79%
+- Us since launch: −7.57% ($92,428 vs $100,000 start)
+- Jackson Hole symposium Aug 27–29: Fed Chair Warsh's first JH — headline rate-path risk Friday
+- Iran sanctions escalating (safe-haven bid; gold +1% to $4,662/oz)
+- NVDA earnings: **CONFIRMED Aug 26 after close** — binary event tomorrow; consensus ~$91–95B revenue (+96% YoY), EPS ~$2.09; bar is high
+
+### Position Review — NVDA (HOLD)
+- Entry: $225.86 | Current: $211.715 | Unrealized: −$1,174 (−6.26%)
+- −7% manual cut trigger: $210.05 — current is $1.67 / 0.74% above cut level ⚠️
+- Trailing stop: $205.09 GTC (HWM $227.88, 10% trail) = 3.12% cushion below current
+- Trend: strong_uptrend (price $211.72 above 50-day MA $207.76, above 200-day MA $195.41) ✓
+- RSI: 48.2 (neutral, slight downward bias)
+- Next earnings: **Aug 26 after close (TOMORROW)** — strategy allows stock hold; no new options
+- Earnings risk: stock priced for ~$91–95B quarter; a guide miss or Blackwell supply concern = gap-down risk; trailing stop at $205.09 provides backstop
+
+### Trade Ideas Evaluated
+1. **GEV (GE Vernova, Industrials XLI) — PASS**
+   - Catalyst: AI power infrastructure + grid modernization contracts
+   - Signals: trend=pullback_in_uptrend (price $955.75 below 50-day MA $1,036.02, above 200-day $872.00); RSI 41.7 (neutral); ATR $45.83 (4.79%)
+   - Gate: Sector ✓ (Industrials leading) | Catalyst ✓ | Trend ✗ (below 50-day MA, momentum weakened) | R:R: $955 → target $1,193 (52w high) = $238 up / $95.50 risk = 2.49:1 ✓
+   - Fail reason: Trend gate weakened (pullback_in_uptrend = momentum not confirmed); strategy calls for "trend + momentum names"
+   - Action: PASS — revisit if price recovers above 50-day MA $1,036
+
+2. **VLO (Valero, Energy XLE) — PASS**
+   - Catalyst: Iran sanctions tightening → refining margin support + crude supply disruption premium
+   - Signals: trend=strong_uptrend ✓; RSI 66.6 (bullish_momentum); 52w range 96% (near year high, $352.82 high)
+   - Gate: Sector ✓ | Catalyst ✓ | Trend ✓ | R:R ✗ — at 96% of 52-week high ($344 → $352.82 high = only $8.82 upside vs $34.40 risk = 0.26:1); need 20%+ breakout to prior ATH for 2:1 R:R
+   - Also: bid-ask spread very wide at open (~11%); low conviction
+   - Action: PASS — R:R fails 2:1 gate at near-year-high entry
+
+### Risk Factors
+- NVDA at −6.26%, within 0.74% of mandatory −7% manual cut level; earnings binary event tomorrow
+- NVDA stop ($205.09) is 3.12% below current — any sharp selloff could trigger stop and gap through it on earnings day
+- Jackson Hole (Aug 27–29): Warsh hawkish surprise = risk-off Friday
+- VIX rising intraday (4.76%): geopolitical bid building; monitor for approach to 25 threshold
+
+### Decision
+**HOLD — No new positions.**
+- NVDA: at −6.26%, not yet at −7% mandatory cut; trailing stop at $205.09 protects; thesis (Blackwell ramp, AI infrastructure) intact; hold per strategy rules
+- GEV: trend gate fails (below 50-day MA)
+- VLO: R:R fails 2:1 gate at 52-week high
+- No options trades: NVDA within 5-day pre-earnings window (Aug 26 earnings); no other options-qualifying setup
+- Next action: monitor NVDA intraday; manual cut if price hits $210.05; reassess post-earnings Aug 27 AM
