@@ -990,3 +990,78 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-26 — Pre-market Research (Day 76, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $92,510.45 |
+| Cash | $74,854.69 (80.9%) |
+| Buying Power | $348,854.89 (4× paper margin) |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg, current $212.72, unrealized −$1,091 (−5.82%) |
+| Open Orders | 1 — NVDA trailing stop GTC $205.09 (HWM $227.88, 10% trail) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Intraday P&L: −$27.39 (−0.03%) vs yesterday close $92,537.84.
+Phase P&L since launch (May 7, 2026): −$7,489.55 (−7.49%) vs SPY +4.68% (launch $731.53 → last close $765.79). Behind by 12.17 pts.
+
+### Market Context
+- **WTI:** ~$80.78/bbl (−1.92%); **Brent:** ~$89.50/bbl (−3.0%) — easing US-Iran tensions reducing fear premium; US sanctions less aggressive than feared. Sources: [CNBC](https://www.cnbc.com/2026/08/24/oil-price-today-wti-brent-us-sanctions-iran.html), [Fortune](https://fortune.com/article/price-of-oil-08-24-2026/)
+- **S&P 500 futures:** Flat (~7,683); wait-and-see mode ahead of 8:30am PCE data + NVDA earnings AH. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-august-26-dow-sp-500-nasdaq-081834782.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-25/asian-stocks-set-to-gain-as-oil-extends-declines-markets-wrap)
+- **VIX:** ~14.60 (−4.45%) — calm, well below 25 threshold; no strategy overrides. Sources: [Rio Times](https://www.riotimesonline.com/global-economy-briefing-august-26-2026/)
+- **Today's catalysts:** (1) Core PCE July 8:30am ET — consensus +3.3% YoY, primary macro event; (2) GDP Q2 second estimate 8:30am ET; (3) Durable Goods July preliminary 8:30am ET; (4) Personal Income/Spending July 8:30am ET; (5) **NVDA Q2 FY27 earnings AH ~4:20pm ET** — dominant event; consensus $92.2B rev (+97.4% YoY), EPS $2.09; (6) CRM, CRWD, HPQ, SNPS, OKTA also report AH; (7) Fed Chair Warsh at Jackson Hole Friday. Sources: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-26-2026), [CNBC](https://www.cnbc.com/2026/08/21/stock-market-next-week-outlook-for-aug-24-28-2026.html)
+- **Earnings before open:** No major names; no BMO macro-relevant prints. Sources: [EarningsWhispers](https://www.earningswhispers.com/calendar)
+- **Economic calendar:** Core PCE + GDP Q2 (2nd est.) + Durable Goods + Personal Income/Spending — all 8:30am ET. No jobs data today. Source: [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- **Sector momentum YTD (August 2026):** Leading — Materials (+22%), Energy (~+18%), Consumer Staples (+16%), Healthcare, Industrials (+12%); Lagging — Technology (XLK ~−4%), Communications, Consumer Discretionary, Financials (−6%). Rotation from growth → defensives + commodities ongoing. Sources: [S&P Global SPDJI sector dashboard](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [CNBC](https://www.cnbc.com/2026/08/24/stock-market-today-live-updates.html)
+
+**NVDA news (held position):**
+- Reports Q2 FY27 earnings TODAY AH ~4:20pm ET; consensus $92.2B rev (+97.4% YoY), $2.09 EPS (~2× year-ago); Blackwell ramp + agentic AI thesis; AI chip bellwether — most anticipated report of the season.
+- Closed +2.19% Aug 25 breaking a 7-day losing streak; stock under pressure ahead of print.
+- Trailing stop $205.09 (HWM $227.88, 10% trail) = 3.6% below current $212.72 — tight cushion into earnings.
+- Manual −7% cut level: $210.05 — current $212.72 is $2.67 above trigger. Watch intraday.
+- Options absolutely forbidden today (earnings day; within 5-day pre-earnings blackout window).
+- Sources: [Kiplinger](https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-august-2026), [MarketBeat](https://www.marketbeat.com/earnings/reports/2026-8-26-nvidia-co-stock/), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/article/nvidias-q2-earnings-to-test-resurgent-ai-trade-112502189.html)
+
+**NVDA signals (from Alpaca):**
+- trend=strong_uptrend | RSI 49.5 (neutral) | MA50 $207.78, MA200 $195.42 | 52w range 67.5% (mid) | ATR $6.34 (2.98%) | prior session volume 3.19M vs 30d avg 4.16M = 0.77× (below-normal)
+- **Next earnings: TODAY Aug 26 AH** ⚠️
+
+### Trade Ideas
+
+1. **NVDA — HOLD into earnings (no new entry, options forbidden)**
+   - Catalyst: Q2 FY27 earnings AH today; consensus $92.2B rev (+97.4% YoY), $2.09 EPS; Blackwell ramp intact; agentic AI demand confirmed per Q1 call
+   - Position: 83 shares @ $225.86 avg | cost $18,746 | unrealized −$1,091 (−5.82%) | stop $205.09 (3.6% cushion)
+   - Action: HOLD. Watch $210.05 manual cut trigger intraday. NO options (earnings day).
+   - Post-earnings plan: Beat + raised guide → let stop trail up (tighten to 7% at +15% profit); miss / gap-down → stop fires at next open or manual cut at −7%.
+
+2. **Materials sector — watch for entry tomorrow (post-PCE, post-NVDA clarity)**
+   - Catalyst: Materials leading YTD (+22%), non-correlated with NVDA outcome; defensives/commodities rotation sustained 2026
+   - Potential names: NEM (Newmont, gold), FCX (Freeport-McMoRan, copper) — need fresh signals + earnings gate check tomorrow before entry
+   - Action: WATCH today. Assess tomorrow pre-market with updated data.
+   - Gate status: Sector ✓ | Specific catalyst/R:R/IV: TBD (pull signals tomorrow)
+
+3. **Warsh / Jackson Hole Friday — hold new entries through the speech**
+   - Fed Chair speaks Friday; any hawkish signal reprices rate expectations — do not initiate new positions Friday morning before speech
+   - Risk management note: keep cash reserve through Friday; deploy fresh capital next week if needed.
+
+### Risk Factors
+- **NVDA binary tonight:** Gap risk after 4:20pm ET; stop $205.09 = 3.6% below current; gap-down > 3.6% triggers stop at next open
+- **Manual cut proximity:** NVDA at −5.82%; manual cut trigger $210.05 is only $2.67 away — soft intraday session pushes through
+- **Core PCE hot print (>3.4%):** Forces rates higher → tech/growth sell-off → NVDA pre-market pressure and stop risk
+- **Warsh Jackson Hole Friday:** Hawkish tone could reset rate expectations; hold capital through Friday
+- **Oil declining (−1.9%):** Iran tensions easing; correct to hold no energy longs; Energy sector may soften further
+- **XLK lagging YTD:** Technology sector in negative territory for 2026; NVDA is stock-specific outperformance but lacks sector tailwind
+- **Concentration:** 100% of equity sleeve in NVDA; if stop fires, go to 100% cash and reassess
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: hold into earnings. Stop $205.09 in place. Watch $210.05 manual cut trigger intraday. No options.
+- No new entries until post-PCE and post-NVDA data are in hand (tomorrow pre-market at earliest).
+- Post-earnings plan documented above; stop manages exit automatically if gap-down > 3.6%.
+- Materials sector (NEM, FCX) on radar for tomorrow if rotation thesis intact and gates clear.
+- Warsh speech Friday = additional hold-off on new positions until next week if needed.
+- **NVDA next earnings confirmed: TODAY Aug 26 AH** (for midday and EOD routines)
