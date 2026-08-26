@@ -990,3 +990,55 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-26 — Market-Open Research (Day 76, Wednesday)
+
+### Account
+- Equity: $92,435.34 | Cash: $74,854.69 (80.9%) | Buying Power: $348,644.57
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg, current $211.80, unrealized −$1,167 (−6.23%)
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $205.09, HWM $227.88
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: Not pulled live — no energy thesis active; monitor if XLE re-enters watchlist
+- S&P 500 futures: −0.1% premarket; Nasdaq futures −0.2%. Wait-and-see ahead of 8:30 AM PCE and NVDA earnings after close. Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-26-2026)
+- VIX: ~15 (last confirmed Aug 21) — well below 25 threshold; no strategy overrides; all rules active normally
+- PCE Inflation July (8:30 AM ET): +0.2% MoM / +3.7% YoY — Fed's preferred gauge; slightly cooler than prior months
+- GDP Q2 Second Estimate (8:30 AM ET): BEA revision of Q2 read
+- NVDA Q2 FY27 earnings after close tonight — EPS consensus $2.09 (+99% YoY), Revenue $92.2B (+97%); 12 of 13 analysts Buy; avg PT ~$296; "sell the news" risk elevated (4 consecutive post-earnings declines despite beats). Sources: [Kiplinger](https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-august-2026), [Motley Fool](https://www.fool.com/investing/2026/08/25/nvda-stock-earnings-q2-date-aug-26/)
+- Software sector weakness: Intuit −10%, Zoom lower on guidance cuts — potential XLK sector pressure
+- Sector momentum YTD: XLK (Technology) +33% ▶ XLE (Energy) +21% ▶ XLI (Industrials) +20% | XLP (Consumer Staples) ~+7% (lagging). Source: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### NVDA Position — HIGH ALERT (existing hold)
+- Entry: $225.86 | Current: $211.80 | Unrealized: −$1,167 (−6.23%)
+- −7% manual cut trigger: $210.05 — current is only $1.75 above cut level ⚠️
+- Trailing stop: $205.09 GTC (HWM $227.88, 10% trail) — confirmed active via orders API
+- Trend: strong_uptrend (price $211.80 > MA50 $207.77 > MA200 $195.54)
+- RSI: 48.3 (neutral)
+- 52-week range: 65.9% (mid-to-upper range)
+- ATR: $6.08 (2.87%) — typical daily swing
+- Next earnings: TONIGHT Aug 26 after close ← stock hold OK per rules; NO new options
+- Action: HOLD. Rules require −7% breach ($210.05) for manual cut or stop fire ($205.09) — neither triggered. Trailing stop manages gap-down risk from earnings.
+
+### Trade Ideas
+1. **No new positions today** — NVDA earnings is the binary event of the day; entire XLK sector at risk of "sell the news" move; software weakness (Intuit −10%, Zoom) spreading; PCE at 8:30 AM creates rate-risk binary. No specific named catalyst for any non-NVDA name clears the confidence gate today.
+   - Next priority setup if NVDA earnings are strong: evaluate adding a 2nd XLK position (sector leading at +33%) on post-earnings gap-hold at market open tomorrow
+   - Energy (XLE) secondary consideration: WTI rising, sector +21% YTD, but R:R gate check required
+
+### Risk Factors
+- NVDA approaching −7% cut level: $211.80 vs $210.05 trigger (just $1.75 buffer). Any PCE-driven tech selloff at 8:30 AM could breach this level and trigger immediate manual cut.
+- Earnings tonight: consensus $2.09 EPS / $92.2B rev; 4 consecutive post-earnings drops despite beats; gap-down risk to $190–200 (stop would fire at $205.09)
+- Software sector weakness spreading (Intuit −10%, Zoom guidance miss) — XLK sector headwind today
+- PCE +3.7% YoY — hotter than Fed's 2% target; rate-cut path uncertain; headwind for growth/tech multiples
+- VIX ~15 (calm) = complacency risk; any negative NVDA print would spike VIX quickly
+
+### Decision
+**HOLD** — No new positions at market-open. Hold NVDA with stop at $205.09.
+- VIX ~15: all rules active, no restrictions; options technically permitted but not applicable.
+- NVDA: HOLD per rules — not yet at −7% manual cut ($210.05); trailing stop GTC active at $205.09.
+- ALERT: If NVDA falls intraday to $210.00 or below → manual cut required immediately per −7% rule.
+- No new positions: binary NVDA earnings event + PCE print = wrong day to initiate; patience > activity.
+- Post-earnings tomorrow (Aug 27): if NVDA gap-up holds, evaluate tightening stop per +15% rule OR evaluate adding a 2nd XLK name if sector gate remains clear.
