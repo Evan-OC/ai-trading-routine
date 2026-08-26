@@ -990,3 +990,34 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-26 — Midday Addendum (Day 76, Wednesday — NVDA Earnings Day)
+
+### Account at midday
+- Equity: $92,307.93 | Cash: $74,854.69 (81.1%) | Buying Power: $348,287.83
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg entry
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $205.09, HWM $227.88
+- API status: LIVE ✅
+
+### Market Context (midday)
+- SPY: $765.29 (−0.07% intraday vs $765.79 yesterday close); strong_uptrend, RSI 53.7
+- VIX: not pulled at midday; last known ~14–15 range; no overrides triggered
+- NVDA: $210.26 (−1.30% intraday vs $213.05 yesterday close); volume 1.51M vs 4.16M avg = 0.36× (very light)
+
+### Critical Alert — NVDA Approaching −7% Cut Trigger
+- Unrealized P&L: −$1,293 (−6.90%) from $225.86 entry
+- Manual cut trigger: $210.05 (entry × 0.93)
+- Current price: $210.26 — buffer of $0.21 (< one normal hourly move; ATR $6.14/day)
+- Trailing stop auto-sell: $205.09 (HWM $227.88, 10% trail) = 2.47% below current
+- Thesis: intact — Blackwell GPU ramp, AI demand acceleration; no new negative catalysts identified
+- Tonight: NVDA Q2 FY27 earnings after close; consensus ~$92B revenue / ~$2.06 EPS
+- Action taken: NONE — price has not breached $210.05 cut threshold as of midday scan
+- Watch: if NVDA trades at or below $210.05 before close, mandatory manual cut required immediately
+
+### Signals (NVDA, midday Aug 26)
+- trend=strong_uptrend | RSI 46.9 (neutral) | MA50 $207.74 | MA200 $195.53
+- 52-week range: 63.7% (mid range) | ATR $6.14 (2.92%)
+- Volume: 1.51M today vs 4.16M avg = 0.36× — very light volume pre-earnings
+- Prior session volume: 3.19M (Aug 25, also below normal at 0.76×)
