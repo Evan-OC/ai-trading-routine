@@ -155,3 +155,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $213.32 | +2.32% | −$1,041 (−5.55%) | $205.09 GTC trail (HWM $227.88) |
 
 **Notes:** No trades today (Tue Aug 25, Week 16). NVDA bounced +2.32% to $213.32 on below-normal volume (0.76× avg; 3.19M vs 4.17M 30d avg). Day P&L +$402 (+0.44%); Us beat SPY by +0.13 pts today (SPY +0.31%). Since launch (May 7): Us −7.44% vs SPY +4.68%, behind by 12.12 pts. NVDA technical structure: strong uptrend — above MA50 $207.78 and MA200 $195.42; RSI 49.5 (neutral). CRITICAL: NVDA reports Q2 FY27 earnings tomorrow Aug 26 after hours; revenue consensus ~$92B (+97% YoY), EPS ~$2.06–2.09. Trailing stop at $205.09 (HWM $227.88, 10% trail) = 3.86% below current price $213.32 — tight into earnings; gap-down risk. Strategy: hold stock through earnings (stock rules allow); no new options per strategy gate (no premium within 5 days of earnings). Cost basis $18,746 = 20.2% of portfolio. Trades this week (Mon Aug 24–Tue Aug 25): 0. NOTE: EOD snapshots for Aug 19–24 not committed due to missing session runs; Alpaca last_equity $92,158.53 on Aug 24 confirms NVDA drift lower over that span.
+
+---
+
+### Aug 26 — EOD Snapshot (Day 76, Wednesday)
+**Portfolio:** $92,315 | **Cash:** $74,855 (81.1%) | **Day P&L:** −$223 (−0.24%) | **Phase P&L:** −$7,685 (−7.69%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $210.37 | −1.26% | −$1,286 (−6.86%) | $205.09 GTC trail (HWM $227.88) |
+
+**Notes:** No trades today (Wed Aug 26, Week 16). NVDA fell −1.26% to $210.37 on about-normal volume (0.95× avg; 3.93M vs 4.16M 30d avg) ahead of Q2 FY27 earnings due tonight after hours. Day P&L −$223 (−0.24%); SPY +0.02% today — we lagged by 0.26 pts. Since launch (May 7): Us −7.69% vs SPY +4.70%, behind by 12.39 pts. NVDA technical structure: strong uptrend — above MA50 $207.73 and MA200 $195.53; RSI 46.4 (neutral). Trailing stop at $205.09 (HWM $227.88, 10% trail) = 2.51% below today's close $210.37 — very tight into earnings gap risk. CRITICAL: NVDA reports tonight after hours; consensus revenue ~$92B (+97% YoY), EPS ~$2.06–2.09. Strategy: holding through earnings per stock rules; if gap-down breaches $205.09 stop tomorrow morning, trailing stop auto-triggers. No new options (within 5 days of earnings; options embargo continues). Trades today: 0. Trades this week (Mon Aug 24–Wed Aug 26): 0.
