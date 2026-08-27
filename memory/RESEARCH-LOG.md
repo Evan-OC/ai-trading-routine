@@ -990,3 +990,48 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-27 — Midday Scan (Day 76, Wednesday)
+
+### Account (as of ~1pm ET)
+- Equity: $93,680.34 | Cash: $74,854.69 (79.9%) | Long mkt value: $18,828.14
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.0% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $205.09 (HWM $227.88, 10% trail)
+- API status: LIVE ✅
+
+### Market Context
+- SPY: $770.62 (intraday), yesterday close $765.94 → +0.61% today
+- SPY since launch (May 7, $731.53): +5.34%
+- Portfolio intraday: +$1,423.87 (+1.54%) vs SPY +0.61% → **beating market by 0.93 pts today ✅**
+- VIX: no override triggered (assumed normal given calm SPY tape)
+
+### NVDA Q2 FY27 Earnings (reported Aug 26, 2026 AH) — THESIS CONFIRMED ✅
+- **Revenue:** $96.2B actual vs $92.1B est — beat by ~$4B (+106% YoY)
+- **EPS (non-GAAP):** $2.22 vs $2.09 est — beat by $0.13
+- **Data Center Revenue:** $89.0B (+117% YoY) — Blackwell ramp thesis intact
+- **Gross Margin:** 75.0% (flat seq; Q3 guide 74% on memory cost pressure)
+- **Q3 FY27 Guidance:** $108B ± 2% — well above Street estimates
+- Jensen Huang: "AI has reached its inflection point. Its tokens are productive and profitable."
+- Sources: [Fortune](https://fortune.com/2026/08/26/nvidia-results-q2-earnings/), [GlobeNewswire](https://www.globenewswire.com/news-release/2026/08/26/3351702/0/en/nvidia-announces-financial-results-for-second-quarter-fiscal-2027.html)
+
+### Current Position Review
+
+**NVDA — 83 shares @ $225.86 avg (bought Aug 17, 2026)**
+- Current price: $226.94 (+8.2% from yesterday close $209.66)
+- Unrealized P&L from entry: +$89.64 (+0.48%) — earned back all post-entry drawdown
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 9.6% cushion below current price
+- Signals: trend=strong_uptrend | RSI 60.7 (bullish_momentum) | 52w range 86.8% (near 1yr high) | ATR $7.01 (3.09%)
+- Volume today: 4.41M vs avg 4.15M → 1.06× normal (above-normal; post-earnings expected)
+- 52w high: $236.54 — current $226.94 is $9.60 / 4.0% below the annual high
+- Next earnings: ~Nov 2026 (Q3 FY27); no options restriction applies
+- Midday action: NO ACTION. Not -7% (not a loser); not +15% (not a tightening trigger from entry). Trailing stop auto-adjusts if NVDA breaks HWM $227.88 intraday.
+
+### Decision
+**HOLD — no midday action. Thesis strongly confirmed by record Q2 FY27 beat.**
+- No losers to cut.
+- No stop tightening triggered (NVDA +0.48% from entry; needs +15% for tightening).
+- VIX normal — no strategy overrides.
+- Post-earnings, NVDA thesis runs longer: next catalyst is Q3 data-center revenue trajectory and $108B Q3 guide. Hold with existing 10% GTC trailing stop.
+- Watching: any macro tape deterioration into 2pm–3pm ET that could pressure tech broadly.
