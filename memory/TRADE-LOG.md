@@ -155,3 +155,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $213.32 | +2.32% | −$1,041 (−5.55%) | $205.09 GTC trail (HWM $227.88) |
 
 **Notes:** No trades today (Tue Aug 25, Week 16). NVDA bounced +2.32% to $213.32 on below-normal volume (0.76× avg; 3.19M vs 4.17M 30d avg). Day P&L +$402 (+0.44%); Us beat SPY by +0.13 pts today (SPY +0.31%). Since launch (May 7): Us −7.44% vs SPY +4.68%, behind by 12.12 pts. NVDA technical structure: strong uptrend — above MA50 $207.78 and MA200 $195.42; RSI 49.5 (neutral). CRITICAL: NVDA reports Q2 FY27 earnings tomorrow Aug 26 after hours; revenue consensus ~$92B (+97% YoY), EPS ~$2.06–2.09. Trailing stop at $205.09 (HWM $227.88, 10% trail) = 3.86% below current price $213.32 — tight into earnings; gap-down risk. Strategy: hold stock through earnings (stock rules allow); no new options per strategy gate (no premium within 5 days of earnings). Cost basis $18,746 = 20.2% of portfolio. Trades this week (Mon Aug 24–Tue Aug 25): 0. NOTE: EOD snapshots for Aug 19–24 not committed due to missing session runs; Alpaca last_equity $92,158.53 on Aug 24 confirms NVDA drift lower over that span.
+
+---
+
+### Aug 27 — EOD Snapshot (Day 77, Thursday)
+**Portfolio:** $93,672 | **Cash:** $74,855 (79.9%) | **Day P&L:** +$1,416 (+1.54%) | **Phase P&L:** −$6,328 (−6.33%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $226.72 | +8.14% | +$71 (+0.38%) | $207.42 GTC trail (HWM $230.47) |
+
+**Notes:** NVDA surged +8.14% (from $209.66 to $226.72) on a massive Q2 FY27 earnings beat reported August 26 after hours: revenue $96.2B (+106% YoY vs $92B expected), EPS $2.22 (vs $2.09 est), Data Center $89B (+117% YoY vs $86.3B est), Q3 FY27 guidance $108B (vs $104.2B est). AWS announced a 2-million GPU deal plus Vera CPU adoption. No trades today. Day P&L +$1,416 (+1.54%); SPY +0.69% today — we beat by 0.85 pts. Since launch (May 7): Us −6.33% vs SPY +5.42%, behind by 11.75 pts. Trailing stop HWM updated to $230.47, stop now $207.42 (10% trail) = 8.5% cushion below $226.72. NVDA RSI 61.5 (bullish momentum), strong_uptrend — above MA50 $208.15 and MA200 $195.73. Volume 1.80× average (elevated). Next earnings Q3 FY27 ~Nov 2026 (≈84 days). Trades today: 0. Trades this week (Mon Aug 24–Thu Aug 27): 0.
