@@ -990,3 +990,81 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-27 — Pre-market Research (Day 76, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $93,264.93 (live) |
+| Cash | $74,854.69 (80.3%) |
+| Buying Power | $350,967.43 (4× paper) |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $205.09, HWM $227.88 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **VIX:** ~15.65 — very low (well below 25 threshold); no strategy overrides; options sleeve technically permitted; bullish complacency territory
+- **S&P 500 / SPY:** SPY prior close $765.94 (Aug 26); current ~$767.81 (+0.24% intraday); YTD trend: S&P 500 in strong uptrend
+- **10Y Treasury:** 4.66% — elevated; rate headwind persisting for growth/tech multiples; Warsh hawkish Fed still in place
+- **Tone:** Slightly cautious intraday — hot inflation data (unspecified print) offsetting NVDA earnings tailwind; range-bound open expected
+- **Sector momentum (YTD 2026, as of late August):**
+  - Leading: XLK Technology (+33% YTD — clear #1 leader); XLB Materials (breaking out, ~+16%); XLI Industrials (solid, rotation building); XLE Energy (second-best YTD but momentum fading)
+  - Lagging: XLP Consumer Staples (expensive, defensive bid gone in risk-on env); XLC Communications; XLY Discretionary; XLF Financials
+- **Today's earnings reporters (Aug 27):** MRVL (Marvell, AC or today — AI chip read-across); WDAY; ADSK; ULTA; DG; DLTR; BBY; HRL — heavy day; sector volatility elevated
+
+### NVDA Earnings Results (Reported Aug 26 After Close)
+**Monster beat-and-raise — thesis fully confirmed:**
+- Revenue: $96.2B (vs $92.07B est) — +106% YoY, +18% QoQ
+- Non-GAAP EPS: $2.22 (vs $2.09 est); GAAP EPS: $2.46
+- Data Center: $89.0B (vs $86.33B est)
+- Q3 FY27 Revenue Guide: $108B ±2% (vs $104.2B est) — significant beat
+- Note: Q3 guidance explicitly excludes any China Data Center sales
+- Stock reaction: Up ~4-5% post-earnings; trading $221.84 intraday (+5.81% from $209.66 yesterday close)
+
+### Current Position Review
+**NVDA — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Intraday: $221.84 (+5.81% from yesterday $209.66)
+- Unrealized P&L: −$333.66 (−1.78% from cost basis)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 7.6% cushion below current price
+- +15% tighten trigger: $259.74 — not approaching; no stop change needed
+- Signals: trend=strong_uptrend | RSI 57.2 (bullish_momentum) | 52w range 79.5% | ATR $6.86 (3.10%)
+- Thesis status: CONFIRMED AND STRENGTHENED — agentic AI demand acceleration; Blackwell ramp ($89B DC in one quarter); $80B buyback; Q3 guide beats consensus
+- Next earnings: Q3 FY27 in ~90 days (November 2026) — well outside 5-day pre-earnings window; options now permitted post-Aug 26 earnings
+- Action: HOLD. No stop adjustment. Thesis intact and strengthened.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - Cannot add: at 20% position cap ($18,746 = 20.1% of $93,265 equity)
+   - Options now technically permitted (earnings past, IV likely normalizing) but position maxed out
+
+2. **XLB (Materials) names — WATCH for future entry**
+   - Catalyst: XLB breaking out as a sector; domestic aluminum re-shoring, ag chemicals recovery
+   - Candidate names: CENX (Century Aluminum), KALU (Kaiser Aluminum), MOS (Mosaic)
+   - Gate status: Sector ✅ | Specific catalyst: TBD (need individual name research) | R:R: TBD | Earnings: TBD
+   - Action: WATCH — insufficient gate data today; research these names in tomorrow's pre-market
+
+3. **XLI (Industrials) names — WATCH for future entry**
+   - Catalyst: Rotation trade building; ATI, HON, CAT cited as momentum names
+   - Gate status: Sector ✅ | Specific catalyst: TBD | R:R: TBD
+   - Action: WATCH — same constraint; incomplete gate check
+
+### Risk Factors
+- **Heavy earnings day (MRVL, WDAY, ADSK):** Sector-wide volatility; XLK names especially exposed; avoid new entries until prints clear
+- **Hot inflation (unspecified print today):** 10Y at 4.66% = rates-higher-longer headwind for all equities; dampens sector momentum
+- **NVDA "sell the news" risk subsiding:** +5.81% suggests buyers, not sellers, winning today — but watch if gains fade into close
+- **NVDA Q3 China exclusion:** Guidance explicitly excludes China DC sales; any unexpected China deal could be upside surprise, but current numbers already solid without it
+- **VIX complacency (15.65):** Low vol = broader market complacent; potential for sharp spike on any macro surprise
+- **Since-launch underperformance:** Us −6.74% vs SPY +4.96% (behind by 11.70 pts); NVDA recovery is critical
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.65: all rules active; no restrictions triggered.
+- NVDA: HOLD — earnings confirmed monster beat; thesis stronger than ever; stop at $205.09 provides 7.6% cushion; no stop adjustment (nowhere near +15% tighten trigger at $259.74).
+- No new positions: catalyst gate fails for all XLB/XLI candidates (no specific named catalyst with complete gate check); heavy earnings calendar creates too much intraday noise to initiate today.
+- Options on NVDA: technically now permitted (earnings past, pre-earnings window closed) but position is at 20% cap — cannot add any more NVDA exposure.
+- Target for next sessions: (1) Pull signals on CENX/KALU/MOS for XLB entry opportunity; (2) Watch if MRVL prints a beat today — if strong, consider XLK diversification via MRVL post-print (with full gate check tomorrow).
