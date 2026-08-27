@@ -990,3 +990,83 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-27 — Pre-Market Research (Day 76, Thursday)
+
+### Account
+- Equity: $93,300.61 | Cash: $74,854.69 (80.2%) | Buying Power: $351,067.34
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.1% of equity)
+- Open orders: 1 — NVDA trailing stop GTC $205.09 (HWM $227.88, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Pre-market NVDA: $222.24 (+6.0% vs Aug 26 close $209.66) — earnings beat catalyst
+
+### Market Context
+- WTI: ~$81.36/bbl (−1.1%); Brent: ~$86.93/bbl (−1.0%) — Iran-Oman Strait of Hormuz diplomatic deal easing supply fears; oil pulling back from last week's $85. Sources: [Trading Economics](https://tradingeconomics.com/commodity/brent-crude-oil), [CNBC](https://www.cnbc.com/2026/08/24/oil-price-today-wti-brent-us-sanctions-iran.html)
+- S&P 500 futures: +0.35% — risk-on; NVDA earnings beat is primary driver; Middle East diplomatic progress adding tailwind. Sources: [CNBC](https://www.cnbc.com/markets/pre-markets/), [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/08/61453431/stock-market-will-sp-500-open-up-or-down-today-25)
+- VIX: 15.21 (−1.6%) — calm; well below 25 threshold. All strategy rules active. Source: [CNBC](https://www.cnbc.com/2026/08/17/stock-market-volatility-vix-wall-street.html)
+- Key data today (8:30 AM ET): Q2 GDP 2nd estimate (expected +6.6% vs first est +6.5%); Initial Jobless Claims (expected 340K vs prior 348K). Sources: [Trading Economics](https://tradingeconomics.com/united-states/calendar), [Benzinga](https://benzinga.com/z/22670200)
+- PCE July: +0.2% MoM, in line with consensus — no new inflation surprise, neutral for rates.
+- Earnings AMC tonight: MRVL (Marvell Technology) Q2 FY27 — AI custom silicon read-across. Next earnings: Aug 27, 2026 after close. Source: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-reports-earnings-034849544.html)
+- Sector momentum YTD 2026: Materials (XLB) +22% ▶ Energy (XLE) ~+20% ▶ Staples (XLP) +16% ▶ S&P 500 +13% ▶ Industrials (XLI) +12% | Tech (XLK) lagging. Source: [S&P Global](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf)
+
+### NVDA Post-Earnings Analysis (Q2 FY27 reported Aug 26 after close)
+- Revenue: $96.22B vs $92.1B est (+4.5% beat); +106% YoY
+- EPS: $2.22 adjusted vs $2.09 est (+6.3% beat)
+- Data Center: $89B vs $86.33B est (+117% YoY) — 92% of total revenue
+- Gross margin: 75% (second straight quarter)
+- Q3 FY27 guidance: ~$108B (±2%) vs $104.2B est — guidance beat
+- Key deal: AWS buying 2 million Nvidia GPUs + adopting Vera CPU
+- Sources: [MarketBeat](https://www.marketbeat.com/earnings/reports/2026-8-26-nvidia-co-stock/), [CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html)
+- Pre-market reaction: $222.24 (+6.0% vs $209.66 close); trailing stop still $205.09 (HWM $227.88)
+- NVDA next earnings: Q3 FY27 ~Nov 2026 — no near-term earnings risk
+
+### Current Position
+
+**NVDA — 83 shares @ $225.86 avg (Aug 17, 2026)**
+- Pre-market: $222.24 (+6.0% vs yesterday close $209.66)
+- Unrealized P&L: −$300.46 (−1.60% from entry); intraday gain +$1,044.14 (+6.0%)
+- Trailing stop GTC: $205.09 (HWM $227.88, 10% trail) — 7.7% cushion below pre-market price
+- Manual −7% cut trigger: $210.05 — pre-market $222.24 is $12.19 above cut trigger (safe)
+- Signals: trend=strong_uptrend | RSI 46.4 (neutral, pre-gap) | 52w range 63.1% (mid range) | ATR $6.20 (2.95%)
+- Thesis confirmed: Blackwell ramp proven at scale; AWS deal cement hyperscaler dependency; Q3 guide beats
+- Action: HOLD. Stop at $205.09. If NVDA trades above HWM $227.88 today, trailing stop auto-steps higher.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - Thesis: Blowout earnings confirm AI GPU dominance. Revenue +106% YoY, Data Center +117%, Q3 guide of $108B beats street by 3.6%. AWS deal = hyperscaler lock-in. Original target $250+ intact.
+   - Entry: $225.86 | Stop: $205.09 | Target: $250-260
+   - Risk: HWM is $227.88; position still at slight unrealized loss (−1.6% from entry). If NVDA gaps above $227.88, stop will trail up automatically.
+   - Next earnings: ~Nov 2026 ✅
+
+2. **FCX (Freeport-McMoRan) — WATCH; wait for RSI cooldown and pullback to $72-74**
+   - Signals: trend=strong_uptrend | RSI 70.3 (overbought) | 52w range 97.3% (near 52w high $80.23) | ATR $2.89 (3.65%)
+   - Catalyst: AI data-center copper demand + China stimulus + global supply constraints. Materials sector #1 YTD (+22%). FCX near 52-week high at $79.01.
+   - Entry gate: RSI overbought (70.3) at current price → do NOT buy now. Wait for pullback to $72-74 with RSI cooling below 60.
+   - At $73 entry: stop $65.70 (10%), target $90+ = 2.3:1 R:R ✅
+   - Next earnings: Oct 15, 2026 (49 days) — no near-term risk
+   - Gate status: Sector ✅ | Trend ✅ | Catalyst ✅ | Earnings risk ✅ | RSI at current price ❌ (overbought)
+
+3. **MRVL (Marvell Technology) — WATCH tonight's earnings; evaluate tomorrow**
+   - Reports after close today. AI custom silicon (AWS Trainium). No pre-earnings stock position (event risk).
+   - If results beat: evaluate for entry tomorrow with fresh signals and R:R check.
+   - Next earnings: Aug 27, 2026 after close (today)
+
+### Risk Factors
+1. Q2 GDP 2nd estimate (8:30 AM ET) — if significantly above +6.6%, rates-higher narrative returns; headwind for growth/tech
+2. NVDA gap-fill risk: +6% pre-market gaps can partially fill at open (normal). Stop at $205.09 provides 7.7% cushion from $222.24 — adequate
+3. MRVL earnings tonight — any AI chip weakness would read across to NVDA theme
+4. Materials overbought (FCX RSI 70.3) — sector may consolidate before next leg up
+5. Oil pulling back (−1.1%): energy sector may lag today
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: hold; earnings dramatically confirm thesis; monitor for new HWM above $227.88 (stop auto-trails if reached)
+- FCX: compelling setup in leading sector but overbought; wait for pullback to $72-74
+- MRVL: evaluate tomorrow after earnings reaction
+- VIX 15.21: all rules active, no strategy overrides
+- Patience > activity
+
