@@ -101,3 +101,63 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-08-28
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $92,157.70 (Mon Aug 24 close: NVDA 83 sh × $208.47 + $74,854.69 cash) |
+| Ending portfolio | $92,932.09 (Fri Aug 28) |
+| Week return | +$774.39 (+0.84%) |
+| S&P 500 week | +0.76% (SPY $763.46 → $769.28) |
+| Bot vs S&P | +0.08 pts (beat market) |
+| Trades | 0 closed (W:0 / L:0 / open:1 NVDA) |
+| Win rate | N/A (no closed trades this week) |
+| Best trade | NVDA +8.77% Thu Aug 27 (post-Q2 earnings pop) |
+| Worst trade | NVDA −4.65% Fri Aug 28 (sell-the-news reversal) |
+| Profit factor | N/A |
+
+*Since launch (May 7, 2026): Us −7.07% vs SPY +5.16%; trailing benchmark by 12.23 pts.*
+*NVDA Q2 FY27 beat: $96.22B rev vs $92.07B est (+4.5%); EPS $2.22 vs $2.09 est; Q3 guide $108B above street.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No closed trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| NVDA | $225.86 (83 sh, $18,746 cost) | $217.79 | −$669.81 (−3.57%) | $207.42 GTC trail (HWM $230.47 from Thu) |
+
+### What Worked
+- Held NVDA through Q2 FY27 earnings per strategy rules (stock hold allowed; no new options within 5 days of earnings)
+- NVDA beat consensus decisively: $96.22B rev vs $92.07B (+4.5%), EPS $2.22 vs $2.09; Q3 guide $108B above street
+- AWS deal (2M GPU purchase + Vera CPU adoption) confirmed agentic AI demand thesis is intact
+- Trailing stop auto-updated to HWM $230.47 → stop $207.42 on Thursday's intraday high, locking in better protection
+- Marginal week outperformance (+0.08 pts vs S&P); 80% cash buffered the Friday sell-off impact
+
+### What Didn't Work
+- NVDA entered at $225.86 on Aug 17 — near the 52-week high ($236.54); position is −3.57% from entry despite a strong earnings beat
+- Post-earnings "sell the news" gave back nearly all of Thursday's +8.77% surge within one Friday session (−4.65%)
+- 80%+ cash means one position drives all risk/return — no diversification; needs a second conviction setup
+- No new opportunities identified all week; $74.8k cash is idle and earning nothing
+- Since launch we're 12.23 pts behind benchmark; the deficit requires meaningful new positions with positive outcomes
+
+### Key Lessons
+- NVDA at the 52-week high range reduced the margin for error; even a strong beat produced a net loss on the position
+- "Sell the news" on monster beats is fast and violent — +8.77% reversed −4.65% in 24 hours; high-conviction beats need tighter post-earnings trailing stops
+- 80%+ cash is too conservative for a bull environment; 2 positions at 15-20% each with 60% dry powder is more balanced
+- Trailing stop system working correctly: HWM auto-updated to $230.47 on Thursday's run; system discipline is sound
+
+### Adjustments for Next Week
+- NVDA: Hold with stop $207.42 (HWM $230.47, 10% trail, updated automatically); thesis intact — Blackwell ramp, AWS 2M GPU deal, Q3 guide $108B; if NVDA crosses $250.96 (+11.12% = tighten to 7% trail per rules at +15% open profit)
+- Seek 2nd position Monday pre-market: target a leading-sector name with a specific catalyst; $74.8k idle cash should be at least partially deployed into a gated setup
+- Sector scan Monday: confirm XLK still leads; check Industrials (XLI), Energy (XLE), and Materials (XLB) for rotation opportunities
+- Keep options sleeve reserved: VIX calm (<20) is positive but need IV rank <50, confirmed trend, named catalyst, and ≥2:1 R:R for any options trade
+
+### Overall Grade: C+
+*Rules followed correctly; marginal week outperformance (+0.08 pts vs S&P). NVDA confirmed its thesis with a strong Q2 beat but we bought near the high and the position remains underwater. Cash-heavy (80%) buffers risk but doesn't generate returns. The 12.23 pt since-launch deficit vs the benchmark requires adding well-timed second positions — patience is correct, but the bar for a second entry should now be actively sought, not waited for.*
