@@ -990,3 +990,97 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-28 — Pre-Market Research (Day 77, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,725.57 |
+| Cash | $74,854.69 (79.9%) |
+| Buying Power | $352,257.22 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (83 shares) |
+| Open Orders | 1 — NVDA trailing stop GTC |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI $83.10 (−0.51%); Brent $88.22 (−0.34%) — oil down ~7% this week. Wartime spike is over; WTI well below May's $107+ peak. Ukraine drone attacks on Russian refineries (Russia exports at 4-month lows, 3.46 mbpd) providing partial support, but Iran-US Hormuz MOU signed Jun 17 removed the biggest fear premium. Energy thesis structurally weakening. ([CNBC](https://www.cnbc.com/2026/08/24/oil-price-today-wti-brent-us-sanctions-iran.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-26/latest-oil-market-news-and-analysis-for-aug-27))
+- **S&P 500 futures:** ES ~7,728 (−0.12% premarket); market constructive from NVDA earnings week but cautious ahead of Warsh speech. ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-august-28-dow-sp-500-nasdaq-fed-warsh-jackson-hole-081514091.html))
+- **VIX:** 14.51 (−4.60%) — very low; earnings relief compressed vol sharply; well below all strategy thresholds. ([Cboe](https://www.cboe.com/tradable-products/vix/))
+- **PCE — July (released this morning):** Headline +3.7% YoY (above +3.6% consensus, hot); Core +0.2% MoM (slightly above +0.1% expected); consumer spending +0.2% MoM. Not catastrophic, but gives Warsh hawkish cover. ([Yahoo Finance/PCE](https://finance.yahoo.com/economy/policy/articles/july-2026-pce-inflation-data-124921061.html))
+- **Jackson Hole — Warsh keynote (~10 AM ET):** PRIMARY BINARY RISK today. First major speech as Fed Chair. Hot PCE in hand. Market expects hawkish tone. A hawkish surprise = potential 1–3% intraday equity selloff + VIX spike. Neutral/benign tone = relief rally. No new positions before this speech. ([InvestmentNews](https://www.investmentnews.com/equities/pce-comes-in-hot-days-before-warshs-jackson-hole-test/267964))
+- **Earnings before open:** No major macro-relevant names today.
+- **Sector momentum (YTD 2026 — major update):**
+  - **Leading:** XLK Technology +33% (now #1 — AI/semis drove complete reversal from lagging in May/Jun); XLE Energy +22%; XLI Industrials +16%; XLB Materials ~+15%
+  - **Lagging:** XLF Financials, XLY Consumer Discretionary, XLC Communications
+  - XLP Consumer Staples rotated out of leading tier. ([Morningstar](https://www.morningstar.com/stocks/6-stocks-driving-2026-stock-market-rotation))
+
+### NVDA Earnings Recap (Q2 FY2027 — Reported Aug 26 AC)
+
+| Metric | Actual | Consensus | vs. Prior Year |
+|--------|--------|-----------|----------------|
+| Revenue | $96.2B | $92.1B | +106% YoY |
+| EPS | $2.22 | $2.09 | +100%+ YoY |
+| Q3 FY27 Guidance | $108B | $104.2B | — |
+| Gross Margin | 75% | 75% | Flat |
+| Data Center Rev | $89B | $86.3B | +117% YoY |
+
+- Supply commitments doubled from $119B → $279B (primarily memory procurement)
+- Q3 guide explicitly excludes China data center revenue (<1% of Q2 DC revenue)
+- Stock reaction Aug 27: **+8.74% to $227.98** (293M shares, 106% above 30d avg volume)
+- Intraday high Aug 27: **$230.47** → trailing stop HWM updated to $230.47, stop = $207.42
+- **NVDA thesis strengthened significantly.** ([CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html), [Kiplinger](https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-august-2026))
+
+### Current Position Review
+
+**NVDA — 83 shares @ $225.86 avg entry**
+- Current: $227.34 (ask $227.46)
+- Unrealized P&L: +$122 (+0.65%) — turned positive post-earnings
+- Trailing stop: HWM $230.47 → stop $207.42 (10% trail, GTC)
+- Stop cushion: $227.34 − $207.42 = $19.92 (8.75%) ✅
+- Trend: strong_uptrend | RSI 60.6 (bullish_momentum)
+- 52w range: 87.3% (near 1-year high) | ATR $6.87 (3.02%)
+- Prior session volume: 7,478,380 (1.75× avg = elevated earnings-day vol) ✅
+- Next earnings: ~Nov 2026 (Q3 FY2027) — no pre-earnings options blackout until ~mid-Nov
+- Action: **HOLD.** Thesis confirmed; stop current; position at 20% cap (no adding)
+
+### Trade Ideas
+
+1. **CAT (Caterpillar) — XLI / #1 WATCH (conditional on Warsh)**
+   - Catalyst: Industrials sector +16% YTD; CAT +32% YTD; AI data center buildout = infrastructure demand (construction equipment, power distribution)
+   - Signals: trend=pullback_in_uptrend (below MA50 $894, above MA200 $767) | RSI 41.8 (neutral) | price $817 | 52w range 61.3% (mid) | ATR $28.44 (3.48%)
+   - Gate check: Sector = XLI ✓ (leading) | Catalyst = AI infrastructure tailwind ✓ (sector-level, not specific dated event) | Trend = pullback_in_uptrend (below MA50) — weakens entry; RSI neutral not bullish | R:R: entry $817 → target $1,073 (52w high) = $256 upside; stop 10% = $82 risk → R:R 3.1:1 ✓
+   - Weakness: No specific dated catalyst (sector tailwind only); below 50-day MA; Warsh speech binary risk today
+   - Action: **WATCH** — post-Warsh entry only if tape is constructive and stock holds above $800; no entry today before 10 AM ET speech
+
+2. **XOM (ExxonMobil) — XLE / #2 WATCH**
+   - Catalyst: Energy sector +22% YTD; Ukraine drone attacks tightening Russian refinery output (Russia exports 4-month low); WTI $83 holding
+   - Risk: WTI down 7% this week; Iran-US MOU reduces Hormuz panic; energy thesis weakening
+   - R:R: needs live price check; XOM was failing 2:1 gate in Aug 12 research
+   - Action: **WATCH** — secondary to CAT; only if WTI stabilizes and CAT entry unavailable; skip if oil continues sliding post-Warsh
+
+3. **Defense (LMT / NOC) — XLI / Tertiary**
+   - Catalyst: US re-imposed Iran naval blockade Aug; Ukraine-Russia escalation; Gulf defense demand
+   - Action: **WATCH** — tertiary; full gate check needed before entry
+
+### Risk Factors
+- **Warsh Jackson Hole (~10 AM ET) — PRIMARY BINARY RISK:** Hot PCE (+3.7% YoY) gives hawkish cover; any rate-hike signal or no-cut-in-2026 confirmation = equity selloff + VIX spike; do NOT initiate any new position before speech
+- **NVDA stop cushion watch:** If Warsh triggers 3–4% market selloff, NVDA could approach stop zone ($207); no action needed until $207 is threatened
+- **Oil structural decline:** WTI −7% this week; Hormuz MOU signed; Iran tensions less acute; energy thesis weakening faster than sector rotation suggests
+- **Friday/end-of-month:** Light volume; wider spreads; gap risk; not a session to chase momentum
+- **PCE → rate expectations:** Core PCE +0.2% MoM slightly above consensus; structural headwind for growth names if Warsh confirms higher-for-longer
+- **CAT below 50-day MA:** Pullback may deepen before it's a clean entry; do not catch a falling knife if broader market sells off
+
+### Decision
+**HOLD** — No new positions.
+- Warsh Jackson Hole speech at 10 AM ET creates binary risk that invalidates any pre-speech entry
+- NVDA: hold; thesis confirmed by blowout earnings; trailing stop current at $207.42; position at 20% cap
+- Post-Warsh playbook:
+  - **If neutral/dovish:** CAT at VWAP retest is #1 new entry target; size ≤$18,700 (≤20% equity); place 10% trailing stop GTC immediately
+  - **If hawkish shock:** Sit in cash; let tape settle 1–2 sessions before initiating
+- XOM: watch; skip if WTI continues declining
+- Cash: 79.9% ($74,855) — preserve for high-conviction post-Warsh entry
+- Next earnings dates to verify before any new entry: CAT (need research), XOM (need research)
