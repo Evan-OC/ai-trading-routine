@@ -155,3 +155,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $213.32 | +2.32% | −$1,041 (−5.55%) | $205.09 GTC trail (HWM $227.88) |
 
 **Notes:** No trades today (Tue Aug 25, Week 16). NVDA bounced +2.32% to $213.32 on below-normal volume (0.76× avg; 3.19M vs 4.17M 30d avg). Day P&L +$402 (+0.44%); Us beat SPY by +0.13 pts today (SPY +0.31%). Since launch (May 7): Us −7.44% vs SPY +4.68%, behind by 12.12 pts. NVDA technical structure: strong uptrend — above MA50 $207.78 and MA200 $195.42; RSI 49.5 (neutral). CRITICAL: NVDA reports Q2 FY27 earnings tomorrow Aug 26 after hours; revenue consensus ~$92B (+97% YoY), EPS ~$2.06–2.09. Trailing stop at $205.09 (HWM $227.88, 10% trail) = 3.86% below current price $213.32 — tight into earnings; gap-down risk. Strategy: hold stock through earnings (stock rules allow); no new options per strategy gate (no premium within 5 days of earnings). Cost basis $18,746 = 20.2% of portfolio. Trades this week (Mon Aug 24–Tue Aug 25): 0. NOTE: EOD snapshots for Aug 19–24 not committed due to missing session runs; Alpaca last_equity $92,158.53 on Aug 24 confirms NVDA drift lower over that span.
+
+---
+
+### Aug 28 — EOD Snapshot (Day 78, Friday)
+**Portfolio:** $92,931 | **Cash:** $74,855 (80.5%) | **Day P&L:** −$846 (−0.90%) | **Phase P&L:** −$7,069 (−7.07%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $217.79 | −4.47% | −$670 (−3.57%) | $207.42 GTC trail (HWM $230.47) |
+
+**Notes:** No trades today (Fri Aug 28, Week 16, Day 78). NVDA fell −4.47% to $217.79 on two catalysts: (1) Nvidia paused the AI Compute Partnership financing program amid disagreements over customer restrictions; (2) Fed Chair Warsh's Jackson Hole speech flagged "inflation still running too hot," sparking rate-hike bets that compressed semiconductor multiples. Stock had surged post-earnings (Q2 FY27: $96.2B rev +106% YoY, EPS $2.22 vs $2.09 est, Q3 guide $108B vs $104.2B est; reported Aug 26 AC) — rose from $213.32 (Aug 25) to HWM $230.47, closing Aug 27 at $227.98. Today's pullback was macro-driven (rates + financing news), not fundamental. SPY also declined −0.25% on Warsh/Jackson Hole. Us −0.90% vs SPY −0.25% — we lagged by 0.65 pts today. Since launch (May 7): Us −7.07% vs SPY +5.16%, behind by 12.23 pts. NVDA technical structure intact: strong uptrend (above MA50 $208.40, MA200 $195.82); RSI 52.3 (bullish momentum); trailing stop $207.42 (HWM $230.47, 10% trail) = 4.75% cushion. Next NVDA earnings ~Nov 2026. Volume 1.26× normal (above-normal; 5.4M vs 4.3M avg). Trades this week (Mon Aug 24 – Fri Aug 28): 0. NOTE: EOD snapshots for Aug 26–27 not committed due to missing session runs; Alpaca last_equity $93,777.03 confirms Aug 27 close (post-earnings pop).
