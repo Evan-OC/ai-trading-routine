@@ -990,3 +990,45 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-28 — Midday Addendum (Day 77, Friday)
+
+### Account Snapshot (as of ~1pm ET)
+- Equity: $93,174.87 | Cash: $74,854.69 (80.3%) | Long MV: $18,320.18
+- Yesterday equity: $93,777.03 | Intraday P&L: −$602.16 (−0.642%)
+- Open positions: 1 (NVDA 83 shares)
+
+### NVDA Post-Earnings Review
+**NVDA Q2 FY2027 earnings (reported Aug 26 AH):**
+- Revenue: $96.2B vs $92.07B expected (+4.5% beat); +106% YoY
+- EPS: $2.22 vs $2.09 expected
+- Data center: $89B, +117% YoY
+- Q3 FY27 guidance: $108B (±2%) vs $104.2B expected — strong beat
+- Gross margin: 75% (second consecutive quarter)
+- Analyst consensus: 58/61 Buy or Strong Buy; avg PT $305.41
+
+**Stock action:**
+- Aug 27: +8.74% (from $209.66 → $227.98); trailing stop HWM updated to $230.47, stop $207.423
+- Aug 28 (today): pulling back −3.2% to $220.695 — "sell the news" consolidation after big gap up
+- Unrealized P&L: −$428.695 (−2.287%) from entry $225.86
+
+**Thesis check:** INTACT. Blackwell GPU ramp continuing; data center demand accelerating; Q3 guide confirms sustained hypergrowth. Pullback on below-normal volume (0.59× avg) — no conviction on the sell.
+
+**Next earnings:** Q3 FY2027 — approximately late November 2026.
+
+### Midday Rules Check
+- -7% cut rule: unrealized_plpc = −2.287% → NO action (threshold: −7.0%)
+- +15% tightening: unrealized_plpc = −2.287% → NO action
+- +20% tightening: unrealized_plpc = −2.287% → NO action
+- Thesis break: NONE — massive earnings beat, strong guidance
+- Trailing stop current: $207.423 (HWM $230.47, 10% trail) — 6.2% cushion from current $220.695
+
+### Market Context
+- SPY intraday: +0.034% (from $771.18 → $771.445) — market flat/slightly green
+- Us intraday: −0.642% — lagging by 0.67 pts (NVDA pullback dragging us)
+- SPY since launch (May 7): +5.46%; Us since launch: −6.825% — behind by 12.28 pts
+
+### Decision
+**HOLD — No midday action.** No rules triggered (no −7% cut, no tightening threshold, no thesis break). NVDA post-earnings consolidation on below-normal volume is normal behavior. Trailing stop at $207.423 protects downside. Daily summary at 4pm will cover the day.
