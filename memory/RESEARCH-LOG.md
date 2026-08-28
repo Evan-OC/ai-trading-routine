@@ -990,3 +990,62 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-28 — Pre-Market Research (Day 76, Friday)
+
+### Account
+- Equity: $93,708.97 | Cash: $74,854.69 (79.9%) | Buying Power: $352,210.74
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.0% of portfolio)
+- Open orders: 1 trailing stop GTC — NVDA stop $207.423 (HWM $230.47, 10% trail; HWM updated during Aug 27 post-earnings session)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Pre-market position prices: NVDA ~$226.97 (−0.44% vs Aug 27 close $227.98)
+
+### Market Context
+- WTI: $83.10/bbl (−0.51%); Brent: $88.22/bbl (−0.34%) — slight pullback; Russia-Ukraine escalation (not Middle East) driving geopolitical risk premium. Sources: [Investing.com](https://www.investing.com/commodities/brent-oil), [CNBC](https://www.cnbc.com/2026/08/24/oil-price-today-wti-brent-us-sanctions-iran.html)
+- S&P 500 futures: −0.12% (ES=F 7,728); Nasdaq 100 futures mixed — Marvell and Rubrik dragging premarket. Sources: [ts2.tech](https://ts2.tech/en/stock-market-today-08-28-2026/), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-064321491.html)
+- VIX: 15.21 (Aug 27 close) — calm/normal; no strategy overrides triggered. Sources: [Investing.com](https://www.investing.com/indices/volatility-s-p-500-historical-data)
+- **KEY EVENT TODAY: Fed Chair Kevin Warsh's first-ever Jackson Hole keynote at 10:00 AM ET.** Markets watching for rate outlook signal. 30-year Treasury yield at 5.31% (highest since 2007); PCE 3.7% YoY, Core PCE 3.3% YoY (both sticky). Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-22/kevin-warsh-to-make-first-jackson-hole-speech-as-fed-chair), [REX Shares](https://www.rexshares.com/jackson-hole-explained/), [CentralJersey.com](https://centraljersey.com/2026/08/28/kevin-warsh-jackson-hole-speech-august-28-2026-fed-rates/)
+- PCE/GDP data (released Aug 26 Wed): Core PCE +3.3% YoY, +0.2% MoM — inflation sticky. Annual payrolls revision due today. Sources: [Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-calendar---24th-28th-august-2026), [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- Earnings today: 13 reports total. Salesforce raised FY guidance, announced Anthropic "Claudeforce" AI partnership. PayPal −16% premarket (Advent + Stripe abandoned acquisition). No major names before open affecting our positions.
+- **NVDA Q2 FY27 earnings (reported Aug 26 AH):** Revenue $96.22B vs $92.07B expected (+4.5% beat); EPS $2.22 vs $2.09 expected; Data center $89B (+138% YoY); Q3 guidance $108B (above consensus). AWS deal: 2M Nvidia GPUs. Shares +6.87% on Aug 27 market session; pre-market Aug 28 −0.44% as market digests. Sources: [MarketBeat](https://www.marketbeat.com/earnings/reports/2026-8-26-nvidia-co-stock/), [CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html)
+- Sector momentum YTD 2026: Energy (XLE) +25.37% ▶ Staples (XLP) +16.0% ▶ Industrials (XLI) +11.9% ▶ Materials ~+10.0% | Lagging: Tech (XLK) −2.43%, Financials −5.7%. Sources: [SPGlobal](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Pre-market: ~$226.97 (−0.44% vs Aug 27 close $227.98)
+- Unrealized P&L: +$92 (+0.49% from entry)
+- Trailing stop GTC: $207.423 (HWM $230.47 updated post-earnings; 10% trail) — 8.6% cushion below pre-market price ✅
+- **Q2 FY27 earnings beat fully validates thesis**: Revenue $96.22B, EPS $2.22, Q3 guidance $108B, AWS buying 2M GPUs ✅
+- Signals: trend=strong_uptrend | MA50 $208.15 | MA200 $195.73 | RSI 61.5 (bullish_momentum) | 52w range 88.4% (near 1yr high $236.54) | ATR $7.23 (3.17%)
+- Volume Aug 27 (earnings session): 7.48M vs avg 4.26M = 1.75× normal (elevated — meaningful conviction)
+- **Next earnings: Q3 FY27 — estimated November 17, 2026 (~81 days). No pre-earnings window restriction.** Source: [Wall Street Horizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar)
+- Stop tighten trigger: 7% trail at +15% open profit → need NVDA at $225.86 × 1.15 = $259.74 (not yet reached; $227.16 current)
+- Action: HOLD. Thesis fully validated. Earnings beat, $108B Q3 guidance, AWS partnership intact.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)** — thesis validated by earnings blowout; hold through momentum.
+2. **XLE/Energy — WATCH, no entry today**
+   - Catalyst: Russia-Ukraine escalation driving oil risk premium; sticky PCE/inflation favors real assets + energy; Energy #1 YTD at +25.37%.
+   - Gate status: sector ✅, catalyst ✅ | R:R ❌ (unverified today) | trend ❌ (signals not pulled)
+   - Must pull fresh XOM/CVX signals and verify R:R ≥ 2:1 AFTER Warsh speech at 10am. If hawkish: pass. If neutral/dovish: re-evaluate energy entry.
+3. **Jackson Hole — binary event, no pre-positioning**
+   - Warsh (10am ET) could move rates narrative significantly. 30-yr at 5.31% (2007 high) is already stress. Wait for speech before any new long commitment.
+
+### Risk Factors
+1. **Jackson Hole (10am ET)**: Warsh debut — any hawkish signal raises rates narrative, compresses growth multiples, risks NVDA selloff and any tech position.
+2. **Core PCE 3.3% YoY**: Inflation sticky → rates higher for longer → headwind for growth/tech multiples.
+3. **NVDA post-earnings digestion**: Stock +6.87% Aug 27 on earnings; now −0.44% pre-market (sell-the-news risk). Normal but watch if NVDA gaps below $220 — reassess thesis.
+4. **Nasdaq mixed pre-market**: Marvell and Rubrik dragging Nasdaq 100 despite NVDA strength; selective risk-off.
+5. **Portfolio concentration**: 100% of equity sleeve in NVDA at 20.0%. High concentration risk; target 2nd position in energy if gates clear post-Warsh.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 15.21: all rules active, no restrictions.
+- NVDA: HOLD. Thesis fully validated by Q2 FY27 blowout ($96.22B vs $92.07B, Q3 guide $108B). Stop $207.42 gives 8.6% cushion from pre-market price.
+- New positions: WAIT until after Warsh speech (10am ET). If dovish/neutral → evaluate energy (XOM/XLE) with fresh signals. If hawkish → hold cash, protect NVDA stop.
+- No options: NVDA is 81 days from next earnings (gate would need re-check). Energy names haven't passed full gate yet.
+- Patience > activity. Jackson Hole is a binary event. Let Warsh speak first.
