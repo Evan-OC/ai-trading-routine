@@ -990,3 +990,61 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-31 — Pre-Market Research (Day 82, Monday)
+
+### Account
+- Equity: $93,034.18 | Cash: $74,854.69 (80.4%) | Buying Power: $350,321.33
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746.38 cost, 20.1% of equity)
+  - Current value: $18,179.49 ($219.03/sh) | Unrealized P&L: −$566.89 (−3.02%)
+- Open orders: 1 trailing stop GTC — NVDA stop $207.423 (HWM $230.47, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$85.51/bbl (+2.5% overnight); Brent: ~$90.43/bbl (+5.0%) — US military struck Iranian rocket launchers on Larak Island (Strait of Hormuz) over the weekend; Iran retaliated with missile/drone strikes on US air bases in Jordan Sunday. Major geopolitical escalation driving oil spike. Sources: [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/), [CNBC](https://www.cnbc.com/2026/08/24/oil-price-today-wti-brent-us-sanctions-iran.html), [Fortune](https://fortune.com/article/price-of-oil-08-25-2026/)
+- S&P 500 futures: −0.27% pre-market (ES=F); risk-off tone. Fed Chair Kevin Warsh made hawkish comments Friday (Sep rate hike bets jumped) + Iran-US escalation weighing on sentiment. SPY closed −0.3% Friday. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-08-30/stock-market-today-dow-s-p-live-updates), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-august-31-dow-sp-500-nasdaq-113851714.html), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-aug-31-2026)
+- VIX: ~14.43–14.57 — calm; well below 25 threshold; no strategy overrides triggered. Historical context: VIX typically drifts from ~16.5 (late Aug) to ~19 (early Oct) — monitor for creep. Sources: [Investing.com](https://www.investing.com/indices/volatility-s-p-500), [Cboe](https://www.cboe.com/tradable-products/vix/)
+- Key releases today: None major. PCE (July) released Aug 28 (already digested); NFP next Friday Sep 4. Watch for Fed speaker follow-through on Warsh's hawkish Friday stance.
+- Earnings today BMO: No high-impact reports before the open. ~24 companies reporting total but none flagged as market-moving. Sources: [EarningsWhispers](https://www.earningswhispers.com/calendar), [MarketBeat](https://www.marketbeat.com/earnings/latest/)
+- Sector momentum YTD 2026: Energy (XLE) +22% ▶ Healthcare (XLV) strong ▶ Industrials (XLI) +12% ▶ Materials (XLB) ▶ Tech (XLK) recovering on AI tailwind | Underperformers: REITs (XLRE). Sources: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026), [Benzinga](https://www.benzinga.com/markets/equities/26/05/52631836/sp500-momentum-rally-historical-analysis-goldman-sachs-2026)
+
+### NVDA Earnings Results — Reported Aug 26 After Hours (fiscal Q2 FY2027)
+- **EPS**: $2.22 (doubled YoY) — beat
+- **Revenue**: $96.2B (+106% YoY) — massive beat; consensus was ~$92B
+- **Gross margin**: 75% for 2nd consecutive quarter
+- **Major deal**: AWS buying 2 million Nvidia GPUs + Vera CPUs
+- **Hyperscaler capex**: top 5 expected to spend $1.3T next year vs $800B in 2026
+- **CEO Jensen Huang**: "AI has reached its inflection point"
+- **Thesis FULLY VALIDATED.** Sources: [Kiplinger](https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-august-2026), [CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html), [Motley Fool](https://www.fool.com/investing/2026/08/25/nvda-stock-earnings-q2-date-aug-26/)
+
+### Current Position Review
+
+**NVDA — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Current price: $219.03 | Signals last_price: $217.54
+- Unrealized P&L: −$566.89 (−3.02% from entry)
+- Trailing stop GTC: $207.423 (HWM $230.47, 10% trail) — cushion: $11.61 (5.3% below current)
+- Note: HWM rose to $230.47 following earnings pop (Aug 27), then stock consolidated back
+- Signals: trend=strong_uptrend | RSI 52.3 (bullish_momentum) | 52w range 73.8% | ATR $7.61 (3.50%)
+- Next earnings: ~November 2026 (Q3 FY27) — no near-term earnings risk
+- Action: HOLD. Blowout earnings validated thesis. Consolidation post-pop is normal. Above both MAs; stop raised.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)**: Thesis validated by Aug 26 blowout. Above MA50 ($208.40) and MA200 ($195.82). Stop now $207.423 (HWM $230.47). Risk-off open today (Iran + hawkish Fed) may pressure tech — normal noise, not thesis-breaking.
+2. **Energy (XLE/XOM/CVX) — WATCH, no entry today**: Iran-US escalation driving oil +5% premarket; Energy leads YTD (+22%). Gate check: trend ✅, sector ✅ (#1 YTD), catalyst ✅ (Iran/oil), R:R ❓ (need to verify at open). Will evaluate at market open; too noisy pre-market to commit.
+3. **No new names qualify**: VIX 14.4 (no restrictions), but Iran + hawkish Fed = uncertain open. Patience > activity.
+
+### Risk Factors
+1. Iran-US military escalation: Broad risk-off; oil spike could hurt growth/tech. Energy could whipsaw on de-escalation headline.
+2. Hawkish Fed (Warsh, Friday comments): Rate hike bets rising → headwind for growth/tech including NVDA. Dollar strength adds pressure.
+3. NVDA stop cushion thinning: $219.03 current vs $207.423 stop = 5.3% cushion; ATR is ±$7.61 (3.5%) — one bad day could approach stop.
+4. 80.4% cash drag: Portfolio underinvested vs a rising market; no high-conviction 2nd position identified yet.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 14.4: all rules active, no restrictions.
+- NVDA: hold; thesis validated by earnings; stop raised to $207.423 (HWM $230.47).
+- Energy (XLE/XOM): compelling geopolitical catalyst but wait for clean open-market entry signal.
+- Patience > activity.
