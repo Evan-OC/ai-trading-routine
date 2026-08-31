@@ -155,3 +155,31 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $213.32 | +2.32% | −$1,041 (−5.55%) | $205.09 GTC trail (HWM $227.88) |
 
 **Notes:** No trades today (Tue Aug 25, Week 16). NVDA bounced +2.32% to $213.32 on below-normal volume (0.76× avg; 3.19M vs 4.17M 30d avg). Day P&L +$402 (+0.44%); Us beat SPY by +0.13 pts today (SPY +0.31%). Since launch (May 7): Us −7.44% vs SPY +4.68%, behind by 12.12 pts. NVDA technical structure: strong uptrend — above MA50 $207.78 and MA200 $195.42; RSI 49.5 (neutral). CRITICAL: NVDA reports Q2 FY27 earnings tomorrow Aug 26 after hours; revenue consensus ~$92B (+97% YoY), EPS ~$2.06–2.09. Trailing stop at $205.09 (HWM $227.88, 10% trail) = 3.86% below current price $213.32 — tight into earnings; gap-down risk. Strategy: hold stock through earnings (stock rules allow); no new options per strategy gate (no premium within 5 days of earnings). Cost basis $18,746 = 20.2% of portfolio. Trades this week (Mon Aug 24–Tue Aug 25): 0. NOTE: EOD snapshots for Aug 19–24 not committed due to missing session runs; Alpaca last_equity $92,158.53 on Aug 24 confirms NVDA drift lower over that span.
+
+---
+
+### Aug 26–28 — NVDA Earnings & Stop Update (Backfill)
+**NVDA Q2 FY27 Earnings — Aug 26, 2026 After Hours (BEAT)**
+- Revenue: $96.22B (+106% YoY) vs $92.17B est. — beat by $4B
+- EPS: $2.22 (non-GAAP) vs $2.10 est. — beat by $0.12
+- Data Center: $89B vs $86.33B est. — blowout
+- Q3 FY28 Guide: $108B ±2% vs $104.2B est. — beat; Huang: 70% FY2028 revenue growth forecast
+- AWS deal: 2M Nvidia GPUs + Vera CPU adoption
+- AH reaction: +4% immediately; stock rallied through Aug 27
+- Trailing stop auto-updated (Alpaca GTC order): HWM $227.88 → **HWM $230.47** → stop $205.09 → **stop $207.42** (order updated 2026-08-27 17:25 UTC)
+- **NVDA closed Aug 28 (Friday): ~$217.55 (last_price per Alpaca)**
+- Unrealized P&L at Aug 28 close: approx. −$677 (−3.61%)
+- Stop at $207.42 (HWM $230.47, 10% trail) — 4.7% cushion at Friday close
+
+**No trades executed Aug 26–28.** Next earnings: ~Nov/Dec 2026 (no near-term event risk).
+
+---
+
+### Aug 31 — Market-Open Snapshot (Day 77, Monday)
+**Portfolio:** $92,865.69 | **Cash:** $74,854.69 (80.6%) | **Day P&L:** −$45.65 (−0.05%) | **Phase P&L:** −$7,134.31 (−7.13%)
+
+| Ticker | Shares | Entry | Current | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|---------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $216.91 | −0.29% | −$742.85 (−3.96%) | $207.42 GTC trail (HWM $230.47) |
+
+**Notes:** Market-open routine ran Mon Aug 31. Risk-off open on U.S. forces striking Iranian rocket launchers near Strait of Hormuz over the weekend; Brent +2.93% to ~$90.69; equities retreating. VIX ~15.24 — no restrictions. NVDA thesis confirmed by monster Q2 FY27 beat (Aug 26 AH): $96.22B rev, $108B Q3 guide; stop properly updated to $207.42. No trades today — risk-off tape, volume 0.03× at open, no pre-researched entry with full gate confirmation, heavy data week (NFP Friday). SPY intraday: −0.40% ($769.28 → $766.17); Us intraday: −0.05% — we beat SPY by +0.35 pts. Since launch (May 7): Us −7.13% vs SPY +4.73%, behind by 11.86 pts. Trades this week (Mon Aug 31): 0.

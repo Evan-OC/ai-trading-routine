@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-08-31 — Pre-market Research (Day 77, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $92,865.69 |
+| Cash | $74,854.69 (80.6%) |
+| Buying Power | $349,849.56 |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg entry |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $207.42, HWM $230.47 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** Brent ~$90.69 (+2.93%); WTI ~$87–88 — surge driven by U.S. forces striking Iranian rocket launchers near Strait of Hormuz over the weekend (first military action in ~1 month). Oil spiking sharply at open.
+- **S&P 500 / Nasdaq:** Futures lower; risk-off open driven by geopolitical shock. S&P 500 came in slightly soft Friday (−0.3%) after Fed Chair Warsh hawkish remarks. Futures sliding at open.
+- **VIX:** ~15.24 (range 14.89–15.41) — well below 25 threshold; no strategy overrides triggered; options sleeve open.
+- **Today's catalysts:** (1) U.S.-Iran Hormuz strike (weekend) — oil surge, equities risk-off; (2) Light economic calendar — no major US releases today; (3) Week-ahead: ISM Manufacturing Tue, ADP/JOLTS Wed, ISM Services Thu, **NFP Friday Sep 4** (market-mover of the week).
+- **Earnings before open:** Light. Major this week: Dell (Thu AH est.), AVGO (Thu AH est.).
+- **Sector momentum YTD (late Aug 2026):** Leading — XLK Technology +33%, XLI Industrials +20%, XLE Energy +21%; S&P 500 overall +13.4% YTD. Lagging — specific data unavailable but XLF, XLY lagging prior entries.
+
+### NVDA Post-Earnings Position Review
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Q2 FY27 earnings Aug 26 AH: Rev $96.22B (+106% YoY, beat $92.17B est.); EPS $2.22 (beat $2.10 est.); Q3 guide $108B±2% (beat $104.2B est.) — monster beat.
+  - AWS buying 2M Nvidia GPUs + Vera CPU; Data Center $89B (+2× YoY); Huang: 70% FY2028 revenue growth; China guidance explicitly excluded.
+- Trailing stop automatically updated post-earnings rally: HWM $230.47 → stop $207.42 (was $205.09, HWM $227.88).
+- Current price: $216.91 (−0.29% today, risk-off)
+- Unrealized P&L: −$742.85 (−3.96%) from $225.86 entry
+- Stop cushion: 4.4% ($216.91 → $207.42)
+- Signals: trend=strong_uptrend | RSI 51.8 (bullish_momentum) | MA50 $208.53 | MA200 $195.94 | ATR $7.28 (3.36%)
+- Stop tighten check: +15% trigger = $259.74 — not reached; +20% trigger = $271.03 — not reached. No tightening needed.
+- Next earnings: Next quarter ~Nov/Dec 2026 — no near-term event risk.
+- Action: **HOLD.** Thesis intact, thesis confirmed by monster beat. Today's dip is Iran/macro risk-off, not NVDA-specific.
+
+### Trade Ideas
+1. **VRT (Vertiv)** — XLI (Industrials, leading YTD +20%); AI data-center power/thermal infrastructure; direct AI capex beneficiary (NVDA AWS 2M GPU deal = massive cooling/power demand). Signals not yet pulled — need to verify R:R and trend before any entry.
+   - Action: **WATCH** — compelling sector fit, AI capex catalyst documented; need signal check; risk-off tape today counsels caution.
+2. **AVGO (Broadcom)** — XLK (Technology, leading +33%); AI networking ASICs, AI custom chips; reports Thursday AH. Stock entry permitted (no pre-earnings window restriction for stock); no options within 5 days (no options Sep 1–4 per strategy).
+   - Action: **WATCH** — reports Thu AH (4 days away); if entering stock, check signals and R:R; earnings event risk this week.
+3. **Energy names (XOM, CVX)** — Brent spiking +2.93% on Iran escalation today; energy thesis back in play on geopolitical shock. BUT: this is a 1-day spike on binary event; no sustained thesis anchor (Hormuz previously partially normalized). Prior energy trades lost money.
+   - Action: **SKIP** — geopolitical binary is not a durable catalyst; energy thesis has failed twice; sector exit rule applies (2 failed trades → avoid re-entry without clear structural change).
+
+### Risk Factors
+- U.S.-Iran escalation binary — if de-escalation headlines arrive, oil flash-crashes and equities spike; wrong direction for any positioning
+- NFP Friday Sep 4 — major market-mover; Warsh hawkish Fed backdrop; preserve dry powder through the week
+- AVGO reports Thu AH — event risk on any stock entered this week in XLK
+- Heavy data week (ISM, ADP, JOLTS, NFP) — wide swing potential; not a week to build a full position book
+- NVDA at 19.4% of portfolio (cost) — approaching 20% cap; limited room to add more XLK without going over
+
+### Decision
+**HOLD** — No new positions at market open.
+- VIX 15.24: all rules active.
+- NVDA: hold, thesis confirmed by monster earnings beat, stop at $207.42 (HWM $230.47), 4.4% cushion.
+- Risk-off open on Iran/Hormuz strike — not a session to initiate; wait for tape stabilization.
+- Volume 0.03× at open — price action not yet confirmable.
+- Trades this week: 0. Preserving dry powder ahead of heavy data week.
+- Next earnings (NVDA): Nov/Dec 2026 — no near-term event risk.
