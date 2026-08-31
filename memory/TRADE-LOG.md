@@ -155,3 +155,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $213.32 | +2.32% | −$1,041 (−5.55%) | $205.09 GTC trail (HWM $227.88) |
 
 **Notes:** No trades today (Tue Aug 25, Week 16). NVDA bounced +2.32% to $213.32 on below-normal volume (0.76× avg; 3.19M vs 4.17M 30d avg). Day P&L +$402 (+0.44%); Us beat SPY by +0.13 pts today (SPY +0.31%). Since launch (May 7): Us −7.44% vs SPY +4.68%, behind by 12.12 pts. NVDA technical structure: strong uptrend — above MA50 $207.78 and MA200 $195.42; RSI 49.5 (neutral). CRITICAL: NVDA reports Q2 FY27 earnings tomorrow Aug 26 after hours; revenue consensus ~$92B (+97% YoY), EPS ~$2.06–2.09. Trailing stop at $205.09 (HWM $227.88, 10% trail) = 3.86% below current price $213.32 — tight into earnings; gap-down risk. Strategy: hold stock through earnings (stock rules allow); no new options per strategy gate (no premium within 5 days of earnings). Cost basis $18,746 = 20.2% of portfolio. Trades this week (Mon Aug 24–Tue Aug 25): 0. NOTE: EOD snapshots for Aug 19–24 not committed due to missing session runs; Alpaca last_equity $92,158.53 on Aug 24 confirms NVDA drift lower over that span.
+
+---
+
+### Aug 31 — EOD Snapshot (Day 79, Monday)
+**Portfolio:** $93,156 | **Cash:** $74,855 (80.4%) | **Day P&L:** +$245 (+0.26%) | **Phase P&L:** −$6,844 (−6.84%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $220.50 | +1.36% | −$445 (−2.37%) | $207.42 GTC trail (HWM $230.47) |
+
+**Notes:** No trades today (Mon Aug 31, start of Week 18). NVDA closed +1.36% to $220.50 on below-normal volume (0.76× avg; 3.28M vs 4.29M 30d avg). Day P&L +$245 (+0.26%); Us beat SPY by +0.57 pts today (SPY −0.31% on Middle East geopolitical flare-up). Since launch (May 7, $100k): Us −6.84% vs SPY +4.83%, behind by 11.67 pts. NVDA post-earnings: Q2 FY27 reported Aug 26 after hours; trailing stop ratcheted up — HWM now $230.47, stop $207.42 (5.9% cushion below $220.50). Next earnings Q3 FY27: Nov 25, 2026 (86 days; no event risk). Trades today: 0. Trades this week (Mon Aug 31): 0. Portfolio: 80.4% cash, 1 open position (NVDA 83 sh).
