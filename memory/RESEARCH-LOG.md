@@ -990,3 +990,83 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-01 — Pre-market Research (Day ~78, Tuesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,795.14 |
+| Cash | $74,854.69 (80.7%) |
+| Buying Power | $349,652.02 (4× paper margin) |
+| Open Positions | 1 — NVDA (83 shares) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $207.42 (HWM $230.47) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$384.29 (−0.41%) vs Aug 31 close $93,179.43
+Phase P&L since launch (May 7, 2026): −$7,204.86 (−7.20%)
+
+### Market Context
+- **WTI / Brent:** WTI ~$84–85/bbl — US forces struck two Iranian rocket launchers on Larak Island (Aug 31); two oil tankers hit by projectiles overnight; oil +1–1.5%; Hormuz tension re-escalating after partial summer normalization ([CNBC](https://www.cnbc.com/2026/08/31/oil-prices-hormuz-iran-larak-island-centcom.html))
+- **S&P 500:** −0.69% (~7,633); Nasdaq −1.3%; Dow futures negative; bond yields + oil prices weighing on equities; risk-off tone to open September ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-1-2026), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-september-1-dow-sp-500-nasdaq-080617884.html))
+- **VIX:** 15.95 (+6.9%) — rising but well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted ([Cboe](https://www.cboe.com/tradable-products/vix))
+- **Today's catalysts:**
+  1. **Renewed Iran/Hormuz escalation** — US struck Larak Island (Aug 31); tankers attacked overnight; oil up ~1.5% to open September; energy sector leading
+  2. **Macro headwinds** — elevated bond yields (30Y ~5%+), Warsh hawkish Fed, no rate cuts priced for 2026; structural headwind for tech multiples
+  3. **NVDA post-earnings positioning** — massive Q2 beat (Aug 26 AC: $96.22B rev vs $92.07B est, EPS $2.22 vs $2.09; Q3 guide $108B vs $104.2B); stock spiked +9% post-print to HWM $230.47, now pulling back with market to ~$216 on risk-off/bond pressure
+  4. **September seasonality** — historically weakest month for equities; first day risk-off consistent with pattern
+- **Sector momentum today:** XLE +3.44% (Iran bid), XLU +1.31% leading; XLK −0.73%, XLY −1.68% lagging
+- **Sector momentum YTD (2026):** Leading — XLK +33%, XLE +21%, XLI +20%; Lagging — XLP, XLRE, XLC ([ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/))
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Current: $216.30 (−4.23% unrealized; −$800 paper loss)
+- Trailing stop GTC: $207.42 (HWM $230.47, 10% trail)
+- Manual −7% cut trigger: $210.05 — current $216.30 is $6.25 ABOVE cut trigger; no cut needed
+- Signals: trend=strong_uptrend | RSI 51.0 (bullish_momentum) | MA50 $208.77 | MA200 $196.07 | 52w range 72.1% | ATR $7.30 (3.38%)
+- Q2 FY27 beat (Aug 26 AC): Revenue $96.22B (+106% YoY) vs $92.07B est; EPS $2.22 vs $2.09; Q3 guide $108B vs $104.2B; AWS deal (2M GPUs + Vera CPU); AI demand "parabolic"
+- Post-earnings: spiked +9% to HWM $230.47; today's pullback is market-wide (XLK −0.73%, bonds/oil), not NVDA-specific
+- Next earnings: **~Nov 19, 2026** (Q3 FY27; ~79 days; no options pre-earnings restriction until ~Nov 12)
+- Stop thesis: trailing stop at $207.42 is above MA200 $196.07 — structurally sound; stop allows for normal volatility (ATR $7.30)
+- Action: **HOLD** — thesis intact and strengthening; monster beat confirms AI demand supercycle; pullback is macro/sector noise
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - At 19.4% of portfolio — at effective 20% cap; no room to add
+   - Stop GTC in place at $207.42
+
+2. **CVX (Chevron) — Energy / Iran re-escalation [WATCH]**
+   - Catalyst: Larak Island strike + tanker attacks → oil +1.5%; CVX +35% YTD; Morgan Stanley PT $218 (Overweight, Aug 19)
+   - Current est.: ~$196–200 (rising today with XLE +3.44%)
+   - Target: $214.87 (analyst median)
+   - R:R at $197 entry: $17.87 upside / $19.70 risk (10% stop) = 0.9:1 — **FAILS 2:1 gate**
+   - Action: **WATCH** — Iran thesis compelling but R:R fails after +35% YTD run; need pullback toward $185 for 2:1 to clear; do not chase
+
+3. **XOM (ExxonMobil) — Energy [SKIP]**
+   - Already trading ABOVE average analyst PT of $168.32 — limited near-term upside
+   - Action: **SKIP** — no margin for 2:1 R:R
+
+4. **LMT (Lockheed Martin) — Defense / Iran escalation [WATCH]**
+   - Catalyst: Larak Island strike + tanker attacks → Gulf defense demand; Industrials (XLI) is leading YTD (+20%); defense spending accelerating
+   - Action: **WATCH** — full gate check needed (live price, R:R, IV rank); tertiary priority; assess if CVX/energy names don't set up
+
+### Risk Factors
+- **Iran escalation binary** — any peace signal → flash crash in energy; focus on NVDA not energy
+- **Bond yield headwind (30Y ~5%+)** — Warsh Fed + no cuts + Iran oil premium → structural headwind for growth/tech multiples; weighing on NVDA intraday
+- **September seasonality** — historically weakest equity month; reduce risk appetite
+- **NVDA approaching −7% cut**: $6.25 cushion above $210.05; ATR $7.30 means one bad session could test the cut level; monitor closely
+- **VIX rising** (15.95, +6.9%) — still benign but direction to watch; any spike above 20 warrants caution
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: HOLD — above cut trigger ($210.05), trailing stop protecting, thesis strongest since entry (massive beat, AWS deal, AI demand intact). Today's pullback is market/macro, not NVDA-specific.
+- CVX: WATCH — R:R fails at current prices; Iran thesis re-activated but need +8–10% pullback to ~$185 for 2:1 to clear
+- XOM: SKIP — already above analyst PT
+- LMT: tertiary watch; gate check needed before any entry
+- Options: No clean setup — IV rank unknown; VIX rising; September macro uncertainty; pass entirely
+- Patience > activity: one clean position running with a hard stop is the correct September 1 posture
