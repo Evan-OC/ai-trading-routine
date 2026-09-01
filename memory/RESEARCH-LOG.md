@@ -990,3 +990,67 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-01 — Pre-market Research
+
+### Account
+- Equity: $92,922.16
+- Cash: $74,854.69 (80.6%)
+- Buying power: $350,007.68 (paper, 4× margin)
+- Daytrade count: 0
+- Open positions: NVDA 83 sh @ $225.86 avg, current $217.68 pre-market, unrealized −$679 (−3.62%), market value $18,067
+- Open orders: NVDA trailing stop GTC, $207.423 stop (10% trail, HWM $230.47)
+
+### Market Context
+- WTI: $86.57 (+0.94%). Brent: ~$91.28 (+0.87%) — US forces struck Iranian rocket launchers on Larak Island overnight; Tehran retaliated with attacks on UAE and Jordan; two oil tankers hit by projectiles; US-Iran hostilities resumed after ~1 month of relative calm. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-1-2026))
+- S&P 500 futures: −0.30% to −0.50% (jittery) — inflation fears + elevated bond yields + Iran conflict. ([CNBC](https://www.cnbc.com/2026/08/31/stock-market-today-live-updates.html))
+- 10-year Treasury yield: 4.72%; 2-year: 4.35% — elevated, rates-higher-longer narrative.
+- VIX: 15.14 (prior close 14.92) — normal (15–20 zone); no restrictions on new positions.
+- Earnings before open: light slate; no major market-movers confirmed pre-open today.
+- Economic calendar: JOLTS job openings 10 AM ET (July data, actual 7.22M vs 7.2M est — slight beat, neutral); ISM Manufacturing PMI likely also 10 AM (August data, 1st business day of month — watch for contraction/expansion read).
+- NFP jobs report: Friday Sep 4 — primary macro risk event this week.
+- Sector momentum (YTD 2026): Energy XLE +32% (leading), S&P 500 +14.1%, Tech XLK ~+14%, Industrials XLI ~+10%. Energy has been the standout sector all year driven by Iran conflict and elevated oil. ([Tickeron](https://tickeron.com/blogs/xle-delivers-32-ytd-returns-as-energy-sector-leads-amid-2026-geopolitical-pressures-15540/))
+
+### NVDA Status (existing position)
+- Q2 FY27 (Aug 26 AH): Revenue $96.2B (+106% YoY), EPS $2.46 (+128%). Q3 FY27 guide: ~$106B. Beat on both lines. ([Motley Fool](https://www.fool.com/investing/2026/08/31/prediction-this-is-where-nvidia-stock-will-be-when/))
+- Post-earnings pop to HWM $230.47 (Aug 27), trailing stop reset to $207.42 (10% trail). Now at $217.68 pre-market (−5.5% from HWM, −1.4% from Aug 31 close $220.78).
+- Next earnings: Q3 FY27 = November 25, 2026 (85 days — no event risk in hold window). ([WallStreetHorizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar))
+- Thesis intact: Blackwell ramp, $2T+ hyperscaler backlog, Q3 revenue guidance $106B, CapEx growing from $800B→$1.3T by 2027.
+- Headwinds: September historically weak (avg −1.3% for S&P in Sep per 10-yr history); elevated yields (4.72%); Iran tensions (risk-off) pressure growth stocks.
+
+### Trade Ideas
+
+1. **NVDA — HOLD** | Entry $225.86 | Stop $207.42 (trailing, HWM $230.47) | Target $260–270 (+18–23%)
+   - Thesis intact post-earnings. No new action today.
+   - Signals: trend=strong_uptrend (above MA50 $208.61 and MA200 $195.96). RSI 54.6 (bullish momentum). 52w range $164.07–$236.54, at 78.4% (near 1-year high). ATR $7.42 (3.36%).
+   - Gate: HOLD confirmed — no stop tightening warranted yet (4.7% cushion to stop; manual cut at −7% = $210.05 not yet triggered).
+   - Risk: Iran risk-off could pressure tech; September seasonal weakness; yield pressure.
+
+2. **OXY (Occidental Petroleum) — WATCH for open-market entry** | Potential entry $59–61 | Stop $54 (10% trail) | Target $72+ (2:1 R:R requires $60 + 2×$6 = $72)
+   - Catalyst: US-Iran renewed hostilities (oil tankers hit overnight) → WTI $86.57 (+0.94%); Strait of Hormuz disruption risk sustaining oil bid. Energy sector leading YTD +32%. OXY high-beta energy play.
+   - Signals: trend=strong_uptrend (above MA50 $55.40 and MA200 $52.03). RSI 59.4 (bullish momentum, not overbought). Price $60.17. 52w range $38.80–$67.45, at 74.6% (high-end mid range). ATR $1.50 (2.49%).
+   - Next earnings: Q3 2026 estimated early November (Q2 reported Aug 5; Q3 est. ~Nov 3–5, unconfirmed — will verify at open via WebSearch).
+   - Gate check: Catalyst ✅ | Sector ✅ (Energy leading) | Trend ✅ (strong uptrend) | Stop identified ✅ | R:R borderline ✅ at $72 target (new 52w high territory required) | IV rank N/A (equity) | No earnings within hold window ✅
+   - Risk: R:R to 2:1 requires OXY to push to new highs above $67.45 — needs WTI to stay elevated. Pre-market volume 0.79× normal (below-average conviction). Futures down → wait for open confirmation.
+   - Action: WATCH. Do not enter pre-market. Reassess at market open: if energy opens bid with above-average volume and OXY holds above $59.50, initiate 330 shares (~$19,800 = ~21% portfolio → trim to ~$18,500 = ~20% cap = ~308 shares).
+
+3. **XLE (Energy ETF) — Secondary watch** | Entry $63–64 | Stop $57 (10% trail) | Target $77 (2:1 R:R at $64 entry)
+   - Alternative to OXY if single-name risk too high. ETF diversifies across XOM, CVX, COP.
+   - Signals: trend=strong_uptrend. RSI 67.3 (bullish but approaching overbought). 52w range $43.77–$92.90, at 41.0% (mid range). ATR $1.20 (1.88%).
+   - R:R: $13 gain / $6.4 risk = 2.03:1 — barely qualifies. RSI 67.3 getting warm.
+   - Action: Tier-2 watch behind OXY. Only if OXY entry doesn't work out.
+
+### Risk Factors
+1. Iran conflict escalation: good for energy (long OXY), but risk-off for tech/growth (NVDA headwind).
+2. Yields elevated (10yr 4.72%): growth stock multiple compression risk.
+3. JOLTS 7.22M slight beat → labor resilient → Fed has cover to hold rates → continued rate pressure.
+4. NVDA September seasonal weakness: historically weak month. If market sells off hard, trailing stop at $207.42 is 4.7% below current price — could trigger on a 5%+ bad session.
+5. OXY R:R requires new 52w highs ($67.45+) — uncertain without continued oil escalation.
+
+### Decision
+**HOLD** — No new trades today (pre-market). Futures down, direction unclear pre-open.
+- NVDA: HOLD. Post-earnings thesis intact. Stop $207.42 protects downside.
+- OXY: WATCH at open. Needs volume confirmation and energy sector bid at open. Reassess in market-open session.
+- No options trades: VIX 15.14 (below 25 ✅), but no option setup meeting all 6 gates.
