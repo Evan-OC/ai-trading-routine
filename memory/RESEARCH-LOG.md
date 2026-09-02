@@ -989,4 +989,66 @@ We trail SPY by 7.49 points since launch.
 - NVDA: hold, thesis intact, 7.1% stop cushion.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
+
+---
+
+## 2026-09-02 — Pre-Market Research (Day 82, Wednesday)
+
+### Account
+- Equity: $92,939.56 | Cash: $74,854.69 (80.5%) | Buying Power: $350,056.40
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,084.87 market value, 19.5% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $207.42 (HWM $230.47, 10% trail)
+- Pre-market NVDA: $217.89 (+0.21% vs Sep 1 close $217.44); unrealized P&L: −$661.51 (−3.53%)
+- Stop cushion: 4.80% below current price; manual −7% cut trigger: $210.05 ($7.84 above current)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$87+ (+0.98% pre-market); Brent: ~$92.63 (up from $88.37 Sep 1 close, +4.8% overnight) — tanker struck by projectiles in Strait of Hormuz; US strikes on Iranian positions reported. Sources: [Convex](https://convextrade.com/metrics/brent), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-02-2026)
+- S&P 500 futures: falling pre-market — oil surge + 10-year Treasury yield at 4.814% (highest since Nov 2023) creating risk-off backdrop. Chip stocks taking early pressure. Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-02-2026), [Charles Schwab](https://www.schwab.com/learn/story/stock-market-update-open)
+- VIX: 16.81 (up from 14.13 prior close, +2.88%) — "normal" range 15–20. No strategy overrides triggered. Source: [MarketCrash.net](https://www.marketcrash.net/vix)
+- Key events today (Sep 2): ISM Manufacturing PMI (final) + Construction Spending (morning); ADP Nonfarm Employment (timing unconfirmed — may be today or Sep 3). Earnings after close: AVGO (Broadcom), SNOW, HPE, NTAP — AVGO is key AI/networking chip read-through for NVDA. Source: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/september-2026/), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-02-2026)
+- Upcoming: JOLTS + Factory Orders + Fed Beige Book (Sep 3); Nonfarm Payrolls + Unemployment Rate (Sep 5). FOMC decision and CPI due later in September. Fed Chair Warsh raised September rate hike odds at Jackson Hole. Source: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/september-2026/)
+- Earnings before open: None major identified (33 reports scheduled today, dominated by after-close names). Source: [Earnings Whispers](https://www.earningswhispers.com/calendar/20260902/1)
+- Sector momentum YTD 2026: Energy (XLE) +42% ← clear leader | Health Care ~+18-24% | Industrials ~+12% | S&P 500 ~+8% est | Tech (XLK) lagging / negative YTD. Sources: [Investing.com](https://www.investing.com/news/stock-market-news/sp-500-sector-performance-energy-leads-with-42-ytd-gain-in-2026-93CH-4883146), [S&P Global Dashboard Jul 2026](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Pre-market: $217.89 (+0.21% vs Sep 1 close $217.44)
+- Unrealized P&L: −$661.51 (−3.53% from entry avg $225.86)
+- Trailing stop GTC: $207.42 (HWM $230.47, 10% trail) — 4.80% cushion below current price
+- Q2 FY27 earnings (Aug 26): Revenue $96.22B (+106% YoY, beat $92.07B est); EPS $2.22 non-GAAP (+120%, beat $2.09 est); Data Center $89B (+117% YoY, 92% of total revenue). Source: [MarketBeat](https://www.marketbeat.com/earnings/reports/2026-8-26-nvidia-co-stock/), [CNBC](https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html)
+- Q3 FY27 guidance: $108B revenue (beat $104.2B est, +89% YoY). Source: [MarketBeat](https://www.marketbeat.com/earnings/reports/2026-8-26-nvidia-co-stock/)
+- FY2028 growth guidance: ~70% YoY (vs analyst estimate of 44%) — major positive surprise. Source: [Motley Fool](https://www.fool.com/investing/2026/08/31/prediction-this-is-where-nvidia-stock-will-be-when/)
+- AWS deal: 2 million Nvidia GPUs + Vera CPU platform announced simultaneously with earnings. Source: [RexShares](https://www.rexshares.com/nvidia-earnings/)
+- Post-earnings: stock jumped ~9% on Aug 27; HWM updated to $230.47 by trailing stop system
+- Signals: trend=strong_uptrend | RSI 51.9 (bullish_momentum) | MA50 $208.79 | MA200 $196.08 | ATR $7.30 (3.36%) | 52w range 73.7% (mid range) | prior session volume 3.13M (0.73× 30d avg 4.28M — below normal)
+- Next earnings: ~Nov 18, 2026 (77 days) — no near-term event risk; stop tightening not yet triggered (unrealized P&L below +15% from entry threshold)
+- Action: HOLD. Thesis dramatically strengthened by Q2 FY27 results. Post-earnings consolidation is normal. Watch AVGO tonight for AI chip read-through.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)** — see position review above.
+2. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Catalyst: Strait of Hormuz tanker attack → Brent crude $92.63 (+4.8% overnight); US strikes on Iran reported; supply-disruption risk elevated. Energy sector YTD +42% (sector gate ✅). XOM in strong_uptrend (MA50 $151.52, MA200 $144.09; price $164.52 ✅).
+   - Signals: trend=strong_uptrend | RSI 61.7 (bullish_momentum) | MA50 $151.52 | MA200 $144.09 | ATR $3.42 (2.08%) | 52w range 82.5% (near 1yr high) | prior session volume 278K (0.65× 30d avg 430K — below normal)
+   - Next earnings: Oct 23, 2026 (51 days) — no near-term event risk
+   - R:R analysis: Entry $164.52. Stop 10% trail = $148.07 (risk $16.45). Target Morgan Stanley PT $177 (reward $12.48). R:R = 0.76:1 — FAILS 2:1 gate ❌.
+   - Would need pullback to ~$148-152 range for 2:1 math to clear (at $148: stop ~$133, target $177 = R:R 2.0:1 ✅).
+   - Conclusion: Catalyst ✅, sector ✅, trend ✅. R:R ❌ at current price. WATCH for pullback.
+
+### Risk Factors
+1. **AVGO reports after close** — AI/networking chip earnings will move the sector; negative surprise = NVDA overnight pressure. Positive = thesis confirmation.
+2. **Strait of Hormuz escalation + US strikes on Iran** → oil spike + rising yields → risk-off headwind for tech/growth names including NVDA.
+3. **10-year Treasury at 4.814%** (highest since Nov 2023) — valuation compression headwind for high-multiple growth stocks; hawkish rate-hike odds rising (Fed Chair Warsh, Jackson Hole).
+4. **ADP employment + NFP (Fri)** — hot print strengthens "higher for longer" narrative → additional tech headwind.
+5. **NVDA stop proximity** — trailing stop at $207.42 is 4.80% below current $217.89; ATR $7.30 means 2 bad sessions could threaten it. Monitor throughout session.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 16.81: normal range, all rules active, no overrides.
+- NVDA: hold — thesis dramatically strengthened by Q2 FY27 (106% revenue growth, 70% FY2028 guidance). Stop $207.42 intact.
+- XOM: compelling geopolitical catalyst but R:R fails (0.76:1 vs 2:1 requirement) at $164.52. WATCH for pullback to $148-152.
+- Risk-off morning (oil surge, rising yields, ADP data) + AVGO earnings tonight — patience > activity.
+- Remain 80.5% cash. Reassess tomorrow after AVGO read-through and today's data reactions.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
