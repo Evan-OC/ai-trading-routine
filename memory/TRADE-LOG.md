@@ -155,3 +155,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $213.32 | +2.32% | −$1,041 (−5.55%) | $205.09 GTC trail (HWM $227.88) |
 
 **Notes:** No trades today (Tue Aug 25, Week 16). NVDA bounced +2.32% to $213.32 on below-normal volume (0.76× avg; 3.19M vs 4.17M 30d avg). Day P&L +$402 (+0.44%); Us beat SPY by +0.13 pts today (SPY +0.31%). Since launch (May 7): Us −7.44% vs SPY +4.68%, behind by 12.12 pts. NVDA technical structure: strong uptrend — above MA50 $207.78 and MA200 $195.42; RSI 49.5 (neutral). CRITICAL: NVDA reports Q2 FY27 earnings tomorrow Aug 26 after hours; revenue consensus ~$92B (+97% YoY), EPS ~$2.06–2.09. Trailing stop at $205.09 (HWM $227.88, 10% trail) = 3.86% below current price $213.32 — tight into earnings; gap-down risk. Strategy: hold stock through earnings (stock rules allow); no new options per strategy gate (no premium within 5 days of earnings). Cost basis $18,746 = 20.2% of portfolio. Trades this week (Mon Aug 24–Tue Aug 25): 0. NOTE: EOD snapshots for Aug 19–24 not committed due to missing session runs; Alpaca last_equity $92,158.53 on Aug 24 confirms NVDA drift lower over that span.
+
+---
+
+### Sep 2 — EOD Snapshot (Day 81, Wednesday)
+**Portfolio:** $93,461 | **Cash:** $74,855 (80.1%) | **Day P&L:** +$559 (+0.60%) | **Phase P&L:** −$6,539 (−6.54%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
+
+**Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
