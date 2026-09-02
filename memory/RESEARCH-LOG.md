@@ -990,3 +990,69 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-02 — Pre-market Research (Day ~84, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,093.11 |
+| Cash | $74,854.69 (80.4%) |
+| Buying Power | ~$350,486 (4× paper margin) |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg entry |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, HWM $230.47, stop $207.42 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L intraday: +$190.90 (+0.21%) | Phase P&L since launch: −$6,906.89 (−6.91%)
+SPY intraday: +0.05% (prior close $761.63 → current $762.04)
+SPY since launch (May 7 ~$731.50): +4.17%
+We lead SPY intraday by +0.16 pts ✅ | We trail SPY since launch by 11.08 pts
+
+### Market Context
+- **WTI / Brent:** WTI ~$85+, Brent ~$90+ — Hormuz cargo-ship headline overnight; geopolitical noise pushing crude up slightly
+- **S&P 500:** Risk-off open; 10-yr Treasury approaching 5%; broad yield-pressure headwind for growth stocks
+- **VIX:** 16.34 (+9.52%) — well below 25 threshold; no restrictions triggered; all rules active
+- **Today's catalysts:** (1) ADP August nonfarm employment (today) — key NFP preview; (2) July factory orders; (3) Fed Beige Book; (4) **AVGO earnings after close** — binary event; (5) Sep 4 NFP + unemployment — week's dominant macro event
+- **Sector momentum YTD:** XLE Energy +43% ▶ XLK Technology +33% ▶ XLI Industrials +20% | Lagging: XLF −5%, XLV −3%, XLY −2.3%
+
+### NVDA Position Review (existing)
+- Aug 26 Q2 FY2027 earnings: $96.2B rev (+106% YoY), EPS $2.22 beat ($2.09 est); Q3 guide $108B (+89% YoY). Thesis confirmed — demand parabolic.
+- Post-earnings: Stock ran to ~$230.47 (new HWM, updated trailing stop to $207.42), now pulling back to ~$219.55
+- Signals: trend=strong_uptrend | RSI 53.4 (bullish_momentum) | MA50 $209.18 | MA200 $196.24 | 52w range 76.6% (near 1yr high) | ATR $6.97 (3.17%)
+- Stop: 10% trail, HWM $230.47 → stop $207.42 (5.5% below current — within rules)
+- −7% manual cut from entry: $210.05 — current $219.55 is $9.50 above; no manual cut
+- Next earnings: ~Nov 2026 (well outside 5-day pre-earnings window)
+- Action: HOLD. Thesis intact. Earnings confirmed Blackwell ramp and agentic AI demand. Pullback is post-earnings digestion, not a thesis break.
+
+### Trade Ideas
+1. **AVGO — SKIP (earnings today AC)**
+   - Catalyst: AI networking/custom ASIC; data-center spend thesis; beat potential
+   - Gate FAILS: Earnings after close today = binary event; stock-sleeve entry on earnings day violates discipline gate; options absolutely forbidden (within pre-earnings window)
+   - Action: WATCH — reassess Sep 3 post-print; if beats, evaluate as a fresh entry candidate
+
+2. **Energy names (XLE +43% YTD) — WATCH, no entry today**
+   - Catalyst: Hormuz / geopolitical narrative; XLE leading YTD
+   - Gate: Need to identify specific stock with clean R:R ≥ 2:1 and named catalyst; no specific name clears all gates today without further research
+   - Action: HOLD dry powder; reassess if ADP/Beige Book shift tape
+
+3. **No other named catalyst clearing full confidence gate today**
+
+### Risk Factors
+- **10yr yield ~5%**: Structural headwind for NVDA and all tech/growth; if yield breaks higher, XLK momentum at risk
+- **AVGO earnings today**: Read-across for AI infra demand; miss would pressure NVDA and XLK
+- **Sep 4 NFP**: Week's key macro event — hot jobs = more rate-hike risk; keep dry powder
+- **NVDA pullback**: Normal post-earnings digestion; not a cut trigger unless $210.05 breached
+- **September effect**: Historically weak month for equities; risk-off bias; patience premium rises
+
+### Decision
+**HOLD — No new trades.**
+- VIX 16.34: all rules active, no restrictions
+- NVDA: hold, thesis powerfully confirmed by Aug 26 beat; stop valid at $207.42
+- AVGO: PASS today (earnings risk); reassess Sep 3
+- Energy: no specific name meets all gates; hold dry powder through ADP/NFP week
+- Market risk-off early + 10yr near 5% + NFP Friday = wrong tape for new entries
+- Trades this week (Sep 2 week): 0
+- Cash: 80.4% ($74,855) — significant dry powder for high-conviction entry when gate clears
