@@ -990,3 +990,23 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-02 — Midday Scan (Day ~84, Wednesday)
+
+### Account
+- Equity: $93,747.57 | Cash: $74,854.69 (79.8%) | Buying Power: $352,318.81
+- Open positions: 1 — NVDA 83 shares @ $225.86 entry, current $227.63 (+0.78% from entry)
+- Open orders: 1 — NVDA trailing stop GTC, stop $207.42, HWM $230.47
+- API status: LIVE ✅
+
+### Midday Addendum (2026-09-02)
+- **Market:** SPY +0.54% intraday ($761.63 → $765.77). Healthy risk-on tape.
+- **Portfolio intraday:** +$845 (+0.91%) — beating SPY by +0.37 pts today. Since launch: −6.25% vs SPY +4.68%, behind by 10.93 pts.
+- **NVDA ($227.63, +4.68% intraday):** Continuing post-earnings momentum. Q2 FY27 (reported Aug 27, 2026): revenue $96.2B (+106% YoY, beat $92.2B est), EPS $2.22 (+120%, beat $2.10 est), Q3 guide $106–108B (above $87.3B est). Stock hit HWM $230.47 post-earnings, pulled back toward $217, now recovering. Dividend: $0.25 declared, ex-date Sep 10, 2026. Volume today 2.65M (0.62× avg — partial session, below-normal). Signals: trend=strong_uptrend | RSI 58.5 (bullish_momentum) | MA50 $209.34 | MA200 $196.28 | 52w range 87.6% (near 1-year high) | ATR $7.53 (3.31%).
+- **Trailing stop:** HWM $230.47 → stop $207.42 (10% trail). Cushion: 8.8% below current price. No action needed.
+- **Stop-tighten check:** +15% trigger = $259.74, +20% = $271.03 — NOT reached. No tighten.
+- **Cut check:** −7% trigger = $210.05 — NOT reached. No cut.
+- **Thesis:** Intact and reinforced by Q2 beat. Blackwell GPU ramp; agentic AI demand accelerating; Q3 guide implies continued 89%+ YoY growth. No thesis break detected.
+- **No actions taken.** Next check: daily summary at 4pm ET.
