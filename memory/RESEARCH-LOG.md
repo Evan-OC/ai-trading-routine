@@ -990,3 +990,83 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-03 — Pre-market / Market-Open Research
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,644.17 |
+| Cash | $74,854.69 (79.9%) |
+| Buying Power | $352,029.31 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA 83 shares |
+| Open Orders | 1 — NVDA trailing stop GTC $207.42 (HWM $230.47, 10% trail) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$163.45 (+0.17%) vs last_equity $93,480.72 (Sep 2 close).
+Phase P&L since launch (May 7): −$6,355.83 (−6.36%).
+
+### Market Context
+- **WTI / Brent:** WTI ~$90.63/bbl (−0.40%), Brent ~$95.25/bbl (−0.40%) — pulling back slightly after 3-day rally; Iran launched missiles/drones at Jordan, UAE, Kuwait overnight in retaliation for US airstrikes; geopolitical risk premium intact but market absorbing news. Sources: [Fortune](https://fortune.com/article/price-of-oil-09-03-2026/), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-03-2026)
+- **S&P 500:** ~$768.92 (+0.50% intraday from Sep 2 close $765.13); prior close 7,666.60 (+0.46%); tracking for back-to-back quarterly gains (Q2 and Q3). Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-thursday-september-3-dow-sp-500-nasdaq-futures-081525933.html)
+- **VIX:** 16.81 (+2.88%) — below 25 threshold; no strategy overrides triggered; options sleeve technically permitted. Source: [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/)
+- **Today's catalysts:** (1) **ISM Services PMI Aug (10:00 AM ET)** — consensus ~54.3 vs prior 54.1 (25th consecutive month in expansion); session-defining binary; (2) **Iran overnight missile/drone strike** — UAE, Kuwait, Jordan targeted; fresh Middle East escalation; (3) **FOMC Sept 15–16** — upcoming; market watching data; (4) Earnings: Ciena (CIEN), lululemon (LULU) after close — not major macro movers.
+- **Earnings before open:** No large-cap market-moving names.
+- **Economic calendar:** ISM Services PMI (10:00 AM ET) — primary event; no CPI, PPI, FOMC today; ISM Manufacturing (Aug) already released 54.6% (solid).
+- **Sector momentum YTD (late Aug 2026):**
+  - Leading: Technology (XLK) ~+30–33%, Energy (XLE) ~+25–32%, Industrials (XLI) ~+20–26%, Materials (XLB) +25%+
+  - Lagging: Consumer Discretionary −4.3%, Services/Utilities −1.3%
+  Sources: [CSIMarket](https://csimarket.com/markets/markets_glance.php?days=ytd), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg (entered Aug 17, 2026)**
+- Current: $226.33 (+$0.47 / +0.21% above entry)
+- Unrealized P&L: +$39.10 (+0.21%)
+- Today intraday: +$156.46 (+0.84%) vs Sep 2 close $224.41
+- Trailing stop GTC: $207.42 (HWM $230.47, 10% trail) — 8.3% cushion below current price
+- Cost: $18,746 = 20.0% of portfolio — AT 20% cap. Cannot add.
+- Signals: trend=strong_uptrend | RSI 57.9 (bullish_momentum) | 52w range 85.9% (near 1yr high) | ATR $7.20 (3.18%) | Prior session volume 4.92M vs 4.25M 30d avg = 1.16× above normal
+- NVDA Q2 FY27 (reported Aug 26): Revenue $96.2B (+106% YoY), Q3 guide $108B — monster beat; agentic AI demand accelerating; $0.25 dividend payable Oct 1, record date Sept 10.
+- Next earnings: ~late Nov 2026 (Q3 FY27) — well outside 5-day pre-earnings window.
+- Thesis intact: Blackwell ramp + AI infrastructure supercycle; XLK = #1 sector YTD.
+- Action: **HOLD**. Stop intact, thesis intact, at cost cap.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — Energy / Iran escalation [WATCH — R:R FAILS]**
+   - Catalyst: Iran overnight missile/drone strikes → WTI/Brent bid; Energy sector leading YTD (+25–32%); strong_uptrend confirmed.
+   - Signals: trend=strong_uptrend | RSI 60.5 (bullish_momentum) | 52w range 81.8% | ATR $3.12 (1.90%) | Current $164.02
+   - R:R check: Entry $164, target 52-week high $176.40 = reward $12.38 (+7.55%); stop 10% = risk $16.40. R:R = 0.75:1 — **FAILS 2:1 gate**. Need pullback to ~$130–135 for 2:1 R:R with $176+ target (unrealistic near-term).
+   - Action: **PASS** — entry discipline non-negotiable; thesis intact but price too extended for acceptable R:R.
+
+2. **NVDA — HOLD (existing, at 20% cap)**
+   - Already max-sized. No action.
+
+3. **Other XLK names (AVGO, AMD, etc.) — WATCH**
+   - No specific catalyst + live price/signals confirmed today beyond what NVDA represents.
+   - Next earnings dates not confirmed. No verified gate-clearing setup.
+   - Action: **PASS** — insufficient data for conviction gate.
+
+### Risk Factors
+- **ISM Services PMI at 10am ET (binary):** Hot print → rates higher → tech/growth pressure. Soft → rate-cut bets accelerate → risk-on.
+- **Iran escalation (overnight):** Oil pulled back despite news — market may already be discounting; Hormuz full closure would spike energy but also risk-off overall.
+- **NVDA stop proximity:** At $226 current, trailing stop at $207.42 = 8.3% cushion; normal ATR day ($7.20) won't trigger, but a bad session could approach.
+- **VIX 16.81 rising (+2.88%):** Still well below 25; no restrictions, but geopolitical stress building.
+- **80% cash position:** Appropriate dry powder; energy names fail R:R gate; no high-conviction second position identified.
+- **Next earnings:** NVDA ~late Nov 2026 — 5-day pre-earnings options window starts ~late Oct. No urgency.
+
+### Next Earnings (per research)
+- NVDA: ~late November 2026 (Q3 FY27) — well outside window.
+
+### Decision
+**HOLD — No new positions.**
+- VIX 16.81: all rules active, no restrictions.
+- NVDA: hold, thesis intact, at 20% cost cap. Stop at $207.42 remains valid (> 3% below current, no adjustments needed).
+- XOM: Energy thesis intact (Iran escalation), but R:R 0.75:1 fails 2:1 gate. PASS.
+- ISM Services at 10am ET: binary macro risk; wrong time to initiate new positions.
+- Trades this week (Mon Sep 1 – Thu Sep 3): 0.
+- Patience > activity: one clean running position, hold it cleanly.
