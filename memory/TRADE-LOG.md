@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 3 — EOD Snapshot (Day 82, Thursday)
+**Portfolio:** $93,824 | **Cash:** $74,855 (79.8%) | **Day P&L:** +$343 (+0.37%) | **Phase P&L:** −$6,176 (−6.18%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $228.55 | +1.84% | +$223 (+1.19%) | $207.42 GTC trail (HWM $230.47) |
+
+**Notes:** Day 82 (Thu Sep 3, Week 17). No trades today. NVDA gained +1.84% to $228.55 on below-normal volume (0.79× avg; 3.37M vs 4.25M 30d avg). Day P&L +$343 (+0.37%); lagged SPY +1.04% by 0.67 pts ⚠️. Since launch (May 7): Us −6.18% vs SPY +5.69% (SPY launch $731.53 → $773.12 today), behind by 11.87 pts ⚠️. NVDA strong_uptrend: above MA50 $209.87 and MA200 $196.45; RSI 59.2 (bullish_momentum). Trailing stop $207.42 (HWM $230.47, 10% trail) = 9.2% cushion below current $228.55. Next earnings Q3 FY27 ~late Nov 2026 (~Nov 17-25 per TipRanks/WallStreetHorizon). Trades today: 0. Trades this week (Mon Aug 31–Thu Sep 3): 0. Portfolio: 20.2% invested (NVDA 83 sh), 79.8% cash.
