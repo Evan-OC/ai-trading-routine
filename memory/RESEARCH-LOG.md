@@ -990,3 +990,65 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-03 — Pre-Market Research (Day 82, Thursday)
+
+### Account
+- Equity: $93,429.26 | Cash: $74,854.69 (80.1%) | Buying Power: $351,427.56
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 19.9% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $207.42 (HWM $230.47, 10% trail)
+- NVDA current: $223.79 (−0.28% pre-market); unrealized P&L: −$171.81 (−0.92%)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- **WTI:** $90.63 (−0.4%); **Brent:** $95.04 (−0.6%) — elevated, Middle East tensions. U.S.-Iran fighting resumed; tanker hit near Strait of Hormuz. Sources: [Investing.com](https://www.investing.com/commodities/brent-oil), [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/)
+- **S&P 500 futures:** −0.05% (ES) — near-flat, cautious tone; ~41% chance of higher open per prediction markets. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/pre-market-futures-lower-start-141700686.html), [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/09/61594262/stock-market-will-sp-500-open-up-or-down-today-30)
+- **VIX:** 16.34 (opened 14.95, up 9.5% on Middle East risk repricing) — normal range (15-20). All strategy rules active. Source: [Investing.com](https://www.investing.com/indices/volatility-s-p-500)
+- **10-year Treasury yield:** 4.79% (20-month high) — rates-higher narrative, headwind for growth.
+- **Today's key releases:** JOLTS Job Openings (9am ET), Fed Beige Book (2pm ET). NFP tomorrow Sep 4 at 8:30am ET. Fed rate decision mid-September. Sources: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/september-2026/), [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- **Earnings today:** Ciena (CIEN), lululemon (LULU) among ~47 reports; no major market-movers before open. Source: [Earnings Whispers](https://www.earningswhispers.com/calendar/20260903/1)
+- **Sector momentum (YTD through ~July 2026):** XLK (Tech) +33% ▶ XLE (Energy) +21% ▶ XLI (Industrials) +20%. XLC (Comms) and XLK strongest in September. Source: [ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry**
+- Current: $223.79 (−0.28% pre-market) | Unrealized: −$171.81 (−0.92%)
+- Trailing stop GTC: $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current
+- Q2 FY27 earnings (Aug 26 AH): Revenue $96.2B (+106% YoY, well above ~$92B est); Q3 guide $108B (+89% YoY); stock jumped ~9% Aug 27
+- **Next earnings: ~November 17-25, 2026 (Q3 FY27)** — ~11 weeks out, no event risk in hold window
+- Ex-dividend: $0.25, Sep 10, 2026 (5 trading days)
+- Signals: strong_uptrend | RSI 56.6 (bullish_momentum) | 52w range 83.3% (near 1yr high) | ATR $7.53 (3.35%) | prior session volume 1.15× avg
+- News: In advanced talks to acquire Hugging Face for ~$14B. Source: [Motley Fool](https://www.fool.com/investing/2026/08/31/prediction-this-is-where-nvidia-stock-will-be-when/); [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/)
+- Action: **HOLD**. Thesis intact and reinforced post-earnings. Stop in place.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)**
+   - Catalyst: Q2 FY27 earnings blowout; Q3 guide $108B; Blackwell demand; Hugging Face acquisition talks.
+   - Invalidation: Close below MA50 $209.28 or trailing stop $207.42 triggers.
+   - R:R: Analyst avg PT $325.99 vs current $224 — ~45% upside; stop cushion 7.4%.
+
+2. **META (Meta Platforms) — WATCH, no entry today**
+   - Catalyst: XLC (Comms) leading sector in September; AI ad monetization; Ray-Ban Meta glasses; Threads growth.
+   - Pre-NFP caution + JOLTS uncertainty today → hold off. Re-evaluate after jobs data tomorrow.
+   - Next step: Pull META signals + confirm earnings date before any entry.
+
+3. **XLK peers (MSFT, ORCL) — WATCH**
+   - Tech YTD leading (+33% through July). Diversification alongside NVDA.
+   - Pre-NFP caution → no entry today.
+
+### Risk Factors
+1. **JOLTS today + NFP tomorrow:** Hot data → Fed hike expectations spike → rates headwind for tech/growth.
+2. **Fed September meeting (mid-month):** Rate hike probability elevated; 10yr at 4.79% (20-month high).
+3. **Middle East escalation:** Oil $90-95 elevated; tanker hit near Strait of Hormuz; risk-off spillover possible.
+4. **Single-stock concentration:** 100% of equity sleeve in NVDA; 80.1% cash. Need 2nd position for diversification.
+5. **September seasonal effect:** Historically weakest month for equities; elevated rate volatility.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 16.34: all rules active, no restrictions.
+- NVDA: hold, thesis strongly intact post-earnings, trailing stop $207.42 in place.
+- No entry today: pre-NFP caution. Wait for JOLTS (9am) + NFP tomorrow before committing additional capital.
+- Next action: re-evaluate META (XLC) and XLK peers post-NFP tomorrow morning.
