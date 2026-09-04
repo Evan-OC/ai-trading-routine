@@ -990,3 +990,66 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-04 — Pre-market Research (Day 82, Thursday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $94,141.82 (LIVE) |
+| Cash | $74,854.69 (79.5%) |
+| Buying Power | $353,422.71 |
+| Open Positions | 1 — NVDA (83 sh @ $225.86 avg) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, HWM $232.57, stop $209.31 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **August Jobs Report:** +162,000 jobs added (vs +55,000 estimate — massive beat); unemployment 4.1% (unchanged); risk-on tone across markets. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-04-2026))
+- **S&P 500 futures:** +0.10%; Nasdaq 100 futures +0.33% — constructive open driven by jobs beat.
+- **VIX futures:** ~16.55 (range 16.50–16.75) — well below 25 threshold; no strategy overrides; all rules active normally.
+- **Sector momentum YTD:** Leading — XLK (Technology) +33%, XLI (Industrials) +20%; Lagging — XLP (Consumer Staples), XLC, XLF. ([ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/))
+- **Today's catalysts:** (1) August jobs print — massive beat, primary macro driver; (2) No major earnings before open identified; (3) NVDA next earnings Nov 17, 2026 (74 days — well outside pre-earnings window).
+- **WTI / Brent:** Not a primary focus today; Hormuz normalized; energy sector declining from YTD leadership.
+
+### Current Position Review
+
+**NVDA — 83 shares @ $225.86 avg entry (Aug 17, 2026)**
+- Current: ~$233.17 (bid $233.16 / ask $233.19)
+- Unrealized P&L: +$602 (+3.21%)
+- Trailing stop GTC: $209.31 (HWM $232.57, 10% trail) — auto-trails as NVDA makes new highs
+- Stop tighten check: +15% trigger = $259.74 (not reached); +20% = $271.03 (not reached) → 10% trail CORRECT
+- Signals: trend=strong_uptrend | RSI 61.5 (bullish_momentum) | 52w range 94.2% (near 1-year high) | ATR $7.17 (3.09%)
+- Prior session volume: 3,373,106 vs 30d avg 4,223,436 = 0.80× (about-normal)
+- Next earnings: November 17, 2026 (74 days) — no pre-earnings options restriction
+- Action: HOLD. Thesis intact. Strong uptrend. Stop properly set.
+
+### Trade Ideas
+
+1. **MU (Micron) — XLK Technology / AI Memory [WATCH — NO ENTRY]**
+   - Signals: trend=strong_uptrend | RSI 58.0 (bullish_momentum) | MA50 $937 | MA200 $606 | price $995 | 52w range 77% | ATR $52.95 (5.32% — extreme volatility)
+   - Entry: ~$995 | Stop: -10% trail (~$895) | Target: $1,254 (prior high; +26%) | R:R: 2.6:1 ✓
+   - Gate fails: No specific named catalyst today (macro jobs beat ≠ MU-specific event); recent Aug 18 trailing stop at -7.99% — one failed XLK trade; ATR 5.32% = stop reachable in 2 normal sessions
+   - Next earnings: est. late Sep 2026 (Q4 FY2026 Micron FY ends Aug) — research before any entry
+   - Action: **WATCH** — good technicals, wrong catalyst gate; await MU-specific event (earnings, analyst upgrade, HBM supply data)
+
+2. **NVDA — AT CAP (20%), no entry available**
+   - Position at $19,287 market value vs $94,142 equity = 20.5% — at 20% cap; no additional shares allowed
+
+### Risk Factors
+- **Rate expectations:** Strong jobs print may delay Fed rate cuts further; Treasury yields may reprice higher → growth stock headwind
+- **NVDA near 52w high:** RSI 61.5, range 94.2% — elevated but not overbought; momentum intact; stop-and-hold is correct
+- **MU ATR:** 5.32% daily move means normal session could take stop down $53; 10% trail = ~2 ATR days — must have very specific catalyst before entering
+- **XLK concentration risk:** 100% of equity sleeve = NVDA (XLK); ideally 2-3 positions for diversification; but no other gate-clearing setup today
+- **Low VIX complacency risk:** VIX 16.55 is calm; macro risks (geopolitical, Fed repricing) remain
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 16.55: all rules active, no restrictions.
+- NVDA: hold, thesis intact, trailing stop at $209.31 properly set (HWM $232.57).
+- MU: strong technicals but fails conviction gate (no named catalyst); skip for now.
+- Jobs beat is a macro positive but not a stock-specific catalyst for any new entry.
+- Cash 79.5% ($74,854) — healthy dry powder, no pressure to deploy.
+- Patience > activity.
