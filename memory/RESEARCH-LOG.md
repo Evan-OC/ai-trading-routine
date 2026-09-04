@@ -990,3 +990,61 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-04 — Pre-Market Research (Day 83, Friday)
+
+### Account Snapshot
+- Equity: $94,086.95 | Cash: $74,854.69 (79.6%) | Buying Power: $353,269.09
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 19.9% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $207.42 (HWM $230.47, 10% trail)
+- Intraday P&L: +$270.91 (+0.29%) vs yesterday close $93,816.04
+- Phase P&L since launch (May 7): −$5,913 (−5.91%)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- **WTI:** ~$91.69/bbl | **Brent:** ~$95.23/bbl (−0.31%) — Middle East tensions elevated (Strait of Hormuz uncertainty renewed); oil on track for ~8% weekly gain. Source: [Convex](https://convextrade.com/metrics/brent), [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/)
+- **S&P 500 futures:** +0.06% (ES=F 7,759.75 at 4:07am ET) — essentially flat; overnight gains supported by dovish NY Fed President Williams comments (inflation trending down; leans toward holding rates). Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-04-2026)
+- **VIX:** ~15.25 — normal range (all strategy rules active; no overrides). Source: [Investing.com VIX](https://www.investing.com/indices/volatility-s-p-500)
+- **KEY EVENT TODAY — August NFP at 8:30am ET:** Consensus +53,000 (range: +50K to +125K). Prior July was −23K miss. Fed rate-hike probability swings heavily on this print. Below consensus → rate-cut narrative, risk-on; above → stagflation fears, rates-higher pressure. Source: [CNBC](https://www.cnbc.com/2026/09/03/august-2026-jobs-report-payrolls.html), [Benzinga](https://www.benzinga.com/markets/economic-data/26/09/61615137/august-jobs-report-preview-fed-rate-hike-september-2026)
+- **Earnings before open:** No major market-moving reports found for Sep 4.
+- **Sector momentum YTD 2026:** Energy +26.7% ▶ Materials +22% ▶ Staples +16% ▶ Industrials +12% | Lagging: Tech (XLK) ~0%, Financials, Discretionary. Source: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg (entered Aug 17, 2026)**
+- Pre-market price: $228.54 | Market open close: $231.71 (+1.43% vs yesterday $228.45)
+- Unrealized P&L: +$485.88 (+2.59% from entry)
+- Trailing stop GTC: $207.42 (HWM $230.47, 10% trail) — will auto-update above $230.47 at open
+- Signals: trend=strong_uptrend | RSI 59.2 (bullish_momentum) | 52w range 89.0% (near 1yr high) | ATR $7.42 (3.25%) | volume 0.80× avg (below-normal; prior 3.37M vs avg 4.22M)
+- **News — Hugging Face acquisition:** Nvidia acquiring AI platform Hugging Face for $12.93B, significantly expanding software capabilities in open-source LLM ecosystem. Bullish for AI platform thesis. Source: [CNBC](https://www.cnbc.com/quotes/NVDA/)
+- **Dividend:** $0.25 per share, ex-date Sep 10, 2026.
+- **Next earnings:** November 25, 2026 (~82 days) — well outside 5-day pre-earnings gate. Options window is open for future consideration. Source: [TipRanks](https://www.tipranks.com/stocks/nvda/earnings)
+- **Action:** HOLD. Thesis reinforced by Hugging Face catalyst. Stop in place.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position).** Hugging Face acquisition ($12.93B) reinforces AI platform thesis. Trailing stop at $207.42 (HWM auto-updates at open). No action needed.
+2. **XOM (ExxonMobil) — WATCH, no entry today.**
+   - Signals: strong_uptrend (MA50 $152.51, MA200 $144.53), RSI 56.5 (bullish_momentum), 52w range 79.2% (near high), ATR $3.34 (2.06%). Price: $162.23.
+   - Catalyst: Energy sector leading YTD (+26.7%); oil elevated ($91-95/bbl) on Middle East tension. Q2 earnings $14.5B; $25B earnings target by 2030.
+   - R:R gate: entry $162 → 10% stop $146 → 2:1 target needs $194 (+19.9%). Ambitious but achievable if oil holds $90+. Gate is borderline; cleaner entry at $152-155 pullback.
+   - Next earnings: ~late Oct/early Nov 2026 (Q3 FY26) — verify before any options.
+   - Decision: WATCH. No entry until post-NFP, and prefer pullback to $152-155.
+3. **August NFP Print (8:30am ET):** Market-defining catalyst. No new positions before the print. After: if +80K+ → revisit XOM/energy entry. If <30K → risk-off, hold cash, wait.
+
+### Risk Factors
+1. **NFP print at 8:30am** — wide consensus range; any outcome could move market ±1%+
+2. **Middle East / Strait of Hormuz** — oil spike risk; energy up ~8% this week already
+3. **NVDA Hugging Face deal** — $12.93B acquisition may face dilution concerns or regulatory scrutiny despite strategic merit
+4. **Indices near 52w highs** — SPY at 95.8% of 52w range; limited upside buffer before resistance
+5. **Sector rotation** — dovish Fed pivot could rotate INTO tech (XLK), but XLK still lagging and no leading-sector status
+
+### Decision
+**HOLD — no new trades today pre-NFP. Wait for 8:30am print.**
+- VIX 15.25: all rules active, no restrictions.
+- NVDA: hold, thesis reinforced by Hugging Face acquisition, unrealized +$486.
+- XOM: compelling but R:R gate borderline at $162; prefer $152-155 entry on pullback.
+- 79.6% cash: dry powder ready for post-NFP entry if conditions align.
+- Patience > activity — one clean position running, let it work.
