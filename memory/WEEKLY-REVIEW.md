@@ -101,3 +101,63 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-09-04
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $93,186 (Mon Aug 31 close, est. from NVDA $220.86 + cash $74,855) |
+| Ending portfolio | $93,931 |
+| Week return | +$745 (+0.80%) |
+| S&P 500 week | +0.43% (SPY $766.87 Mon → $770.18 Fri) |
+| Bot vs S&P | +0.37 pts ✅ |
+| Trades | 0 (W:0 / L:0 / open:1) |
+| Win rate | N/A (no closed trades) |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*S&P 500 ref: SPY Mon Aug 31 close $766.87 → Fri Sep 4 close $770.18 = +0.43%. Since launch May 7: SPY $731.53 → $770.18 = +5.28%.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No new trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| NVDA | $225.86 (83 sh, Aug 17) | $229.83 | +$330 (+1.76%) | $211.28 GTC trail (HWM $234.76) |
+
+### What Worked
+- Held NVDA through post-earnings recovery; Q2 FY27 (Aug 26) confirmed thesis — $96.22B rev (+85% YoY, beat $92.27B est), EPS $2.22 vs $2.09; stock gapped +8.77% on Aug 27
+- NVDA set new intraday HWM of $234.76 on Sep 4; trailing stop auto-updated from $207.42 → $211.28, protecting gains without manual intervention
+- Beat SPY this week: +0.80% vs SPY +0.43% — outperformed by 0.37 pts
+- 79.7% cash absorbed Tuesday's broad market dip (SPY −0.68%) with minimal portfolio impact
+- Trailing stop mechanism working correctly; GTC order auto-adjusts as new highs are set
+
+### What Didn't Work
+- Stock sleeve severely underinvested: 1 of 4–6 target positions; 79.7% cash vs 70–85% equity sleeve target — excessive cash drag
+- No new high-conviction setups identified all week; second position still missing
+- Still deeply behind since launch: Us −6.07% vs SPY +5.28% (−11.35 pts gap) — a significant hole to climb out of
+- NVDA entered at $225.86 was underwater most of its life; only turned green this week (+1.76%)
+- Cash drag: being 80% cash while SPY gained +0.43% costs us potential returns on every up-market week
+
+### Key Lessons
+- Post-earnings hold rule validated: holding NVDA stock through Aug 26 earnings was correct; +8.77% gap on Aug 27 confirms the "stock hold through earnings is fine" rule works
+- GTC trailing stops auto-adjust correctly — today's new HWM ($234.76) triggered the stop update from $207.42 to $211.28 without any manual action; the mechanism is reliable
+- 80% cash is too much for a market-beating mandate; the 70–85% equity sleeve target needs to be met; need to actively hunt for second position
+- XLK sector reassessment is overdue: NVDA strong_uptrend (RSI 60.2, above MA50 $210.56 and MA200 $196.67) signals Technology may have crossed into leading tier — must recheck next pre-market before any decision
+
+### Adjustments for Next Week
+- Full sector scan Monday pre-market: determine if XLK (Technology) has entered the leading tier; if yes, NVDA options viable once IV rank < 50 verified
+- Find second stock sleeve position: Industrials (XLI), Materials (XLB), or Staples (XLP) with specific catalyst and ≥2:1 R:R; do not enter without all gates clear
+- NVDA stop-tighten watch: entry $225.86; +15% target = $259.74; tighten trail from 10% → 7% if NVDA hits that level
+- Do not add to NVDA (already at 20% sleeve cap); diversification is the priority
+- Review XLK sector classification versus YTD leaders; update watchlist if Tech now leading
+
+### Overall Grade: B
+*Beat the market this week (+0.37 pts vs SPY) and maintained discipline — no trades without full gate clearance. NVDA finally in the green and set a new high-water mark today. The gap since launch (−11.35 pts vs SPY) remains the overriding problem, driven primarily by the 7-week API block at launch and subsequent stop-outs in choppy conditions. No rule changes; rules are sound. The fix is deployment of capital into a second high-conviction position.*

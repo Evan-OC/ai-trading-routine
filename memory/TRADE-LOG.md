@@ -166,3 +166,25 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 3 — EOD Snapshot (Day 82, Thursday)
+**Portfolio:** $93,816 | **Cash:** $74,855 (79.8%) | **Day P&L:** +$355 (+0.38%) | **Phase P&L:** −$6,184 (−6.18%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $228.54 | +1.18% | +$222 (+1.19%) | $207.42 GTC trail (HWM $230.47) |
+
+**Notes:** Day 82 (Thu Sep 3, Week 17). No trades today. NVDA up +1.18% to $228.54 on near-normal volume (0.80× avg; 3.37M vs 4.22M 30d avg). Day P&L +$355 (+0.38%); SPY +1.04% — we lagged by 0.66 pts ⚠️. Since launch (May 7): Us −6.18% vs SPY +5.28% (SPY $773.12), behind by 11.46 pts. NVDA HWM at $230.47 (Aug 27) unchanged — today's high $230.40 just below; stop remains $207.42. Trades today: 0. Trades this week (Mon Aug 31–Thu Sep 3): 0. Portfolio: 20.2% invested (NVDA), 79.8% cash.
+
+---
+
+### Sep 4 — EOD Snapshot (Day 83, Friday — Week 17 End)
+**Portfolio:** $93,931 | **Cash:** $74,855 (79.7%) | **Day P&L:** +$115 (+0.12%) | **Phase P&L:** −$6,069 (−6.07%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $229.83 | +0.56% | +$330 (+1.76%) | $211.28 GTC trail (HWM $234.76) |
+
+**Notes:** Day 83 (Fri Sep 4, Week 17 end). No trades today. NVDA up +0.56% to $229.83; intraday high $234.75 set a new HWM — trailing stop auto-updated from $207.42 → $211.28 (10% below new HWM $234.76). SPY −0.38% today — we beat by 0.50 pts ✅. Week summary: Us +0.80% (Mon $93,186 → Fri $93,931) vs SPY +0.43% (Mon $766.87 → Fri $770.18) — beat by 0.37 pts. Since launch (May 7): Us −6.07% vs SPY +5.28%, behind by 11.35 pts. Volume today: 3.59M vs 4.22M avg = 0.85× below-normal. NVDA technical structure: strong_uptrend, RSI 60.2 (bullish_momentum), MA50 $210.56, MA200 $196.67. Next earnings: ~late Nov 2026 (Q3 FY27). Trades this week: 0. Portfolio: 20.3% invested (NVDA), 79.7% cash.
