@@ -990,3 +990,55 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-07 — Pre-market Research (Labor Day — Markets Closed)
+
+### Account
+- Equity: $93,974.57
+- Cash: $74,854.69 (79.7% of portfolio)
+- Buying power: $352,954.42 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: NVDA 83 shares @ $225.86 avg entry
+- Open orders: NVDA trailing stop GTC — stop $211.2795, HWM $234.755, 10% trail
+
+### Market Context
+- WTI / Brent: Brent ~$97.39 (+1.15%), WTI ~$88-90 — elevated on US-Iran exchange of strikes and Strait of Hormuz disruption fears. [TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil), [Wikipedia 2026 oil chronology](https://en.wikipedia.org/wiki/2026%E2%80%932028_world_oil_market_chronology)
+- S&P 500 futures: ES +0.49% ahead of Tuesday Sep 8 open — mildly risk-on despite Iran tension. [Barchart](https://www.barchart.com/futures/quotes/ESU26)
+- VIX: 14.53 (Sep 4 close; 2026 low range 13.80–16.82) — calm; below 15; options permitted. [MacroRadar](https://www.macroradar.io/vix), [CNBC](https://www.cnbc.com/quotes/.VIX)
+- Today's catalysts: Labor Day (US markets closed); Iran conflict / Hormuz disruption sustaining oil bid and raising inflation expectations for week ahead; NVDA acquired Hugging Face for ~$13B (AI ecosystem consolidation).
+- Earnings before open Tuesday Sep 8: Light week; NVDA earnings now behind us; no major large-cap names reporting Tuesday. [EarningsWhispers](https://www.earningswhispers.com/calendar/20260908/3)
+- Economic calendar: CPI ~Sep 11 (Fri) — primary event this week; September FOMC rate hike probability ~50%; JOLTS and PPI possible mid-week. [FedRateCalc](https://fedratecalc.com/us-economic-calendar/september-2026/)
+- Sector momentum YTD 2026: S&P 500 +13.55%; Energy and Industrials leading (AI infra build + Iran oil bid); Technology strong on NVDA/AI theme; Financials/Discretionary lagging. [Schwab](https://www.schwab.com/learn/story/stock-sector-outlook), [ChartRow](https://chartrow.com/sp500/ytd), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026), [Citadel Securities Sep Setup](https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/september-setup/)
+
+### NVDA Holdings Update
+- 83 shares @ $225.86 avg; close $230.36 (Sep 4); unrealized +$373.50 (+1.99%)
+- Trailing stop: $211.2795 GTC (HWM $234.755, 10% trail) — 8.3% cushion
+- Q2 FY27 earnings Aug 26 AH: Revenue $96.2B (+106% YoY) — beat; stock +9% next session; near ATH $235.74. [Yahoo Finance](https://finance.yahoo.com/markets/article/nvidia-stock-moves-closer-to-all-time-high-193309793.html), [Motley Fool](https://www.fool.com/investing/2026/08/31/prediction-this-is-where-nvidia-stock-will-be-when/)
+- Hugging Face acquisition: NVDA acquired AI model hub for ~$13B (18M+ developers, 200K+ companies). AI ecosystem moat expanding.
+- Next earnings: ~Nov 2026 (Q3 FY27) — no pre-earnings options restriction until ~5 trading days before.
+
+### NVDA Signal Card (Sep 4 close)
+- Trend: strong_uptrend | RSI 60.2 (bullish_momentum) | 52w range 91.2% (near 1yr high, $164.07–$236.54)
+- ATR 14: ±$7.33 (3.18%) | Next earnings: ~Nov 2026 (no event risk in hold window)
+- Position size: $18,746 = 19.9% of portfolio (cap 20%)
+- Volume Sep 4: 3.59M vs avg 4.20M = 0.86× (about-normal)
+
+### Trade Ideas
+1. **NVDA — HOLD** — Thesis intact; near ATH; Hugging Face acquisition expands moat; stop at $211.28 (8.3% cushion). No action needed (market closed today).
+2. **XLE (Energy ETF) — WATCH for Tuesday Sep 8 entry** — Brent $97, Iran strikes sustaining oil bid; Energy leading sector YTD. Entry ~$106-108 on open confirmation; stop 10% trail; target $125+ (+17-18%); R:R ~1.7-2.0:1 — needs tight entry at support for full 2:1. Confirm sector gate and XLE signals at open before placing.
+3. **ETN (Eaton Corp, Industrials) — WATCH** — AI data-center electrical infra demand continues; XLI strong_uptrend; held previously (exited Jul 2026 via trailing stop). Re-entry if signals confirm strong_uptrend and R:R ≥ 2:1 at open. Pull signals and current price Tuesday before deciding.
+
+### Risk Factors
+- Iran conflict escalation: Brent $97 already at risk-premium levels; de-escalation headline could flush energy longs rapidly; further escalation could spike oil to $100+ and trigger broad equity risk-off.
+- CPI (expected ~Sep 11): September rate hike probability ~50%; hot print would reprice rates higher and pressure growth/tech. Biggest macro event this week.
+- NVDA near ATH ($235.74): Breakout attempt could stall; position at 19.9% (near cap); no room to add without trimming or waiting for ATH breakout confirmation.
+- VIX seasonal rise: VIX at 14.53 (2026 lows); historical pattern shows VIX median rises toward 18-19 in mid-to-late September — increased volatility risk.
+- Market closed today: No execution possible; all trade ideas contingent on Tuesday open confirmation.
+
+### Decision
+**HOLD** — No trades today (Labor Day). Markets closed. When they reopen Tuesday Sep 8:
+- Watch XLE for confirmed energy entry (Brent still elevated, no de-escalation).
+- Monitor NVDA: if it gaps toward or above ATH $235.74, consider tightening trail to 7% per strategy rules (trailing stop at 10% currently appropriate until +20% open profit threshold).
+- Patience — CPI Friday is binary risk; no new options until after print.
