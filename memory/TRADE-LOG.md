@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 7 — EOD Snapshot (Day 84, Monday — Labor Day holiday, market closed)
+**Portfolio:** $93,975 | **Cash:** $74,855 (79.7%) | **Day P&L:** $0 (0.00%) — market closed | **Phase P&L:** −$6,025 (−6.03%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 | $225.86 | $230.36 (Sep 4) | N/A | +$374 (+1.99%) | $211.28 GTC trail (HWM $234.755) |
+
+**Notes:** Day 84 (Mon Sep 7 — Labor Day). Market closed; US federal holiday. No trades today. EOD snapshots for Sep 3 (Day 82) and Sep 4 (Day 83) not committed due to missing session runs; combined equity change from Sep 2 close ($93,461) through Sep 4 close ($93,975) = +$514 (+0.55%), driven by NVDA appreciation from $224.08 → $230.36 (+$6.28/sh × 83 sh = +$521). NVDA trailing stop auto-updated by Alpaca: HWM $234.755, stop $211.28 (10% trail) — 8.3% cushion below Sep 4 close $230.36. NVDA technical structure: strong_uptrend — above MA50 $210.56 and MA200 $196.67; RSI 60.2 (bullish_momentum); 91.2% of 52-week range (near 1-year high). Since launch (May 7): Us −6.03% vs SPY +5.29% (SPY $731.53 → $770.18), behind by 11.31 pts. Trades today: 0. Trades this week (Mon Sep 7): 0. Portfolio: 20.3% invested (NVDA 83 sh), 79.7% cash. Resuming normal schedule Tuesday Sep 8.
