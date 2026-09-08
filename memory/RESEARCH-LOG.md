@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-08 — Pre-market Research (Day ~84, Tuesday)
+
+### Account
+- Equity: $93,981.43 | Cash: $74,854.69 (79.6%) | Buying Power: $352,973.62
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg entry, Sep 4 close $230.45, unrealized +$381 (+2.04%)
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $211.28, HWM $234.755
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: Brent ~$98/bbl — Saudi energy infrastructure strikes driving oil spike; supply-disruption premium
+- S&P 500 futures: ES −0.25–0.40% pre-market; soft post-Labor Day open (Sep 7 = Labor Day holiday)
+- VIX: ~15.3 — calm, well below 25 threshold; no strategy overrides triggered
+- Today's catalysts: (1) Saudi oil infrastructure strikes → Brent ~$98 spike; (2) AMD +4.7%, INTC +4.5% pre-market on AI data-center demand; (3) FOMC Sep 15–16 (Fed quiet period since Sep 5); (4) CPI Friday Sep 12, PPI Thursday Sep 11
+- Earnings before open: None major
+- Economic calendar: Light today; PPI Thursday, CPI Friday are the week's key events
+- Sector momentum: XLK Tech leading intraday today (+0.7%); Energy (XLE) retreating intraday despite oil spike; YTD leaders: XLK +33%, XLE +21%, XLI +20% — all in strong_uptrend
+- NVDA next earnings: ~Nov 25, 2026 (Q3 FY27, ~78 days away)
+- NVDA recent catalyst: Acquired Hugging Face for $12.9B (Sep 3, 2026) — AI platform consolidation
+
+### Current Position Review
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Sep 4 close: $230.45 (+2.04% from entry, +$381 unrealized)
+- Trailing stop GTC: $211.28 (HWM $234.755, 10% trail) — 8.3% cushion below Sep 4 close
+- Stop tighten triggers: +15% at $259.74 (not reached), +20% at $271.03 (not reached)
+- Signals: strong_uptrend | RSI 60.4 (bullish_momentum) | 52w range 91.6% (near 1yr high) | ATR $7.06 (3.06%)
+- Action: HOLD. Thesis intact. No stop changes needed. Q3 earnings ~78 days away.
+
+### Trade Ideas Evaluated
+
+1. **XOM (Exxon Mobil) — SKIP (R:R fails)**
+   - Catalyst: Saudi oil infrastructure strikes → Brent ~$98; Energy sector leading YTD (+21%) ✅
+   - Trend: strong_uptrend | RSI 56.8 (bullish_momentum) | 52w range 80.2% ✅
+   - Entry: ~$162.95 (Sep 4 close); Stop: 10% trail → $146.65 (risk $16.30/sh)
+   - Target: 52-week high $176.40 (reward $13.45/sh) → R:R 0.82:1 ❌ (fails 2:1 minimum)
+   - Need entry ≤$147 or credible target >$195 to qualify. SKIP.
+
+2. **LMT (Lockheed Martin) — SKIP (downtrend)**
+   - Catalyst: UBS upgrade to Buy pre-market Sep 8; defense spending tailwind ✅
+   - Trend: DOWNTREND — price $536.61 below MA50 $555.47 and MA200 $557.16 ❌
+   - RSI: 39.8 (neutral) | 52w range 39.1% (mid-range)
+   - Conclusion: Fails confirmed-uptrend gate. SKIP.
+
+### Risk Factors
+- FOMC Sep 15–16 (one week out): Rate decision uncertainty; preserve dry powder
+- CPI Friday Sep 12: Binary event; don't add positions into it
+- Saudi oil infrastructure strikes: Oil-spike catalyst could reverse on ceasefire/supply restoration
+- NVDA near HWM $234.755: Any new high auto-raises trailing stop floor (good, not a risk)
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.3: all rules active, no restrictions.
+- NVDA: hold, thesis intact, stop $211.28 (8.3% cushion from Sep 4 close).
+- XOM: real catalyst but R:R 0.82:1 fails 2:1 gate.
+- LMT: downtrend — fails uptrend gate.
+- Cash: 79.6% preserved ahead of FOMC Sep 15–16 and CPI Friday.
+- Patience > activity. No clean setup clears all gates today.
