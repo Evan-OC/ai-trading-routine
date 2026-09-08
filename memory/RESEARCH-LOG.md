@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-08 — Pre-Market Research (Day 84, Tuesday)
+
+### Account
+- Equity: $94,062.59 | Cash: $74,854.69 (79.6%) | Buying Power: $353,200.88
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,746 cost, 20.4% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $211.28 (HWM $234.755, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Since last EOD (Sep 4): equity $93,974.57 → $94,062.59 (+$88.02, +0.09%)
+
+### Market Context
+- WTI: $92.37/bbl (−0.17%) | Brent: $97.05/bbl — highest since Jul 2026; +10.91% past month. Houthi attacks wounded 73 people and halted Saudi energy facilities; US Navy retaliated, destroying Iranian oil tanker. Iran threatening Hormuz restricted zone. Sources: [TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [Benzinga](https://www.benzinga.com/markets/equities/26/09/61561373/energy-stocks-rally-crude-90-iran-hormuz-strikes)
+- S&P 500 futures: −0.25% (ES=F 7,702); Dow futures −300 pts; Nasdaq slightly negative. Risk-off: oil spike → inflation concern, 10-yr yield 4.80%, 30-yr 5.27%. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-september-8-dow-sp-500-nasdaq-080440338.html), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-08-2026)
+- VIX: ~15.30 — normal range; no strategy overrides triggered (below 25). Source: [CNBC](https://www.cnbc.com/2026/08/17/stock-market-volatility-vix-wall-street.html)
+- Today's catalysts: Brent $97 + Houthi/Saudi energy facility attacks; S&P 500 index rebalancing (BE, ILMN added; TTD, BLDR, TAP removed); Pharma selloff — NVS −12% on two failed drug trials (ripple to AMGN, LLY). Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-08-2026)
+- Earnings before open: Casey's General Stores (CASY) + 29 total reports today — no major market-movers pre-market. Source: [EarningsWhispers](https://www.earningswhispers.com/calendar/20260908/1)
+- Economic calendar: Consumer Credit (3pm ET) today — minor. PPI (Aug) Wed Sep 10 at 8:30 AM ET. **CPI (Aug) Thu Sep 11 at 8:30 AM ET** — high-impact. Initial Jobless Claims also Sep 11. Source: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/)
+- Sector momentum YTD (approx): Energy (XLE) ~+24% ▶ Staples ~+16% ▶ Materials ~+15% ▶ Industrials ~+12% | S&P 500 +12.95% YTD. S&P 500 is up 12.95% YTD — 10th best start in 33 years through Sep 4. Sources: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026), [ChartRow](https://chartrow.com/sp500/ytd)
+
+### NVDA Position Review (Day 84)
+- 83 shares @ $225.86 avg entry (Aug 17, 2026) | Current: $231.42 | Market value: $19,207.90
+- Unrealized P&L: +$461.52 (+2.46% from entry) | Cost basis: $18,746.38 (20.4% of portfolio)
+- Trailing stop GTC: $211.28 (HWM $234.755, 10% trail) — 8.7% cushion from current
+- Manual −7% cut trigger: $210.05 — current $231.42 is well clear
+- Signals: trend=strong_uptrend | RSI 60.2 (bullish_momentum) | 52w range 91.2% (near 1yr high) | ATR $7.33 (3.18%)
+- **Q2 FY27 beat (Aug 26 AH):** Revenue $96.2B (+106% YoY) vs $92.3B est; EPS $2.22 vs $2.09 est. Source: [stockmarkethours.org](https://stockmarkethours.org/events/nvidia-earnings)
+- **Hugging Face acquisition announced:** $12.9B — AI ecosystem expansion. Source: [Fool.com](https://www.fool.com/investing/2026/08/31/prediction-this-is-where-nvidia-stock-will-be-when/)
+- **Ex-dividend Sep 10:** $0.25/share — nominal benefit for holders.
+- **Next earnings: ~Nov 25, 2026** (Q3 FY27, ~11 weeks away) — no pre-earnings risk window yet.
+- Action: HOLD. Thesis intact and strengthening. Stop in place.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - Thesis: Q2 FY27 blowout ($96.2B, +106% YoY), Hugging Face acquisition ($12.9B) extends AI ecosystem moat, strong_uptrend, RSI 60.2.
+   - Gate status: sector ✅ (AI/semiconductors leading), trend ✅, stop active ✅, no new action needed.
+   - Entry: N/A (already held at 20.4% of portfolio — at cap)
+
+2. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Catalyst: Brent $97 (Hormuz threat, Saudi facility attacks), Iran supply disruption risk, potential spike to $150−160/bbl (per XOM executives). Piper Sandler PT raised to $185 (Sep 3). Q2 2026 EPS $3.52 beat.
+   - Signals: trend=strong_uptrend | RSI 51.0 (bullish_momentum) | 52w range 75.1% (near 1yr high, $108.35−$176.40) | ATR $3.32 (2.08%)
+   - **Next earnings: ~Oct 31, 2026** (Q3 2026 results, ~7 weeks away — verify before any options)
+   - R:R at current price ($159.46): entry $160, stop −10% = $144 risk = $16. Target $185 PT = $25 reward. R:R = 1.56:1 — **FAILS 2:1 gate**
+   - Pullback entry triggers 2:1: if XOM pulls to $148 → R:R = ($185−$148)/($148−$133.20) = $37/$14.80 = 2.50:1 ✅
+   - Conclusion: Watch for pullback toward $148−150. Do not chase at current price. Energy thesis strongest since launch.
+   - Volume: prior session 412,110 vs avg 417,790 = 0.99× normal (about-normal volume)
+
+3. **Defense sector (RTX, LMT) — MONITOR, too early**
+   - Middle East escalation and Houthi attacks are structural tailwinds for defense. RTX and LMT both in S&P 500. Would need signal check + R:R calculation before any entry.
+   - Next check: if XOM pullback doesn't materialize, run signals on RTX for Day 85.
+
+### Risk Factors
+1. **CPI (Aug) Thursday Sep 11:** Hot print (above 3.0%) → rates-higher narrative → growth/tech selloff → NVDA pressure. Biggest risk this week.
+2. **Middle East escalation:** Iran Hormuz restricted zone threat could spike oil to $100+ → broad market inflation panic, even as energy stocks benefit.
+3. **Pharma contagion:** NVS −12% on failed trials may weigh on broader sentiment; limited direct impact to our positions.
+4. **S&P index rebalancing:** TTD, BLDR, TAP removal could force selling in those names; passive flows into BE, ILMN. Indirect market noise.
+5. **NVDA concentration risk:** 100% of equity sleeve is NVDA at 20.4%. Zero diversification — strategy allows 4−6 positions, currently only 1. Prefer to add a second position on a confirmed entry.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 15.30: all rules active, no restrictions.
+- NVDA: hold, thesis intact and strengthening post-earnings blowout. Trailing stop at $211.28 protects +$461 unrealized gain.
+- XOM: compelling energy thesis but R:R fails 2:1 gate at $160. Monitor for $148−150 pullback entry.
+- CPI Thursday Sep 11 is the session-defining event this week — do not deploy new capital ahead of it.
+- Patience > activity: one high-quality position running; protect it and wait for a clean second entry.
