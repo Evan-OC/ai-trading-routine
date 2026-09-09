@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-09 — Pre-Market Research (Day 86, Wednesday)
+
+### Account
+- Equity: $93,490.68 | Cash: $74,854.69 (80.1%) | Buying Power: $351,599.53
+- Open positions: 1 — NVDA 83 shares @ $225.86 avg ($18,634 market value, 19.9% of equity)
+- Open orders: 1 trailing stop GTC — NVDA HWM $234.755, stop $211.28 (10% trail), cushion 5.88%
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- **WTI: $94.92/bbl (+2.03%); Brent: $102.05/bbl (+2.57%)** — first time Brent above $100 since July. US struck 5 Iranian tankers; Iran fired ballistic missiles at US Navy warship. Strait of Hormuz/oil supply disruption fears escalating. Sources: [CNBC](https://www.cnbc.com/2026/09/09/oil-prices-today-wti-brent-us-iran-hormuz-attacks.html), [Fortune](https://fortune.com/article/price-of-oil-09-09-2026/)
+- **S&P 500 futures: −0.32%** (ES at 7,655); Nasdaq futures worse — risk-off on Iran/oil. Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-09-2026)
+- **VIX: 16.34** — normal range (15–20), no strategy overrides triggered. Source: [MacroRadar](https://www.macroradar.io/vix)
+- **Today's events**: NFIB Small Business Optimism; Apple product event (Sep 9); NVDA Goldman Sachs conference (Sep 10 tomorrow — key catalyst). FOMC quiet period (meeting Sep 15–16). PPI tomorrow Sep 10; CPI Thursday Sep 11. Sources: [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar), [FedRateCalc](https://fedratecalc.com/us-economic-calendar/september-2026/)
+- **Sector YTD**: Energy (XLE) +32% leading; Industrials +22% (est.); Tech (XLK) +15% (est.); S&P 500 +12.9%; Financials ~−5.7% lagging. Source: [Tickeron](https://tickeron.com/blogs/xle-delivers-32-ytd-returns-as-energy-sector-leads-amid-2026-geopolitical-pressures-15540/)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg (bought Aug 17, 2026)**
+- Pre-market price: $224.50 (−0.54% vs yesterday close $225.73)
+- Unrealized P&L: −$112.71 (−0.60% from entry)
+- Trailing stop GTC: $211.28 (HWM $234.755, 10% trail) — 5.88% cushion below current
+- Signals: trend=strong_uptrend | RSI 56.2 (bullish_momentum) | 52w range 85.2% (near 1yr high) | ATR $7.44 (3.29%)
+- Prior session volume: 3.10M vs avg 4.08M = 0.76× (below normal)
+- Key news: Q2 FY27 $96.2B revenue (+106% YoY) — massive beat; Hugging Face acquisition announced Sep 2; Goldman Sachs conference Sep 10 (tomorrow); dividend $0.25/share (record Sep 10). Sources: [Nvidia Newsroom](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027), [Motley Fool](https://www.fool.com/investing/2026/09/08/massive-news-for-nvidia-stock-investors/), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/prediction-sept-10-big-day-233501907.html)
+- **Next earnings: ~Nov 17, 2026 (Q3 FY27) — no event risk inside hold window.** Source: [TipRanks](https://www.tipranks.com/stocks/nvda/earnings)
+- Action: HOLD. Goldman Sachs conference tomorrow = near-term catalyst. Thesis extremely intact.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)** — see position review above.
+
+2. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Catalyst: WTI $94.92, Brent $102+ on US/Iran Strait of Hormuz escalation. XOM +28% YTD, profits doubled YoY. Energy sector XLE +32% YTD (leading). Source: [Benzinga](https://www.benzinga.com/markets/equities/26/09/61561373/energy-stocks-rally-crude-90-iran-hormuz-strikes), [Yahoo Finance](https://finance.yahoo.com/energy/articles/xom-cvx-already-more-25-081610407.html)
+   - Gate check: sector ✅, trend likely ✅, catalyst ✅ (Iran/oil), R:R TBD (XOM up 28% YTD — need signals to verify 2:1)
+   - Risk: ceasefire negotiations via Pakistani mediators; geopolitical spike can reverse instantly.
+   - Conclusion: WATCH. Pull XOM signals if oil holds $90+ and no ceasefire.
+
+3. **LMT (Lockheed Martin) — WATCH, no entry today**
+   - Catalyst: $59B Patriot missile contract (July); sustained US/Iran conflict driving defense procurement. LMT at record highs. Source: [Alpha Spread](https://www.alphaspread.com/market-news/stock-movements/defense-stocks-rally-after-us-israel-iran-strikes-lockheed-and-rtx-reach-records)
+   - Gate check: sector momentum unclear (defense not top-5 YTD), trend likely ✅ (at records), R:R TBD
+   - Risk: ceasefire = sharp pullback. Gate incomplete without signals.
+   - Conclusion: WATCH. Full gate check required before any entry.
+
+### Risk Factors
+1. **US/Iran escalation**: Brent $102, WTI $95 — Hormuz closure scenario could push oil to $110+; broad market selloff risk.
+2. **PPI/CPI this week**: PPI tomorrow (Sep 10), CPI Thursday (Sep 11) — hot prints = rates-higher narrative, Nasdaq headwind.
+3. **FOMC quiet period**: Sep 15–16 meeting — no Fed communication; market flying blind on macro data.
+4. **NVDA stop cushion**: 5.88% below current price; ATR 3.29% daily. A bad macro day could bring price close to stop $211.28.
+5. **Geopolitical reversal**: Ceasefire via Pakistani mediators could reverse oil/defense spike instantly.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 16.34: all strategy rules active (no overrides).
+- NVDA: hold, thesis intact, Goldman Sachs conference tomorrow is near-term catalyst.
+- XOM / LMT: compelling catalysts but geopolitical spikes unpredictable, both sectors already highly elevated YTD; R:R gates unverified; WATCH only.
+- PPI/CPI data this week = macro event risk; patience > activity ahead of key inflation prints.
