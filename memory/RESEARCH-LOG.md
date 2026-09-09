@@ -990,3 +990,73 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-09 — Pre-market / Market-open Research (Day 82, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,597.76 |
+| Cash | $74,854.69 (79.98%) |
+| Buying Power | $351,820.31 |
+| Open Positions | 1 — NVDA (83 shares @ $225.86 avg entry, current ~$225.42) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $211.28, HWM $234.755 |
+| Daytrade Count | 0 (inferred) |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$92.90 (+1.55%); Brent ~$99/bbl — Houthi/Iran-aligned forces struck multiple Saudi Arabia energy facilities Sep 7–8 (70+ wounded); oil +8% in September on resumed US-Iran strikes. Sources: [CNBC](https://www.cnbc.com/2026/09/08/oil-prices-today-brent-wti-hormuz-iran-war.html), [Yahoo Finance](https://finance.yahoo.com/energy/articles/oil-prices-near-100-fresh-084000968.html)
+- **S&P 500:** SPY $763.81 (intraday, 9:37 AM ET) vs Sep 8 close $766.06 = −0.29% intraday; US500 index near 7,681; market navigating mixed signals — oil surge vs resilient consumer
+- **VIX:** ~15.72 (prior close) — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **Today's catalysts:**
+  1. **Houthi strikes on Saudi Arabia energy infrastructure (Sep 7–8)** — oil spiked to ~$99 Brent; WTI $92.90; Goldman Sachs raised Brent/$WTI forecasts by $5 (Dec 2026: $85/$80); energy sector re-energized
+  2. **Goldman Sachs Communacopia + Technology Conference Sep 10** — NVDA presenting tomorrow; potential near-term catalyst for stock
+  3. **NVDA dividend record date Sep 10** — $0.25/share quarterly dividend; mechanical effect
+  4. **US-Iran resumed military strikes** — risk of further Gulf escalation; broader market risk-off headwind
+- **Earnings before open:** No major macro-relevant names today
+- **Economic calendar:** Light — no CPI, PPI, FOMC, or NFP today
+- **Sector momentum today:** SMH (semis) +1.19%, XLE (energy) +1.11%, XLU +0.86% leading; XLV −2.52%, XLF −1.38% lagging. Source: [StockMarketWatch](https://stockmarketwatch.com/live/stock-market-today)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Current: $225.42 (−0.19% from entry; essentially flat)
+- Trailing stop GTC: $211.28 (HWM $234.755, 10% trail) — 6.3% cushion; auto-updated since Sep 2 as NVDA traded up to $234.75+
+- Manual −7% cut trigger: $210.05 — current $225.42 is $15.37 above cut trigger; safe
+- Q2 FY27 result (Aug 26 AC): Revenue $96.2B (+106% YoY), EPS beat; Q3 FY27 guide $108B ± 2% (above est)
+- Next earnings: Nov 25, 2026 (77 days away; no event risk inside reasonable hold window)
+- Goldman Sachs conference tomorrow (Sep 10): potential near-term sentiment catalyst
+- Signals: trend=strong_uptrend | RSI 55.9 (bullish_momentum) | 52w range 84.6% (near 1yr high) | ATR $7.00 (3.10%)
+- Action: **HOLD.** Thesis intact. Stop auto-tightened appropriately. Goldman Sachs conference is a near-term positive catalyst.
+
+### Trade Ideas
+
+1. **Energy (XOM) — EVALUATED, PASS [R:R fails]**
+   - Catalyst: Saudi Arabia/Houthi facility strikes → WTI $92.90, Brent ~$99; confirmed named catalyst ✓
+   - XOM signals: price $164.74 | trend=strong_uptrend ✓ | RSI 59.6 (bullish_momentum) ✓ | 52w high $176.40
+   - R:R check: target $176.40 (+7.1%), stop 10% = −$16.47 → R:R = 0.71:1 — FAILS 2:1 gate ✗
+   - Entry zone for 2:1 R:R to 52w high: ~$147 (XOM at $164.74 — too far above)
+   - Action: **PASS** — compelling catalyst and sector alignment but R:R gate fails; XOM has run too far from entry zone
+
+2. **Energy (CVX) — EVALUATED, PASS [overbought at 52-week high]**
+   - CVX signals: price $215.23 | trend=strong_uptrend ✓ | RSI 71.2 (overbought) ✗ | 52w range 100.0% (AT 52-week high)
+   - At the 52-week high with RSI >70 — no upside target visible; R:R = 0:1 → FAILS completely
+   - Action: **PASS** — RSI overbought + at 52-week high; chasing here violates discipline
+
+3. **NVDA — HOLD (existing position)** — see position review above; no add needed (at 20% cap)
+
+### Risk Factors
+- **Saudi oil attack escalation risk** — Houthi strikes on Saudi infrastructure could worsen; WTI near $100 again; binary risk (de-escalation = energy flash-crash)
+- **Goldman Sachs conference (Sep 10)** — NVDA presenting; risk of sell-on-news if guidance commentary disappoints; also a positive catalyst if management bullish
+- **NVDA unrealized P&L flat (−0.22%)** — HWM reached $234.75 but stock has pulled back; stop at $211.28 is appropriate; no tighten trigger until +15% ($259.74)
+- **VIX 15.72** — calm but energy risk could spike it; all rules active at this level
+- **70 days to NVDA earnings (Nov 25)** — no time-stop risk; plenty of runway
+
+### Decision
+**HOLD — No new trades today.**
+- Energy (CVX, XOM): Compelling catalysts but R:R gates both fail; CVX overbought at 52w high; XOM needs ~$147 entry
+- NVDA: Hold; Goldman Sachs conference tomorrow is near-term upside catalyst; stop auto-updated to $211.28 (HWM $234.755)
+- VIX 15.72: all rules active; options technically permitted but no clean gate-clearing setup identified
+- Patience > activity; 80% cash preserved for next high-conviction entry
