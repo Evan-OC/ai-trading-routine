@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-10 — Pre-market Research (Day ~84, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $93,035.84 |
+| Cash | $74,854.69 (80.5% of portfolio) |
+| Buying Power | $350,325.98 |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $211.28, HWM $234.755 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$99–100/bbl; Brent ~$102 — sustained above $100 on ongoing US-Iran conflict / Strait of Hormuz disruptions; OPEC+ output increases only partially offsetting; energy bid re-intensifying
+- **S&P 500:** Dow trying to snap 3-day losing streak; Nasdaq under pressure (~−0.5–1% intraday); market cautious ahead of CPI
+- **VIX:** 16.34 (+3.95%) — below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted; but rising trend warrants monitoring
+- **PPI:** Released pre-market today (Sep 10) — key preview for CPI tomorrow; result TBD; hot print = more yield pressure = more Nasdaq/tech selling
+- **CPI:** Tomorrow Sep 11 — binary session-defining event; creates IV-elevated environment today
+- **FOMC meeting:** Sep 15-16 — second binary event in 5 days; Fed in quiet period since Sep 5
+- **NVDA news:** Hugging Face acquisition announced Sep 2 (open-source AI model/dataset platform) — strategic positive; Blackwell ramp ongoing; analyst consensus PT $325; stock near $219 (below ATH $235.74)
+- **Sector momentum (near-term rotation):** XLK (+33% YTD) under near-term yield/valuation pressure; XLE (+21% YTD) rotating back into leadership on oil $100+; XLI (+20% YTD) holding; XLB materials rotating in (FCX/copper at ATH). Capital flowing OUT of tech, INTO energy and hard assets near-term.
+
+### Current Position Review
+**NVDA — 83 shares @ $225.86 avg entry (bought Aug 17, 2026)**
+- Current: $219.02 (−2.97% from entry; −2.02% intraday)
+- Trailing stop GTC: $211.28 (HWM $234.755, 10% trail) — 3.5% cushion below current price
+- Manual −7% cut trigger: $210.05 — current $219.02 is $8.97 above cut trigger ✅
+- Signals: trend=strong_uptrend | RSI 50.3 (bullish_momentum) | MA50 $212.19, MA200 $197.27 | 52w range 75.8% (near 1yr high) | ATR $6.97 (3.18%)
+- Stop tighten check: Need +15% profit to tighten to 7%; currently −2.97% from entry — no tighten needed
+- Thesis: XLK leading YTD (+33%); Hugging Face acquisition (open-source AI platform, Sep 2) + Blackwell GPU ramp + agentic AI demand; Q1 FY27 $81.6B beat; analyst PT $325 vs current $219
+- Thesis risk: Near-term tech pressure from rising yields; PPI/CPI binary events today/tomorrow; XLK rotation out of favor near-term
+- Next earnings: Q3 FY27 est. ~late November 2026 (well outside pre-earnings window)
+- Action: **HOLD** — strong_uptrend intact; thesis intact; do not cut at current levels; trailing stop functioning correctly
+
+### Trade Ideas
+1. **FCX (Freeport-McMoRan) — XLB / Copper at ATH**
+   - Catalyst: Copper at all-time highs from electrification and AI facility demand; XLB rotating in; structural supply squeeze
+   - Gate fails today: Signals not verified (no live RSI/IV rank pulled); CPI tomorrow creates binary risk; R:R needs confirmation at live price
+   - Action: **WATCH** — highest-conviction new setup in a rotating-in sector; revisit post-CPI with live signals
+
+2. **XOM (ExxonMobil) — XLE / Oil $100+**
+   - Catalyst: Brent ~$102, Hormuz disruptions, XLE rotating back to leadership
+   - Gate risk: R:R historically failed at $160 (1:1 vs $176 target); need live price and signals; CPI binary event tomorrow
+   - Action: **WATCH** — secondary energy setup; verify R:R at live price post-CPI
+
+3. **CAT (Caterpillar) — XLI / AI datacenter + infrastructure**
+   - Catalyst: AI datacenter buildout driving heavy equipment demand; XLI +20% YTD holding well
+   - Gate: No signals pulled today; no specific dated catalyst; confidence gate requires named catalyst
+   - Action: **WATCH** — tertiary; need specific catalyst + signals before entry
+
+### Risk Factors
+- **CPI tomorrow Sep 11** — binary event; hot print → rates spike → tech/Nasdaq selloff → NVDA further pressure; creates IV-elevated conditions today
+- **FOMC Sep 15-16** — second binary in 5 days; Fed has not signaled; energy shock + sticky inflation creates rate-hike risk
+- **PPI today** — key preview for CPI; unknown result at session start; if hot, accelerates yield/tech headwind
+- **NVDA trailing stop cushion narrow** — 3.5% below current ($211.28 stop vs $219 price); within 2 normal daily moves (ATR $6.97); stop could trigger if tech selling accelerates; acceptable per rules (stop placed correctly at HWM)
+- **Energy flash-crash risk** — any Iran ceasefire headline = XLE/XOM/CVX drop 5–10% instantly; keep energy positions properly stopped
+- **VIX rising** — 16.34 (+3.95%); approaching 20; if breaches 20 on hot CPI, watch for shift in sentiment
+
+### Decision
+**HOLD — No new positions today.**
+- NVDA: hold, thesis intact, strong_uptrend confirmed; stop at $211.28 functioning correctly; do not cut manually (above −7% trigger)
+- CPI tomorrow is the primary gate for any new entry — too much binary risk today to initiate
+- FOMC Sep 15-16 is a secondary gate — conserve dry powder through next week's meeting
+- FCX: best new setup (XLB rotating in, copper ATH, structural catalyst) — enter post-CPI clarity if tape confirms and signals gate-check clears
+- XOM: secondary energy setup — watch for post-CPI entry if oil thesis intact and R:R clears 2:1
+- Options: No gate-clearing setup; VIX rising + pre-CPI IV elevated + pre-FOMC uncertainty = pass
+- 80.5% cash is healthy dry powder; patience > activity this session
