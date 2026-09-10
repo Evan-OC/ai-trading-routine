@@ -990,3 +990,79 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-10 — Pre-Market Research (Day 86, Thursday)
+
+### Account
+- Equity: $93,281.52 | Cash: $74,854.69 (80.2%) | Buying power: $351,013.88
+- Open positions: 1 — NVDA 83 sh @ $225.86 avg entry, current $222.03, unrealized −$317.73 (−1.70%)
+- Open orders: 1 — NVDA trailing stop GTC at $211.28 (HWM $234.755, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Day P&L (pre-market): −$137.78 (−0.15%) vs last_equity $93,419.30 (Sep 9 close)
+- Phase P&L since launch: −$6,718.48 (−6.72%)
+
+### Market Context
+- WTI / Brent: WTI $97.19 (+2.76%), Brent ~$101.25 — Houthi attacks on Saudi Arabia energy facilities Sep 8 (Jizan 400K bpd refinery, Abha, Khamis Mushait, Najran — 73 injured); oil +8% in September. Goldman Sachs raised Brent/$WTI forecasts $5 for Dec 2026; warns Brent could hit $120 in 2027 if Gulf output stays 4M bpd below pre-war levels. Sources: [CNN](https://www.cnn.com/2026/09/08/middleeast/houthis-attack-saudi-arabia-yemen-intl-hnk), [Semafor](https://www.semafor.com/article/09/08/2026/oil-nears-100-a-barrel-after-attacks-by-yemens-houthis), [UPI](https://www.upi.com/Top_News/World-News/2026/09/08/houthis-attack-saudi-arabia-energy-oil-gas-prices-iran-war/4101788875653)
+- S&P 500 futures: ES +0.49% premarket (7,659) — risk-on despite geopolitical backdrop; Dow futures edge higher
+- VIX: 16.43 (range 15.57–16.68) — calm, well below 25 threshold; strategy rules fully active; September historically volatile per CNBC "Fear gauge attracts hedges." Source: [CNBC](https://www.cnbc.com/2026/09/10/fear-gauge-vix-hedges-volatility-stocks.html)
+- Today's catalysts:
+  1. PPI August data at 8:30 AM ET — primary market mover; July PPI was +4.7% YoY; today's print is the key inflation read heading into FOMC Sep 15-16
+  2. Nvidia at Goldman Sachs Communacopia + Technology Conference at 11:50 AM ET — Vera Rubin platform update; specific investor event. Source: [NVIDIA Investor Relations](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Upcoming-Event-for-Financial-Community/default.aspx)
+  3. Oil near $100 — sustained geopolitical risk from Iran-Houthi-Saudi escalation
+  4. Adobe (ADBE) reports after close today — enterprise software/AI commentary
+- Earnings before open: No major macro-relevant names before open; Adobe and others report after close. Source: [EarningsWhispers](https://www.earningswhispers.com/calendar/20260910/1)
+- Economic calendar: PPI August (8:30 AM ET) today; CPI August tomorrow (Sep 11); FOMC Sep 15-16 — critical Fed policy meeting
+- Sector momentum YTD 2026: Energy (XLE) +42.32% 🥇 | Industrials (XLI) ~+20% | S&P 500 +12.9% | Technology (XLK) −4.42%. Sources: [Investing.com](https://www.investing.com/news/stock-market-news/sp-500-sector-performance-energy-leads-with-42-ytd-gain-in-2026-93CH-4883146), [Morningstar](https://www.morningstar.com/stocks/energy-industrials-stocks-take-lead-market-rotation-continues)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 83 shares @ $225.86 entry (Aug 17, 2026)**
+- Current: $222.03 (−1.70% from entry), stop $211.28 (HWM $234.755, 10% trail) — 4.8% cushion
+- Q2 FY27 result (Aug 26 AH): Revenue $96.22B (+106% YoY) — strong beat; EPS beat; thesis fully intact
+- Next earnings: November 25, 2026 (76 days away) — outside all restrictions
+- GS conference today at 11:50 AM ET: Vera Rubin platform update. Specific near-term investor catalyst.
+- RSI 54.4 (bullish_momentum), strong_uptrend, 52w range 82.3%
+- Action: HOLD. Specific catalyst today; thesis intact; stop well placed.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — Energy / Houthi Saudi attack [BEST NEW SETUP — conditional entry post-PPI]**
+   - Catalyst: Houthi attacks on Saudi Arabia energy facilities Sep 8 → WTI $97/Brent $101; Goldman raised forecasts $5, warns $120 Brent in 2027; oil +8% in September; Iran-US military conflict ongoing; Hormuz risk. Source: [CNN](https://www.cnn.com/2026/09/08/middleeast/houthis-attack-saudi-arabia-energy-oil-gas-prices-iran-war/4101788875653), [Yahoo Finance](https://247wallst.com/investing/2026/09/09/exxonmobil-is-up-40-in-2026-can-rising-oil-prices-and-strong-earnings-boost-xom-stock-to-200/)
+   - Signals: trend=strong_uptrend | RSI 58.8 (bullish_momentum, not overbought) | 52w range 81.5% | ATR $3.46 (2.11%) | prior volume 0.54M vs avg 0.41M = 1.32× (above-normal)
+   - Q2 2026: $14.5B earnings, $17B+ free cash flow; Guyana 900K bpd; Permian record 1.8M bpd
+   - Next earnings: October 23, 2026 (43 days) — outside all restrictions
+   - Entry: $164 (current) — wait for PPI print first
+   - Stop: −10% trail → $147.7 from entry
+   - Target: $200 (analyst PT, +21.8%)
+   - R:R: $36 gain / $16.4 risk = 2.2:1 ✅
+   - Gate check: Catalyst ✅ | Energy sector leading (+42.32%) ✅ | Strong uptrend ✅ | RSI not overbought ✅ | R:R 2.2:1 ✅ | Earnings 43 days ✅ | Position size $18,560 (20% cap) ✅ | **PPI gates entry ⏳**
+
+2. **NVDA — HOLD (existing)**
+   - GS conference catalyst today; next earnings Nov 25 (76 days); thesis intact
+   - Do not add: at 19.8% of portfolio, already near 20% cap
+
+3. **CVX — PASS**
+   - RSI 69.9 (overbought), only $1.44 to 52w high ($215.24) → R:R fails at current price
+   - Strong uptrend, same energy catalyst, but CVX exhausted short-term
+
+### Risk Factors
+- **PPI at 8:30 AM ET:** Hot print → rates spike → risk-off → NVDA and XOM both pressured; XOM entry aborted; HOLD through
+- **FOMC Sep 15-16:** Hawkish signal next week could reprice equities; build positions cautiously this week
+- **Iran ceasefire surprise:** Any deal headline flash-crashes oil 10–15%; all energy positions hit immediately
+- **September seasonality:** Historically worst month for stocks; VIX "attracting hedges" per CNBC
+- **NVDA GS conference:** Market already knows Q2 was strong; if no fresh positive guidance → stock could drift lower; but not a thesis-breaker
+
+### Ticker Next-Earnings Log
+- NVDA: November 25, 2026 (76 days) — confirmed via TipRanks
+- XOM: October 23, 2026 (43 days) — confirmed via Investing.com
+
+### Decision
+**HOLD pre-market; CONDITIONAL on PPI at 8:30 AM ET.**
+- NVDA: HOLD. Thesis intact. GS conference at 11:50 AM ET is today's catalyst. Stop at $211.28.
+- XOM: **Conditional entry**. All gates clear. If PPI prints in-line or cool → enter at market open near $164, set 10% trailing stop GTC, target $200. If PPI is hot (rates spike, risk-off) → abort, remain in cash.
+- CVX: PASS. Overbought RSI, no room to 52w high.
+- Options: VIX 16.43 permits. No confirmed IV rank for any ticker. No options play with full gate confirmation. PASS.
+- Default HOLD — patience beats activity. Only one setup clears all gates today (XOM, pending PPI).
