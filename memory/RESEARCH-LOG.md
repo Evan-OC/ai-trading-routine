@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-11 — Pre-market Research (Day 88, Thursday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,068.21 |
+| Cash | $74,854.69 (80.4%) |
+| Buying Power | $350,416.62 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA 83 shares @ $225.86 avg |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $211.28, HWM $234.755 |
+| API Status | LIVE ✅ |
+
+Day P&L: +$89.64 (+0.10%) vs yesterday close $92,978.57.
+Phase P&L since launch (May 7, 2026): −$6,931.79 (−6.93%).
+SPY intraday: +1.06% (last $765.89 vs prior close $757.87).
+SPY since-launch: +4.70% ($731.53 → $765.89).
+We trail SPY by 11.63 pts since launch.
+
+### Market Context
+- **WTI / Brent:** Brent >$107/bbl — elevated; geopolitical premium from Middle East
+- **S&P 500 futures:** +0.5% pre-open (positive into CPI); 4-day losing streak ending
+- **VIX:** ~17.84–18.82 (+8%, first close above 17 in 28 sessions); below 25 threshold; options technically permitted; elevated and rising — caution warranted
+- **August CPI (8:30 AM ET — RELEASED):** Core +0.3% MoM (+0.1pp above forecast) — sticky; hawkish read; risk-off signal at the open
+- **FOMC Sep 15–16 meeting:** 4 trading days away; ~50% odds of 25bps hike; binary event overhang
+- **10Y Treasury:** Multi-year highs — structural headwind for growth/tech multiples
+- **Sector momentum YTD 2026:** Leading — Semiconductors/XLK (+51–66%), Energy/XLE (+47%), Cybersecurity; Lagging — REITs, Utilities, rate-sensitive growth
+- **NVDA earnings next:** ~Nov 17, 2026 (Q3 FY27) — ~67 days out; no pre-earnings restrictions for months
+
+### Current Position Review
+**NVDA — 83 shares @ $225.86 avg (bought Aug 17, 2026)**
+- Current: $219.73 | Market value: $18,237 (19.6% of portfolio)
+- Unrealized P&L: −$507 (−2.70%)
+- Trailing stop GTC: $211.28 (HWM $234.755, 10% trail) — 3.84% cushion below current
+- Manual −7% cut trigger: $210.05 — current $219.73 is $9.68 above trigger; stop ($211.28) > cut trigger → stop covers it ✓
+- Stop tighten at +15%: $225.86 × 1.15 = $259.74 — NOT YET (price $219.73)
+- Signals: trend=strong_uptrend | RSI 50.9 (bullish_momentum) | MA50 $212.62 | MA200 $197.47 | 52w range 76.7% | ATR $6.75 (3.07%)
+- Next earnings: Nov 17, 2026 (~67 days) — no restrictions
+- **News:** Q2 FY27 blowout — $96.2B rev (+106% YoY, +18% QoQ); Q3 guide ~$108B; 58/59 analysts Buy. DOJ probe into Groq licensing deal = minor overhang, not thesis-breaking
+- **Action: HOLD.** Thesis (semis = #1 sector, AI infrastructure demand) intact. Stop correctly placed.
+
+### Trade Ideas
+1. **No new trades — confidence gate fails today**
+   - Hot CPI (+0.3pp above forecast) = hawkish; risk-off signal at open
+   - FOMC Sep 15–16 = binary event in 4 trading days; discipline requires holding dry powder
+   - No specific dated catalyst for a new entry that clears the confidence gate
+   - VIX rising to 18.82 — not at 25 threshold but elevated and trending up
+   - NVDA at 19.6% cap — no room to add without exceeding 20% limit
+
+### Risk Factors
+- **Hot CPI:** Core sticky → FOMC more likely to hike Sep 15–16; compresses tech multiples; NVDA headwind near-term
+- **FOMC binary event (Sep 15–16):** 50% odds of hike; volatility expected; do not add new positions ahead of it
+- **VIX rising to 18.82:** Watch for breach of 25 threshold; if VIX > 25, tighten NVDA stop to 7% and no new options
+- **NVDA DOJ probe:** DOJ investigating licensing deal with AI startup Groq; not thesis-breaking but a sentiment overhang; watch for escalation
+- **NVDA stop cushion thin (3.84%):** Within 1.25× ATR of stop; normal day's swing could test the stop; no action needed (rules say never move stop down), but monitor
+- **Brent >$107:** Oil pressure on equities broadly; energy inflation keeping CPI sticky
+
+### Decision
+**HOLD** — No new positions today.
+- Hot CPI + FOMC in 4 days = binary risk overhang; no new entries
+- NVDA: hold, thesis intact; stop at $211.28 covers the −7% cut rule
+- Trades this week (Mon Sep 7–Thu Sep 11): 0
+- Cash: $74,854 (80.4%) — preserve for post-FOMC entry signal
+- Watchlist for post-FOMC: NVDA continuation if XLK holds leading tier; any energy pullback at R:R ≥ 2:1
+- **Next earnings to track:** NVDA ~Nov 17, 2026 (no option restriction until ~Nov 12)
