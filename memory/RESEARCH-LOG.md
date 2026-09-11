@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-11 — Pre-market Research
+
+### Account
+- Equity: $93,081.49
+- Cash: $74,854.69 (80.4%)
+- Buying power: $350,453.80 (4× margin)
+- Daytrade count: 0
+- Open positions: NVDA 83 shares @ $225.86 avg entry; current ~$219.60; unrealized P&L −$519.58 (−2.77%)
+- Open orders: NVDA 10% trailing stop GTC — HWM $234.755, stop $211.28
+- Balance as of: 2026-09-10 (Alpaca last_equity $92,978.57)
+
+### Market Context
+- WTI: $102.59 (+0.11%); Brent: $106.11 (−1.41%) — elevated on Iran/Strait of Hormuz supply fears. [Forbes](https://www.forbes.com/advisor/investing/oil-prices-today/), [newsonair](https://www.newsonair.gov.in/crude-oil-prices-rise-brent-at-67-73-wti-at-63-68-per-barrel)
+- S&P 500 futures: ES +0.49% (7,611.75); Nasdaq edging higher; market waiting on August CPI print. [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-11-2026)
+- VIX: ~18.8 — closed above 17 for first time in 28 sessions yesterday (Sep 10); above 50-day MA (16.77) and 200-day MA (17.54); nervous zone. [Vantage Markets](https://www.vantagemarkets.com/market-analysis/vix-jumps-28-session-high-oil-inflation-data-september-11-2026/)
+- Today's catalysts: (1) August CPI at 8:30 AM ET — est. +3.3–3.4% YoY, core +2.4%; primary binary event. (2) Initial jobless claims 8:30 AM ET. (3) NVDA DOJ antitrust probe on $20B Groq licensing deal (formal info request sent; officials don't expect deal unwound). (4) FOMC quiet period (decision Sep 16, 2 PM ET). [FactSet](https://insight.factset.com/consumer-price-index-cpi-for-august-2026-is-projected-to-rise-3.3-year-over-year), [Tickmill](https://www.tickmill.com/blog/daily-market-outlook-september-11-2026)
+- Earnings before open: ~4 companies; no major market movers identified. [EarningsWhispers](https://www.earningswhispers.com/calendar)
+- Economic calendar: August CPI + initial claims 8:30 AM ET; FOMC decision Sep 16 2 PM ET; next NFP Oct 2.
+- Sector momentum YTD: Energy (XLE +32%) > Materials (XLB +22%) > Industrials (XLI +14%) > Staples (leading) > SPY (~+4% YTD est). Tech/Comms/Discretionary/Financials lagging. Healthcare improving. [Tickeron](https://tickeron.com/blogs/xle-delivers-32-ytd-returns-as-energy-sector-leads-amid-2026-geopolitical-pressures-15540/), [Westmount](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### NVDA (held ticker) — signals 2026-09-11
+- trend: strong_uptrend (above MA50 $212.18, MA200 $197.27)
+- RSI: 49.8 — neutral (30–50)
+- 52w range: 74.9% ($164.28 low → $236.54 high) — mid range, near 1-year high threshold
+- ATR: $7.05 / ±3.23% typical daily move
+- Prior session volume: 2,640,914 vs 30d avg 3,836,225 = 0.69× — below normal
+- Next earnings: est. Nov 17–25, 2026 (Q3 FY27) — ~67–77 days out; no event risk in hold window
+- Trailing stop: $211.28 (HWM $234.755, 10% trail) — 3.79% below current ~$219.60
+- Key news: DOJ formal information request sent regarding $20B Groq licensing deal (antitrust; acqui-hire structure); officials don't expect deal to be unwound but fine risk exists. $385M insider selling also reported Sep 10. NVDA fell ~2.4% yesterday. NVDA declared $0.25 cash dividend, ex-date Sep 10. [Axios](https://www.axios.com/2026/09/10/doj-nvidia-groq-antitrust), [FX Leaders](https://www.fxleaders.com/news/2026/09/10/nvidia-stock-nvda-slips-further-as-doj-groq-probe-and-385m-insider-selling-raise-new-risks/)
+
+### XLE (trade idea — WATCH) — signals 2026-09-11
+- trend: strong_uptrend (above MA50 $59.89, MA200 $57.16)
+- RSI: 65.3 — bullish_momentum (50–70)
+- 52w range: 43.1% ($43.77 low → $92.90 high) — mid range
+- ATR: $1.21 / ±1.86% typical daily move
+- Prior session volume: 4,630,943 vs 30d avg 2,220,132 = 2.09× — unusual volume ⚡
+- No earnings (ETF)
+- Current price: $64.94; YTD +32%; driven by geopolitical supply fears (Iran/Hormuz, US Central Command strikes Sep 1) and AI energy demand. [Tickeron](https://tickeron.com/blogs/xle-delivers-32-ytd-returns-as-energy-sector-leads-amid-2026-geopolitical-pressures-15540/)
+
+### Trade Ideas
+1. **NVDA — HOLD** (existing 83 shares @ $225.86 avg entry)
+   - Thesis: Blackwell GPU ramp intact; Q3 FY27 revenue est. $103.8B; strong_uptrend maintained
+   - Concern: DOJ antitrust probe on Groq deal + $385M insider selling = negative sentiment. Stock fell ~2.4% Sep 10.
+   - Plan: Hold with trailing stop $211.28 (3.79% cushion > 3% minimum); no new options (VIX elevated, thesis partially clouded); no tightening needed
+   - Action: HOLD; monitor DOJ news flow; no new purchases
+
+2. **XLE — WATCH for post-CPI entry**
+   - Catalyst: Energy leading YTD (+32%); WTI ~$103 on Iran/Hormuz supply fears; 2.09× unusual volume yesterday; US military strikes on Iran infrastructure Sep 1 added geopolitical premium
+   - Entry: ~$64–65 on confirmed hold post-CPI (after 9:30 AM ET) if CPI benign and oil holds bid
+   - Stop: −10% trail (~$58.50)
+   - Target: $75–78 (prior resistance; ~15–20% upside)
+   - R:R: ~1.5–2:1; need entry ≤$65 for cleaner setup; confirm sector momentum holds post-print
+   - Gate check: trend ✅ | catalyst ✅ | sector (Energy) ✅ | R:R borderline (~1.8:1 at $65 entry) | No earnings (ETF) ✅
+   - Action: WATCH only today; no entry before CPI outcome known
+
+### Risk Factors
+1. **August CPI at 8:30 AM ET:** Hot print (>3.4%) → rates-higher narrative → broad risk-off; equities and oil could sell hard. Cool print (<3.3%) → relief rally.
+2. **FOMC Sep 16:** Quiet period in effect; uncertainty baked in; no Fed guidance until decision.
+3. **VIX at 18.8 and rising:** Above 50d and 200d MAs; trajectory upward. Not at 25 (options gate) but bears watching.
+4. **NVDA DOJ probe:** Antitrust overhang may suppress NVDA further; monitor for escalation or fine/settlement news.
+5. **Iran/Strait of Hormuz:** Supports oil and XLE, but also inflation risk (energy CPI component). Sudden de-escalation would flush energy longs.
+
+### Decision
+**HOLD** — CPI at 8:30 AM ET is the dominant binary event. No new positions before the print. Post-CPI: evaluate XLE entry if energy holds bid and CPI benign. NVDA held with trailing stop $211.28. Patience > activity.
+
+---
