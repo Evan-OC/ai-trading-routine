@@ -100,6 +100,17 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 
 ---
 
+### Sep 14 — EOD Snapshot (Day 83, Monday)
+**Portfolio:** $92,241.53 | **Cash:** $92,241.53 (100%) | **Day P&L:** −$731.23 (−0.79%) | **Phase P&L:** −$7,758.47 (−7.76%)**
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 83 (Mon Sep 14, Week 18). No positions. NVDA 83-share position (entry $225.86, trailing stop $207.42 GTC as of Sep 2 EOD) was stopped out during Sep 3–11 window — exact session not logged due to missing routine runs; account equity fell from $93,461 (Sep 2) to $92,972.76 (Sep 11 balance_asof) with no open positions, confirming NVDA stop triggered. Estimated realized loss ~$1,531 (−8.2% from entry; stop price $207.42 × 83 shares). Today: SPY −0.70% ($758.76 vs Sep 11 close $764.14); Us −0.79% (cash drift/fees). Lagging SPY by 0.09 pts today ⚠️. Since launch: Us −7.76% vs SPY +3.72%, behind by 11.48 pts ⚠️. Candidates evaluated at market-open: CVX (skip — R:R 0.21:1), XOM (skip — R:R 0.44:1), ISRG (skip — downtrend), LMT (skip — downtrend). No trades placed today. VIX 17.66 (+11.49%) — below 25 threshold, no restrictions. Trades today: 0. Trades this week (Mon Sep 14): 0.
+
+---
+
 ### Jun 25 — EOD Snapshot (Day 33, Thursday)
 **Portfolio:** $96,044 | **Cash:** $96,044 (100%) | **Day P&L:** −$1,070 (−1.10%) | **Phase P&L:** −$3,956 (−3.96%)
 

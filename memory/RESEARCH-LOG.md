@@ -925,6 +925,101 @@ We trail SPY by 7.49 points since launch.
 
 ---
 
+## 2026-09-14 — Pre-Market Research (Day 83, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,241.53 (LIVE) |
+| Cash | $92,241.53 (100%) |
+| Buying Power | ~$368,966 (4x margin) |
+| Open Positions | 0 — NVDA trailing stop triggered during Sep 3–11 window |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: −$731.23 (−0.79%) vs Sep 11 close $92,972.76.
+Phase P&L since launch (May 7, 2026): −$7,758.47 (−7.76%).
+
+### NVDA Stop-Out Note (prior sessions, unlogged)
+NVDA 83 shares @ $225.86 entry, trailing stop GTC at $207.42 (HWM $230.47) as of Sep 2 EOD snapshot.
+Account equity went from $93,461 (Sep 2) → $92,972.76 (Sep 11 balance_asof) with zero positions.
+NVDA stop-loss triggered at some point Sep 3–11; exact session unknown (no committed session during that window).
+Estimated realized loss: ~$(1,531) (−8.2% from entry) at stop price $207.42. Trailing stop functioned correctly.
+
+### Market Context
+- **WTI / Brent:** WTI ~$102–103/bbl; Brent ~$107–108/bbl (+3.5% today) — Saudi Arabia's East-West pipeline struck, threatening up to 4% of global oil supply; WTI +9.4% and Brent +8.7% on the week ([eciks.org](https://eciks.org/26659-oil-price-wti-brent), [riotimesonline](https://www.riotimesonline.com/oil-markets-latam-monday-september-14-2026/))
+- **S&P 500:** ~7,619 (−0.50%); SPY $758.76 vs Sep 11 close $764.14 (−0.70%) — risk-off Monday open ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-september-14-dow-sp-500-nasdaq-080559558.html))
+- **VIX:** 17.66, +1.82 pts (+11.49% from Sep 11 close of 15.84) — elevated but well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted ([Investing.com](https://www.investing.com/indices/volatility-s-p-500-historical-data))
+- **Nasdaq-100 futures:** −1.5% on open; tech leading the selloff
+- **Today's catalyst #1:** Anthropic CEO Dario Amodei published essay calling for industrywide AI slowdown; OpenAI CEO Sam Altman endorsed the view; NVDA −3% at open; SK Hynix −6%, ASML −5%; entire AI supply chain under pressure ([CNBC](https://www.cnbc.com/2026/09/14/ai-stocks-slowdown-amodei-altman.html), [NBC News](https://www.nbcnews.com/business/markets/stocks-tumble-ai-leaders-warning-slowdown-ipos-amodei-rcna597643))
+- **Today's catalyst #2:** Saudi Arabia's East-West pipeline attacked → oil +3.5%; Fed rate hike probability at 86.7% for September meeting ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-september-14-dow-sp-500-nasdaq-080559558.html))
+- **Earnings before open:** No major macro-relevant names identified
+- **Economic calendar:** Light Monday; Fed rate decision approaching (86.7% hike probability priced)
+- **Sector momentum YTD (as of Sep 2026):**
+  - Leading: XLE (Energy) +43.1%, XLK (Technology) +41.4%, XLI (Industrials) +14.7%
+  - Lagging: XLP (Consumer Staples) +5.7%, XLC, XLY, XLF
+  - Note: XLK leading YTD BUT under heavy selling pressure today on AI warning
+  ([ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/))
+
+### Candidates Evaluated (all gates checked)
+
+1. **CVX (Chevron) — Energy / Saudi pipeline attack [EVALUATED, SKIPPED]**
+   - Catalyst: Saudi East-West pipeline strike; WTI +3.5%; XLE +43.1% YTD ✓
+   - Sector: Energy ✓ (leading)
+   - Signals: trend=strong_uptrend ✓ | RSI 71.6 (overbought ✗) | 52w range 98.7% (near 1yr high ✗) | ATR $3.91 (1.81%)
+   - Price: $216.56 | MA50 $195.69 | MA200 $182.68
+   - R:R: Target $221.21 (analyst consensus) → $4.65 upside / $21.66 risk (10% stop) = **0.21:1 — FAILS 2:1 gate**
+   - Even at BMO's $235 PT: $18.44 upside / $21.66 risk = 0.85:1 — still FAILS
+   - **Decision: SKIP — R:R gate fails; stock near 52-week high and RSI overbought**
+
+2. **XOM (ExxonMobil) — Energy / Secondary [EVALUATED, SKIPPED]**
+   - Catalyst: Same oil thesis ✓ | Sector = Energy ✓
+   - Signals: trend=strong_uptrend ✓ | RSI 65.7 (bullish_momentum) ✓ | 52w range 88.8%
+   - Price: $168.98 | MA50 $155.81 | MA200 $145.93
+   - R:R: 52w high $176.40 = $7.42 upside / $16.90 risk = **0.44:1 — FAILS 2:1 gate**
+   - Analyst consensus PT $168.32 = essentially flat — zero analyst upside
+   - **Decision: SKIP — R:R gate fails; analyst PTs imply no meaningful upside from here**
+
+3. **ISRG (Intuitive Surgical) — Healthcare [EVALUATED, SKIPPED]**
+   - Catalyst: 19% Q2 2026 YoY revenue growth, 80% global robot-surgery market share; healthcare leading Sep 2026
+   - Sector: Healthcare — in leading tier per Sep 2026 data ✓
+   - Signals: trend=**downtrend** ✗ (price $374.98 below MA50 $376.43 AND MA200 $458.87) | RSI 51.5 | 52w range 16.9% (near 1yr low)
+   - R:R: $477.25 (analyst consensus) → $102.27 upside / $37.50 risk = 2.73:1 ✓ (if trend gate cleared)
+   - **Decision: SKIP — trend gate FAILS (downtrend); stock sleeve requires confirmed uptrend**
+
+4. **LMT (Lockheed Martin) — Defense / Middle East escalation [EVALUATED, SKIPPED]**
+   - Catalyst: Saudi pipeline attack, continued geopolitical tensions ✓
+   - Sector: Industrials/Defense ✓
+   - Signals: trend=**downtrend** ✗ (price $526.53 below MA50 $556.01 AND MA200 $558.44) | RSI 38.1 (neutral) | 52w range 35.1%
+   - **Decision: SKIP — trend gate FAILS (downtrend); no confirmed uptrend to trade with**
+
+5. **NVDA / Tech (XLK) — [SKIP, no evaluation needed today]**
+   - AI slowdown warning from Anthropic/OpenAI CEOs = NEGATIVE catalyst for entire AI supply chain
+   - NVDA −3% at open; not a buy into a falling knife on a confirmed negative thesis event
+   - **Decision: SKIP — wrong direction; wait for dust to settle post-AI-warning**
+
+### Risk Factors
+- **AI slowdown thesis (new structural risk):** Both Anthropic and OpenAI CEOs calling for pace reduction — if taken seriously by regulators or hyperscalers, could curtail AI capex and hammer entire semiconductor/infrastructure supply chain; near-term weight on XLK names
+- **Fed rate hike (86.7% probability):** September meeting approaching; rates higher longer headwind for all growth equities
+- **Energy overbought:** XLE names (CVX, XOM) near 52-week highs with poor R:R; can't add value by chasing
+- **VIX +11.49% today:** Rising volatility on a down day — new position initiation into rising VIX increases risk of adverse fill and immediate stop proximity
+- **September seasonality:** Historically worst month for S&P 500 (avg −0.6%); selling pressure may persist into month-end
+
+### Decision
+**HOLD** — No new positions.
+- All four candidates evaluated failed at least one gate:
+  - CVX: R:R 0.21:1 (fails 2:1 gate)
+  - XOM: R:R 0.44:1, analyst PTs flat (fails 2:1 gate)
+  - ISRG: Downtrend (fails stock sleeve trend gate)
+  - LMT: Downtrend (fails stock sleeve trend gate)
+- Broad market risk-off Monday + VIX +11% = wrong tape to initiate without a clean gate-clearing setup
+- AI warning creates short-term XLK headwind; tech selloff may create an entry opportunity in 2–5 sessions if AI capex story holds and XLK stabilizes
+- Priority watchlist: (1) ISRG — best R:R (2.73:1) but needs uptrend confirmation; watch for trend reversal and 52w range improvement; (2) CVX — needs pullback to ~$190 for 2:1 R:R; (3) NVDA — watch for AI-warning selloff to stabilize, then evaluate if XLK trend holds
+- Trades this week (Mon Sep 14): 0
+
+---
+
 ## 2026-08-18 — Pre-Market Research (Day 70, Tuesday)
 
 ### Account
