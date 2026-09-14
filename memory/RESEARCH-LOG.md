@@ -990,3 +990,76 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-14 — Pre-Market Research (Day 90, Sunday — pre-market for Monday Sep 15)
+
+### Account
+- Equity: $92,517.92 | Cash: $74,854.69 (80.9%) | Long MV: $17,663.23
+- Buying power: $348,875.80
+- Open positions: NVDA 83 shares @ $225.86 avg entry; MV $17,663.23 (19.1% of equity); unrealized P&L −$1,083.15 (−5.78%)
+- Open orders: NVDA trailing stop GTC — stop $211.2795, HWM $234.755, 10% trail
+- Daytrade count: 0
+- API status: LIVE ✅
+- Last confirmed closes: NVDA $212.81 (Sep 12, −2.51% from Sep 11); SPY $764.14 (Sep 11 — Sep 12 bar not yet in Alpaca feed)
+
+### Market Context
+- WTI: $101.76–$103.58/bbl (massive surge, +21.3% over past month); Brent: $102.52 (+2.47%). Oil crossing $100 mark. Sources: [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/), [Trading Economics](https://tradingeconomics.com/commodity/crude-oil)
+- S&P 500 futures: +0.49% (ES, Sep 15 premarket) — mild risk-on tone. Source: [Barchart](https://www.barchart.com/futures/quotes/ESU26)
+- VIX: 16.34 — "normal" range (15–20), up from Aug low of 14.2; entering historically volatile Sep/Oct stretch. Sources: [MacroRadar](https://www.macroradar.io/vix), [CNBC](https://www.cnbc.com/2026/09/10/fear-gauge-vix-hedges-volatility-stocks.html)
+- FOMC: Meeting opens Tue Sep 15; **rate decision Wed Sep 16 at 2pm ET + Summary of Economic Projections (dot plot)**. DOMINANT catalyst for the week. Sources: [FedRateCalc](https://fedratecalc.com/next-fomc-meeting/), [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- Other data Wed Sep 16: Retail Sales (Aug) at 8:30am ET.
+- Earnings this week: Light. Lennar (LEN) after Wed close; no major before-open reports Mon–Tue. Source: [Kiplinger](https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks)
+- Sector momentum YTD (per ChartRow Sep 10, 2026): Energy (XLE) +47.7%, Materials ~+16%, Staples ~+16%, Industrials ~+12%, S&P 500 +11.7%, Tech (XLK) ~−4%, Consumer Disc (XLY) −5.0%. Source: [ChartRow](https://chartrow.com/sp500/sector-performance)
+- NVDA news: Hugging Face acquisition for $12.9B announced Sep 2026 — positive for AI ecosystem/GPU thesis. CEO Jensen Huang forecasts $3–4T global AI infrastructure spending by 2030. 36 analysts: Buy consensus, avg PT $329.78. Sources: [Motley Fool](https://www.fool.com/investing/2026/09/08/massive-news-for-nvidia-stock-investors/), [Public.com](https://public.com/stocks/nvda/forecast-price-target)
+- NVDA next earnings: ~Nov 17–25, 2026 (~64–72 days). Sources: [TipRanks](https://www.tipranks.com/stocks/nvda/earnings), [Wall Street Horizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar)
+- XOM news: Up 40% YTD in 2026 to ~$164–166; analysts say $180 stretch goal, some targeting $200. CVX up 44% YTD; Piper Sandler PT $243, BMO $235. Sources: [247WallSt](https://247wallst.com/investing/2026/09/09/exxonmobil-is-up-40-in-2026-can-rising-oil-prices-and-strong-earnings-boost-xom-stock-to-200/), [Yahoo Finance](https://finance.yahoo.com/energy/articles/xom-cvx-already-more-25-081610407.html)
+
+### Held Position Review
+
+**NVDA — 83 shares @ $225.86 avg (entry Aug 17)**
+- Sep 12 close: $212.81 (−2.51% from Sep 11 close $218.29)
+- Trailing stop GTC: $211.28 (HWM $234.755, 10% trail)
+- ⚠️ CRITICAL ALERT: Price $212.81 vs stop $211.28 = $1.53 cushion (0.72%). ATR $6.82 (3.13%) — one normal day's move can fire the stop.
+- Unrealized P&L: −$1,083 (−5.78%). Manual cut at −7% = $210.05; not yet triggered.
+- Signals: trend=strong_uptrend | RSI 49.6 (neutral) | MA50 $212.59 | MA200 $197.46 | price barely above MA50
+- Prior session volume: 1.72M vs 30d avg 3.72M → 0.46× normal (very light)
+- Thesis: Blackwell ramp intact, AI infra spending ($3–4T by 2030), Hugging Face acq positive
+- Next earnings: ~Nov 17–25, 2026. No pre-earnings options restriction until ~Nov 7.
+- Risk: FOMC Wed Sep 16 — hawkish surprise could push NVDA below stop
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - Stop at $211.28 is 0.72% below current price. Will fire automatically if breached.
+   - No action available. Trailing stop cannot be moved down. Tighten (to 7%) only if unrealized P&L reaches +15% — currently −5.78%, not triggered.
+   - Gate status: HOLD per trailing stop rules.
+
+2. **XOM (Exxon Mobil) — WATCH, no entry today**
+   - Signals: trend=strong_uptrend | RSI 61.5 (bullish_momentum) | MA50 $155.17 | MA200 $145.67 | price $165.99 | 52w range 84.2% (near high)
+   - Oil at $102+, Energy sector leading YTD +47.7% — compelling macro tailwind
+   - R:R FAILS: entry $166, stop 10% = $149.40 (risk $16.60), 52-week high $176.40 (reward $10.40) = R:R 0.63:1. Gate fails.
+   - Even with $200 target: reward $34, R:R 2.05:1 — barely passes but $200 is well above 52-week high $176.40 and analyst consensus $180.
+   - Next earnings: ~late Oct 2026 (Q3, Exxon reports ~Oct 31 traditionally). Verify before any entry.
+   - Conclusion: Energy thesis intact; wait for pullback to ~$140–145 for clean 2:1 with $175–180 target.
+
+3. **CVX (Chevron) — WATCH, no entry today**
+   - Signals: trend=strong_uptrend | RSI 69.0 (bullish_momentum, near overbought) | 52w range 96.1% (at 1-year high!)
+   - R:R FAILS: entry $214, stop 10% = $192.60 (risk $21.40), analyst PT $243 (reward $29) = R:R 1.36:1. Gate fails.
+   - RSI at 69 + 96% of 52-week range = not a clean entry at current levels.
+
+### Risk Factors
+1. **NVDA stop critically close**: $211.28 vs $212.81 (0.72%). ATR $6.82 means stop reachable on a bad Monday open.
+2. **FOMC Sep 16**: Rate decision + dot plot — tech stocks sensitive. Hawkish surprise could push NVDA through stop.
+3. **Oil at $102+**: Energy stocks near multi-year highs; R:R fails for fresh entries in XOM/CVX at current prices.
+4. **VIX rising**: From 14.2 (Aug low) to 16.34 now. Sep/Oct historically volatile.
+5. **Portfolio gap**: Us −7.48% vs SPY +4.46% since launch — 11.94 pts behind. Need sustained winner.
+6. **Concentration**: Single position (NVDA 19.1% of portfolio), 80.9% cash. If NVDA stop fires, we go 100% cash heading into FOMC week.
+
+### Decision
+**HOLD** — No new positions ahead of FOMC.
+- VIX 16.34: all rules active, no restrictions. (VIX > 25 = no new options; VIX > 30 = no new positions.)
+- NVDA: trailing stop active at $211.28. If it fires Monday, we go 100% cash. That's acceptable — do not override the stop.
+- Energy: compelling sector, wrong R:R at current prices. If NVDA stop fires AND energy pulls back post-FOMC, re-evaluate XOM with target $180–200 for 2:1.
+- Patience > activity: FOMC is Sep 16 — best entry windows come after major macro events resolve.
