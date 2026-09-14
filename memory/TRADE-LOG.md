@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 14 — EOD Snapshot (Day 88, Monday)
+**Portfolio:** $92,242 | **Cash:** $92,242 (100%) | **Day P&L:** −$731 (−0.79%) | **Phase P&L:** −$7,758 (−7.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 (sold) | $225.86 | $209.48 (exit) | −7.25% from entry | −$1,360 realized (−7.25%) | — |
+
+**Notes:** Day 88 (Mon Sep 14, Week 19). NVDA trailing stop auto-triggered at 9:33 AM ET: sold 83 shares at $209.48 (fill time 13:33 UTC). Between Sep 2 and today, NVDA rallied to a new HWM of ~$232.76 (up from Sep 2 HWM $230.47), ratcheting the trailing stop to $209.48 (10% below HWM). NVDA gapped down below that level at the open today; stop filled at $209.48, then NVDA recovered to close ~$218. We sold at the session lows — stop did its job (capped loss vs. potential further decline) but caught a gap-down reversal day. Entry Aug 17 $225.86 → exit Sep 14 $209.48 = −$1,359.54 realized (−7.25%). Catalyst for selloff: AI-safety regulatory scrutiny prompting broad tech selloff (Nasdaq −1.7%, S&P −0.44% SPY today). NVDA Q2 FY27 fundamentals remained intact (reported Aug 26: $96.2B revenue vs $92B expected, Q3 guide $108B) — stop triggered on macro/regulatory fear, not a fundamental breakdown. Day P&L −$731 (−0.79%); SPY −0.44% today — we lagged by 0.35 pts ⚠️. Since launch (May 7): Us −7.76% vs SPY +4.00% (SPY $731.53 → $760.76 today), behind by 11.76 pts ⚠️. Portfolio: 100% cash, no open positions. Trades today: 1 (NVDA trailing stop auto-sell). Trades this week (Mon Sep 14): 1. NOTE: EOD snapshots for Sep 3–13 not committed due to missing session runs; Alpaca last_equity $92,972.76 (Sep 11 close) used as Day P&L baseline.
