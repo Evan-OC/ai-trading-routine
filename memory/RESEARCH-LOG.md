@@ -990,3 +990,64 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-15 — Pre-market Research (Day ~98, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $92,241.53 (live — Alpaca API active) |
+| Cash | $92,241.53 (100%) |
+| Buying Power | $368,966.12 (4× paper margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Note: NVDA position (83 shares, last seen Sep 2 EOD at $224.08) has been closed since last log. Account dropped from $93,461 → $92,241 — trailing stop appears to have triggered post Sep 2.
+
+### Market Context
+- **WTI / Brent:** Elevated — Energy sector YTD leading at +47.7%; geopolitical tensions (Iran/Hormuz) contributed to sustained oil bid through summer 2026
+- **S&P 500 / SPY:** SPY $758.93 today (partial) vs yesterday close $760.76; intraday −0.24%; SPY since launch (May 7 $731.53): +3.74%
+- **VIX:** ~16.80–17.62 (range today) — below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted ([MacroRadar](https://www.macroradar.io/vix), [CNBC](https://www.cnbc.com/quotes/.VIX))
+- **DOMINANT EVENT — FOMC Rate Decision (Sep 16 at 2 PM ET):** The September 15–16 FOMC meeting concludes tomorrow with the rate decision. Markets are pricing a possible 25bps RATE HIKE — the first since 2023. Current target range 3.50–3.75%; August jobs came in above expectations; CPI/PPI still well above 2% target; Warsh Fed hawkish. Updated dot-plot and SEP projections also released tomorrow. ([Kiplinger](https://www.kiplinger.com/investing/live/fed-meeting-updates-and-commentary-september-2026), [FedRateCalc](https://fedratecalc.com/next-fomc-meeting/), [Robinhood Prediction Market](https://robinhood.com/us/en/prediction-markets/economics/events/fed-rate-decision-in-september-2026-sep-16-2026/))
+- **Sector momentum (YTD September 2026):**
+  - Leading: Energy (XLE) +47.7% YTD #1; Technology (XLK) +33% YTD (strong); Industrials (XLI) +12.8% YTD
+  - Lagging: Consumer Discretionary (XLY) worst YTD; Communications (XLC) lagging; Financials (XLF) mixed
+  ([ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/), [StockCharts](https://articles.stockcharts.com/article/best-five-us-stock-market-sectors-week-of-09-07-2026-82/))
+- **SPY signals:** trend=strong_uptrend | RSI 46.1 (neutral) | MA50 $759.06 | MA200 $715.08 | 52-week range 86.7% (near 1-year high) | ATR $5.88 (0.77%)
+- **Earnings before open:** 7 reports scheduled today — no major macro-relevant names identified
+- **Economic calendar:** FOMC Day 1 of 2 (meeting in progress); Fed decision + SEP + dot-plot Wednesday Sep 16 at 2 PM ET; no CPI or NFP today
+
+### Trade Ideas
+
+1. **XOM or XLE — Energy leadership**
+   - Catalyst: Energy YTD +47.7% YTD leading; oil still elevated; geopolitical bid persists
+   - Gate: Sector ✓ (Energy leading) | R:R: unknown (current prices not confirmed via signals) | FOMC binary ✗
+   - Action: WATCH — do not initiate today; FOMC rate hike risk tomorrow invalidates new entries
+
+2. **NVDA or XLK names — Technology**
+   - Catalyst: XLK +33% YTD; AI/agentic demand; NVDA Q3 FY27 earnings likely ~late Nov (no pre-earnings window yet)
+   - Gate: Sector ✓ (XLK leading) | R:R: unknown | FOMC binary ✗
+   - Action: WATCH — assess post-FOMC tomorrow for entry signal
+
+3. **XLI names (ETN, HON, CAT) — Industrials**
+   - Catalyst: XLI +12.8% YTD; AI data-center power grid infrastructure; ETN was a prior holding
+   - Gate: Sector ✓ (Industrials leading) | R:R: unknown | FOMC binary ✗
+   - Action: WATCH — post-FOMC only
+
+### Risk Factors
+- **FOMC rate decision tomorrow (Sep 16 2 PM ET):** Potential FIRST rate hike since 2023. Rate hike → rates-higher-longer → compression of growth multiples → broad equity selloff. Rate hold → relief rally. Binary outcome; no edge in pre-positioning.
+- **Inflation above 2% target:** August CPI/PPI + strong jobs = hawkish Fed justification; structural headwind for risk assets
+- **All cash:** Portfolio 100% cash ($92,241); no positions to manage or stop-tighten
+- **VIX stable at ~17:** Below 25 threshold; technically no restrictions, but macro uncertainty argues caution
+
+### Decision
+**HOLD** — No new positions. FOMC decision tomorrow is the dominant binary risk event.
+- FOMC rate hike risk is non-zero and market is pricing it as the base case; initiating new equity positions today means buying into a potential rate-hike shock
+- Zero open positions; all cash; patience > activity is the correct posture
+- **Post-FOMC plan (Sep 16 PM / Sep 17 AM):** After Fed decision resolves, assess sector momentum and initiate 1-2 positions in leading sectors (Energy XLE/XOM, Technology XLK/NVDA, or Industrials XLI/ETN) — whichever has the cleanest setup with confirmed trend, catalyst, and 2:1 R:R
+- Options: No new options today; FOMC uncertainty violates spirit of IV-rank < 50 gate; pass all options setups
+- Next earnings for watchlist names: NVDA ~late Nov 2026 (no pre-earnings window); XOM/CVX quarterly cycles (check before any energy entry)
