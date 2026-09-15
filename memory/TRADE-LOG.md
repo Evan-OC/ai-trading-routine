@@ -166,3 +166,23 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 14 — Trade Exit: NVDA (Day 88, Monday)
+**Sold NVDA** | 83 shares | Entry: $225.86 | Exit: ~$209.48 (trailing stop fill) | Proceeds: ~$17,387
+**Realized P&L: −$1,359 (−7.25%)**
+**Stop level triggered:** $211.28 (10% trailing; HWM updated to $234.75 on Sep 4)
+
+**Notes:** After Sep 2 EOD snapshot, NVDA rallied to a new HWM of $234.75 (Sep 4 intraday high), auto-updating the trailing stop to $234.75 × 0.90 = $211.28. Stock then pulled back through Sep 8–14 on sector-wide AI fear. On Sep 14, NVDA opened at $211.195 — just below the stop ($211.28) — as the Philadelphia Semiconductor Index fell 5.9% on OpenAI CEO warning of worst-case AI scenarios, surging oil prices, and the 10-year Treasury yield briefly topping 5% for the first time since 2023. NVDA fell 3.4% on the session (low $208.94, close $211.00). Stop triggered at/near open; fill inferred at ~$209.48 from cash math ($74,855 cash pre-fill + $17,387 proceeds = $92,242 actual balance). No NVDA-specific fundamental breakdown — macro and sentiment driven. EOD snapshots for Sep 3–13 not committed (sessions missed).
+
+---
+
+### Sep 15 — EOD Snapshot (Day 89, Tuesday)
+**Portfolio:** $92,242 | **Cash:** $92,242 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$7,758 (−7.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 89 (Tue Sep 15, Week 19). All cash — NVDA trailing stop triggered Sep 14 (Day 88). No trades today. Day P&L $0 (0.00%); SPY fell −0.44% today (close $757.42 vs $760.755 prior close) — outperformed by +0.44 pts by being in cash ✅. Phase P&L since launch (May 7): −$7,758 (−7.76%) vs SPY +3.54% (SPY $731.53 → $757.42 today); behind by 11.30 pts ⚠️. AI fear (OpenAI IPO delay + worst-case AI warnings) and 10-year yield above 5% weigh on semis/tech. Federal Reserve meeting this week is a key macro catalyst. NVDA closed $212.17 today — below MA50 $213.25, above MA200 $197.78 (pullback_in_uptrend). No new positions; monitoring NVDA for re-entry above MA50 and scanning leading sectors for next high-conviction entry. Trades today: 0. Trades this week (Mon Sep 14–Tue Sep 15): 0.
