@@ -166,3 +166,24 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 14 — NVDA Trailing Stop Triggered (Day ~94, Monday) [BACKFILL]
+**Sold NVDA** | 83 shares | Exit: ~$209.47/sh | Realized P&L: −$1,360 (−7.26% on position)
+**Stop triggered:** After Sep 2 EOD, NVDA rallied to HWM $234.75 on Sep 4 (high $234.75). 10% trail → stop updated to $211.28. Sep 14 NVDA opened at $211.195 — gap-down below stop level; stop order filled at approximately $209.47/sh (market fill at/near open; low of day $208.94).
+**Entry was:** Aug 17, 2026 @ $225.86 avg (83 shares, $18,746 cost). Held 28 days through Aug 26 Q2 FY27 earnings beat ($44.1B vs $38.6B est). Post-earnings HWM $234.75 on Sep 4.
+**Exit drivers:** AI development fears accelerating (OpenAI IPO delayed citing worst-case AI scenarios); Philadelphia Semiconductor Index −5.9% Sep 14; 10-year Treasury yield broke above 5.0% for first time since 2023 (rate headwind for growth/tech); Saudi East-West oil pipeline hit by Houthi drones Sep 10-11 triggering broad risk-off sentiment; no NVDA-specific fundamental break but trailing stop discipline enforced.
+**Account after:** Cash $92,241.53 (100% of portfolio); no open positions; no open orders.
+**Running total since launch:** −$7,759 (−7.76%) vs SPY +4.00% since launch; behind by 11.76 pts.
+
+---
+
+### Sep 15 — Pre-Market Note (Day 95, Tuesday)
+**Portfolio:** $92,242 | **Cash:** $92,242 (100%) | **Phase P&L:** −$7,758 (−7.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 95 (Tue Sep 15). All-cash. FOMC meeting begins today; rate decision Wednesday Sep 16 2pm ET — hike widely expected with 10Y at 5%. Saudi East-West oil pipeline offline (weeks of repair); WTI $102.69, Brent $106.56; Energy sector +47.7% YTD. No new trades today — waiting for FOMC clarity before entering XOM energy position. VIX 15.84 (normal). Watches: XOM (energy/supply disruption thesis), ETN (industrials/AI-power, needs to reclaim MA50 first).

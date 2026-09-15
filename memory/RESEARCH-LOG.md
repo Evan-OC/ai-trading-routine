@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-15 — Pre-Market Research (Day 95, Tuesday)
+
+### Account
+- Equity: $92,241.53 | Cash: $92,241.53 (100%) | Buying Power: $368,966.12
+- Open positions: 0 — all cash. NVDA trailing stop triggered Sep 14 (exit ~$209.47/sh; HWM $234.75 → stop $211.28; gap-down fill at open; realized −$1,360, −7.26% on position).
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- Since-launch P&L: −$7,758 (−7.76%) vs SPY +4.00%; behind by 11.76 pts ⚠️
+
+### Market Context
+- **WTI: $102.69 · Brent: $106.56** — Major supply disruption. Saudi Arabia's East-West Crude Oil Pipeline hit by Houthi drone strikes Sep 10-11 (amid the 2026 Iran war); pipeline offline for weeks of repair; Strait of Hormuz effectively restricted by Iran. Oil +21.66% in past month. Sources: [Al Jazeera](https://www.aljazeera.com/news/2026/9/12/saudi-arabia-shuts-critical-oil-pipeline-after-drone-attack-what-happened), [PBS](https://www.pbs.org/newshour/world/saudi-oil-pipeline-hit-in-strikes-will-be-mostly-out-of-service-for-several-weeks), [Valor](https://www.onevalor.com/oil-gas-prices/)
+- **S&P 500 futures: −0.30%** — risk-off. Market pricing FOMC uncertainty + energy cost surge + AI fears (OpenAI IPO delay, semi selloff). Polymarket: 32% chance of higher open Sep 15. Source: [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/09/61781323/stock-market-will-sp-500-open-up-or-down-today-37)
+- **VIX: 15.84** — normal range (15-20); no strategy overrides. No restrictions on new positions.
+- **Key event: FOMC meeting Sep 15-16.** Rate decision Wednesday Sep 16 at 2pm ET + Fed Chair press conference 2:30pm. Hike widely expected. 10Y Treasury yield briefly hit 5.0% (first time since 2023) on Sep 14 — major inflation/rate signal. Sources: [FedRateCalc](https://fedratecalc.com/fomc-meeting-schedule/), [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-14-2026)
+- **Retail Sales (Aug):** Wednesday Sep 16, 8:30am ET — arrives hours before FOMC decision. Could be high-impact on Wed.
+- **August CPI:** Already released Sep 11, 2026 (priced in).
+- **Earnings today before open:** None notable. [Lennar (LEN)](https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks) reports Wednesday after close.
+- **Philadelphia Semiconductor Index:** −5.9% on Sep 14 (NVDA −3.4%, Intel −5.6%). AI development fears (OpenAI said will delay IPO over AI risk warnings). Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-14/asian-stocks-to-fall-on-ai-key-us-yield-tops-5-markets-wrap)
+- **Sector momentum YTD 2026:** Energy +47.7% (dominant) >> Staples ~+16% >> Materials ~+16% >> Industrials ~+12% >> S&P 500 ~+4% >> Tech ~−4% >> Discretionary −5.0%. Source: [ChartRow](https://chartrow.com/sp500/sector-performance), [SPGlobal Aug dashboard](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf)
+
+### Ticker Research
+
+**XOM (Exxon Mobil) — primary trade idea**
+- Signals: trend=strong_uptrend | last $165.05 | MA50 $155.73 | MA200 $145.91 | RSI 59.3 (bullish_momentum) | 52w range 82.8% (near 1yr high, 52w high $176.40) | ATR $3.59 (2.17%) | volume 1.17× normal (477K vs 408K avg)
+- XOM up ~+40% in 2026. Analyst PT: Barclays Buy maintained; Piper Sandler raised PT to $185; 24/7 Wall St. article "Can XOM reach $200?" published Sep 9. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-rises-214502935.html), [247WallSt](https://247wallst.com/investing/2026/09/09/exxonmobil-is-up-40-in-2026-can-rising-oil-prices-and-strong-earnings-boost-xom-stock-to-200/)
+- Next earnings: ~Oct 23, 2026 (38 days) — no earnings risk inside a hold window. Source: [TipRanks](https://www.tipranks.com/stocks/xom/earnings)
+- Gate check: sector ✅ | trend ✅ (strong_uptrend) | catalyst ✅ (Saudi pipeline offline weeks, Hormuz restrictions, Iran war) | R:R: entry $165, 7% stop = $153.45 (risk $11.55), target $185 = reward $20 → 1.73:1 (borderline); target $188 = 2:1 ✅ | FOMC event risk Wed ⚠️
+- Decision: WATCH — don't enter today. Wait for FOMC Wednesday; if market doesn't dump on hike and oil stays elevated, buy XOM Thursday. R:R achievable at $185-200 targets.
+
+**ETN (Eaton Corp) — secondary watch**
+- Signals: trend=pullback_in_uptrend | last $393.26 | MA50 $415.66 | MA200 $383.00 | RSI 42.2 (neutral) | 52w range 49.0% (mid-range, 52w high $477.79) | ATR $15.17 (3.86%) | volume 2.32× normal (224K vs 97K avg Sep 14) — heavy selling
+- Strong fundamental thesis: AI data-center power demand, electrification, record Q1 2026 sales. Analyst consensus Strong Buy (8.6/10), median PT $471 (vs current $393). Source: [Investing.com](https://m.investing.com/news/stock-market-news/eaton-stock-outlook-powermanagement-demand-meets-valuation-risk-93CH-4888436?ampMode=1)
+- Next earnings: Nov 3, 2026 (49 days). Source: [TipRanks](https://www.tipranks.com/stocks/etn/earnings)
+- Gate check: sector ✅ (Industrials) | trend ❌ (pullback_in_uptrend, below MA50 $415.66) | catalyst partial (structural/long-term) | heavy volume selloff Sep 14 bearish near-term | RSI 42.2 neutral
+- Decision: AVOID for now. Needs to reclaim MA50 $415.66 before entry. Monitor.
+
+**NVDA (Nvidia) — closed position, monitoring**
+- Signals: trend=pullback_in_uptrend | last $211 | MA50 $212.92 | MA200 $197.60 | RSI 43.9 (neutral) | 52w range 64.7% | ATR $7.00 (3.32%)
+- Next earnings: Nov 17, 2026 (confirmed). Source: [Benzinga](https://benzinga.com/z/12697907)
+- Analysis: Tech sector lagging; AI fears (OpenAI IPO delayed); 10Y at 5% headwind for growth names; 2 consecutive NVDA trailing-stop losses. Strategy rule: "Exit a sector after 2 failed trades." Tech/semiconductor sector gate FAILS. No re-entry in NVDA or XLK names.
+
+### Trade Ideas
+1. **XOM — BUY (Thursday, post-FOMC)**: Energy supply disruption has weeks to run; strong_uptrend; oil at $102; sector +47.7% YTD. Wait for FOMC clarity. Entry ~$165, stop 10% trail (~$148.50), target $185-188 (2:1 R:R at $188). Size: ~111 shares (~$18,315 = 19.9% of equity — within 20% cap).
+2. **XLE — alternative**: Energy ETF provides same exposure with less single-stock risk. Could pair with or replace XOM.
+3. **ETN — HOLD/watch**: Great fundamental story but broken technicals (below MA50, high-volume selloff). Not yet.
+
+### Risk Factors
+1. **FOMC rate hike Wednesday**: If 25-50bps hike + hawkish language, could spike VIX above 20 and trigger risk-off across all sectors including energy.
+2. **Oil geopolitical reversal**: Any ceasefire or Hormuz reopening could collapse the $20+ oil premium rapidly.
+3. **XOM already up 40% YTD**: Crowded trade; any oil price weakness → sharp XOM drawdown.
+4. **10Y yield at 5%**: Highest since 2023; rising rates pressure all equities including energy stocks (discount rate).
+5. **Tech/semi contagion**: AI fears spreading (OpenAI IPO delay); semiconductor index -5.9%; could bleed into broader market Wednesday.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 15.84: all rules active; no restrictions triggered.
+- FOMC event risk: entering any new position the day of a Fed meeting is unnecessary risk. Patience > activity.
+- NVDA: closed out by stop Sep 14 — no re-entry (2 consecutive XLK failures).
+- XOM: compelling thesis, watch today, enter Thursday if oil holds and FOMC doesn't spike VIX.
+- ETN: wait for MA50 reclaim.
+- 100% cash is fine — preserving capital ahead of a known market-moving event.
