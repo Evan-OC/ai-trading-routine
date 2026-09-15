@@ -990,3 +990,30 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-15 — Midday Scan
+
+### Account
+- Equity: $92,241.53 | Cash: $92,241.53 (100%) | Buying Power: $368,966.12
+- Open positions: 0 | Open orders: 0 | Daytrade count: unknown
+- API status: LIVE ✅
+- NOTE: NVDA trailing stop triggered Sep 14 (backfilled to TRADE-LOG). HWM $234.75 (Sep 4), stop $211.275; gapped below on Sep 14 open. Approximate fill $209.48. Realized loss −$1,360 (−7.25%).
+
+### Market Context (midday Sep 15)
+- SPY: $757.20 (−0.47% intraday vs Sep 14 close $760.755); trend=pullback_in_uptrend, RSI 44.3 (neutral)
+- NVDA: $212.30 (trend=pullback_in_uptrend, RSI 45.2 neutral, below MA50 $213.25, above MA200 $197.78)
+- VIX: not directly checked; no position-triggered restrictions active
+
+### Position Review
+- No open positions. All cash. Nothing to cut, tighten, or reassess.
+
+### Decision
+**HOLD / NO ACTION** — midday scan clean. No positions require management.
+- No cuts needed (no positions).
+- No stops to tighten (no positions).
+- No thesis breaks (no positions).
+- Silent per midday rule: no ClickUp message sent when no action taken.
+- Portfolio 100% cash at $92,241.53. Watching for next high-conviction entry.
+- NVDA at $212.30 currently; sector XLK trend pullback_in_uptrend; would need confirmed uptrend re-establishment before re-entry consideration.

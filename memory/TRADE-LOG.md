@@ -166,3 +166,27 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 4 — NVDA HWM Update (intraday, backfill)
+NVDA hit intraday high of $234.75 on Sep 4. Trailing stop GTC auto-updated: new HWM $234.75, new stop $211.275 (10% trail).
+
+---
+
+### Sep 14 — NVDA Trailing Stop Exit (Day ~87, Monday)
+**Sold NVDA** | 83 shares | Exit: ~$209.48 | Cost basis: $18,746.38 (entry $225.86 × 83, Aug 17, 2026)
+**Realized P&L:** −$1,360 (−7.25%) — trailing stop auto-triggered
+**Stop trigger:** HWM $234.75 (set Sep 4 intraday high), 10% trail → stop level $211.275. Sep 14 opened at $211.195 (gapped below stop); approximate fill $209.48 (derived from account balance).
+**Thesis at exit:** NVDA Blackwell ramp thesis structurally intact; stock pulled back from Sep 4 high without recovery; no specific catalyst driving the Sep 14 gap-down. Trailing stop fired as designed.
+
+---
+
+### Sep 14 — EOD Snapshot (Day ~87, Monday)
+**Portfolio:** $92,241.53 | **Cash:** $92,241.53 (100%) | **Day P&L:** −$1,219 (−1.30%) | **Phase P&L:** −$7,758 (−7.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 83 (sold) | $225.86 | $209.48 (exit) | — | −$1,360 realized (−7.25%) | — |
+
+**Notes:** NVDA 10% trailing stop triggered Sep 14. HWM $234.75 (reached Sep 4), stop $211.275; Sep 14 opened below stop at $211.195 → approximate fill $209.48. Entry $225.86 (Aug 17) → exit ~$209.48 = −$1,360 realized (−7.25%). Portfolio now 100% cash. SPY Sep 14 close $760.755. Since launch (May 7): Us −7.76% vs SPY +3.99% (SPY: $731.53 → $760.755), behind by 11.75 pts ⚠️. Trades: 1 (NVDA trailing stop auto-sell). NOTE: EOD snapshots for Sep 3–Sep 13 not committed due to missing session runs; Sep 14 reconstructed from Alpaca account balance ($92,241.53) and NVDA bar data.
