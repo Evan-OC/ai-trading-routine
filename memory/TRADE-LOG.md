@@ -166,3 +166,24 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep ~3–15 — NVDA Trailing Stop Triggered (Backfill, reconstructed Sep 16)
+**Sold NVDA** | 83 shares | Entry: $225.86 | Exit: ~$209.48 (inferred) | Realized P&L: ~−$1,360 (−7.26%)
+**Stop level triggered:** $207.42 GTC trailing stop (10% below HWM $230.47). Actual fill ~$209.48 (slightly above stop — favorable slippage).
+**Reasoning:** Market pullback Sep 3–15 (SPY $773.12 → $757.42, −2.04%) dragged NVDA through the trailing stop. Exact trigger date unknown (session gaps Sep 3–15). Reconstructed from: ending equity $92,241.53 minus prior cash $74,855 = NVDA proceeds $17,386.53 / 83 shares = ~$209.48/share.
+**Realized loss:** ~$1,360 (−7.26% on NVDA position). Cost basis $18,746 → proceeds $17,387.
+**Portfolio after exit:** 100% cash, $92,241.53.
+**Running scorecard:** 7 completed trades since launch (NVDA×2, AVGO×2, ETN×1 unconfirmed, MU×1) — all exited via trailing stops. No sustained winners yet.
+
+---
+
+### Sep 16 — Midday Snapshot (Day 98, Tuesday)
+**Portfolio:** $92,241.53 | **Cash:** $92,241.53 (100%) | **Intraday P&L:** $0 (0.00%) | **Phase P&L:** −$7,758 (−7.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 98 (Tue Sep 16, Week 20). Midday scan. No open positions — NVDA trailing stop (GTC $207.42) triggered between Sep 3–15 during broad market pullback (SPY −2.04% over that window). Portfolio 100% cash at $92,241.53. Intraday P&L: $0 (in cash). SPY intraday: +0.39% ($757.42 → $760.39). Since launch (May 7): Us −7.76% vs SPY +3.94% (SPY $731.53 → $760.39), behind by 11.70 pts. VIX not checked (no positions to manage). No action taken today — no positions to cut, tighten, or thesis-check. SILENT midday per strategy rule. Cash dry powder available for next high-conviction entry.

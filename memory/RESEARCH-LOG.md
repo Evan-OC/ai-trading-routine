@@ -990,3 +990,31 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-16 — Midday Scan (Day 98, Tuesday)
+
+### Account
+- Equity: $92,241.53 | Cash: $92,241.53 (100%) | No open positions.
+- Open orders: none.
+- API status: LIVE ✅
+- NVDA trailing stop (GTC $207.42) triggered Sep 3–15 (exact date unknown, session gaps). Reconstructed from equity delta: proceeds ~$17,387 (~$209.48/share).
+
+### Market Context (midday)
+- SPY: $760.39 (+0.39% intraday vs Sep 15 close $757.42)
+- SPY since launch (May 7, $731.53): +3.94%
+- Us since launch: −7.76% ($92,241.53 vs $100,000 start) — behind SPY by 11.70 pts
+- VIX: not fetched (no positions to manage; no risk-on decision pending)
+
+### No Positions to Manage
+- No stocks at −7%: N/A (0 positions).
+- No stops to tighten: N/A.
+- No thesis breaks: N/A.
+- No action taken. Silent midday per strategy rule.
+
+### Decision
+**SILENT — no midday ClickUp notification.**
+- 100% cash; no active trades.
+- No new positions today (no pre-market research to establish a high-conviction setup with 2:1 R:R).
+- Next step: pre-market scan tomorrow will identify leading sector names for potential entry.
