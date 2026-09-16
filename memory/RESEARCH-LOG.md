@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-16 — Pre-market Research (Day ~89, Wednesday — FOMC Rate Hike Day)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,241.53 |
+| Cash | $92,241.53 (100%) |
+| Buying Power | ~$368,966 (4× paper margin) |
+| Open Positions | 0 — NVDA trailing stop fired at $209.48 (post Sep 2; reconstructed from order history) |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| Trades This Week (Sep 14–16) | ~1 (NVDA trailing stop, this week or last) |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$102–105/bbl (Goldman warns $120 risk), Brent >$100 — Iran-US conflict month 7; US military struck Iranian crude tankers; oil well-supported geopolitically
+- **S&P 500 / SPY:** SPY $759.32 (+0.25% intraday); at MA50 ($759.25) — technical inflection point; cautious optimism ahead of FOMC
+- **VIX:** ~17.62 — below 25 threshold; no strategy overrides triggered; options sleeve technically permitted but FOMC event risk counsels caution
+- **DOMINANT CATALYST — FOMC rate decision 2pm ET:** Fed hiking 25bps to 3.75–4.00% (first hike since 2023). 91% priced in pre-decision per prediction markets. Risk: hawkish dot-plot or statement surprises market. Hawkish = explicitly negative for tech/growth (higher discount rates compress multiples).
+- **Sector momentum YTD (Sep 2026):**
+  - Leading: Energy (XLE) +44–48% ▶ Technology (XLK) +23–28% ▶ Industrials (XLI) +14.7%
+  - Lagging: Consumer Staples (XLP) +5.7%, Financials (XLF), Consumer Discretionary (XLY)
+- **Earnings before open:** No major macro-relevant names identified today
+- **Economic calendar:** FOMC rate decision ~2pm ET (dominant); no CPI, PPI, or NFP today
+
+### Trade Ideas
+
+1. **NVDA (Nvidia) — XLK Technology / MA50 support [#1 PRIORITY]**
+   - Catalyst: Q3 FY27 guide $108B (+12% QoQ from Q2 actual $96.2B); agentic AI demand "has gone parabolic" (Jensen Huang); Blackwell GPU platform ramp; 36-analyst Buy consensus, PT $329.78
+   - Signals: trend=strong_uptrend | MA50 $213.59, MA200 $197.94 | price $213.93 (AT MA50 support) | RSI 46.7 (neutral — room to run, not overbought) | 52w range 68.7% (mid range) | ATR $6.38 (2.98%) | prior session volume 1,959,340
+   - Entry: $213.93; 86 shares = $18,398 (19.9% of portfolio — under 20% cap)
+   - Stop: 10% trailing GTC (~$192.54 from entry)
+   - Target: $260+ (+21.5%; analyst avg $329.78)
+   - R:R: $46 reward / $21.39 risk = **2.15:1** ✓
+   - Next earnings: Nov 25, 2026 (70 days — no restriction) ✓
+   - Gate: Catalyst ✓ | Sector XLK ✓ (leading +23–28% YTD) | Trend ✓ | R:R ✓ | Earnings ✓ | **FOMC binary event 2pm ⚠️**
+   - Action: **HOLD today — FOMC hike at 2pm = binary risk; enter Sep 17 if post-FOMC tape is constructive**
+
+2. **XOM (ExxonMobil) — Energy / Iran conflict [#2 WATCH]**
+   - Catalyst: Iran-US conflict, WTI ~$102–105, XLE sector leading; Energy thesis structurally supported
+   - Signals: trend=strong_uptrend | MA50 $156.88, MA200 $146.44 | price $166.27 | RSI 58.6 (bullish_momentum) | 52w range 84.7% (near high) | ATR $3.61 (2.17%)
+   - R:R check: Entry $166.27, stop $149.64 (10% trail), target $176.40 (52-week high) = reward $10.13 / risk $16.63 = **0.59:1 — FAILS gate**
+   - With $200 analyst scenario: R:R = $33.73 / $16.63 = **2.03:1** — borderline passes IF $200 is achievable
+   - Gate: R:R only clears with $200+ target (13% above 52-week high); confidence questionable at current levels
+   - Action: **WATCH** — compelling energy thesis; needs pullback to $148–153 range to cleanly achieve 2:1 R:R to $176 target
+
+3. **CVX (Chevron) — Energy [#3 PASS]**
+   - Price $214.60 at 95.6% of 52-week range (high $217.74) — near 1-year high
+   - Any realistic target: R:R <0.5:1 → **FAILS gate completely**
+   - Action: **PASS**
+
+### Risk Factors
+1. **FOMC rate hike 2pm ET** — first hike since 2023; even if 91% priced in, hawkish dot-plot or press conference can surprise to the downside; tech/growth stocks directly exposed to higher discount rates
+2. **SPY at MA50 ($759.25)** — technical inflection; post-FOMC selloff could push below and trigger broader weakness
+3. **Iran-US conflict cross-currents** — oil supportive for energy but rate hike + stronger dollar can cap oil gains
+4. **September seasonality** — historically weakest month for equities; VIX typically spikes Sep–Oct
+
+### Decision
+**HOLD — No new positions at open today.**
+- FOMC rate hike at 2pm creates binary event risk; not the right entry window for a new tech position
+- NVDA is the top-priority setup — all conviction gates pass — but patience is correct on FOMC day
+- XOM energy thesis sound but R:R only passes with $200 target that requires breaking 52-week high by 13%; hold for pullback entry
+- CVX: no R:R available at current price; PASS
+- **NVDA entry action: Sep 17 at open (or same-day afternoon if post-FOMC reaction is clearly constructive)**
+- Trades this week: ~1; room for 2 more if high-conviction setups emerge post-FOMC
