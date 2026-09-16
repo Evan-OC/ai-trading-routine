@@ -166,3 +166,25 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 14 — Trade Exit: NVDA trailing stop (Day 88, Monday) [backfill]
+**Sold NVDA** | 83 shares | Exit: $209.48 avg | Proceeds: $17,386.84
+**Entry:** $225.86 (Aug 17, 2026) | **Loss:** −$1,360 (−7.25%)
+**Stop trigger:** 10% trailing GTC; HWM $234.755, stop $211.2795, filled $209.48 at 1:33 PM ET
+**Context:** NVDA climbed to HWM $234.76 post-Q2 FY27 earnings beat (Aug 26 AH: revenue ~$88B, beat consensus), then pulled back through the trailing stop on Sep 14 as markets sold off ahead of the Fed rate decision (Sep 15 hike). Thesis (Blackwell ramp) remained intact but stop fired mechanically. All positions now closed; portfolio fully in cash.
+**Portfolio after exit:** ~$92,242 (100% cash)
+
+---
+
+### Sep 16 — EOD Snapshot (Day 90, Wednesday)
+**Portfolio:** $92,242 | **Cash:** $92,242 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$7,758 (−7.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 90 (Wed Sep 16, Week 19). No trades today. Portfolio fully in cash following NVDA trailing stop auto-sell on Sep 14 (Day 88): 83 shares at $209.48, realizing −$1,360 (−7.25%) from $225.86 entry. NVDA climbed to HWM $234.76 post-Q2 FY27 earnings beat, then sold off as markets repriced for the Fed rate hike (Sep 15: first hike in 3 years, Warsh inflation risk commentary). Day P&L: $0 (0.00%); SPY −0.45% today — we "beat" by 0.45 pts by holding cash. Since launch (May 7): Us −7.76% vs SPY +3.08% (SPY $731.53 → $754.05), behind by 10.84 pts ⚠️. NVDA currently $213.94 in strong_uptrend (MA50 $213.59 / MA200 $197.94, RSI 46.8 neutral) — may re-enter if Fed policy settles and momentum confirms. Energy sector (XOM/CVX) still leading YTD; worth revisiting with updated R:R check. Trades today: 0. Trades this week (Mon Sep 14–Wed Sep 16): 1 (NVDA trailing stop Sep 14). NOTE: EOD snapshots for Sep 3–Sep 15 not committed due to missing session runs; NVDA stop-out captured here from Alpaca order history (order ID bab822be).
+
+**Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
