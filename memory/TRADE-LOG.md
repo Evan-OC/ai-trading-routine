@@ -166,3 +166,23 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 9-10 — NVDA Trailing Stop Auto-Sell (Day ~85-86, reconstructed)
+**Sold NVDA** | 83 shares | Exit: ~$209.48/share | Proceeds: ~$17,387
+**Stop triggered:** 10% trailing stop below intraday HWM ~$232.75 (NVDA likely peaked ~Sep 3 on broad market rally, then faded through the stop on Sep 9-10 broad pullback)
+**Realized P&L:** −$1,360 (−7.26%) | Entry $225.86 → exit ~$209.48
+**Thesis broke via:** Post-earnings fade + rising 10-yr yields to 4.815% (highest since 2023) + broad tech pullback (SPY −2.1% Sep 3→Sep 15); no specific NVDA negative catalyst.
+**AUDIT NOTE:** Stop-out date estimated Sep 9-10 — reconstructed from Sep 16 pre-market account state. Cash before stop = $74,855 (Sep 2 EOD). Cash after = $92,241.53. Exit price = $17,386.53 / 83 = $209.47/share. Implied HWM at stop = $209.47 / 0.90 = $232.75 (above Sep 2 HWM $230.47 — consistent with Sep 3 SPY rally pop). No session ran between Sep 2 EOD and Sep 16 pre-market; stop-out backfilled here from live account data.
+
+---
+
+### Sep 15 — EOD Snapshot (Day 89, Tuesday)
+**Portfolio:** $92,242 | **Cash:** $92,242 (100%) | **Day P&L:** ~$0 (0.00%, all cash) | **Phase P&L:** −$7,758 (−7.76%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 89 (Tue Sep 15, Week 19). All-cash following NVDA trailing stop auto-sell (see above). SPY closed $757.42 (−0.44% vs Sep 14 $760.755). Since launch (May 7): Us −7.76% vs SPY +3.54% (SPY $731.53 → $757.42), behind by 11.30 pts ⚠️. No trades today. Trades this week (Mon Sep 14–Tue Sep 15): 0. Portfolio: 100% cash. FOMC rate decision tomorrow Sep 16 — Fed expected to hike 25bps to 3.75-4.00%. EOD snapshots for Sep 3–14 not committed due to missing session runs.

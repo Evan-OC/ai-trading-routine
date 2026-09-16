@@ -990,3 +990,60 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-16 — Pre-Market Research (Day 90, Wednesday)
+
+### Account
+- Equity: $92,241.53 | Cash: $92,241.53 (100%) | Buying Power: $368,966.12
+- Open positions: 0 — all-cash. NVDA trailing stop auto-triggered ~Sep 9-10 (exit ~$209.48, reconstructed; see TRADE-LOG).
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Phase P&L since launch: −$7,758 (−7.76%) vs SPY +3.54% — behind by 11.30 pts
+
+### Market Context
+- WTI: ~$104.68/bbl (−1.1%); Brent: ~$108.03/bbl (−0.66%) — extremely elevated. East-West pipeline closed by drone strike; Saudi Arabia cancelled September shipments to European customers. US-Iran conflict ongoing. Sources: [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/), [CNBC](https://www.cnbc.com/markets/pre-markets/)
+- S&P 500 futures: +0.16% (ES=F) — slight green despite uncertainty. Market pricing 60% chance of higher open per Benzinga. Sources: [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/09/61808033/stock-market-will-sp-500-open-up-or-down-today-38), [Charles Schwab](https://www.schwab.com/learn/story/stock-market-update-open)
+- VIX: ~17.2 — normal range (15-20), no strategy overrides triggered (VIX <25 rule active). Source: [Rio Times](https://www.riotimesonline.com/global-economy-briefing-september-16-2026/)
+- Today's key data: **FOMC rate decision 2:00 PM ET** (25bps hike to 3.75-4.00% expected — first hike since 2023; inflation 3.4% CPI, energy shock from Iran war). Press conference 2:30 PM ET. Retail Sales 8:30 AM ET. 10-year yield 4.815% (highest since 2023). Sources: [FedRateCalc](https://fedratecalc.com/fed-rate-decision/), [Cambridge Currencies](https://cambridgecurrencies.com/next-federal-reserve-interest-rate-decision/)
+- Earnings before open: None. Lennar (LEN) reports after close today. Source: [Charles Schwab](https://www.schwab.com/learn/story/stock-market-update-open)
+- Economic calendar: Retail Sales (8:30 AM ET), Business Leaders Survey (8:30 AM ET), Business Inventories (10:00 AM ET), FOMC decision (2:00 PM ET), Fed Chair press conference (2:30 PM ET).
+- Sector momentum YTD 2026 (as of Sep 11): Energy (XLE) +47.7% ▶ S&P 500 +3.5% ▶ Consumer Discretionary (XLY) −5.0%. Energy surge driven by Iran oil-supply shock; tech rallied in August but faces rising-rate headwind. Source: [ChartRow](https://chartrow.com/sp500/sector-performance), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### NVDA (watch — not currently held)
+- Last price: $212.16 | MA50: $213.25 | MA200: $197.78
+- Trend: pullback_in_uptrend — below 50-day, above 200-day. RSI 45.0 (neutral).
+- Next earnings: ~Nov 17, 2026 (62 days, Q3 FY27) — safe hold window. Sources: [Benzinga](https://benzinga.com/z/12697907), [TipRanks](https://www.tipranks.com/stocks/nvda/earnings)
+- News: Nvidia acquired Hugging Face for $12.9B; Q2 FY27 hyperscaler revenue $48.7B (+101% YoY); enterprise $40.3B (+139% YoY); management guides $3-4T annual AI infrastructure spending by 2030. Source: [Motley Fool](https://www.fool.com/investing/2026/09/08/massive-news-for-nvidia-stock-investors/), [AOL/Morningstar](https://www.aol.com/articles/nvidia-stock-buy-september-2026-183500000.html)
+- Gate status: trend ✅ (pullback_in_uptrend), sector ❌ (tech not leading), catalyst ✅ (AI infrastructure), IV rank N/A (stock not options), R:R ✅ at $213 entry ($260 target / $191.93 stop = 2.2:1). Gate fails on sector leadership (tech lags energy/materials YTD).
+- Decision: WATCH. No entry today (FOMC binary risk). Re-evaluate post-2 PM.
+
+### XOM (watch — not currently held)
+- Last price: $169.27 | MA50: $156.39 | MA200: $146.19
+- Trend: strong_uptrend. RSI 65.4 (bullish_momentum). 52-week range: 89.2% (near high).
+- Next earnings: ~Oct 23, 2026 (37 days) — safe hold window for stock. Sources: [TipRanks](https://www.tipranks.com/stocks/xom/earnings), [Market Chameleon](https://marketchameleon.com/Overview/XOM/Earnings/Earnings-Dates/)
+- News: XOM up 40% YTD 2026; Q2 revenue $116B, EPS $3.52; LNG sales target 50M tons/yr by 2030; Piper Sandler raised PT to $185 (neutral). Analyst consensus PT $167.45 — stock already above consensus. Source: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/exxon-mobil-holdings-xom-rises-214502935.html), [Investing.com](https://investor.exxonmobil.com/company-information/press-releases/detail/1208/exxonmobil-announces-second-quarter-2026-results)
+- Gate status: trend ✅, sector ✅ (energy leads), catalyst ✅ (Iran/oil), R:R ❌ ($169 entry, stop $152.10, target $185 = R:R 0.97:1 — FAILS 2:1 gate). Volume: 0.69× avg (below-normal).
+- Decision: WATCH only. Needs pullback to ~$148 for 2:1 R:R with $185 target.
+
+### Trade Ideas
+1. **NVDA — WATCH, no entry today.** Post-FOMC clarity needed. If NVDA reclaims MA50 ($213.25+) and FOMC is a non-shock (rate hike priced in), entry near $213-215 with stop at 10% trail (~$191.93) and $260+ target gives 2.1:1. Sector gate (tech not leading) is the weak link.
+2. **XOM — WATCH, R:R fails.** Energy sector +47.7% YTD on Iran oil shock. Strong_uptrend, RSI 65.4. But $169 entry only gives ~1:1 R:R to $185 Piper Sandler PT. Need pullback to ~$148 or higher PT conviction. No trade today.
+3. **HOLD ALL — FOMC day.** 25bps hike expected at 2 PM ET; any surprise (hold or 50bps) moves markets ±2-3%. No position clears the 2:1 R:R gate pre-FOMC. Patience > activity.
+
+### Risk Factors
+1. FOMC rate hike 2 PM ET: first hike since 2023 → tech/growth headwind (NVDA negative). Any surprise (hawkish 50bps or dovish hold) = high volatility.
+2. Oil at $104: Iran ceasefire surprise could crash energy names −10%+ in a session — XOM/energy names at risk of fast unwind.
+3. 10-year yield 4.815%: highest since 2023; compresses tech valuations, elevates NVDA cost-of-capital risk.
+4. Retail Sales 8:30 AM ET: beat = rate-hike fears intensify; miss = demand slowdown narrative.
+5. Portfolio concentration: 100% cash = zero market exposure, so we miss any upside rally today. This is correct given FOMC binary risk.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 17.2: all rules active, no restrictions.
+- FOMC binary event at 2 PM — no new capital committed on event-day.
+- XOM R:R fails 2:1 gate at current prices.
+- NVDA below MA50 — not in confirmed strong_uptrend; sector (tech) not leading.
+- Full cash ($92,242) = dry powder for post-FOMC entry if a clean setup emerges.
