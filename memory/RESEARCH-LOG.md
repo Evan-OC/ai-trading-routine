@@ -990,3 +990,88 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-17 — Pre-market Research (Day 84, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,241.53 (live — all cash) |
+| Cash | $92,241.53 (100%) |
+| Buying Power | $368,966.12 (4× paper margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Phase P&L since launch (May 7, $100,000): −$7,758 (−7.76%)
+Last committed EOD snapshot: Sep 2 (NVDA 83sh @ $225.86 trailing stop $207.42 HWM $230.47 — auto-stopped sometime Sep 3–16; realized loss ~−$1,220 net from Sep 2 equity)
+
+### Market Context
+- **WTI / Brent:** WTI ~$99.53 (−2.8%); Brent ~$102 (−3.6%) — Saudi Arabia diverting crude exports through Hormuz to compensate for pipeline closure; easing near-term supply fears; oil gained 12%+ in prior month but pulling back today ([CNBC](https://www.cnbc.com/2026/09/17/oil-prices-today-wti-brent-hormuz-iran-war.html))
+- **S&P 500 / SPY:** SPY $761.27 (+0.96% intraday from Sep 16 close $754.05) — bouncing after Fed-reaction selloff; S&P 500 −0.45% yesterday (7,551.81); Nasdaq recovering after −0.01% yesterday ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-17-2026), [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-16/stock-market-today-dow-s-p-live-updates))
+- **VIX:** ~17.20 (+0.58%) — below 25 threshold; no strategy overrides triggered; options sleeve technically permitted ([CNBC](https://www.cnbc.com/quotes/.VIX))
+- **Fed (FOMC Sep 15–16):** Unanimous 12-0 vote to HIKE 25bps → Fed Funds 3.75–4.00%. Warsh press conference hawkish — persistent inflation, potential for another hike before year-end. Dow −631 pts, S&P −0.45% on decision day. Traders pricing in higher-for-longer rates through 2026 ([CNBC](https://www.cnbc.com/2026/09/15/stock-market-today-live-updates.html), [TheStreet](https://www.thestreet.com/fed/fed-raises-rates-signals-another-hike-2026))
+- **Earnings today (BMO/AMC):** No market-moving names before open; 9 reports scheduled today, none identified as macro-relevant ([EarningsWhispers](https://www.earningswhispers.com/calendar))
+- **Economic calendar:** August Housing Starts & Building Permits — secondary event; no CPI, PPI, or FOMC this week
+- **Sector momentum YTD (Sep 2026):**
+  - Leading: Energy (XLE) +22%+ YTD, Industrials (XLI), Materials (XLB) — energy/industrials/materials driving
+  - Lagging: **Technology (XLK) −2.43% YTD** (flipped from +33% peak back to flat/negative on valuation/rate pressure), Communications (XLC), Discretionary (XLY), Financials (XLF)
+  - September best sectors: Industrials (+41% avg for top names), Healthcare (+33%), Materials (+31%) ([StockCharts/ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/))
+
+### Signal Checks
+
+**XOM (ExxonMobil)**
+- Trend: strong_uptrend | RSI 51.6 (bullish_momentum) | Price $162.39 | MA50 $157.25 | MA200 $146.66
+- 52w range: 78.8% ($110.39–$176.40) | ATR $3.69 (2.27%)
+- R:R gate: Entry $162.39; stop 10% = $146.15 (risk $16.24); target needs $194.87 for 2:1. 52w high $176.40 — FAILS (target exceeds 52w high with no analyst PT data to support). Also oil −2.8% today weakens entry timing.
+- **SKIP — R:R fails at current price**
+
+**CVX (Chevron)**
+- Trend: strong_uptrend | RSI 56.3 (bullish_momentum) | Price $210.24 | MA50 $198.03 | MA200 $183.61
+- 52w range: 89.5% ($146.51–$217.74) | ATR $4.27 (2.03%)
+- R:R gate: Entry $210.24; stop 10% = $189.22 (risk $21.02); target needs $252.27 for 2:1. 52w high $217.74 — FAILS badly (target 20% beyond 52w high with no PT support). Oil falling today.
+- **SKIP — R:R fails badly at current price**
+
+**ETN (Eaton)**
+- Trend: strong_uptrend | RSI 51.6 (bullish_momentum) | Price $415.94 | MA50 $415.61 | MA200 $383.91
+- 52w range: 62.7% ($311.97–$477.79) | ATR $14.88 (3.58%)
+- R:R gate: Entry $415.94; stop 10% = $374.35 (risk $41.59); target needs $499.12 for 2:1. 52w high $477.79 — target exceeds by 4.5%, possible but no specific catalyst identified today to support 20% upside thesis.
+- **SKIP — no specific named catalyst today; conviction gate fails**
+
+**LMT (Lockheed Martin)**
+- Trend: **downtrend** (below both MA50 $556.29 and MA200 $559.69) | RSI 46.3 neutral
+- **SKIP — trend gate fails**
+
+**GE (GE Aerospace)**
+- Trend: **weakening** (below MA50 $349.01, near MA200 $322.33) | RSI 35.5 neutral
+- **SKIP — trend gate fails**
+
+**CAT (Caterpillar)**
+- Trend: pullback_in_uptrend | RSI 47.3 neutral | Price $807.68 | MA50 $842.94 | MA200 $782.97
+- 52w range: 57.8% ($443.02–$1,073.46) | ATR $25.06 (3.10%)
+- R:R gate: Entry $807.68; stop $726.91 (risk $80.77); target $969.22 for 2:1. 52w high $1,073.46 — R:R technically qualifies at 3.3:1. BUT trend is "pullback_in_uptrend" (below 50-day), RSI neutral, AND no specific named catalyst identified today.
+- **SKIP — no specific catalyst; trend weakening below 50-day**
+
+### Trade Ideas
+None identified that pass all gates today.
+
+Post-Fed hike environment + oil declining + XLK lagging = thin pickings. Energy names at or near 52-week highs (R:R fails). Industrial names lack specific named catalysts today.
+
+### Risk Factors
+- **Fed higher-for-longer (4.00%, more hikes signaled)** — compresses all equity multiples; structural headwind, especially for growth/tech
+- **Oil declining today (−2.8%)** — even if energy thesis intact, today is wrong entry timing for energy longs
+- **XLK −2.43% YTD** — sector has completely reversed from +33% peak; no tech entries
+- **VIX 17.20 rising** — below 25 but trending up from 14.2 Aug lows (Sep seasonality); watch for spike
+- **Post-Fed bounce may fade** — today's +0.96% SPY pop could reverse if Warsh gives additional hawkish signals
+- **Portfolio down −7.76% vs SPY +4.07%** — 11.83 pt lag behind market since launch
+
+### Decision
+**HOLD** — No new positions.
+- All candidates fail at least one gate: R:R (XOM, CVX), trend (LMT, GE), or no specific catalyst (ETN, CAT)
+- Post-Fed hike environment with higher-for-longer signal counsels patience before re-deploying capital
+- Oil falling today negates energy entry timing
+- Patience > activity. Wait for a clear catalyst + corrected R:R entry zone or sector re-rating.
+- Resume pre-market tomorrow with fresh sector scan; watch for energy pullback to create better R:R (XOM to ~$145–148, CVX to ~$185–190), or any strong industrial/materials catalyst
