@@ -990,3 +990,65 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-17 — Pre-Market Research (Day 91, Thursday)
+
+### Account
+- Equity: $92,241.53 | Cash: $92,241.53 (100%) | Buying Power: $368,966.12
+- Open positions: NONE
+- Open orders: NONE
+- Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: NVDA trailing stop (GTC $207.42, 10% from HWM $230.47) fired between Sep 2–Sep 16 during the September market pullback. Account confirms all-cash. Last TRADE-LOG snapshot Sep 2 showed NVDA 83 sh @ $207.42 stop. Position closed at estimated ~$207–209 range (Sep 8–10 SPY weakness). NVDA has since recovered to $213.94 — whipsaw, thesis was correct. Backfill EOD snapshots Sep 3–16 needed next session.
+
+### Market Context
+- WTI/Brent: Live data unavailable via WebSearch (returns only Wikipedia). XLE energy ETF in strong_uptrend (RSI 54.7, above MA50/MA200), consistent with elevated crude prices. Last confirmed WTI ~$85/bbl (Aug 18 research); no update available today.
+- S&P 500 / SPY: Last close $754.05 (Sep 16, -0.44%). SPY in **pullback_in_uptrend** — below MA50 $759.15, above MA200 $715.45. RSI 41.7 (neutral, near oversold). September has been a weak month (-1.45% from $765.13 on Sep 2). Pre-market futures data unavailable.
+- VIX proxy (VIXY): $17.68 — estimated VIX ≈ 18. Normal range (15–20); no strategy overrides. VIXY near 52-week low ($16.73), confirming low realized vol despite market pullback.
+- **PRIMARY CATALYST TODAY: FOMC rate decision at 2:00pm ET** (Day 2 of September meeting). Fed press conference at 2:30pm ET. This is session-defining — do NOT open new positions before 2pm.
+- Earnings before open: Data unavailable; no known major reports pre-market.
+- Sector momentum (major shift vs Aug 18 research):
+  - Strong uptrend (NEW LEADERS): Energy XLE ($64.05, RSI 54.7), Technology XLK ($184.04, RSI 48.4), Healthcare XLV ($167.80, RSI 48.0)
+  - Pullback in uptrend: Financials XLF ($55.94, RSI 37.3)
+  - Bouncing off lows: Comm Services XLC ($113.02, RSI 53.4)
+  - Weakening (FORMER LEADERS NOW DEGRADED): Industrials XLI ($168.68, RSI 30.3), Materials XLB ($50.38, RSI 36.4), Staples XLP ($83.36, RSI 41.8), Real Estate XLRE ($42.79, RSI 32.4)
+  - Downtrend: Utilities XLU ($41.33, RSI 30.2), Discretionary XLY ($110.15, RSI 33.5)
+  - KEY SIGNAL: Industrials/Materials/Staples (led YTD through Aug) have all rolled to "weakening." Tech (XLK) has emerged as a new leader. Defensive rotation into growth is underway.
+
+### Tickers on Watchlist
+
+**NVDA (Nvidia) — Re-entry candidate, WATCH**
+- Price: $213.94 | MA50: $213.59 | MA200: $197.94 | Trend: strong_uptrend
+- RSI: 46.8 (neutral) | ATR: $6.55 (3.06%) | 52w range: $164.28–$236.54 at 68.7%
+- Sector: XLK strong_uptrend ✅
+- Volume: prior session 2,431,203 vs 30d avg 3,505,759 → 0.69× below normal ⚠️
+- Catalyst: Rubin GPU architecture launched Q3 2026 (Wikipedia confirmed); Blackwell ramp ongoing; next earnings ~Nov 25, 2026 (69 days). Source: [Investing.com NVDA Earnings](https://www.investing.com/equities/nvidia-corp-earnings), [TipRanks](https://www.tipranks.com/stocks/nvda/earnings)
+- Setup: Price right at MA50 support ($213.59 vs $213.94). Bounce off MA50 = potential entry zone.
+- R:R check: Entry $214, -7% manual cut = $199 (risk $15); target $243 (+13.6%, two ATR moves above prior HWM $230) = reward $29. R:R ≈ 1.9:1 (marginal vs 2:1 gate). Improving if entered on a dip to $210–211.
+- FOMC gate: Do NOT enter today pre-announcement. Post-FOMC (after 2pm), if SPY stabilizes above $752 and NVDA holds $211+, re-entry viable.
+
+**XOM (Exxon Mobil) — Energy leader, needs pullback for R:R**
+- Price: $163.36 | MA50: $156.83 | MA200: $146.43 | Trend: strong_uptrend
+- RSI: 53.3 (bullish_momentum) | ATR: $3.87 (2.37%) | 52w range: $110.39–$176.40 at 80.2%
+- Sector: XLE strong_uptrend ✅
+- Volume: prior session 553,004 vs 30d avg 399,091 → 1.38× elevated
+- Next earnings: Oct 23, 2026 (36 days). Source: [Investing.com XOM Earnings](https://www.investing.com/equities/exxon-mobil-earnings), [TipRanks](https://www.tipranks.com/stocks/xom/earnings)
+- R:R check: Entry $163, -7% cut = $151.6 (risk $11.4); 52w high $176.40 only $13 upside = 1.1:1. FAILS 2:1 gate. Need pullback to $150–155 for target $186+ (2:1 R:R). Source: [MarketChameleon XOM](https://marketchameleon.com/Overview/XOM/Earnings/Earnings-Dates/)
+- Decision: WATCH. Do not chase at current price. If XOM pulls back to $150–155 post-FOMC, revisit with updated signals.
+
+### Risk Factors
+1. **FOMC today (2pm ET)** — Rate decision unknown. Hawkish hold or upward revision = SPY likely breaks $750 support. Rate cut = relief rally possible. Either way, pre-announcement trading is high risk.
+2. **SPY below MA50** — Market in a corrective phase. Any new position runs against the 50-day headwind.
+3. **Full sector rotation in progress** — Industrials/Materials/Staples (our previous playbook) all weakening. New leaders (Tech/Healthcare/Energy) need time to confirm leadership.
+4. **NVDA whipsaw** — Stopped out at ~$207–209, recovered to $214. Thesis was correct, execution was right (trailing stop is the rule). Do not let frustration push a premature re-entry.
+5. **Volume thin** — NVDA and XOM both below or barely above 30-day avg volume pre-market. Low conviction from institutional flows.
+
+### Decision
+**HOLD — No trades today.**
+- FOMC announcement at 2pm ET is a hard gate: no new positions before the Fed.
+- NVDA setup is valid (strong_uptrend, MA50 support, Tech leadership, Rubin catalyst) but volume below normal and R:R is marginal at $214. Post-FOMC, if SPY stabilizes and NVDA holds MA50 on volume, re-entry is the #1 candidate.
+- XOM R:R fails the 2:1 gate at current price.
+- Patience > activity — no conviction trade today.
+
