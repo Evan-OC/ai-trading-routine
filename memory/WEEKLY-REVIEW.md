@@ -101,3 +101,60 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-09-18
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $92,963 (Sep 11 close) |
+| Ending portfolio | $92,425 |
+| Week return | −$538 (−0.58%) |
+| S&P 500 week | −0.33% (SPY $764.14 → $761.62) |
+| Bot vs S&P | −0.25 pts (lagged) |
+| Trades | 2 (W:0 / L:1 / open:1) |
+| Win rate | 0% (1 closed trade, 0 wins) |
+| Best trade | NVDA re-entry Sep 17: open, unrealized +$201 (+1.1%) |
+| Worst trade | NVDA trailing stop exit Sep 14: −$1,210 (−6.45%) |
+| Profit factor | N/A (no closed winners) |
+
+*SPY since-launch ref: $731.53 (May 7 launch) → $761.62 today = +4.11%. Us: $100,000 → $92,425 = −7.57%. Gap: 11.68 pts behind.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| NVDA | $225.86 (83 sh, Aug 17) | ~$211.28 (Sep 14 stop) | −$1,210 (−6.45%) | Trailing stop fired: HWM updated to $234.75 on Sep 4 → stop at $211.28; NVDA low Sep 14 was $208.94. Fed rate hike fears drove selloff. |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| NVDA | $219.65 (84 sh, Sep 17) | $222.04 | +$201 (+1.09%) | $200.43 GTC trail (HWM $222.70, 10%) |
+
+### What Worked
+- Trailing stop on NVDA fired exactly as designed — stopped out at $211.28 before the broader selloff carried SPY to −1.32% cumulative mid-week
+- Cash preservation Tue–Wed (Sep 15–16) avoided the worst of the Fed-rate-hike-driven dip; portfolio flat while SPY fell −0.88% and −1.32% cumulative
+- Re-entry at better basis: new position $219.65 vs prior entry $225.86 — $6.21/share lower cost improves upside R:R
+- Position sizing discipline maintained — 84 sh at $219.65 = 20% of portfolio, exactly at limit
+
+### What Didn't Work
+- Still no sustained NVDA winner — third NVDA position in 4 months; every entry eventually stops out before meaningful gain
+- Re-entered only on Thu (Sep 17), missing Mon–Wed recovery setup; entered near top of the week's recovery
+- Lagged SPY this week (−0.58% vs −0.33%) primarily because stop-out loss outweighed cash preservation benefit
+- Since-launch gap of 11.68 pts behind SPY is growing; account is in consistent drawdown with no winning position yet
+
+### Key Lessons
+- **Trailing stops work — but re-entries after stops should wait for a clear confirmation candle, not the first bounce.** NVDA recovered from $208.94 → $219.65 in 3 days; a 1-day confirmation of the bounce on Sep 16 would have gotten a cleaner entry without sacrificing much.
+- **HWM management matters.** The NVDA HWM jumped to $234.75 on Sep 4 (NVDA earnings-adjacent spike), pulling the stop up to $211.28 — tighter than the prior $207.42. Good rule behavior, but the tight stop created vulnerability to the Sep 14 selloff.
+- **Sector concentration risk.** 100% of the stock sleeve is in NVDA/XLK. With the Fed hiking and rate-sensitive tech under pressure, a second position in a different sector would have diversified drawdowns.
+- **Fed cycle matters for the whole portfolio.** The first Fed rate hike in 3 years (confirmed this week) is a structural headwind for growth/tech — XLK thesis may face more stop-outs in a rising-rate environment.
+
+### Adjustments for Next Week
+- **NVDA:** Hold current 84-share position. Stop at $200.43 (10% trail, HWM $222.70). If NVDA clears $225+, tighten to 7% trail per +15% open-profit rule.
+- **Diversification needed.** Scan for a second position in XLI (Industrials) or XLE (Energy if oil re-bids) to reduce single-name concentration; same 20% cap, same 10% trail, same 2:1 R:R gate.
+- **Rate environment discipline.** With 10-year yields at ~5% and the Fed hiking, scrutinize tech names more strictly at each re-entry; sector gate still clears for XLK (strong_uptrend) but raise conviction bar.
+- **No options.** No gate-clearing options setup until NVDA establishes a clear uptrend and IV rank drops below 50; focus on stock sleeve.
+
+### Overall Grade: C
+*Market was down −0.33% and we lagged at −0.58%. Trailing stop mechanism worked correctly, and cash preservation Tue–Wed helped soften the blow, but the re-entry timing wasn't optimal and we have no sustained winner since launch. The 11.68 pt gap vs SPY since launch is a real concern. Strategy is sound; execution quality needs improvement — especially re-entry discipline and diversification.*
