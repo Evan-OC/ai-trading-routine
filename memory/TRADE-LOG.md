@@ -166,3 +166,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 18 — Trade Entry: NVDA (Day ~99, Thursday)
+**Bought NVDA** | 84 shares | Entry: $219.65 | Cost: $18,450.60 (20.0% of $92,241.53 pre-trade equity)
+**Stop:** 10% trailing GTC placed same session; HWM $219.68, current stop $197.71
+**Thesis:** Fed rate hike 25bps to 3.75–4.00% (first in 3+ years, Sep 17 FOMC) drove Treasury yields lower → tech/growth re-rating. Philadelphia Semiconductor Index +3.14% today. Jensen Huang guided chip sales to double in 2027 vs 2026. NVDA Q2 FY27 revenue $96.2B (+106% YoY). XLK sector rotated to strong_uptrend (RSI 56.6); former leaders XLI/XLP/XLB all weakened below MAs.
+**Catalyst:** Fed hike + yield decline + semiconductor sector rally; ARM +8.57%, Intel +7.67%, AMD +6.36%, NVDA +2.54% today. Sector gate cleared: XLK strong_uptrend replaces Industrials/Staples/Materials which all rolled over.
+**Target:** $265 (+20.6% from entry; conservative vs analyst consensus $319–328)
+**Stop level:** $197.71 trailing (10% below HWM $219.68)
+**R:R:** ~$45.35 reward / $21.94 risk ≈ 2.07:1
+**NOTE:** Prior NVDA position (83 sh @ $225.86, entry Jul 2026) was stopped out between Sep 2–17 (no committed EOD logs for that period). Account was fully in cash ($92,241.53) entering this session. Re-entry is a fresh position with a new thesis trigger (Fed pivot catalyst).

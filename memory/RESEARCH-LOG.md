@@ -990,3 +990,52 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-18 — Pre-market Research (Day ~99, Thursday)
+
+### Account
+- Equity: $92,241.53 | Cash: $92,241.53 (100%) | Buying Power: $368,966.12
+- Open positions: 0 (all cash entering today — prior NVDA 83sh position stopped out between Sep 2–17; no committed log for exact date)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: Declining — yield/oil retreat narrative. VIX dropped 12.03% today (fear easing sharply).
+- S&P 500 futures: Pre-market +1.94%; Nasdaq futures +2.62%; Dow futures +1.36% — broad risk-on following Fed decision
+- VIX: ~12–14 range (dropped 12.03% today); well below 25 threshold; no strategy overrides triggered
+- Today's key catalyst: **Fed rate hike Sep 17** — FOMC voted 12-0 to raise 25bps to 3.75–4.00% (first hike since 2023); yields declined post-hike as market priced "peak hike" narrative; Nasdaq gained 1.7% on Sep 17. Today markets continuing the rally.
+- Economic calendar: No major release today; Fed decision was yesterday
+- Sector momentum (updated as of Sep 18 signals):
+  - **Leading:** XLK Technology — strong_uptrend, RSI 56.6 (bullish_momentum); XLE Energy — strong_uptrend, RSI 54.7 (bullish_momentum)
+  - **Weakening:** XLI Industrials — weakening, below both MAs (50d $178.95, 200d $171.63, price $168.91); XLP Staples — weakening, RSI 39.8; XLB Materials — weakening, 52w range only 14%
+
+### Earnings Calendar
+- NVDA next earnings: ~November 25, 2026 (~68 days) — no pre-earnings options restriction for weeks
+- No major earnings before open today
+
+### Trade Ideas
+
+1. **NVDA — Fed hike catalyst + XLK sector recovery + AI chip demand [EXECUTED]**
+   - Catalyst: Fed rate hike → yields lower → tech/growth re-rating; SOX +3.14% Sep 17; ARM +8.57%, Intel +7.67%, AMD +6.36%, NVDA +2.54%; Jensen Huang guided 2027 chip sales to double 2026's record $96.2B Q2 revenue (+106% YoY)
+   - Entry: $219.65 (filled at market open)
+   - Stop: 10% trailing GTC at $197.71 (HWM $219.68)
+   - Target: $265 (conservative vs analyst consensus $319–328)
+   - R:R: ~2.07:1
+   - Gate: Trend ✓ | Sector (XLK strong_uptrend) ✓ | Catalyst ✓ | Stop ✓ | R:R ≥2:1 ✓ | No earnings within 5 days ✓ | Positions ≤6 ✓
+   - Action: **EXECUTED** — 84 shares @ $219.65, cost $18,451 (20.0% of equity)
+
+### Risk Factors
+- Fed signals more hikes: Warsh has telegraphed another hike before year-end; if macro data stays hot, yields spike → tech selloff
+- NVDA at 75.8% of 52w range: near resistance; could face selling pressure at $236 (prior 52w high)
+- Semiconductor sector vol: ATR $6.16 (2.81%); normal daily swings are meaningful
+- Prior NVDA position was stopped out despite strong fundamentals — risk of repeat if macro deteriorates
+
+### Decision
+**TRADE — NVDA** — executed at market open.
+- XLK sector rotation into leading tier confirmed (strong_uptrend, RSI 56.6)
+- Fed hike catalyst creates clear near-term tailwind for tech/growth
+- Conviction gate cleared: trend ✓, sector ✓, catalyst ✓, R:R 2.07:1 ✓, earnings far ✓
+- Sector rotation out of Industrials/Staples/Materials (all weakening) into Tech/Energy confirmed by signals
