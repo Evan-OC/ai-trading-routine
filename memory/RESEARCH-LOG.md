@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-18 — Pre-Market Research (Day 92, Friday)
+
+### Account
+- Equity: $92,241.53 | Cash: $92,241.53 (100%) | Buying Power: $368,966.12
+- Open positions: None (all-cash)
+- Open orders: None
+- Daytrade count: 0
+- API status: LIVE ✅
+- Phase P&L since launch (May 7): -$7,758.47 (-7.76%)
+
+### Market Context
+- WTI: $101.21/bbl (-0.69%); Brent: $102.57/bbl (-2.2%) — Saudi-Houthi conflict resumes after brief ceasefire collapse; supply disruption fears elevated. Source: [CNBC](https://www.cnbc.com/2026/09/18/oil-prices-today-brent-wti-saudi-arabia-houthi.html)
+- S&P 500 futures: +1.94% (Nasdaq +2.62%, Dow +1.36%) — strong risk-on rally following Fed rate hike Sep 16. SPY was up its best day since early August on Thu Sep 17. Semiconductors leading (Samsung, SK Hynix up on NVDA bullish outlook). Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-17/stock-market-today-dow-s-p-live-updates), [StrongBuyAnalytics](https://strongbuyanalytics.com/stock-market-outlook)
+- VIX: 15.44 (Sep 17 close), ~17.62 pre-market (rising intraday, but still normal zone 15-20). No strategy overrides triggered. Source: [CNBC](https://www.cnbc.com/quotes/.VIX)
+- FOMC: Fed raised rates +25bps to 3.75%-4.00% on Sep 16 (unanimous). 16/18 officials see another hike. Declining yields + oil drove Thursday equity rally. Next FOMC: Oct 27-28. Source: [FedRateCalc](https://fedratecalc.com/fomc-meeting-schedule/september-2026/)
+- Earnings today: No major reports scheduled for Sep 18. Source: [Earnings Whispers](https://www.earningswhispers.com/calendar/20260918/1)
+- Key events today: Bank of Japan rate decision; Conference Board August leading indicators.
+- Sector momentum YTD 2026: Energy (XLE) +47.7% | Industrials (XLI) ~+16% | Materials (XLB) ~+14% | SPY ~+4% | Tech (XLK) -2.43% | Consumer Discretionary (XLY) -5.0%. Source: [ChartRow](https://chartrow.com/sp500/sector-performance), [Barchart](https://www.barchart.com/story/news/568251/where-should-you-put-10-000-today-look-at-these-3-sectors-that-are-winning-while-tech-slumps)
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Catalyst: WTI/Brent both above $100. Energy sector +47.7% YTD (dominant leader). Q2 2026 EPS $3.52, revenue $116B. Angola offshore discovery (Vicango Este-01). Analyst Piper Sandler PT $185 (raised Sep 3). Source: [247WallSt](https://247wallst.com/investing/2026/09/09/exxonmobil-is-up-40-in-2026-can-rising-oil-prices-and-strong-earnings-boost-xom-stock-to-200/)
+   - Signals: trend=strong_uptrend | RSI 53.1 (bullish_momentum) | MA50 $157.27, MA200 $146.67 | price $163.25 | 52w range 80.1% | ATR $3.73 (2.28%) | volume 0.88× avg (about-normal)
+   - R:R: Entry $163, stop 10% = $147 (risk $16.30). Target for 2:1 = $196 (14× FY2026E EPS ~$14 at WTI $100+ sustained). Piper Sandler PT $185 = only 1.4:1 R:R. Fails 2:1 gate at current price with conservative targets.
+   - Actionable at: ~$152-155 pullback (using $185 PT: reward $30+, risk $15 = 2:1 ✅)
+   - Next earnings: Oct 23, 2026 (before open) — 35 days away. Stock hold fine; no new options within 5 trading days before (~Oct 16 cutoff).
+   - Position size: not held; 20% cap = $18,448 → ~113 shares max at $163.
+   - Conclusion: Compelling sector + catalyst. R:R gate fails at current price (requires $196+ target, above consensus). Wait for pullback.
+
+2. **NVDA (Nvidia) — WATCH, sector gate fails**
+   - Catalyst: Huang says chip sales doubling next year; Blackwell GPU ramp ongoing; Samsung/SK Hynix rallying on NVDA bullish outlook; market +2.6% pre-market. Pre-market price ~$218.33 (-0.49% vs Thu close). Source: [StrongBuyAnalytics](https://strongbuyanalytics.com/stock-market-outlook)
+   - Signals: trend=strong_uptrend | RSI 51.8 (bullish_momentum) | MA50 $213.90, MA200 $198.16 | price $219.40 | 52w range 76.3% | ATR $6.51 (2.97%) | volume 0.79× avg (below-normal)
+   - Sector gate: XLK -2.43% YTD — technology NOT in leading half. FAILS sector gate. Individual stock strength does not override sector momentum rule.
+   - R:R if sector recovered: Entry $219, stop $197 (risk $22), target $263 for 2:1 (chip-sales-doubling thesis supports $300+). Gate would clear if XLK sector recovers to leading half.
+   - Next earnings: ~Nov 25, 2026 (after close) — 68 days.
+   - Position size: not held; 20% cap = $18,448 → ~84 shares at $219.
+   - Conclusion: Strong individual thesis and uptrend. Blocked by sector gate. Monitor XLK for sector recovery trigger.
+
+3. **ETN (Eaton Corp, Industrials) — WATCH, trend gate fails**
+   - Catalyst: AI data-center power infrastructure buildout (transformer/switchgear demand); Industrials sector leading YTD.
+   - Signals: trend=pullback_in_uptrend | RSI 49.2 (neutral) | MA50 $415.48, MA200 $383.87 | price $409.54 | 52w range 58.8% | ATR $14.99 (3.66%) | volume 2.32× avg ⚡ (unusual — 222,873 vs avg 95,952)
+   - Unusual volume on Sep 17 suggests potential institutional accumulation on the dip.
+   - R:R: Entry $409, stop 10% = $368 (risk $41), target for 2:1 = $491 (above 52w high $477.79 — achievable with continued AI infra thesis).
+   - Previous ETN trade: Jul 6 entry stopped out = 1 failed trade in Industrials (1 more allowed before sector exit).
+   - Trend gate: below MA50 $415 = pullback_in_uptrend. Fails confirmed uptrend gate. Needs breakout above $415 for clean entry.
+   - Next earnings: not researched today.
+   - Conclusion: Unusual volume is interesting signal. Not actionable until above MA50 $415 (confirmed uptrend restored).
+
+### Risk Factors
+1. VIX rising (15.44 → 17.62 pre-market): calm market sentiment but slight divergence from risk-on futures.
+2. Oil declining today (-0.69%) even at $101: Saudi crude relief narrative may cap energy sector upside near-term.
+3. Fed at 3.75-4.00% with another hike projected: sustained rate headwind for growth/tech; could extend XLK underperformance.
+4. Strong gap-up open expected (futures +1.94%): chasing prices into a gap worsens R:R further.
+5. Account -7.76% since launch, behind SPY by 12+ pts: need high-conviction trades only.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~17.62: normal zone, all rules active, no restrictions.
+- All three candidates fail at least one gate: XOM R:R < 2:1 at current price; NVDA sector gate (XLK lagging); ETN confirmed-uptrend gate (below MA50).
+- Strong risk-on open: don't chase — prices will be higher, worsening R:R further.
+- Patience > activity. Monitor XOM for $152-155 pullback; monitor XLK/NVDA for sector recovery signal.
