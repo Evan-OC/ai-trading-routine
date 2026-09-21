@@ -990,3 +990,78 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-21 — Pre-Market Research (Day ~97, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $92,653.97 |
+| Cash | $73,790.93 (79.6%) |
+| Buying Power | $347,980.23 |
+| Intraday P&L | +$192.36 (+0.21%) vs Sep 18 close ($92,461.61) |
+| Phase P&L since launch | −$7,346.03 (−7.35%) |
+| Open Positions | 1 — NVDA 84 sh @ $219.65 avg, pre-mkt $224.56 (+2.24% unrealized) |
+| Open Orders | 1 — NVDA 10% trail GTC, stop $200.43, HWM $222.70 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+SPY since launch (May 7 baseline $731.53 → Sep 18 close $761.62): +4.11%. We trail SPY by 11.46 pts since launch.
+
+### Market Context
+- **WTI / Brent:** WTI $97.56 (−2.73%); Brent $103.19 — pulling back on Trump warning to Iran + easing Hormuz supply fears. Sources: [TradingEconomics](https://tradingeconomics.com/commodity/crude-oil), [OilPrice.com](https://oilprice.com/futures/brent/)
+- **S&P 500 futures:** ES +0.95% (ES1! 7,730.25 vs Fri close 7,657.35) — risk-on Monday; Polymarket 81% up-open probability. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-20/us-stock-futures-up-ahead-of-talks-dollar-steady-markets-wrap), [TradingStrategyGuides](https://tradingstrategyguides.com/monday-futures-preview-september-21-2026-bulls-take-control-into-monday-open/)
+- **VIX:** ~14.93 (+0.95%) — calm; well below 25 threshold; all strategy rules active. Source: [StreetStats](https://streetstats.finance/markets/volatility)
+- **Today's catalysts:**
+  1. Fed President Goolsbee speech (10:30 AM ET) — rate-path signal watch
+  2. Chicago Fed National Activity Index (12:30 PM ET) — secondary
+  3. No CPI, PPI, FOMC, or NFP — light macro calendar
+  4. NVDA: $100B OpenAI data-center investment (≥10 GW GPU capacity) + Palantir/NVDA sovereign AI collaboration. Source: [Investing.com](https://www.investing.com/equities/nvidia-corp-news)
+- **Earnings before open:** Legacy Housing (LGCY, EPS est $0.61), Aytu BioPharma (AYTU) — no macro-relevant names. Source: [EarningsWhispers](https://www.earningswhispers.com/calendar)
+- **Economic calendar:** Light — 20 events; no BLS/BEA major releases. Source: [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- **Sector momentum YTD (Sep 2026):** XLE +47.7% | XLK +33% | XLI ~+20% | XLP ~+16% | Lagging: XLF, XLY, XLC. Sources: [ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/), [ChartRow](https://chartrow.com/sp500/sector-performance)
+  - Note: WTI −2.73% today → XLE likely under pressure intraday; do not add energy names today
+
+### NVDA Position Review (existing hold)
+- 84 sh @ $219.65 avg | Pre-mkt $224.56 (+2.24%) | Cost $18,450.60 (19.9% of portfolio)
+- Trailing stop GTC: stop $200.43, HWM $222.70 (10% trail) — 10.7% below pre-mkt price
+- Stop tighten triggers: +15% open profit at $252.60 | +20% at $263.58 — neither near
+- **Next earnings: November 25, 2026** (Q3 FY27, ~65 days away; no pre-earnings options restriction until ~Nov 18)
+- New catalyst: NVDA investing $100B in OpenAI to deploy ≥10 GW GPU data centers starting 2026; Palantir/NVDA sovereign AI collaboration. Source: [Investing.com](https://www.investing.com/equities/nvidia-corp-news)
+- Minor headwind: CFO Colette Kress sold $7.6M stock (insider selling, not thesis-breaking)
+- Signals: trend=strong_uptrend | RSI 54.0 (bullish_momentum) | MA50 $214.29 | MA200 $198.37 | 52w range 79.9% (near 1yr high) | ATR $6.38 (2.87%) | prior-session vol 2.83M (0.83× avg, below-normal)
+- Action: HOLD — thesis intact and reinforced
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing)** — see position review above.
+
+2. **XOM (ExxonMobil) — WATCH, R:R fails at current price**
+   - Signals: trend=strong_uptrend | RSI 53.0 (bullish_momentum) | price $163.19 | MA50 $157.79 | MA200 $146.90 | 52w range 80.0% (near 1yr high) | ATR $3.59 (2.20%) | prior vol 333k (0.84× avg)
+   - Next earnings: Oct 23, 2026 (~32 days away). Source: [Investing.com](https://www.investing.com/equities/exxon-mobil-earnings)
+   - Catalyst: XLE +47.7% YTD; XOM Q2 EPS $3.48 beat; management warns $150-160/bbl spike risk; energy sector leading. Source: [investor.exxonmobil.com](https://investor.exxonmobil.com/company-information/press-releases/detail/1208/exxonmobil-announces-second-quarter-2026-results)
+   - Entry/Stop/Target: entry $163.19, stop $146.87 (−10%), target $176.40 (52w high)
+   - **R:R: $13.21 / $16.32 = 0.81:1 — FAILS 2:1 gate** — need pullback to $148-150 for 2:1
+   - Action: WATCH only. Oil down −2.73% today creates near-term headwind; don't initiate.
+
+3. **HON (Honeywell) — PASS**
+   - Signals: trend=weakening | RSI 38.6 | price $206.37 below MA50 $224.82 and MA200 $222.31
+   - PASS: trend gate fails (price below both moving averages); next earnings Oct 22, 2026.
+
+### Risk Factors
+- Oil −2.73%: XLE pressure today; confirms no new energy positions
+- NVDA CFO insider selling ($7.6M): minor; not thesis-breaking
+- Goolsbee speech 10:30 AM: if hawkish, growth names may sell off
+- NVDA stop HWM lag: HWM $222.70; once NVDA opens above $222.70, stop auto-updates higher
+- Since-launch deficit −11.46 pts: NVDA must deliver sustained uptrend to close the gap
+- XOM: R:R gate fails at current price; don't chase the energy sector leader without pullback
+
+### Decision
+**HOLD** — No new positions today.
+- Light calendar; no specific named catalyst for new stock entries
+- NVDA near 20% cap (19.9%); no room to add without a prior exit
+- XOM: sector leading but R:R 0.81:1 fails gate; oil down today adds near-term headwind
+- HON: trend=weakening; sector gate fails
+- Patience > activity; let NVDA run with trailing stop in place
