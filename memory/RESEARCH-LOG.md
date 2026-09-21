@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-21 — Pre-market Research (inline, Day ~87, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,526.71 |
+| Cash | $73,790.93 (79.7%) |
+| Buying Power | $347,623.90 |
+| Open Positions | 1 — NVDA 84 shares @ $219.65 avg entry |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $201.15 (HWM $223.50) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** Not directly queried today; prior context shows oil normalized (~$69–85 range post-Hormuz reopening); no energy-driven catalyst
+- **S&P 500 futures / open:** +0.6% futures, Nasdaq +0.8% — risk-on tone; SPY current $766.62 vs Sep 18 close $761.62 (+0.66% intraday)
+- **VIX:** 14.82 (−4.02%) — very low; well below 25 threshold; no VIX-triggered restrictions; all strategy rules active normally
+- **Sector momentum today:** Semiconductors (SMH +2.21%), ARKK +1.51%, XLK (Technology) +0.82% leading; XLP −0.83%, XLC −1.37%, XLU −1.42% lagging — clear preference for growth/AI over defensives
+- **10Y Treasury:** 5.00% — elevated; Warsh hawkish Fed backdrop continues; structural headwind for growth multiples
+- **Post-triple-witching Monday:** Sep 19 was quarterly options/futures expiration; today market digests that positioning reset; volume expected lighter
+- **NVDA:** Q2 FY27 reported (before this session): $96B revenue (+85% YoY), Data Center $89B, Q3 FY27 guide $108B ±2%. Next earnings: **November 17, 2026** (57 days — clear of 5-day pre-earnings window). Stock strong_uptrend, RSI 54.8 (bullish_momentum), current $223.055.
+- **AVGO:** Q3 FY26 reported Sep 4, 2026: $29.59B revenue (AI semi revenue $16.7B +221% YoY) — record beat. BUT Q4 FY26 guidance $34.8B missed consensus $35.05B → stock fell ~6% to ~$346; now consolidating $353–360. Next earnings ~Dec 2026.
+- **MU (Micron):** Next earnings Sep 30, 2026 (9 calendar days away). AI memory/HBM thesis intact (Momentum Score A). High ATR (~$70–90/day); approaching 5-day pre-earnings options window (~Sep 25).
+
+### Earnings Today / Economic Calendar
+- No major earnings before open confirmed for Sep 21
+- No FOMC, CPI, PPI, or NFP today; light macro calendar this week
+
+### NVDA Position Review (held)
+- 84 shares @ $219.65 avg entry | Current $223.055 | Unrealized +$286 (+1.55%)
+- Trailing stop GTC: $201.15 (HWM $223.50, 10% trail) — 9.8% cushion below current
+- Trend: strong_uptrend (above MA50 $214.53 and MA200 $198.58)
+- RSI: 54.8 (bullish_momentum)
+- 52-week range: 81.3% (near 1-year high)
+- ATR: $6.05 (2.71%) — manageable daily move
+- Volume: 126,604 today (0.04× avg — market just opened, too early to read); prior session 2.83M vs 3.42M avg = 0.83× (below-normal, light conviction)
+- Next earnings: Nov 17, 2026 — 57 days, no pre-earnings restrictions
+- Action: HOLD — thesis fully intact; XLK leading today = sector tailwind; no stop tightening needed (+15% trigger = $252.60, not reached)
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position at 20% cap)**
+   - Already at $18,737 / $92,527 = 20.25% of equity — at the position cap. No room to add.
+   - Action: HOLD
+
+2. **AVGO — WATCH, no entry today**
+   - Catalyst: $29.6B Q3 beat, AI revenue $16.7B (+221% YoY), thesis strong
+   - Problem: Q4 guidance miss ($34.8B vs $35.05B est) → stock fell 6%; now ~$353–360 consolidation. R:R: entry $357, 10% stop = $321.30 (risk $35.70), target prior high ~$390 (reward $33) = R:R 0.93:1 — **FAILS 2:1 gate**
+   - Action: WATCH — wait for pullback to ~$320–325 to restore 2:1 R:R to $390+ target; or confirmation of guidance re-rating
+
+3. **MU (Micron) — WATCH, no entry today**
+   - Catalyst: AI HBM memory supercycle, Sep 30 earnings as potential positive catalyst
+   - Problem: 9 days to earnings = entering a high-volatility binary event window; ATR ~$70–90/day means stop fires easily; no pre-earnings options (5-day window starts ~Sep 25)
+   - Action: WATCH — assess post-earnings (Oct 1+) if prints strong and momentum continues
+
+### Risk Factors
+- **NVDA near ATH area (52w high $236.54):** Resistance at prior highs; volume very low at open (0.04×) — need to watch for reversal if volume doesn't pick up
+- **10Y at 5.00%:** Persistent headwind for growth multiples; compresses NVDA/AI valuations structurally
+- **Post-triple witching volatility:** Sep options expiration Friday can cause unusual Monday positioning; light volume could magnify moves
+- **Portfolio concentration:** 1 position (NVDA) at 20% cap = 80% cash; underdiversified but correct given conviction gate
+
+### Decision
+**HOLD** — No new positions at market open.
+- NVDA: hold, thesis intact, stop at $201.15; sector tailwind (XLK +0.82% today)
+- AVGO: R:R fails at current price; guidance miss headwind; need pullback to ~$320–325
+- MU: too close to earnings (Sep 30); high ATR; WATCH post-Oct 1
+- VIX 14.82: favorable environment but patience > activity without fully gated setups
+- Trades this week: 0 of 3 (new week)
