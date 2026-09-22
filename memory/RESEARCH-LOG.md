@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-22 — Pre-market Research (Day ~89, Monday)
+
+### Account
+- Equity: $93,050.87 | Cash: $73,790.93 (79.3%) | Buying Power: $349,091.55
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.8% of equity)
+- Open orders: 1 trailing stop GTC — NVDA sell 84 sh, 10% trail, HWM $229.59, stop $206.63
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- VIX: 14.64 (−1.21%) — near 2026 lows; well below 25 threshold; no strategy overrides triggered. Source: [StreetStats](https://streetstats.finance/markets/volatility)
+- S&P 500 / Nasdaq: Major rally on AI catalyst. Nasdaq +2.26% to record high; S&P 500 recovered 7,700. Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-21/stock-market-today-dow-s-p-live-updates)
+- Today's key catalyst: **Meta Muse AI agent launch** — Meta's new consumer-facing AI shopping agent sparked broad AI/semiconductor enthusiasm, shifting demand narrative from GPU training toward CPU inference. AMD +10% ($1T market cap), Intel +12%, Meta +11%. Source: [CryptoBasic](https://thecryptobasic.com/2026/09/22/amd-market-cap-tops-1-trillion-amid-meta-muse-driven-ai-cpu-rally/)
+- Sector momentum YTD 2026 (updated): Energy (XLE) +43.1% ▶ Technology (XLK) +41.4% ▶ Healthcare (XLV) +24.8% ▶ Industrials (XLI) +14.7% ▶ Materials (XLB) +13.7%. Both XLE and XLK now in the leading tier — XLK has fully recovered from its May laggard status. Source: [Benzinga](https://www.benzinga.com/etfs/sector-etfs/26/09/61894029/leading-and-lagging-sectors-september-21-2026), [CountryETFTracker](https://countryetftracker.com/SectorIndustryETFs)
+- Today's sector move: Technology +2%, Communications +3%, Energy −2% (oil falling on Iran narrative easing).
+
+### Next Earnings Dates (from WebSearch)
+- NVDA: ~Nov 17–25, 2026 (Q3 FY2027; ~56–64 days away — well outside 5-day pre-earnings options window)
+- AMD: Nov 3, 2026 (Q3 2026; ~42 days away)
+- META: ~Oct 22–29, 2026 (Q3 2026; ~30–37 days away — NOTE: within pre-earnings options window in ~25 days; stock hold fine)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry**
+- Price at open: $229.31 (+0.85% intraday from yesterday close $227.38)
+- Unrealized P&L: +$811.65 (+4.40% from entry)
+- Trailing stop GTC: $206.63 (HWM $229.59, 10% trail) — 9.9% cushion below current price
+- Not yet at +15% profit threshold ($219.65 × 1.15 = $252.60); no stop tightening required
+- Signals: trend=strong_uptrend | RSI 59.7 (bullish_momentum) | 52w range 90% (near 1yr high at $236.54) | ATR $6.17 (2.69%)
+- Cost $18,450.60 = 19.8% of portfolio → AT THE 20% CAP; no position add allowed
+- Next earnings: ~Nov 17–25, 2026 (~56–64 days)
+- Action: HOLD. AI tailwind intact; well positioned; stop healthy.
+
+### Trade Ideas
+
+1. **AMD — WATCH (no entry today)**
+   - Catalyst: Meta Muse AI agent launch → CPU/inference demand surge; AMD direct GPU deal with Meta for data centers (Feb 2026 agreement); $1T market cap milestone.
+   - Sector: XLK (Technology) ✅ now in leading tier (+41.4% YTD)
+   - Trend: strong_uptrend ✅ | RSI 72.3 **OVERBOUGHT ❌** | 52w range: 99.3% (at ATH)
+   - Entry concern: Gapping up +10% at the open — no VWAP retest confirmation at 9:30am; chasing risk.
+   - Gate status: catalyst ✅, sector ✅, trend ✅, RSI ❌ (overbought), entry ❌ (gap-up, no confirmation)
+   - Action: WATCH. Wait for VWAP retest / intraday consolidation before any entry consideration. If AMD pulls back to ~$570–580 range (prior resistance, VWAP retest), revisit.
+   - Next earnings: Nov 3, 2026 (42 days)
+
+2. **META — WATCH / LOW CONVICTION (no entry today)**
+   - Catalyst: Meta Muse AI agent launch — direct catalyst; communications sector leading today +3%.
+   - Sector: XLC (Communications) ✅ leading today
+   - Trend: "recovering" ❌ (50-day $610.80 still below 200-day $625.20 — does not meet strong_uptrend preference for stock entry) | RSI 79.2 **VERY OVERBOUGHT ❌** | 52w range: 88.8% (near high at $785.50)
+   - Gate status: catalyst ✅, sector ✅, trend ❌ (recovering, not strong_uptrend), RSI ❌ (overbought)
+   - Action: LOW CONVICTION. Trend gate marginal; RSI extreme; gap-up risk. Not a high-conviction setup for a new stock position today.
+   - Note: META earnings ~Oct 22–29 (~30 days); no options within 5 days of that date.
+
+### Risk Factors
+1. AMD and META have gapped up massively — chasing without VWAP confirmation risks immediate reversal.
+2. NVDA at 20% cost cap — no room to add exposure to the leading theme.
+3. Energy sector weakening today (−2%) — long-term ETN / energy thesis likely eroding; watch.
+4. VIX low (14.64) reflects complacency; any macro surprise (inflation, geopolitical) could spike VIX quickly.
+5. NVDA 52-week high is $236.54; current $229.31 — getting close to prior ATH resistance level.
+
+### Decision
+**HOLD** — No new positions at market open.
+- VIX 14.64: all rules active, no restrictions.
+- NVDA: hold, thesis intact, stop healthy; AI tailwind intact.
+- AMD: compelling catalyst but overbought (RSI 72.3) and gap-chasing at open; WATCH.
+- META: trend gate marginal, RSI extreme; LOW CONVICTION; WATCH.
+- No position meets all entry gates at 9:30am open. Patience > activity.
