@@ -990,3 +990,70 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-22 — Pre-Market Research (Day 99, Tuesday)
+
+### Account
+- Equity: $92,850.53 | Cash: $73,790.93 (79.5%) | Buying Power: $348,530.60
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.9% of equity); unrealized +$609 (+3.3%)
+- Open orders: 1 trailing stop GTC — NVDA 84 sh, trail 10%, HWM $228.50, stop $205.65
+- Daytrade count: 0
+- API status: LIVE ✅
+- Yesterday close equity: $92,890.85
+
+### Market Context
+- **WTI**: $93.18/bbl; **Brent**: $101.51/bbl — elevated; Iran offered to reopen Strait of Hormuz within 7 days, Brent fell 3.67% on Sep 21 to $100.06. Source: [OneValor](https://www.onevalor.com/oil-gas-prices/), [Benzinga](https://www.benzinga.com/markets/equities/26/09/61561373/energy-stocks-rally-crude-90-iran-hormuz-strikes)
+- **S&P 500 futures**: ES up +0.49%; positive tone, small-caps leading (Russell 2000 +0.50%). Stocks rise as oil/yields ease. Source: [Barchart](https://www.barchart.com/futures/quotes/ESU26), [Charles Schwab](https://www.schwab.com/learn/story/stock-market-update-open)
+- **VIX**: ~14.87 (Sep 21 close) — calm; well below the 25 override threshold. All rules active. Source: [CNBC](https://www.cnbc.com/quotes/.VIX)
+- **Economic calendar**: Light day — Philadelphia Fed Non-Manufacturing Survey 8:30am ET; Richmond Fed Manufacturing Activity 10:00am ET. No FOMC meeting; 10 Fed speakers this week. 10yr Treasury yield ~4.96% (easing). Source: [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- **Earnings today**: AutoZone (AZO) and KB Home (KBH) — neither held, neither relevant to thesis. Source: [Earnings Whispers](https://www.earningswhispers.com/calendar)
+- **Sector YTD** (through Sep 2026): Energy +47.7% ▶ Healthcare (new 52-week highs, est. +18%) ▶ S&P 500 +11.2% ▶ Industrials (Q3 lagging, -7.1% in Q3) ▶ Consumer Discretionary -5.0%. Source: [ChartRow](https://chartrow.com/sp500/sector-performance), [Alaric Securities](https://alaricsecurities.com/blog/sp500-sector-performance-2026/)
+- **Major catalyst**: AI/semiconductor rally continues — Nvidia CEO Jensen Huang announced Sep 17 that Nvidia will sell twice as many chips next year. Nvidia also formally announced $12.9B acquisition of Hugging Face. Nasdaq at record closing high. Source: [MSN/AOL](https://www.msn.com/en-us/news/other/is-nvidia-stock-a-buy-in-september-2026/ar-AA2chgWz)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg (cost $18,450.60)**
+- Pre-market price: $226.90 (−$0.48 / −0.21% vs yesterday close $227.38)
+- Unrealized P&L: +$609 (+3.3% from cost basis)
+- Trailing stop GTC: $205.65 (HWM $228.50, 10% trail) — 9.4% cushion below current
+- Manual -7% cut trigger: $204.08 — current $226.90 is $22.82 above cut trigger; stop fires first
+- Stop-tighten trigger: +15% from avg entry = $219.65 × 1.15 = $252.60 → not yet reached
+- Signals: trend=strong_uptrend | RSI 58.2 (bullish_momentum) | 52w range 87.2% (near 1yr high) | ATR $6.42 (2.82%)
+- Next earnings: ~Nov 25, 2026 (~64 days) — well clear of any restriction window. Source: [Investing.com](https://www.investing.com/equities/nvidia-corp-earnings), [Wall Street Horizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar)
+- News: Jensen Huang Sep 17 announcement (2× chip supply next year); Nvidia–Hugging Face acquisition ($12.9B); Blackwell Q2 hyperscaler revenue doubled. Strong buy consensus (36 analysts), avg PT $327.70. Source: [Motley Fool](https://www.fool.com/investing/2026/09/08/massive-news-for-nvidia-stock-investors/), [Public.com](https://public.com/stocks/nvda/forecast-price-target)
+- Action: HOLD. Thesis fully intact. No stop adjustments needed today.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position).** No action needed; stop in place, thesis strong.
+2. **XOM (ExxonMobil) — WATCH, no entry today.**
+   - Energy sector +47.7% YTD; WTI $93, Brent $101 (geopolitical premium from Iran/Hormuz).
+   - XOM +40% YTD to ~$164.83, delivering $14.5B Q2 earnings.
+   - GATE CHECK: Sector ✅, trend ✅, catalyst ✅, R:R ❌ — at $164 with 10% stop ($147.60), target must be >$197 for 2:1; that's a +20% additional move after 40% YTD run. Overbought; fails R:R gate. Source: [24/7 Wall St.](https://247wallst.com/investing/2026/09/09/exxonmobil-is-up-40-in-2026-can-rising-oil-prices-and-strong-earnings-boost-xom-stock-to-200/)
+   - Conclusion: Do not enter. Monitor for pullback to retest R:R.
+3. **Healthcare sector — WATCH, research needed.**
+   - Sector hitting 52-week highs in September 2026 (Solventum, Pfizer cited).
+   - No specific ticker with clear catalyst + defined R:R identified today.
+   - Need a dedicated screen session before committing capital. Source: [Alaric Securities](https://alaricsecurities.com/blog/sp500-sector-performance-2026/)
+
+### SPY Reference
+- SPY May 7, 2026 (launch): $731.53
+- SPY Sep 21 close: $773.52
+- SPY since-launch: +5.74%
+- ES futures pre-market: +0.49%
+
+### Risk Factors
+1. Iran/Hormuz: Strait offer may fall through → crude spike resumes → stagflation risk; headwind for non-energy growth names.
+2. 10yr yield near 5% (4.96%): if yields re-accelerate above 5%, rate-sensitive growth/tech names including NVDA face headwinds.
+3. NVDA Hugging Face acquisition: $12.9B premium on an AI model hub could pressure margins; any regulatory pushback = thesis risk.
+4. Oil vs tech divergence: Energy and AI/tech narratives can both be right now, but watch for rotation if oil breaks above $100 WTI (risk-off for growth).
+5. VIX complacency at 14.87: low VIX means options are cheap but also signals crowded longs; any macro surprise could spike vol rapidly.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 14.87: all rules active, no overrides.
+- NVDA: hold, thesis intact, stop well-placed (9.4% cushion), strong news flow.
+- XOM energy: sector leading but R:R fails at current elevated prices; wait for pullback.
+- Healthcare: promising sector but no specific high-conviction ticker identified — need dedicated screen.
+- Patience > activity: one clean position running with positive P&L; no new entry clears the full gate today.
