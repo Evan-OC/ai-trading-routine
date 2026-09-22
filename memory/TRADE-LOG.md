@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 22 — EOD Snapshot (Day 94, Tuesday)
+**Portfolio:** $92,962 | **Cash:** $73,791 (79.4%) | **Day P&L:** +$71 (+0.08%) | **Phase P&L:** −$7,038 (−7.04%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 84 | $219.65 | $228.25 | +0.38% | +$722 (+3.92%) | $206.97 GTC trail (HWM $229.97) |
+
+**Notes:** No trades today (Tue Sep 22, Week 20). NVDA closed +0.38% to $228.25 on below-normal volume (0.73× avg; 2.46M vs 3.38M 30d avg). Day P&L +$71 (+0.08%) vs yesterday close $92,891 (Alpaca last_equity, balance_asof 2026-09-21); Us beat SPY by +0.09 pts today (SPY −0.01%, $773.52 → $773.44). Yesterday (Sep 21) SPY rallied +1.56% on chipmaker strength; today was a consolidation day. Since launch (May 7): Us −7.04% vs SPY +5.73% (SPY $731.53 → $773.44), behind by 12.77 pts. NVDA technical: strong_uptrend — above MA50 $215.12 and MA200 $198.84; RSI 59.4 (bullish_momentum). Trailing stop GTC: $206.97 (HWM $229.97, 10% trail) — 9.3% cushion below current price. Next earnings est. ~Nov 17, 2026 (56 days). Position: 84 shares @ $219.65, cost $18,451 (19.8% of portfolio); avg entry lower than Sep 2 snapshot ($225.86/83 sh) — position rebuilt during Sep 10–16 market dip (EOD snapshots Sep 3–Sep 21 not committed). Trades today: 0. Trades this week (Mon Sep 21–Tue Sep 22): 0. 79.4% cash; one active position (NVDA).
