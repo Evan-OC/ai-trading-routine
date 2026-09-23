@@ -990,3 +990,78 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-23 — Pre-Market Research (Day 99, Wednesday)
+
+### Account
+- Equity: $92,904 | Cash: $73,791 (79.4%) | Buying Power: $348,681
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,451 cost, 19.9% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $206.97 (HWM $229.97, 10% trail; created Sep 18)
+- Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: Position changed since Sep 2 log. Current 84 shares @ $219.65 (re-entry ~Sep 18) vs prior 83 shares @ $225.86. Original trailing stop (HWM $230.47, stop $207.42) appears to have triggered during Sep 8–16 pullback; new position entered ~Sep 18 per order timestamp.
+
+### Market Context
+- WTI: ~$101.91/bbl; Brent: $98.47/bbl (Sep 22 close) — retreating from $126 52w high as Iran negotiations progress. Sources: [CNBC](https://www.cnbc.com/2026/09/17/oil-prices-today-wti-brent-hormuz-iran-war.html), [TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil)
+- S&P 500 futures: +0.11% pre-market (SPY $774.30 vs $773.44 close) — calm, slight risk-on. Trump/Xi talks expected; AI momentum supporting tech. Source: [Benzinga](https://www.benzinga.com/markets/equities/26/09/61939487/stock-market-today-dow-jones-sp-500-futures-gain-as-trump-threatens-to-annihilate-iran-at-unga-kb-home-worthington-ionq-in-focus)
+- VIX: 14.21 (−4.44% on day) — calm, under 15. No strategy overrides triggered. Source: [CBOE via Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/)
+- Today's key releases:
+  - 8:45 AM ET: S&P Global Manufacturing PMI (forecast 53.6, prev 53.9) + Services PMI (forecast 55.8, prev 56.5)
+  - Current Account Q2 2026 release
+  - EIA crude oil inventories
+  - Fed speeches 10:05am and 10:20am ET (~10 Fed appearances this week — heavy Fedspeak)
+- Source: [Investing.com economic calendar](https://ng.investing.com/news/stock-market-news/pmi-data-and-crude-oil-inventories-highlight-wednesdays-economic-calendar-93CH-2704752)
+- Earnings today: 12 reports scheduled, no major pre-open beats/misses identified for our sectors. Source: [Earnings Whispers](https://www.earningswhispers.com/calendar)
+- Sector momentum YTD 2026: Energy +47.7% ▶ Technology +30.7% ▶ Transportation +26.3% ▶ Cap Goods +25.2% | Lagging: Consumer Discretionary −5.0%. Source: [ChartRow](https://chartrow.com/sp500/sector-performance)
+- Key macro catalysts: Trump/Xi talks (trade truce hopes), falling oil (Iran diplomacy), AI momentum (NVDA Hugging Face deal), Fed speakers to set rate-path tone. Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-22/stock-market-today-dow-s-p-live-updates)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry (re-entered ~Sep 18, 2026)**
+- Current price: $227.54 (Sep 22 close); signals last_price $228.85
+- Unrealized P&L: $662.76 (+3.59% from entry)
+- Trailing stop GTC: $206.97 (HWM $229.97, 10% trail) — 9.0% cushion below $227.54
+- Manual -7% cut trigger: $204.27 — trailing stop fires first at $206.97
+- Stop-tighten trigger: +15% from entry = $252.60 (7% trail); +20% = $263.58 (5% trail)
+- Signals: trend=strong_uptrend | RSI 59.4 (bullish_momentum) | 52w range 89.4% (near 1yr high) | ATR $6.20 (2.71%)
+- Next earnings: Nov 17, 2026 (~55 days) — no pre-earnings options restriction until ~Nov 10
+- News: Nvidia confirmed Hugging Face acquisition for $12.9B (Sep 2–3, 2026); Q2 FY27 data center revenue +117% YoY to $89B; avg analyst PT $327.70 (58 Buy / 1 Sell). Sources: [TechCrunch](https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/), [CNBC](https://www.cnbc.com/2026/08/27/nvidia-hugging-face-acquisition.html)
+- Prior session volume: 2.46M vs 30d avg 3.31M (0.74× — below normal)
+- Action: HOLD. Thesis intact. Hugging Face adds platform depth to AI ecosystem play.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Signals: trend=strong_uptrend | RSI 45.2 (neutral) | 52w range 73.2% (mid range) | ATR $3.68 (2.32%)
+   - Energy sector leading YTD +47.7%. XOM +40% YTD to ~$158.68; $8.5B Q2 2026 EPS record.
+   - Oil retreating: Brent $98.47 (down from $126 52w high) as Iran diplomacy progresses.
+   - Prior session volume: 657K vs avg 409K (1.61× — elevated, meaningful interest)
+   - Gate check: sector ✅, trend ✅, catalyst ⚠️ (oil retreat weakens near-term driver), R:R ❌ (10% stop $142.81, target $170.91 → R:R 0.77:1 — fails 2:1 gate)
+   - Next earnings: Oct 23, 2026 (~30 days) — short hold window adds risk
+   - Revisit if XOM pulls back to $148–152 (R:R improves toward 2:1 at $170 target)
+
+2. **ETN (Eaton Corporation) — WATCH, no entry today**
+   - Signals: trend=strong_uptrend | RSI 60.5 (bullish_momentum) | 52w range 78.8% (near 1yr high) | ATR $14.59 (3.30%)
+   - Q2 2026: record sales $8.5B (+21% YoY), raised FY guidance; avg analyst PT $502.29 (28 Buy / 0 Sell). Source: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/corporate-news/eaton-corporation-stock-gains-as-analysts-lift-long-term-targets/70144571)
+   - AI/power grid tailwind (data center electrical infrastructure) intact.
+   - Gate check: sector ✅, trend ✅, catalyst ✅, R:R ❌ (10% stop $398.30, target $502 → R:R 1.35:1 at $442.56 — fails 2:1 gate)
+   - To clear 2:1 gate: need entry ≤$420 or revised target ≥$530; neither met today
+   - Next earnings: Q3 2026 — likely late Oct/early Nov (unconfirmed)
+
+### Risk Factors
+1. Fed speeches today (10:05 and 10:20am ET): hawkish surprise → rates higher → tech/growth headwind; dovish → bull continuation.
+2. PMI data (8:45am): miss below 50 on either manufacturing or services → contraction signal → broad risk-off.
+3. NVDA concentration: one position, 20% of portfolio. Broad Nasdaq selloff amplifies drawdown.
+4. Oil retreat continues: Iran diplomacy progress eases geopolitical premium → energy sector headwind for future XOM/CVX entries.
+5. Account −7.10% since launch vs SPY +5.73% (gap: 12.83 pts). Need quality entries to close cumulative gap.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 14.21: all rules active, no overrides.
+- NVDA: hold, thesis intact, 9.0% stop cushion, earnings 55 days out.
+- XOM: fails 2:1 R:R gate ($0.77:1). WATCH.
+- ETN: fails 2:1 R:R gate ($1.35:1). WATCH.
+- Wait for PMI + Fed speakers before committing new capital.
+- Patience > activity: no position meets conviction bar today.

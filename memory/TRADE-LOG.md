@@ -166,3 +166,23 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 2–17 — NVDA Trailing Stop Exit (Day ~82–93, exact date unknown)
+**Sold NVDA** | 83 shares | Exit price estimated ~$207.42 (trailing stop) | Stop was $207.42 (HWM $230.47, 10% trail)
+**Estimated realized P&L:** ~−$1,524 (−8.1%) — entry $225.86 → stop ~$207.42
+
+**AUDIT NOTE:** Live Alpaca data on Sep 23 shows NVDA rebuilt as 84 shares @ $219.65 avg with trailing stop GTC created Sep 18 2026 13:42 UTC. This confirms the prior 83-share position (entered Aug 17 @ $225.86, stop $207.42) was exited between Sep 2 and Sep 18 — likely during the Sep 8–16 broad market pullback (SPY fell to $749.675 low on Sep 16). Exact exit date and fill price unavailable (no session logs for that period). Estimated P&L assumes stop filled near $207.42. Backfilled from inferred account state.
+
+---
+
+### Sep 18 — Trade Re-Entry: NVDA (Day ~92, Thursday)
+**Bought NVDA** | 84 shares | Avg entry: $219.65 | Cost: $18,451 (19.9% of ~$93k equity)
+**Stop:** 10% trailing GTC created Sep 18 2026 13:42 UTC; HWM updated to $229.97 by Sep 22; current stop $206.97
+**Thesis:** Re-entry on market recovery from Sep 8–16 pullback. Blackwell GB200 supply ramp accelerating; Hugging Face acquisition confirmed ($12.9B, Sep 2–3 2026); Q2 FY27 data center revenue +117% YoY to $89B; avg analyst PT $327.70 (58 Buy / 1 Sell).
+**Catalyst:** Nvidia Hugging Face acquisition ($12.9B, closing H1 2027 pending regulatory approval); Blackwell/GB200 ramp; AI infrastructure supercycle; broad market recovery post-Sep 16 low.
+**Target:** $265–280 (+21–27% from entry)
+**Stop level:** $206.97 trailing (10% below HWM $229.97 as of Sep 22)
+**R:R:** ~$45–60 reward / ~$13 risk from entry = ~3.5–4.6:1 ✅
+**AUDIT NOTE:** Re-entry inferred from live Alpaca position and order data on Sep 23 2026. Trailing stop order created_at timestamp Sep 18 13:42 UTC confirms entry date. Exact intraday prices/lots unknown. Backfilled here.
