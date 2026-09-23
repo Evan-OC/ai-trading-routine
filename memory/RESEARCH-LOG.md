@@ -990,3 +990,41 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-23 — Midday Scan (no pre-market entry this session)
+
+### Account Snapshot
+- Equity: $92,681.69 | Cash: $73,790.93 (79.6%) | Day P&L: −$334.32 (−0.36%)
+- Since-launch P&L: −$7,318.31 (−7.32%) vs SPY since launch +5.08%
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg, current $224.885, unrealized +$439.74 (+2.38%)
+- Trailing stop: HWM $229.97, stop $206.973 (10% GTC trail, expires 2026-12-17)
+- Daytrade count: 0 | API status: LIVE ✅
+
+### Market Context (midday)
+- SPY: $768.68 (−0.62% intraday from yesterday close $773.44) — broad market softness
+- NVDA: $224.885 (−1.74% intraday from yesterday $228.87) — modest underperform vs SPY
+- NVDA signals: trend=strong_uptrend | RSI 55.1 (bullish_momentum) | MA50 $215.38 | MA200 $199.05
+- NVDA volume today: 1,180,132 vs 30d avg 3,311,207 = 0.36× — very light; low conviction behind the move
+- VIX: not explicitly pulled; SPY down 0.62% — no obvious spike; rules assumed normal
+
+### NVDA News (WebSearch)
+- **Nvidia acquires Hugging Face for $12.9B** — strengthens Nvidia's software/model ecosystem; thesis-positive for AI demand flywheel.
+- Quantum research collaboration announced (details limited in search results).
+- No negative catalyst found driving today's decline; analyst consensus Strong Buy, avg PT $327.70.
+
+### Position Review
+| | Entry | Now | Unrealized | −7% Cut | Trail Stop | Tighten? |
+|--|--|--|--|--|--|--|
+| NVDA (84 sh) | $219.65 | $224.89 | +2.38% ✅ | $204.27 | $206.97 | No (need +15%/$252.60) |
+
+**Actions taken: NONE**
+- No cut: NVDA unrealized +2.38% (threshold: ≤−7%)
+- No stop tighten: +2.38% unrealized (threshold: ≥+15% → 7% trail, ≥+20% → 5% trail)
+- No thesis break: strong_uptrend, bullish RSI, Hugging Face acquisition additive to AI thesis
+
+### Decisions
+- HOLD NVDA. Intraday dip is broad-market noise on very light volume; thesis unchanged.
+- ClickUp: SILENT (no action taken; daily summary at 4pm covers the day).
+- Next review: end-of-day summary at 4pm.
