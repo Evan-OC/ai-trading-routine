@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-23 — Pre-market Research (Inline, Day ~90, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,005.09 |
+| Cash | $73,790.93 (79.3%) |
+| Buying Power | $348,963.37 (4× paper margin) |
+| Open Positions | 1 — NVDA (84 shares @ $219.65 avg, current $228.66, +$768 / +4.2%) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC; HWM $229.97, stop $206.97 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$10.92 (−0.01%) vs yesterday close $93,016.01
+Phase P&L since launch (May 7, 2026): −$6,994.91 (−6.99%)
+SPY today (early bar): $772.23 (−0.16% vs yesterday close $773.44)
+SPY since launch est. (May 7 ≈ $731.53): +5.56%
+We trail SPY by ~12.55 pts since launch.
+
+**NOTE:** Research log gap — last entry was 2026-08-18. This session ran inline pre-market research to cover today. Multiple sessions between Aug 18 and Sep 23 appear to have missed committing research log entries.
+
+### Market Context
+- **WTI / Brent:** Oil prices falling today — geopolitical headwinds from Iran war but prices trending lower; energy fear premium declining
+- **S&P 500 / Futures:** Mixed open — Dow futures −0.37%, Nasdaq futures +0.76%; semis and tech are outperforming; Dow/value names lagging
+- **VIX:** 14.25 — very low, well below 25 threshold; no VIX-triggered restrictions; all rules active normally
+- **Fed speeches:** Two Fed speeches at 10:05 AM ET and 10:20 AM ET — primary intraday catalyst; bullish confirmation requires SPY > $773.70 (current $772.23 is just below); rates/policy uncertainty ongoing
+- **Earnings today:** CTAS (Cintas), PAYX (Paychex), GIS (General Mills) — no major tech/AI names; no read-across for existing positions
+- **Sector momentum YTD (as of Sep 2026):** Leading: XLK Technology +33%, XLE Energy +21%, XLI Industrials +20%; XLK is #1 sector, confirmed leading ✅; semis driving XLK gains (NVDA, MU, AVGO)
+- **NVDA:** AI demand intact; analyst consensus Strong Buy, avg PT $302–328; Blackwell ramp continuing; demand exceeding supply per AI infrastructure narrative
+
+### Existing Position Review
+
+**NVDA — 84 shares @ $219.65 avg (updated position, see notes)**
+- Current: $228.66 (signal) / $228.795 (positions)
+- Unrealized P&L: +$768 (+4.2%)
+- Trailing stop GTC: HWM $229.97, stop $206.97 (10% trail, created Sep 18) — 9.5% cushion
+- Stop tighten triggers: +15% = $252.60 (not reached); +20% = $263.58 (not reached)
+- Signals: trend=strong_uptrend | RSI 59.1 (bullish_momentum) | 52w range 89.1% (near 1yr high) | ATR $5.85 (2.56%) | MA50 $215.46, MA200 $199.07
+- **Next earnings: ~Nov 17, 2026** (confirmed via research; ~55 days away — well outside 5-day pre-earnings window ✅)
+- Analyst consensus: $302–328 PT; +33–44% upside from current; AI demand parabolic; no thesis change
+- Action: HOLD. Thesis intact. No stop adjustment needed (gain <15%).
+- Note: Position updated from Aug 17 entry of 83 shares @ $225.86 to 84 shares @ $219.65 — cost basis changed, likely averaging activity between sessions not captured in TRADE-LOG.
+
+### Trade Ideas
+
+1. **NVDA — HOLD existing position**
+   - Thesis: strong_uptrend + XLK leading + AI demand + Nov 17 earnings safe + analyst PT $302+
+   - Action: HOLD. At 19.84% of portfolio (cost basis) — at cap; no room to add.
+
+2. **No new positions today**
+   - No specific named catalyst identified for any non-NVDA trade today
+   - Fed speeches at 10 AM ET create intraday uncertainty (binary directional risk)
+   - Earnings today (CTAS/PAYX/GIS) are not in leading tech sector; no options or stock entry
+   - SPY at $772.23 is just below $773.70 technical confirmation level — tape not yet confirmed bullish
+
+### Risk Factors
+- NVDA trailing stop at $206.97 — 9.5% cushion from current price; normal ATR $5.85 (2.56%) gives adequate room
+- Fed speeches (10 AM ET): hawkish surprise → rates up → tech growth names hit; could pressure NVDA
+- Research log gap (Aug 18–Sep 23): unclear what trades happened in between; position appears to have been re-sized (83 → 84 shares, avg $225.86 → $219.65)
+- VIX 14.25 — very low; complacency risk if Iran war escalates or surprise macro event
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 14.25: all rules active normally; no restrictions.
+- NVDA: hold, thesis intact, stop at $206.97 (10% trail HWM $229.97), earnings ~Nov 17 safe.
+- No new stock: confidence gate requires specific named catalyst + leading sector + R:R ≥ 2:1 — none identified today.
+- Fed speeches at 10 AM ET = binary intraday event; initiate only on post-speech tape confirmation.
+- Patience > activity: one solid position running clean; no forcing the book.
