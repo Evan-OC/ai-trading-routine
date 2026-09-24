@@ -990,3 +990,67 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-24 — Pre-market Research (Day ~100, Wednesday)
+
+### Account
+- Equity: $92,471.69 | Cash: $73,790.93 (79.8%) | Buying Power: $347,469.85
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg entry, current $222.12, unrealized +$225 (+1.22%)
+- Open orders: 1 — NVDA 10% trailing stop GTC, HWM $229.97, stop $206.97 (created 2026-09-18)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position updated since last TRADE-LOG entry (Sep 2, Day 81): 84 shares @ $219.65 avg vs prior 83 shares @ $225.86; likely additional buy occurred between Sep 2 and Sep 18 (stop order date); not documented in TRADE-LOG.
+
+### Market Context
+- WTI / Brent: Crude oil rally ongoing; Strait of Hormuz closure re-intensifying (YTD Energy sector +47.7% makes this the #1 sector by a wide margin)
+- S&P 500 futures: −0.24% premarket; Nasdaq-100 futures −0.29%; tone: BEARISH
+- VIX: ~15.18 — very low; well below 25 threshold; no strategy overrides triggered; options sleeve technically permitted
+- 30-yr Treasury: 5.44% — highest since 2004; structural headwind for all equities; compresses growth multiples
+- Today's catalysts: (1) 10 Fed speakers this week — rate path uncertainty; (2) US-China trade/AI talks ongoing — headline risk for NVDA/tech; (3) No major economic releases today; (4) ORCL −5.4% pre-market (force majeure, data center); (5) CVX +1.38%, energy sector bid
+- Earnings today: ~13 companies; no marquee names; minor market movers
+- Sector momentum YTD 2026:
+  - Leading: Energy (XLE) +47.7% ★★★, Utilities (XLU), Consumer Staples (XLP)
+  - Mid-tier: Industrials (XLI), Materials (XLB)
+  - Lagging: Technology (XLK) +7.33%, Consumer Discretionary (XLY) −5.0%, Real Estate (XLRE)
+  - KEY CHANGE: XLK has rotated from #1 (Jul 2026 at +33%) back to lagging — oil/energy reasserted dominance as Hormuz disruption persists; sector gate for NVDA/XLK re-entries now FAILS
+
+### NVDA Position Review (existing)
+- 84 shares @ $219.65 avg entry; current $222.12 (+1.22% unrealized, +$226)
+- Trailing stop GTC: HWM $229.97, stop $206.97 (10% trail, created Sep 18) — 6.8% cushion below current
+- Technical: strong_uptrend; RSI 52.2 (bullish_momentum); MA50 $215.59, MA200 $199.25; 52w range 80.0% (near 1yr high)
+- Next earnings: ~late Nov 2026 (Q3 FY27) — well outside 5-day pre-earnings window; no options restriction
+- Analyst consensus: 12-month median PT ~$327-330 (upside ~45% from current) — fundamental case intact
+- ATR: $5.99 (2.70%) — normal daily volatility; stop not at risk in normal session
+- Action: HOLD. Thesis (AI/Blackwell ramp) intact despite XLK lagging sector classification. Trailing stop protects downside.
+
+### Trade Ideas
+
+1. **CVX (Chevron) — Energy / Hormuz crude rally [EVALUATED, FAILS R:R]**
+   - Catalyst: Energy sector #1 YTD (+47.7%), Strait of Hormuz disruption, crude rally; CVX pre-market +1.38%; strong_uptrend; RSI 51.9 (bullish_momentum); 52w range 85.3% (near highs); MA50 $200.71, MA200 $184.97
+   - Entry: Current ~$207.29
+   - Stop: 10% trailing GTC (~$186.56 risk = $20.73/share)
+   - Target: 52-week high $217.74 (only $10.45 upside) → R:R 0.5:1; even $230 analyst target = $22.71 upside = 1.1:1 **FAILS 2:1 gate**
+   - Gate check: Catalyst ✓ | Sector = Energy ✓ (leading) | Trend ✓ | **R:R ✗ (0.5–1.1:1 vs 2:1 required)** | Entry near 52-week high with limited upside vs stop risk
+   - Next earnings: unknown — would research before any entry
+   - Action: **PASS** — R:R gate fails decisively at current price; CVX has already run significantly (85.3% of 52-week range); do not chase; only entry if pullback to ~$178-182 (provides ~$38-52 upside to $220-230 vs $18 risk = 2.1–2.9:1)
+
+2. **NVDA — HOLD existing position (see above)**
+
+### Risk Factors
+- **30-yr Treasury 5.44% (highest since 2004):** Multi-decade high; persistent headwind for all equity multiples; rates-higher-longer compresses valuations
+- **XLK sector lagging (+7.33% YTD):** Our core holding NVDA is in a lagging sector; trailing stop is the risk manager; do not add to XLK names
+- **US-China AI/trade talks:** Headline risk for NVDA specifically (export controls, H200 deal status)
+- **Bearish premarket (−0.24%):** Not a day to initiate; wait for trend confirmation
+- **Energy/CVX R:R fails:** Despite leading sector status, CVX is already near 52-week high; no clean entry available without chasing
+- **Fed speaker week:** 10 appearances = rate path uncertainty; no new positions before clarity
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.18: all strategy rules active; no restrictions triggered
+- NVDA: hold; thesis intact; stop at $206.97 protects downside (6.8% cushion); no action needed
+- CVX: R:R gate fails at $207.29; would need pullback to $178-182 for a clean 2:1 entry — do not chase
+- Other energy names (XOM, XLE): same dynamic — Energy led YTD but individual names are at/near highs with compressed R:R
+- Bearish tape + high yields + Fed uncertainty = patience > activity
+- **Watchlist for next entry**: (1) Energy pullback to 2:1 R:R level (CVX ~$178-182, XOM ~$143-148); (2) Any XLK re-entry only if sector rotates back to leading tier; (3) Consumer Staples (XLP names) if defensive rotation accelerates
