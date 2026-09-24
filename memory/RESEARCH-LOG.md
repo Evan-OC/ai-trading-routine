@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-24 — Pre-Market Research (Day 96, Thursday)
+
+### Account
+- Equity: $92,548.13 | Cash: $73,790.93 (79.7%) | Buying Power: $347,683.88
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.9% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $206.97 (HWM $229.97, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$92.71/bbl (+2.42%); Brent: ~$101.61/bbl (+2.37%) — Brent crossed $100 on Iran-driven Middle East supply fears; US Energy Secretary confirmed 17M bbl/day Strait of Hormuz transit providing marginal relief. Sources: [TradingEconomics – WTI](https://tradingeconomics.com/commodity/crude-oil), [TradingEconomics – Brent](https://tradingeconomics.com/commodity/brent-crude-oil), [Vantage Markets](https://www.vantagemarkets.com/market-analysis/brent-wti-crude-oil-price-september-4-2026/)
+- S&P 500 futures: +0.12% (recovered from −0.4% at 4am ET); three prior down sessions trying to stabilize. Source: [Barchart – ESU26](https://www.barchart.com/futures/quotes/ESU26)
+- VIX: 15.18 (+6.83% on day) — normal zone (15–20); no strategy overrides triggered. Source: [Yahoo Finance – VIX](https://finance.yahoo.com/quote/%5EVIX/)
+- 10-year Treasury yield: 5.135% (highest since July 2007) — hawkish Fed commentary + strong US data driving rate-hike bets; meaningful headwind for tech/growth names.
+- Today's key events: (1) **Trump-Xi Summit** — discussions on trade, Iran war, critical minerals, AI; outcome directly affects NVDA chip export restrictions to China. (2) Initial Jobless Claims 8:30am ET. (3) New Residential Sales 10am ET. No CPI/GDP today. GDP 3rd release Sep 30; Durable Goods Friday Sep 25. ~10 Fed speakers scheduled this week. Sources: [Bloomberg Markets](https://www.bloomberg.com/news/articles/2026-09-23/stock-market-today-dow-s-p-live-updates), [Kiplinger – Economic Calendar](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar), [Charles Schwab](https://www.schwab.com/learn/story/stock-market-update-open)
+- Earnings before open: Darden Restaurants (DRI) — EPS $2.05 (in-line), revenue $3.20B (missed $3.21B est, +5.1% YoY); stock −5.6% pre-market on revenue miss. TD Synnex (SNX) also reporting. No major macro-moving reports. Source: [Benzinga – Sep 24 Earnings](https://www.benzinga.com/news/earnings/26/09/61966741/earnings-scheduled-september-24-2026), [Darden IR](https://investor.darden.com/news/news-details/2026/Darden-Restaurants-to-Release-Fiscal-2027-First-Quarter-Results-on-September-24-2026/default.aspx)
+- Sector momentum YTD 2026: Energy +47.7% ▶ Staples +15.97% ▶ Materials +15.86% ▶ Health Care +14.08% | Lagging: Tech −3.83%, Financials −5.7%, Discretionary −5.0%. Sources: [Investing.com – Sectors](https://www.investing.com/news/stock-market-news/sp-500-sector-performance-energy-leads-with-42-ytd-gain-in-2026-93CH-4883146), [SP Global](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector.pdf)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg (cost basis $18,450.60)**
+- Pre-market: $223.30 (−0.98% from yesterday close $225.51)
+- Unrealized P&L: +$306.60 (+1.66% from entry); today intraday −$185.64 (−0.98%)
+- Trailing stop GTC: $206.97 (HWM $229.97, 10% trail) — 7.3% cushion below current $223.30
+- Signals: trend=strong_uptrend | RSI 55.8 (bullish_momentum) | 52w range 84.9% (near 1yr high) | ATR $6.11 (2.71%) | Prior session volume 2.28M vs avg 3.25M (0.70×, below normal)
+- Next earnings: Q3 FY27, estimated late November 2026 (~60 days; no event risk in current hold window)
+- Key risk today: Trump-Xi Summit — NVDA's current model assumes zero China data-center chip sales; any export restriction easing = potential upside catalyst; disappointment = near-term pressure
+- Action: HOLD. Thesis intact (Blackwell ramp, AI infra demand). Stop provides 7.3% cushion. Monitor summit headlines closely.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)** — see above.
+
+2. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Catalyst: Energy sector leading YTD (+47.7%), Brent crude above $100, geopolitical supply disruption (Iran/Middle East). XOM in confirmed strong_uptrend ($161.28, above MA50 $158.79 and MA200 $147.54). RSI 50.1 (neutral-bullish edge). 52w range 77.1% (near 1-yr high). ATR $3.66 (2.27%).
+   - Entry idea: ~$161; 10% trailing stop ~$144.90; target ~$193+ (requires oil to sustain above $100; above 52-week high $176.40)
+   - R:R: ($193 − $161) / ($161 − $144.90) = $32 / $16.10 = ~2:1 (passes barely; aggressive target)
+   - Gate status: sector ✅, trend ✅, catalyst ✅ (oil/geopolitical), RSI ✅, R:R ✅ (marginal)
+   - BLOCK: Binary event today (Trump-Xi summit could ease Iran sanctions → oil supply increase → price pullback). Prefer to see summit outcome before committing ~$16k to energy. Revisit tomorrow morning if oil holds above $95 and summit produces no Iran deal.
+   - Next earnings: est. late October 2026 (Q3 2026, ~32 days — event risk in hold window if held through earnings; plan to monitor)
+   - Prior session volume 505,962 vs avg 410,987 (1.23×, above-normal — meaningful interest)
+
+3. **CVX (Chevron) — WATCH, same rationale as XOM**
+   - Price $205.48, trend strong_uptrend (above MA50 $200.19, MA200 $184.69), RSI 49.3 (neutral), 52w range 82.8%. Same sector thesis and binary-day concern; revisit post-summit.
+
+### Risk Factors
+1. Trump-Xi summit outcome unknown: directly impacts NVDA chip export rules; binary event risk for our largest position today
+2. 10-year yield 5.135% (highest since 2007): persistent headwind for tech/growth stocks
+3. Oil $100+ (Brent): inflationary; could reverse sharply if summit produces Iran sanctions relief
+4. SPY down three straight sessions; cautious market tone; futures +0.12% trying to stabilize
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 15.18: all rules active, no restrictions.
+- NVDA: hold, thesis intact, trailing stop at $206.97 (7.3% cushion). Watch summit headlines.
+- Energy (XOM, CVX): compelling sector thesis but binary summit day — prefer post-summit entry if oil and sector thesis remain intact.
+- Patience > activity: today is a summit day; let the binary event resolve before deploying capital.
