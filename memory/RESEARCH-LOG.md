@@ -990,3 +990,64 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-25 — Pre-Market Research (Day 97, Friday)
+
+### Account
+- Equity: $92,788.49 | Cash: $73,790.93 (79.5%) | Buying Power: $348,356.88
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.9% of equity); unrealized +$550.20 (+2.98%); pre-market price $226.20
+- Open orders: 1 GTC trailing stop — NVDA stop $206.97 (HWM $229.97, 10% trail); 8.5% cushion below current price
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: $92.44/bbl (−2.29%); Brent: ~$106/bbl — US-Iran deal talks on phased Hormuz reopening easing the recent oil spike. Sources: [CNBC](https://www.cnbc.com/2026/09/09/oil-prices-today-wti-brent-us-iran-hormuz-attacks.html), [TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil)
+- S&P 500 futures: +0.4–0.5% (ES=F); Nasdaq futures also positive — chipmakers leading the pre-market rally. 10-yr Treasury yield −3bps to 5.17%, paring a 2-day +20bps surge. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-24/stock-market-today-dow-s-p-live-updates), [CNBC](https://www.cnbc.com/markets/pre-markets/)
+- VIX: ~16.34 — normal range (15–20); no strategy overrides triggered. Source: [MacroRadar](https://www.macroradar.io/vix)
+- Today's key release: University of Michigan Consumer Sentiment (preliminary). No GDP, PCE, or jobs data today — those are later in the month/quarter. Source: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/september-2026/)
+- Sector YTD (through Sep 23): Energy +47.7% ▶ Health Care ~+24% ▶ S&P 500 +13.47% ▶ Financials ~+11% | Lagging: Discretionary −5%. Sources: [Investing.com](https://www.investing.com/news/stock-market-news/sp-500-sector-performance-energy-leads-with-42-ytd-gain-in-2026-93CH-4883146), [ChartRow](https://chartrow.com/sp500/sector-performance)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg (cost $18,450.60, 19.9% of equity)**
+- Pre-market price: $226.20 (vs Sep 24 close $224.58, +0.72% pre-market move)
+- Unrealized P&L: +$550.20 (+2.98% from entry); first tighten trigger at +15% = $252.60 (not yet)
+- Trailing stop GTC: $206.97 (HWM $229.97, 10% trail) — 8.5% cushion below current price
+- Signals (Sep 24 close): trend=strong_uptrend | MA50=$215.64 | MA200=$199.27 | RSI 54.7 (bullish_momentum) | 52w range 83.4% (near 1yr high) | ATR $5.99 (2.67%)
+- Volume Sep 24: 2.21M vs 30d avg 3.20M → 0.69× (below-normal, weaker conviction day)
+- **Next earnings: ~Nov 17, 2026 (53 days) — no event risk; no pre-earnings options restriction active** — confirmed via WebSearch [Wall Street Horizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar), [Nasdaq](https://www.nasdaq.com/market-activity/stocks/nvda/earnings)
+- NVDA news: Q2 FY2027 revenue $96.2B (+106% YoY), Q3 FY2027 guidance $108.0B ±2% — Blackwell ramp on track. Zacks highlighting NVDA + Marvell on AI/data-center demand. Sources: [Nvidia IR](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027), [Zacks/Globe and Mail](https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/4795934/the-zacks-analyst-blog-highlights-marvell-technology-and-nvidia/)
+- Action: HOLD. Thesis intact, stop in place, comfortable cushion. Futures green pre-market — tailwind for NVDA open.
+
+### Trade Ideas
+
+#### 1. NVDA — HOLD (existing position)
+See position review above. No action needed.
+
+#### 2. XOM (ExxonMobil) — WATCH, no entry today
+- Signals: trend=strong_uptrend | MA50=$159.14 | MA200=$147.77 | RSI 51.6 (bullish_momentum) | 52w range 78.4% (near 1yr high) | ATR $3.66 (2.26%) | prior session volume 515,101 vs 30d avg 416,977 → 1.24× (above-normal)
+- Catalyst: Energy sector leading YTD +47.7%; Iran/Hormuz tensions have driven oil structurally higher
+- Gate check: trend ✅ | sector ✅ | catalyst ✅ (geopolitical oil tailwind) | R:R ❓
+- R:R analysis: entry $162.12; 7% manual cut = $150.77 (risk $11.35/share); 52w high $176.40 only gives 8.8% upside. Need target $184+ for 2:1 (breaking above 52w high). Possible if oil stays elevated but not a high-conviction entry today.
+- Today's headwind: WTI −2.29% on Iran deal talks → near-term oil pullback → XLE RSI 47.4 (neutral/downward bias). Wrong entry point.
+- Next earnings: XOM — unknown; verify before any options consideration.
+- Action: WATCH. Will revisit if (a) Iran talks collapse and oil reverses, or (b) XOM pulls back to $150–155 for better R:R.
+
+#### 3. Healthcare (XLV) — WATCH, no specific name today
+- Sector performing ~+24% YTD, second-best. Potential diversification. No specific name with high-conviction thesis researched today.
+
+### Risk Factors
+1. **Iran/Hormuz deal progress**: If agreement reached, WTI could fall further → energy sector headwind; near-term oil retreat already happening (−2.29% today)
+2. **10-yr yield at 5.17%**: Elevated rates compress growth multiples; another leg up would hit tech/semis
+3. **NVDA post-Q2 euphoria fade**: Q3 guide $108B already priced in? Watch for "buy the rumor, sell the news" dynamic
+4. **80% cash drag**: 79.5% in cash; opportunity cost mounting — need high-conviction entry to deploy
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 16: all rules active, no restrictions.
+- NVDA: hold, thesis intact, 8.5% stop cushion, earnings 53 days away.
+- Energy (XOM): compelling sector but oil retreating today on Iran talks; not the right entry.
+- Futures +0.4–0.5%: mild green open. Monitor the open, no urgency to act.
+- Patience > activity: no setup clears all gates today.
