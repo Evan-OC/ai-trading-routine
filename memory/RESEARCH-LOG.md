@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-25 — Pre-market Research (Day ~99, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,807.27 (live) |
+| Cash | $73,790.93 (79.5%) |
+| Buying Power | $348,409.47 |
+| Open Positions | 1 — NVDA 84 shares |
+| Open Orders | 1 — NVDA 10% trailing stop GTC |
+| Daytrade Count | 0 (est.) |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$92–95/bbl (up from ~$85 in mid-August); Iran-aligned Houthi militants launching missiles toward Saudi cities (Yanbu, Taif); US-Iran negotiations reportedly exploring Hormuz deal; supply constraints = 11M+ bpd regional production cuts; Iran war ongoing. ([convextrade.com](https://convextrade.com/today/oil-price), [Wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%932028_world_oil_market_chronology))
+- **S&P 500:** ~flat (−0.02%, 7,704.13); rising 10Y yield (+0.94% change, now ~5.01%) created headwind; market range-bound. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-09-24/stock-market-today-dow-s-p-live-updates))
+- **VIX:** 15.61 (−0.38%) — well below 25 threshold; no VIX-triggered restrictions; all strategy rules active normally. ([StreetStats](https://streetstats.finance/markets/volatility))
+- **SPY:** $769.51; prior close $767.29; intraday +0.29%; since-launch (May 7 $731.53) = +5.19%.
+- **10Y Treasury:** ~5.01% (near 2026 highs) — structural headwind for high-duration growth multiples.
+- **Today's movers:** Meta +4.5%, Alphabet +1.34% (both XLC — sector LAGGING −5.3% YTD; gate fails); NVDA −0.41% (XLK — already holding).
+- **Sector momentum YTD:** Leading — XLE (Energy +47.7%), XLK (Technology +33%), XLI (Industrials); Lagging — XLC (Comms −5.3%), XLY, XLF. ([StockCharts](https://articles.stockcharts.com/article/the-best-five-sectors-this-week-sept-21-2026-84/), [ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/))
+- **Economic calendar:** Light — no CPI, PPI, FOMC, NFP today.
+
+### Current Position Review
+**NVDA — 84 shares @ $219.65 avg entry**
+- Current: $226.56 | Unrealized: +$566 (+3.07%)
+- Trailing stop GTC: $206.97 (HWM $229.97, 10% trail) — 8.7% cushion ✅
+- Trend: strong_uptrend (MA50 $216.02, MA200 $199.47); RSI 56.5 (bullish_momentum)
+- 52w range: 86.2% (near 1-year high)
+- Next earnings: **Nov 17, 2026** (53 days; pre-earnings window begins ~Nov 10)
+- Stop tighten triggers: +15% profit at $252.60 → not yet reached; +20% at $263.58 → not yet
+- Q2 FY27 reported Sep 4: $96.2B revenue (+106% YoY), EPS $2.22; Q3 FY27 guide implied strong
+- Hugging Face acquisition ($12.9B) announced Sep 2–3; closes H1 2027; second largest NVDA acquisition; AI platform/developer ecosystem play
+- Action: HOLD. Thesis intact. Stop active.
+
+### Trade Ideas
+
+1. **XOM (Exxon Mobil) — Energy / Iran war escalation [WATCH — R:R fails]**
+   - Catalyst: Houthi missiles toward Saudi cities; WTI ~$93; supply constraints; XLE sector leading YTD +47.7%
+   - Signals: strong_uptrend | MA50 $159.44, MA200 $147.99 | RSI 49.1 (neutral) | 52w range 76.4% | ATR $3.55 (2.21%)
+   - R:R check: Entry ~$160.82, 52w high $176.40, 10% stop $144.74 → R:R = $15.58 / $16.08 = 0.97:1 → **FAILS 2:1 gate**
+   - Action: **WATCH** — set alert at $145–148 for pullback-to-entry that restores 2:1 R:R vs $176+ target
+
+2. **XLE (Energy ETF) — Energy sector play [WATCH — R:R marginal at reasonable target]**
+   - Catalyst: Same as above; sector +47.7% YTD; strong_uptrend
+   - Signals: strong_uptrend | MA50 $61.76, MA200 $56.14 | RSI 44.9 (neutral) | 52w range 37.3% (mid-range)
+   - Note: 52w high $92.90 was during peak WTI >$100; with WTI ~$93, target $70 is more realistic → R:R ~1.27:1 at $62.12 entry → fails
+   - Action: **PASS** — R:R doesn't qualify at any reasonable target given current WTI vs 52w high
+
+3. **Meta / Alphabet [XLC — SECTOR GATE FAILS]**
+   - Meta +4.5% today; but XLC sector is LAGGING (−5.3% YTD) — strategy sector gate fails
+   - Action: **PASS** — sector gate fails; do not override
+
+### Risk Factors
+- **10Y yield ~5.01%** — structural headwind for growth/tech multiples; compresses valuations
+- **Iran deal risk** — any peace deal headline could flash-crash XLE 10%+; no energy longs initiated (correct)
+- **NVDA stop cushion tightening** — HWM $229.97, current $226.56; if NVDA drifts below $207, stop fires at −5.8% below entry; thesis intact but watch
+- **VIX 15.61 complacency** — calm tape; any sudden escalation (Houthi/Saudi attack) or Fed hawkish signal could spike VIX rapidly
+- **No pre-market research entry since Aug 18** — gap in research log; this inline entry addresses it
+
+### Decision
+**HOLD** — No new positions.
+- VIX 15.61: all rules active; no restrictions.
+- NVDA: HOLD; thesis intact; Hugging Face acquisition long-term positive; next earnings Nov 17 (53 days, well outside pre-earnings window).
+- XOM/XLE: Energy thesis alive but R:R gates fail at current prices; need pullback before entry.
+- XLC (Meta/Alphabet): Sector gate fails (−5.3% YTD); do not initiate despite individual name strength today.
+- No new positions until: (1) XOM pulls back to $145–148 for 2:1 R:R; OR (2) a new XLK name with specific catalyst and clean R:R; OR (3) another leading-sector name with all gates clear.
+- Trades this week: 0. Positions: 1/6. Cash: 79.5%. Patience > activity.
