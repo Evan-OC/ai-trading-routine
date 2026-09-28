@@ -990,3 +990,75 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-28 — Pre-Market Research (Day ~95, Monday)
+
+### Account
+- Equity: $92,924.45 | Cash: $73,790.93 (79.4%) | Buying Power: $348,737.58
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.9% of equity); current price $227.66 (+$672.84 unrealized, +3.65%)
+- Open orders: 1 trailing stop GTC — NVDA stop $206.97 (HWM $229.97, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Balance as of: 2026-09-25 | Last equity: $92,696.81
+- Intraday P&L: +$227.64 (+0.25%) vs Sep 25 close
+- Since-launch P&L: −$7,075.55 (−7.08%) vs $100,000 starting capital
+
+### Market Context
+- WTI crude: ~$94.10/bbl (+1.83%); Brent: ~$106.89/bbl (+2.46%) — Trump rejected Iran peace proposal to reopen the Strait of Hormuz; geopolitical supply-disruption risk resurfaced. Source: [CNBC](https://www.cnbc.com/2026/09/28/oil-price-today-wti-brent-trump-iran.html)
+- S&P 500 futures (pre-market): E-mini +0.5%; Nasdaq-100 futures −1.0% — oil surge + 10-year yield jump to 5.23% (+7bps) weighing heavily on tech/growth; energy/staples rotating higher. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-080713612.html), [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/09/62013701/stock-market-will-sp-500-open-up-or-down-today-45)
+- VIX: ~14.87 (prior close 15.67 on Sep 24) — calm; well below 20. No strategy overrides. Source: [Investing.com](https://www.investing.com/indices/volatility-s-p-500-historical-data)
+- 10-year Treasury yield: ~5.23% (up ~7bps today) — Fed hike already priced; inflation/employment data this week is key
+- SPY: Sep 25 close $771.35 (Sep 25 day change +0.53%); since-launch (May 7, $731.53) = +5.44%
+- Today's pre-market catalysts: Trump rejected Iran deal → oil surge; defensive rotation out of tech/growth into energy/staples; University of Michigan consumer sentiment 48.1 (near historic lows), 4.6% inflation expectation
+- Earnings before open today: Jabil Inc. (JBL), Concentrix (CNXC), IDT Corp (IDT) — no major market-movers. Source: [EarningsWhispers](https://www.earningswhispers.com/calendar)
+- Economic calendar this week:
+  - Mon: Dallas Fed Manufacturing Index
+  - Tue: JOLTS job openings (Aug)
+  - Wed: GDP Q2 Final, ADP Employment, Core PCE Deflator
+  - Thu: PCE Price Index (Aug)
+  - Fri: September Jobs Report (Non-Farm Payrolls) ← biggest catalyst of the week
+- Sector momentum YTD 2026: Energy (XLE) +47.7% (leading); Consumer Discretionary (XLY) −5.0% (lagging). Source: [ChartRow](https://chartrow.com/sp500/sector-performance)
+
+### Current Position Review
+
+**NVDA — 84 shares @ $219.65 avg entry (cost $18,450.60)**
+- Current price: $227.66 (+$8.01 vs avg); unrealized +$672.84 (+3.65%)
+- Trailing stop GTC: $206.97 (HWM $229.97, 10% trail) — 9.1% cushion below current price ✅
+- Signals: trend=strong_uptrend | RSI 55.2 (bullish_momentum) | 52w range 84.1% (near 1yr high) | ATR $5.83 (2.59%)
+- **MAJOR BULLISH NEWS:** Nvidia boosted share buyback authorization by $150 billion (total remaining: $235 billion, through fiscal 2028). Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-28/nvidia-boosts-share-buyback-authorization-by-150-billion-mul5jmu7)
+- Analyst consensus: 58 buy / 1 sell; avg 12-month PT $327.70; Strong Buy. Source: [Investing.com](https://www.investing.com/equities/nvidia-corp)
+- Next earnings: Nov 17, 2026 (50 days away) — no event risk in hold window
+- Action: **HOLD** — $150B buyback is a massive support floor. Thesis intact. No options (50 DTE is acceptable but Nasdaq futures −1% today; wait for clarity).
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - Thesis: Blackwell GPU ramp continues; Q3 FY27 revenue guidance $108B; $150B buyback announcement today = management conviction signal; Strong Buy consensus.
+   - Stop: $206.97 (9.1% below current); target: $240-250 (+5-10% from current)
+   - Near 52w high ($236.54) — upside limited near term; primary play is the existing trailing stop structure.
+
+2. **XLE / XOM — WATCH, no entry today**
+   - Catalyst: WTI +1.83%, Brent +2.46% on Iran/Strait of Hormuz risk; Energy sector +47.7% YTD.
+   - XOM signals: trend=strong_uptrend, RSI 48.7 (neutral), 52w high $176.40, current $160.56
+   - R:R gate fails: $160.56 to 52w high $176.40 = only +9.9% upside; 10% stop = $144.50; R:R ~0.99:1 ❌
+   - Energy sector also at 20x forward P/E vs 10yr avg 13.8x — stretched valuation.
+   - Volume on XOM: 0.57x normal (below average) — weak conviction behind last session move.
+   - Decision: WATCH. If XOM pulls back to $145-148 AND 52w high target clears to $190+, re-evaluate.
+
+### Risk Factors
+1. **Nasdaq down 1% pre-market** — tech/growth headwind from oil spike + yield jump; NVDA could see opening pressure.
+2. **Strait of Hormuz risk** — Trump rejection of Iran deal adds geopolitical uncertainty; could spike risk premium further if escalation continues.
+3. **Jobs report Friday** — biggest macro catalyst of the week; any miss could trigger vol spike.
+4. **PCE Wednesday** — Fed's preferred inflation gauge; hot print could reignite rate hike fears given 5.23% 10-year yield.
+5. **Consumer sentiment at 48.1** (near historic low) — consumer spending concerns for broader market.
+6. **NVDA near 52w high** ($227.66 vs high $236.54): only 3.9% to resistance; hard to add at current price.
+
+### Decision
+**HOLD — no new positions today.**
+- VIX 14.87: all rules active, no restrictions.
+- NVDA: hold, $150B buyback is bullish, trailing stop at $206.97 has adequate cushion (9.1%).
+- XOM/energy: compelling sector momentum but R:R fails 2:1 gate at current prices — no entry.
+- Big data week (PCE, Jobs): patience > activity; wait for Friday's print before any new commitment.
+- Portfolio 79.4% cash — plenty of dry powder when a clean setup appears.
