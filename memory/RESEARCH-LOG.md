@@ -990,3 +990,77 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-28 — Pre-market Research (Day ~84, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,315.05 |
+| Cash | $73,790.93 (79.1%) |
+| Buying Power | $349,831.26 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA 84 shares @ $219.65 avg, current $232.88, unrealized +$1,111 (+6.0%) |
+| Open Orders | 1 — NVDA trailing stop GTC, HWM $233.20, stop $209.88 (10% trail, placed Sep 18) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): +$618 (+0.67%) vs Sep 25 close $92,696.81.
+Phase P&L since launch (May 7, 2026): −$6,685 (−6.68%).
+SPY today: ~$767.57 (−0.49% vs Sep 25 close $771.35).
+SPY since launch (May 7 @ $731.53): +4.93%. We trail by 11.61 pts.
+
+### Market Context
+- **WTI / Brent:** WTI ~$96.44/bbl (+4%) — US-Iran tensions resurging; Trump rejected ceasefire/Hormuz proposal; Strait of Hormuz risk re-elevated. Oil supply disruption thesis back on table.
+- **S&P 500:** Futures opened +0.5% but reversed on oil/yield surge; Friday close 7,743.41. Constructive but watchful.
+- **VIX:** ~14.87 (−5.1%) — very low; well below 25 threshold; no strategy overrides triggered; all rules normal.
+- **10Y Treasury:** 5.23% (+7 bps) — elevated, persistent headwind for growth/tech names.
+- **Today's catalysts:** (1) Iran tension / WTI +4% — dominant story; (2) MSFT Copilot AI merger +3.7%; (3) Rising yields compressing multiples; (4) PCE inflation Thursday + Jobs Friday = volatility risk this week.
+- **Sector momentum YTD 2026:** Leading — Energy (XLE) +42–48% #1, Healthcare (XLV) ~+24%, Industrials (XLI) positive; Lagging — Consumer Discretionary (XLY) −5%, mixed: XLK (Tech), XLF, XLC.
+
+### NVDA Position Review (existing)
+- 84 shares @ $219.65 avg entry | Current $232.88 | Unrealized +$1,111 (+6.0%)
+- Trailing stop GTC: HWM $233.20, stop $209.88 (10% trail, placed Sep 18) — 10.0% cushion below current
+- Stop-tighten check: +15% trigger = $252.60 — current $232.88 < $252.60 → no tighten needed yet
+- Signals: trend=strong_uptrend | RSI 61.8 (bullish_momentum) | MA50 $216.59 | MA200 $199.70 | 52w range 94.9% (near ATH) | ATR $6.00 (2.58%)
+- **Next earnings: November 17, 2026 (Q3 FY27)** — ~50 days; pre-earnings options window opens Nov 7
+- Action: HOLD. Thesis intact (XLK sector, AI demand). Stop at $209.88 limits downside.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — Energy / Iran tensions catalyst [EVALUATED, SKIPPED]**
+   - Catalyst: WTI +4% on Iran-US tension, Straight of Hormuz re-escalation; Energy sector #1 YTD (+42–48%)
+   - Signals: trend=strong_uptrend | RSI 53.0 (bullish_momentum) | Last $162.94 | MA50 $159.74 | MA200 $148.21 | 52w range 79.6% | ATR $3.50 (2.15%)
+   - Entry: ~$162.94 (current)
+   - Stop: 10% trail → risk $16.29 per share
+   - Target: 52-week high $176.40 = $13.46 upside
+   - **R:R: $13.46 / $16.29 = 0.83:1 — FAILS 2:1 gate ❌**
+   - Gate: Catalyst ✓ | Sector = Energy ✓ (leading #1) | R:R ✗ (0.83:1 < 2:1 required)
+   - Action: **SKIP** — near 52-week high; too little upside vs stop risk.
+
+2. **CVX (Chevron) — Energy / Iran tensions catalyst [EVALUATED, SKIPPED]**
+   - Catalyst: Same oil/Iran thesis; Goldman median PT $216
+   - Signals: trend=strong_uptrend | RSI 51.1 (bullish_momentum) | Last $206.52 | MA50 $201.47 | MA200 $185.53 | 52w range 84.2% | ATR $4.08 (1.98%)
+   - Entry: ~$206.52
+   - Stop: 10% trail → risk $20.65
+   - Target: 52-week high $217.74 = $11.22 upside; even Goldman PT $216 = $9.48 upside
+   - **R:R: $11.22 / $20.65 = 0.54:1 — FAILS 2:1 gate ❌**
+   - Gate: Catalyst ✓ | Sector = Energy ✓ | R:R ✗ (0.54:1 < 2:1 required)
+   - Action: **SKIP** — near all-time high; minimal upside to any reasonable target.
+
+### Risk Factors
+- **XOM/CVX near 52-week highs**: Energy has run significantly (+42–48% YTD); chasing near-ATH values violates R:R gate; pullback to ≥2:1 entry levels needed
+- **10Y yield at 5.23%**: Persistent headwind for growth/tech; pressures NVDA multiple
+- **NVDA near ATH ($236.54 52w high)**: At 94.9% of range; momentum strong but crowded; stop at $209.88 (10% cushion)
+- **PCE Thursday + Jobs Friday**: Two major macro events this week; hold substantial dry powder
+- **Oil reversal risk**: Any Iran ceasefire headline → energy names flash-crash 5–10%
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 14.87: all rules active, no restrictions.
+- NVDA: hold, thesis intact, stop at $209.88 covering 10% downside.
+- XOM: fails R:R gate at current price (0.83:1 < 2:1). Needs pullback to ~$131 for 2:1 with $176 target — far from current $162.
+- CVX: fails R:R gate at current price (0.54:1 < 2:1). Needs pullback for meaningful 2:1.
+- Energy thesis is valid but entry prices are already elevated; patience > chasing.
+- PCE/Jobs macro week — keep ≥79% cash through Friday macro events.
