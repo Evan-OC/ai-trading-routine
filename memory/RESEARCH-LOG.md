@@ -990,3 +990,81 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-29 — Pre-Market Research (Day ~117, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,180.48 |
+| Cash | $73,790.93 (79.2%) |
+| Buying Power | $349,454.47 (4× margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA (84 shares) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday vs yesterday close $93,015.17): +$165.31 (+0.18%)
+Phase P&L since launch (May 7, $100k): −$6,819.52 (−6.82%)
+SPY yesterday close: $765.49 | SPY launch (May 7): $731.53 | SPY since launch: +4.64%
+We trail SPY by 11.46 pts since launch ⚠️
+
+### NVDA Position Review (existing)
+- 84 shares @ $219.65 avg entry | Current $230.83 | Unrealized +$938.95 (+5.09%)
+- Trailing stop GTC: HWM $233.21 → stop $209.889 (10% trail) = 9.1% cushion below current
+- At +15% profit = $252.60 → stop tighten to 7% NOT yet triggered
+- Trend: strong_uptrend | RSI 58.7 (bullish_momentum) | 52w range 89.4% (near 1-yr high)
+- ATR $6.00 (2.62%) | Prior session volume 4,498,379 (1.39× avg, above-normal)
+- Next earnings: November 17, 2026 (49 days — no pre-earnings options restriction yet)
+- ⚠️ SECTOR FLAG: XLK (Technology) is LAGGING YTD (−3.83%) — NVDA is profitable and stop manages risk; no new XLK entries per sector gate
+- Thesis intact: Nvidia revenue +106% YoY to $96.2B (Q2 FY27, July 2026); $150B buyback authorized; agentic AI demand accelerating
+
+### Market Context
+- **WTI / Brent:** WTI ~$93.16/bbl | Brent ~$105.31/bbl — elevated; Saudi Arabia resumed East-West pipeline; Iran strait geopolitics keeping floor; no Hormuz full resolution. Sources: [CNBC](https://www.cnbc.com/2026/09/28/oil-price-today-wti-brent-trump-iran.html), [TradingEconomics](https://tradingeconomics.com/commodity/brent-crude-oil)
+- **S&P 500 futures:** ES 7,746 (−0.01%, essentially flat) | Nasdaq-100 modestly green | Dow lower — range-bound open expected; 10yr yield 5.24% and oil weighing on cyclicals; mega-cap tech bid. Source: [Benzinga](https://www.benzinga.com/markets/equities/26/09/62042161/stock-market-today-dow-jones-sp-500-futures-slip-nasdaq-100-gains)
+- **VIX:** 14.87 — calm (below 15); no strategy overrides triggered; options sleeve technically permitted. Source: [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/)
+- **Today's catalysts:** (1) JOLTS Job Openings 10 AM ET; (2) Consumer Confidence (Conference Board) 10 AM ET; (3) Fed speakers (FOMC members on calendar post-hawkish commentary); (4) AI infrastructure capex ROI debate — report flagged unaccounted-for revenue in $4.2T AI buildout. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-28/stock-market-today-dow-s-p-live-updates), [investrade.com](https://investrade.com/morning-preview-september-29-2026/)
+- **This week's major events:** PCE Deflator (Fed's preferred inflation gauge) Wed Sep 30; Nonfarm Payrolls Fri Oct 2; Next FOMC Oct 28; Next CPI Oct 14
+- **Earnings before open:** No major marquee names confirmed BMO today
+- **Sector momentum YTD 2026:**
+  - Leading: Energy (XLE) +47.7%, Consumer Staples (XLP) +16.0%, Materials (XLB) +15.7%, Industrials (XLI) +11.9%
+  - Lagging: Financials (XLF) −5.7%, Consumer Discretionary (XLY) −5.0%, Technology (XLK) −3.83%, Communications (XLC) −0.9%
+  - Source: [chartrow.com](https://chartrow.com/sp500/sector-performance), [themathergroup.com](https://www.themathergroup.com/insights/second-quarter-2026-market-returns-s-p-500-sectors-asset-classes)
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — Energy / Leading sector WATCH**
+   - Catalyst: Energy sector #1 YTD (+47.7%); WTI $93 / Brent $105 with Iran geopolitical floor; XOM strong_uptrend; TSMC US expansion supporting chip/energy demand narrative
+   - Signals: trend=strong_uptrend | RSI 52.4 (bullish_momentum) | MA50 $159.73 | MA200 $148.21 | Price $162.56 | 52w range 79.0% | ATR $3.50 (2.15%) | 52w high $176.40
+   - Next earnings: October 23, 2026 (24 days — within hold horizon; no options per 5-day pre-earnings window after Oct 16)
+   - R:R at current price: entry $162.56, stop 10% = $146.30 (risk $16.26), target $176.40 (reward $13.84) = **0.85:1 — FAILS 2:1 gate**
+   - Entry zone for 2:1: would need ~$142–146 pullback (target $176.40; risk ~$14–15)
+   - Action: **WATCH** — correct sector, strong trend, but price is too high for rule-compliant R:R; alert at $143–146
+
+2. **CVX (Chevron) — Energy / Alternative to XOM WATCH**
+   - Catalyst: Same Iran/oil thesis; CVX strong_uptrend; 52w range 84.1% (near 1-yr high)
+   - Signals: trend=strong_uptrend | RSI 50.9 (bullish_momentum) | MA50 $201.47 | MA200 $185.53 | Price $206.38 | 52w range 84.1% | ATR $4.13 (2.00%) | 52w high $217.74
+   - R:R at current price: entry $206.38, stop 10% = $185.74 (risk $20.64), target $217.74 (reward $11.36) = **0.55:1 — FAILS 2:1 gate**
+   - Action: **WATCH** — needs significant pullback to below $185 for 2:1 to a higher analyst target; too extended
+
+3. **NVDA — Hold existing position**
+   - Existing 84 shares profitable; thesis intact; trailing stop at $209.889 manages risk; no tighten trigger yet (+15% = $252.60)
+   - XLK sector lagging is a headwind but stop protects against meaningful loss; no new XLK purchases per sector gate
+
+### Risk Factors
+- **XLK sector lagging (−3.83% YTD):** Our only position is in the lagging sector; strategy gate forbids new XLK entries; monitor for sector re-rating
+- **10Y Treasury at 5.24%:** Near 1-year highs (post-Warsh era); persistent headwind for tech/growth multiples; compresses NVDA valuation
+- **JOLTS + Consumer Confidence 10 AM ET:** Soft jobs data could risk-off and pressure equities; strong data reinforces higher-for-longer narrative — both scenarios are headwinds for tech
+- **PCE Wed / NFP Fri:** This is a heavy macro week; avoid initiating new positions until after PCE prints on Wednesday
+- **AI capex ROI questions:** Industry report flagging $4.2T buildout with unaccounted revenue; if narrative softens, could pressure NVDA and data-center names
+- **NVDA trailing stop exposure:** $209.889 stop is 9.1% below current price; broad market selloff could close within that range on a bad week
+
+### Decision
+**HOLD** — No new positions.
+- VIX 14.87: all rules active, no restrictions
+- Energy sector is leading but XOM and CVX R:R fail the 2:1 gate at current prices; need 12–15% pullbacks in both to re-qualify
+- XLK lagging — no new tech/semi entries per sector gate; NVDA stop manages the existing position
+- Heavy macro week (PCE Wed, NFP Fri): reserve dry powder; 79.2% cash is appropriate
+- Patience > activity — no edge today meets the full entry checklist
