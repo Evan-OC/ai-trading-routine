@@ -990,3 +990,58 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-29 — Pre-market Research (Day ~99, Monday)
+*NOTE: No scheduled pre-market run found. Inline research conducted at market-open session.*
+
+### Account
+- Equity: $93,151.25 | Cash: $73,790.93 (79.2%) | Buying Power: $349,372 (margin)
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg entry, current $230.55, unrealized +$915.60 (+4.96%)
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $209.889, HWM $233.21
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: ~$82–85 range; Saudi Arabia restored oil flows through key pipeline; slight easing vs prior session geopolitical spike
+- S&P 500: Mixed — ES futures +0.1% premarket; Nasdaq +0.27%, S&P +0.09%, DJIA −0.08%, RUT −0.69%. Nasdaq outperforming on easing oil and Treasury yields. Sources: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-sept-29-2026), [Bloomberg](https://www.bloomberg.com/news/articles/2026-09-28/stock-market-today-dow-s-p-live-updates)
+- VIX: ~14.87 (prior close Sep 28) — near 1-year low; well below 25 threshold; no strategy overrides. Source: [Cboe](https://www.cboe.com/insights/posts/week-of-9-28-2026-equities-unfazed-by-spike-in-rates-volatility)
+- Today's key events: Trump + Mike Johnson + tech CEOs AI regulation meeting Sep 29 — AI-friendly framework expected (not restrictive legislation). Geopolitical: Saudi pipeline restored, Iran negotiations ongoing.
+- Earnings before open: None large-cap market-moving
+- Economic calendar: None major today
+- Sector momentum (2026 YTD): XLK (Technology) +33% ▶ XLE (Energy) +21% ▶ XLI (Industrials) +20% | XLK now #1 (reversal from prior lag). Sources: [ETFdb](https://etfdb.com/sector-investing-content-hub/xlk-xle-xli-top-performing-sector-spdrs/)
+
+### NVDA Next Earnings
+- Q3 FY2027 earnings: **November 17, 2026** (confirmed from Nvidia IR at Aug 26 call). 49 days away.
+- No pre-earnings options restriction until ~Nov 10. Stock hold fine.
+
+### Current Position Review
+**NVDA — 84 shares @ $219.65 avg entry**
+- Current: $230.55 (+4.96%, +$915.60 unrealized)
+- Trailing stop GTC: $209.889 (HWM $233.21, 10% trail) — 9.0% cushion below current ✅
+- Signals: trend=strong_uptrend | RSI 60.2 (bullish_momentum) | MA50 $217.06 | MA200 $199.92 | 52w range 91.8% (near 1-yr high) | ATR $5.85 (2.54%)
+- CATALYST: $150B additional share buyback authorized by NVDA Board (Sep 28) — largest in company history; total remaining buyback authority $235B. Extremely bullish management confidence signal. Source: [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/latest)
+- CATALYST: Trump/tech CEO AI regulation meeting Sep 29 — AI infrastructure sector positive (safety framework, not restrictive legislation)
+- Stop tighten check: +15% from $219.65 = $252.60 → not reached yet at $230.55. Stop stays 10% trail.
+- Action: HOLD. Thesis very strong. Two fresh catalysts today.
+
+### Trade Ideas for New Positions
+1. **XLK names (AVGO, MSFT, AMD)** — sector now leading (+33% YTD). All likely in strong_uptrend. BUT no specific named catalyst found today for individual names outside NVDA. Confidence gate fails on catalyst requirement.
+2. **XLI Industrials** — still strong (+20% YTD). HON, CAT — WATCH. No specific catalyst today.
+3. **NVDA add** — BLOCKED. Cost basis $18,450 = 19.8% of equity — already AT 20% cap. No room to add.
+
+### Risk Factors
+- Treasury yields near 19-year high → headwind for tech/growth multiples
+- Iran negotiations uncertain → geopolitical wild card
+- NVDA at 91.8% of 52-week range → near resistance; new highs not guaranteed
+- No dedicated pre-market session ran — inline research may have missed relevant catalysts
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 14.87: all rules active, no restrictions.
+- NVDA: hold, thesis intact + major new catalyst ($150B buyback). Stop at $209.889 provides 9% cushion.
+- New positions: no specific named catalyst identified for any non-NVDA stock → confidence gate fails.
+- XLK now leading sector — revisit tomorrow's pre-market for AVGO, MSFT, AMD catalysts.
+- NVDA already at position cap (19.8%). No room to add.
+- Patience > activity.
