@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-30 — Pre-Market Research (Day ~101, Wednesday — Q3 Final Day)
+
+### Account
+- Equity: $92,913.53 | Cash: $73,790.93 (79.4%) | Buying Power: $348,707.00
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 20.6% of equity)
+  - Current price: $227.65 | Unrealized P&L: +$672 (+3.64%)
+  - NOTE: Position appears to have been re-established or adjusted between Sep 2 and Sep 18 (avg entry changed from $225.86 to $219.65, share count from 83 to 84); sep 3–18 trade sessions not committed to log
+- Open orders: 1 — NVDA trailing stop GTC, stop $209.889, HWM $233.21, 10% trail, expires Dec 17 2026
+- Daytrade count: 0
+- API status: LIVE ✅
+- Scoreboard:
+  - Intraday: +$36.96 (+0.04%) vs last_equity $92,876.57 (Sep 29 close)
+  - Since launch (May 7, $100,000): −$7,086.47 (−7.09%)
+  - SPY since launch: $731.53 (May 7) → $764.38 (Sep 29) = +4.49%
+  - vs S&P since launch: Us −7.09% vs SPY +4.49% → behind by 11.58 pts ⚠️
+
+### Market Context
+- **Oil**: WTI ~$89–92/bbl, Brent ~$93–94/bbl (early Sep 2026 pricing). Goldman Sachs Q4 Brent forecast recently cut to ~$64/bbl following OPEC+ output hike decision — bearish oil forward signal. Sources: [OilPriceAPI](https://www.oilpriceapi.com/insights/monthly/2026-09), [Seeking Alpha](https://seekingalpha.com/news/4477117-oil-slides-over-1-after-opec-output-hike-goldman-stacks-to-64-brent-forecast-for-q4)
+- **S&P 500 futures**: No confirmed premarket print for Sep 30. SPY technical structure: strong_uptrend — above MA50 $762.42 and MA200 $719.22; RSI 49.4 (neutral).
+- **VIX**: ~14.32 (Sep 3 last confirmed read). Market calm, no strategy overrides triggered (all rules active). Source: [Historical Option Data](https://historicaloptiondata.com/?p=86452)
+- **Today's key data release**: ⚡ **PCE inflation (August 2026) at 8:30am ET** — the Fed's preferred inflation gauge. Q2 GDP third estimate also releases today. Session-defining: hot print = rates stay higher → headwind for NVDA; soft print = rate-cut path open → tailwind. Source: [Guggenheim Economic Calendar](https://www.guggenheiminvestments.com/services/advisor-resources/us-economic-calendar)
+- **September Jobs Report**: NOT today — Oct 2, 2026.
+- **Earnings before open**: Lamb Weston Holdings (LW) — small-cap food producer, not in our watchlist. Source: [Digrin Earnings Calendar](https://www.digrin.com/stocks/earnings_calendar/2026-09-30)
+- **Sector momentum YTD 2026** (through Aug 4, most recent available): Energy +32.5% (leading, but XLE currently in pullback) → Tech +22.3% → Industrials +20.8%. Lagging: Communication Services −3.8%. Sources: [FT Portfolios](https://www.ftportfolios.com/Blogs/MarketBlog/2026/8/6/top-performing-sp-500-index-subsectors-ytd-thru-84), [Chartrow](https://chartrow.com/sp500/sector-performance)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg (cost $18,450.60, 20.6% of equity)**
+- Current: $227.65 | Unrealized P&L: +$672 (+3.64% from avg entry)
+- Trailing stop GTC: $209.889 (HWM $233.21, 10% trail) — 7.8% cushion below current price
+- Manual −7% cut trigger: $204.08 — stop fires first ✓
+- Signals: trend=strong_uptrend (above MA50 $216.99 and MA200 $199.90) | RSI 56.6 (bullish_momentum) | 52w range 87.1% (near 1-year high) | ATR $5.98 (2.63%) | Prior vol 2,508,154 vs avg 3,218,055 → 0.78× (below-normal)
+- **NVDA news today**: Nvidia closed above $4 trillion market cap milestone. Nvidia committed $5B investment in Intel for AI/data-center processor collaboration. NVDA+Google partnership on on-premise agentic AI services and cloud. Q2 FY27 (reported Aug 26): revenue $68.13B (+73.2% YoY) beat; Q3 FY27 guide $78B above consensus. Sources: [Nasdaq](https://www.nasdaq.com/articles/stock-market-today-nvidia-sets-new-standard-closes-above-4-trillion-mark), [Nasdaq](https://www.nasdaq.com/articles/stock-market-today-nvidia-rises-after-announcing-strategic-intel-collaboration)
+- **Next earnings**: ~Nov 18, 2026 (inferred, ~49 days out) — well outside 5-day pre-earnings blackout and 21-day flag zone. Source: [WallStreetHorizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar)
+- Action: HOLD. Thesis intact. PCE print today is a potential short-term volatility catalyst — stop in place.
+
+### Signals — NVDA
+- trend=strong_uptrend | rsi=56.6 (bullish_momentum) | 52w_range=87.1% | ATR=$5.98 (2.63%) | next_earnings=~Nov 18, 2026 | cost_basis=$18,450.60 (20.6% of equity) | prior_vol=2,508,154 (0.78× avg)
+
+### Signals — XOM (watchlist)
+- trend=strong_uptrend | rsi=50.1 (neutral) | 52w_range=77.3% (near high) | ATR=$3.47 (2.15%) | prior_vol=349,703 (0.85× avg)
+- R:R calc: entry ~$161.41, stop 10% = $145.27 (risk $16.14), target 2:1 = $193.69 — would be a new 52w high above $176.40; aggressive. OPEC+ output hike = bearish oil catalyst → XOM R:R ❌ today.
+
+### Signals — XLE, XLI (sector health)
+- XLE (Energy ETF): trend=pullback_in_uptrend — above 200d MA but below 50d MA. RSI 42.1. Range 36.6% (mid-low). Sector fading technically.
+- XLI (Industrials ETF): trend=weakening — below BOTH MAs. RSI 37.4. Sector gate fails for new positions.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)**: thesis intact, AI supercycle continues ($4T cap, $5B Intel deal, Google partnership). PCE print at 8:30am is near-term risk but doesn't change multi-month thesis. Stop at $209.889 handles the downside.
+2. **XOM — WATCH, no entry today**: strong_uptrend individual stock, energy YTD leader. BUT OPEC+ output hike → Goldman Q4 Brent $64 target = bearish crude forward curve. Removes the key bullish catalyst. R:R also fails (target would require new 52w high). Sector gate borderline (XLE pullback_in_uptrend). Skip today.
+3. **ETN (Eaton Corp) — WATCH**: strong_uptrend, RSI 55.4 (bullish), range 73.1%. AI data-center electrical infrastructure thesis still intact (power grid demand from GPU clusters). BUT XLI = weakening ETF → sector gate questionable. Watch for XLI stabilization before new entry.
+
+### Risk Factors
+1. **PCE print 8:30am ET** — hot inflation = rates higher longer → NVDA/growth selloff risk
+2. **NVDA below HWM** — currently $227.65 vs HWM $233.21 (2.4% below); consolidating
+3. **OPEC+ output hike** — bearish crude → energy sector headwind, removes XOM catalyst
+4. **XLI weakening** — Industrials sector fading technically; ETN and Industrials names not actionable
+5. **79.4% cash** — high idle cash is opportunity cost, but no clear high-conviction entry today
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~14.3: all rules active, no restrictions.
+- NVDA: hold, thesis intact, 7.8% stop cushion.
+- Wait for PCE print before any new capital commitment.
+- Neither XOM nor ETN meet the full conviction gate today (oil catalyst removed, XLI weakening).
+- Patience > activity: protect the existing runner, let the morning data set the tone.
