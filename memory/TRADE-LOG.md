@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 30 — EOD Snapshot (Day 100, Wednesday)
+**Portfolio:** $92,975 | **Cash:** $73,791 (79.4%) | **Day P&L:** +$98 (+0.11%) | **Phase P&L:** −$7,025 (−7.03%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 84 | $219.65 | $228.36 | +0.51% | +$732 (+3.97%) | $209.89 GTC trail (HWM $233.21) |
+
+**Notes:** Day 100 (Wed Sep 30, Week 21). No trades today. NVDA +0.51% to $228.36 on about-normal volume (0.92× avg; 2.96M vs 3.22M 30d avg). Day P&L +$98 (+0.11%); beat SPY −0.27% by 0.37 pts ✅. Since launch (May 7): Us −7.03% vs SPY +4.21% (SPY launch $731.53 → $762.34 today), behind by 11.24 pts ⚠️. NVDA technical structure: strong_uptrend — above MA50 $217.41 and MA200 $200.14; RSI 57.6 (bullish_momentum). Next earnings estimated ~Nov 18, 2026 (49 days). Trailing stop at $209.89 (HWM $233.21, 10% trail) = 8.1% cushion below current close $228.36. Unrealized P&L: +$732 (+3.97% from cost basis $18,451). Trades today: 0. Trades this week (Mon Sep 28 – Wed Sep 30): 0. Portfolio: 20.6% invested (NVDA 84 sh), 79.4% cash. NOTE: No EOD snapshots for Sep 3–29 due to missing session runs; Alpaca last_equity $92,876.57 confirmed Sep 29; position changed from 83 sh @ $225.86 to 84 sh @ $219.65 at some point during the gap — stop replaced Sep 18 (HWM $233.21).
