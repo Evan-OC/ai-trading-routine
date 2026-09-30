@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-09-30 — Pre-Market Research (Day 116, Wednesday)
+
+### Account
+- Equity: $93,145.37 | Cash: $73,790.93 (79.3%) | Buying Power: $349,356.15
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.8% of equity)
+- Open orders: 1 trailing stop GTC — NVDA 10% trail, HWM $233.21, stop $209.89
+- Daytrade count: 0 (from Alpaca balance_asof 2026-09-29)
+- API status: LIVE ✅
+
+### Market Context
+- S&P 500: ES futures +0.04–0.19%, modest positive open; Dow +0.32%, Nasdaq flat/slightly positive; Middle East optimism lifting sentiment
+- VIX: ~15–17 est. (no direct pull; below 25 threshold — all rules active)
+- SPY: $766.77 (+0.31% intraday vs yesterday close $764.38); since launch (May 7, $731.53): +4.82%
+- Sector momentum YTD 2026: Energy (XLE) +42% ▶ Industrials (XLI) +20% ▶ Materials (XLB) +14.8% | Tech (XLK) −2.4% (lagging)
+- Today's catalysts: End-of-quarter rebalancing (last trading day of Q3 2026); Middle East ceasefire optimism; no major economic data pre-open
+
+### Current Position Review
+
+**NVDA — 84 shares @ $219.65 avg entry**
+- Current price: $230.54; unrealized P&L: +$914.76 (+4.96%)
+- Trailing stop GTC: $209.89 (HWM $233.21, 10% trail) — 9.0% cushion below current
+- Stop tighten check: +4.96% gain, tighten at +15% → not triggered
+- Signals: strong_uptrend | RSI 59.4 (bullish_momentum) | 52w range 91.2% | ATR $5.85 (2.54%)
+- News: Nvidia acquired Hugging Face AI platform for ~$12.93B in Sep 2026; Jensen Huang at Goldman Sachs conf Sep 10; Morgan Stanley OW with $300 PT
+- Next earnings: ~Nov 18–25, 2026 (est., 49–56 days) — stock hold fine; no pre-earnings options until ~Nov 11
+- Action: HOLD — thesis intact, stop intact
+
+### Trade Ideas (Leading Sectors)
+
+1. **ETN (Eaton Corp) — Industrials — EVALUATED, SKIPPED**
+   - Signals: strong_uptrend | RSI 54.3 (bullish_momentum) | 52w range 71.8% | ATR $12.75
+   - Entry: $431.07 | Stop (10% trail): $387.96 | Risk: $43.11
+   - Target: $514 (street-high PT) → Reward: $82.93 → R:R: 1.93:1 ❌ (fails 2:1 gate)
+   - Street mean PT $409 is BELOW current price — most analysts already at fair value
+   - Next earnings: ~Nov 3, 2026
+   - Gate failure: R:R < 2:1
+
+2. **XOM (ExxonMobil) — Energy — EVALUATED, SKIPPED**
+   - Signals: strong_uptrend | RSI 53.5 (bullish_momentum) | 52w range 80.0% | ATR $3.35
+   - Entry: $163.23 | Stop (10% trail): $146.91 | Risk: $16.32
+   - Target: $176.40 (52w high) → Reward: $13.17 → R:R: 0.81:1 ❌ (fails 2:1 gate)
+   - Next earnings: Oct 30, 2026 (30 days)
+   - Gate failure: R:R < 2:1 (stock near 52w high with limited upside to analyst PTs)
+
+3. **FCX (Freeport-McMoRan) — Materials — EVALUATED, SKIPPED**
+   - Signals: strong_uptrend | RSI 48.6 (neutral) | 52w range 79.1% | ATR $2.46
+   - Entry: $71.23 | Stop (10% trail): $64.11 | Risk: $7.12
+   - Target: $80.23 (52w high) → Reward: $8.99 → R:R: 1.26:1 ❌ (fails 2:1 gate)
+   - Gate failure: R:R < 2:1; RSI neutral (no momentum conviction)
+
+### Risk Factors
+- Leading sector names (Energy, Industrials, Materials) are 71–80%+ of 52w range — limited headroom to 2:1 R:R
+- End-of-quarter rebalancing may create short-term chop
+- NVDA at 91.2% of 52w range; HWM $233.21; gap to 52w high $236.54 = 2.6% room
+- Portfolio significantly behind SPY since launch (Us −6.85% vs SPY +4.82%, gap = 11.67 pts)
+- No VIX reading via Alpaca today (not available via script); estimated below 25
+
+### Decision
+**HOLD — no new trades today.**
+- No candidate passes the 2:1 R:R gate; leading sector names already near 52w highs
+- NVDA: hold, thesis intact, trailing stop intact
+- Patience > activity: do not force trades that don't meet the full entry checklist
