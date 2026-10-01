@@ -990,3 +990,99 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-01 — Pre-Market Research (Day ~102, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $93,125.26 |
+| Cash | $73,790.93 (79.2%) |
+| Buying Power | $349,299.85 (4× paper margin) |
+| Open Positions | 1 — NVDA (84 shares) |
+| Open Orders | 1 — NVDA trailing stop GTC |
+| Daytrade Count | 0 |
+
+**Intraday P&L:** +$150.41 (+0.16%) vs Sep 30 close $92,974.85
+**Phase P&L since launch (May 7):** −$6,874.74 (−6.87%)
+**SPY since launch (May 7 $731.53 → Sep 30 $762.34):** +4.21%
+**We trail SPY by 11.08 pts since launch.**
+
+**Open position:**
+- **NVDA:** 84 shares @ $219.65 avg | Current $230.17 | Unrealized +$883.73 (+4.79%)
+  Trailing stop GTC: HWM $233.21 → stop $209.889 (10% trail, expires Dec 17)
+  Stop cushion: 8.8% below current price ✓
+
+### Market Context
+- **WTI / Brent:** WTI ~$96−97/bbl; Brent ~$101/bbl — oil elevated on sustained OPEC+ discipline and lingering Middle East supply uncertainty; Hormuz normalized from peak crisis but geopolitical risk premium persists ([SunSirs](https://www.sunsirs.com/commodity-news/petail-35759.html), [Investing.com](https://www.investing.com/news/stock-market-news/sp-500-sector-performance-energy-leads-with-42-ytd-gain-in-2026-93CH-4883146))
+- **S&P 500:** SPY closed $762.34 yesterday (Sep 30), −0.27% from Sep 29 ($764.38). No premarket data yet. ISM Manufacturing at 10 AM ET is first mover today.
+- **VIX:** ~16−18 (estimated; Jul 10 reading was 15.24; stable conditions since); well below 25 threshold — no VIX-triggered restrictions active
+- **PCE (Aug 2026, released Sep 30):** ~3.7% YoY (in line with expectations) — inflation sticky but not worsening; neutral Fed read ([FedRateCalc](https://fedratecalc.com/pce-inflation-release-date/))
+- **Today's catalysts:**
+  1. **ISM Manufacturing PMI, 10 AM ET** — September reading: 54.6 vs est 55.2 (slowing but 8th straight month above 50 = expansionary). New orders 53.7 (fell sharply), Prices Paid 71.1 (still hot). Market read: "growth slowing, inflation sticky" → mild pressure on rate-cut expectations ([DataTrack/TrendForce](https://datatrack.trendforce.com/blog/content/63564/us-q3-ism-manufacturing-pmi-drops-to-546-below-expectations-new-orders-slow-down-and-cost-pressures-emerge))
+  2. **Accenture (ACN) BMO** — EPS est $3.19; AI consulting/digital transformation accelerating; XLK now LEADING sector at +35% YTD; if beats, sets up a potential entry ([Digrin](https://www.digrin.com/stocks/earnings_calendar/2026-10-01))
+  3. **Nike (NKE) after close** — consumer demand read; FY27 Q1 EPS est $7.77; secondary market event
+  4. **Jobs data TOMORROW Oct 2 (8:30 AM ET)** — September Employment Situation; biggest macro event of the week; biggest source of risk for any new positions entered today ([FedRateCalc](https://fedratecalc.com/us-economic-calendar/october-2026/))
+  5. **NVDA news — Hugging Face acquisition (~$12.93B, Sep 2026)** — Nvidia acquired AI platform Hugging Face; cements AI ecosystem moat. Jensen Huang expected to testify before Congress re: China chip export controls (headline risk). SpaceX $920M/month compute deal with Google using 110,000 NVDA GPUs through 2029 confirms hyperscaler GPU demand. ([Barchart](https://www.barchart.com/story/news/36751671/the-case-for-nvidia-stock-hitting-275-in-2026), [Yahoo Finance](https://finance.yahoo.com/news/case-nvidia-stock-hitting-275-215749485.html))
+- **Sector momentum YTD 2026 (KEY UPDATE — major rotation since Aug 18):**
+  - **Leading:** Energy (XLE) +42%, Technology (XLK) +35%, Industrials (XLI) +13%, Consumer Staples (XLP) +10%
+  - **Lagging:** Financials, Consumer Discretionary, Healthcare, Communications
+  - **CRITICAL CHANGE:** XLK +35% YTD is now a confirmed LEADING sector — tech/AI sector gate now MET for both stock sleeve and (when other gates clear) options sleeve ([Investing.com](https://www.investing.com/news/stock-market-news/sp-500-sector-performance-energy-leads-with-42-ytd-gain-in-2026-93CH-4883146), [AlaricSecurities](https://alaricsecurities.com/blog/sp500-sector-performance-2026/))
+
+### NVDA Signal Card (held position)
+- **Trend:** 📈 Strong uptrend — above MA50 $217.41 and MA200 $200.14
+- **RSI:** 57.6 — healthy upward momentum (50–70)
+- **52-week range:** ▓▓▓▓▓▓▓▓▓▓░ 88.6% — near the 1-year high
+- **Typical daily move:** ±$5.92 (2.59%) — normal session swing
+- **Next earnings:** ~Nov 18, 2026 (48 days, inferred) — no pre-earnings options blackout concern for 43+ days
+- **Position size:** $19,334 = 20.7% of portfolio (AT the 20% sleeve cap — cannot add more NVDA)
+- **Volume (prior session):** Prior ████████████ 2.96M / Avg ████████████ 3.18M → **0.93× normal** — about-normal volume
+
+### CVX Signal Card (watchlist)
+- **Trend:** 📈 Strong uptrend — above MA50 $202.04 and MA200 $186.07
+- **RSI:** 47.7 — neutral, slight downward bias (30–50)
+- **52-week range:** ▓▓▓▓▓▓▓▓▓░░ 81.3% — near the 1-year high
+- **Typical daily move:** ±$3.98 (1.95%)
+- **Next earnings:** not checked — TBD
+- **Position size:** N/A (not held)
+- **Volume (prior session):** Prior ██████ 142K / Avg ████████████ 291K → **0.49× normal** — very light volume ⚠️
+
+### Trade Ideas
+
+1. **NVDA — HOLD existing position**
+   - Catalyst: Hugging Face acquisition ($12.93B) confirms AI ecosystem expansion; SpaceX/Google GPU demand ($920M/month, 110k GPUs); Blackwell ramp intact
+   - Gate: Sector = XLK ✓ (leading +35% YTD) | Trend = strong_uptrend ✓ | RSI bullish_momentum ✓ | Stop in place ✓ | Position at cap — cannot add
+   - Risk: Congressional testimony re: China chips = headline risk (not fundamental threat)
+   - Action: **HOLD** — thesis intact, stop at $209.89, no action required
+
+2. **CVX (Chevron) — WATCH, no entry today**
+   - Catalyst: Energy sector #1 YTD +42%; oil ~$96−101/bbl elevated; OPEC+ discipline sustained
+   - R:R check at $204.41: Reward ($215 target − $204.41) = $10.59. Risk (10% stop × $204.41) = $20.44. R:R = 0.52:1 ❌ — FAILS 2:1 requirement
+   - Volume: 0.49× normal — very light, no institutional conviction
+   - Entry zone: $183−187 only (achieves 2:1 R:R vs $215 analyst target)
+   - Action: **WATCH** — price discipline non-negotiable; do not chase; alert at $187
+
+3. **ACN (Accenture) — Conditional watch post-BMO**
+   - Catalyst: IT consulting + AI transformation services revenue accelerating; XLK LEADING sector ✓; BMO earnings today with EPS est $3.19
+   - Gate status: Sector = XLK ✓ | Catalyst = AI transformation + earnings beat ✓ (IF beats) | R:R = TBD at open | Need signals pull and tape confirmation at open
+   - Risk: This IS the earnings event — IV will be elevated today; options not available for today
+   - Action: **CONDITIONAL WATCH** — if ACN beats EPS >5% surprise and tape holds above open, pull signals at 9:30 AM and assess as a stock sleeve entry; do NOT pre-announce
+
+### Risk Factors
+1. **Jobs data tomorrow (Oct 2)** — September NFP; biggest macro event of the week; any new positions today hold through this binary risk
+2. **ISM at 10 AM** — 54.6 (slowing) + Prices Paid 71.1 (sticky inflation) = "stagflation-lite" read; potential negative equity reaction at open
+3. **NVDA congressional testimony** — Jensen Huang may testify re: China chip export controls; new restriction language = near-term NVDA selloff; headline risk not fundamental
+4. **NVDA at position cap** — 84 shares × $230 = $19,320 = 20.7% of portfolio; cannot add NVDA without first reducing
+5. **CVX R:R fails** — current $204.41 price makes entry a negative-expected-value trade per strategy rules; forcing it here violates the R:R gate
+6. **Sector data update needed** — XLK was -3.8% YTD through Aug 18; now showing +35% YTD. This represents a significant recovery. Sector gate update: XLK is now LEADING.
+
+### Decision
+**HOLD** — No new positions today.
+- Jobs data tomorrow (Oct 2 NFP) — patience > activity; don't add risk ahead of binary macro event
+- NVDA healthy at $230, stop at $209.89, thesis intact (Hugging Face + GPU demand)
+- CVX R:R fails at $204.41; entry zone $183−187 only
+- ACN: watch the BMO print; assess at open for conditional entry; no pre-position
+- ISM at 10 AM may create entry opportunity or risk-off signal — monitor at market-open session
+- **Next decision points:** (1) ACN tape at 9:30 AM; (2) ISM read at 10 AM; (3) Market-open routine; (4) Tomorrow pre-market post-NFP
