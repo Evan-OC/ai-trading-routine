@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-01 — Pre-market Research (Day ~100, Thursday)
+
+### Account
+- Equity: $93,079.01 | Cash: $73,790.93 (79.3%) | Buying Power: ~$349,170
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg entry ($18,450.60 cost, 19.8% of equity)
+  - NOTE: Position grew from 83→84 shares between Sep 2 and today (undocumented session gap); avg entry reflects current Alpaca record.
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $209.889, HWM $233.21
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- VIX: ~17 (VIXY proxy $16.99) — calm, well below 25 threshold; all strategy rules active, no restrictions
+- S&P 500 / SPY: $764.69 intraday (+0.31% vs yesterday close $762.34); since-launch (May 7, $731.53): +4.53%
+- Sector momentum (live signals, Oct 1):
+  - Leading: XLK Technology — strong_uptrend, RSI 64.4 (bullish_momentum) ✅ ONLY leading sector
+  - Pullback_in_uptrend: XLE Energy (RSI 41.6, neutral), XLV Healthcare (RSI 47.5, neutral)
+  - Weakening: XLI Industrials (RSI 34.4), XLP Staples (RSI 32.3), XLB Materials (RSI 28.3, oversold)
+  - MAJOR SHIFT from prior research: XLI/XLP/XLB all reversed from prior leadership. XLK now the sole confirmed leader.
+- Key catalysts: Mega-cap earnings season begins ~Oct 22 (AMZN), Oct 27 (MSFT), Oct 28 (META, GOOGL)
+- Economic calendar: No major data today (first day of Q4)
+
+### NVDA Position Review (existing)
+- 84 shares @ $219.65 avg entry; current $229.67
+- Unrealized P&L: +$839.58 (+4.55%)
+- Trailing stop GTC: $209.889 (HWM $233.21, 10% trail) — 8.6% cushion below current; intact
+- Stop tighten check: +15% trigger at $219.65 × 1.15 = $252.60 — not reached (only +4.55%)
+- Signals: strong_uptrend | RSI 59.0 (bullish_momentum) | 52w range 90.5% (near 1-yr high) | ATR $5.65 (2.46%)
+- Volume: prior session 2.96M vs 30d avg 3.18M = 0.93× (about-normal volume)
+- Next earnings: ~Nov 18, 2026 (Q3 FY2027, ~48 days) — stock hold fine; no options after ~Nov 11
+- Thesis intact: Blackwell platform ramp, China H200 access restored, AI data-center demand surging
+- Action: HOLD. Do not adjust stop.
+
+### Trade Ideas Evaluated
+
+1. **MSFT (Microsoft) — SKIP**
+   - Catalyst: Q1 FY27 earnings Oct 27 (26 days), Azure AI growth thesis ✅
+   - Sector: XLK strong_uptrend ✅ | Trend: strong_uptrend ✅ | RSI 63.5 (bullish_momentum) ✅
+   - R:R FAILS: Entry $520.22, 52-week high $553.63 (only 6.4% upside) vs 10% stop (risk $52). R:R = 0.64:1 — fails 2:1 gate hard.
+   - MSFT is at 83.7% of 52-week range — near highs, little room to run with adequate R:R.
+   - Decision: SKIP. Entry checklist fails on R:R gate.
+
+2. **GOOGL (Alphabet) — SKIP (marginal R:R)**
+   - Catalyst: Q3 2026 earnings Oct 28 (27 days), Google Cloud acceleration, AI Search monetization ✅
+   - Sector: XLK strong_uptrend ✅ | Trend: strong_uptrend ✅ | RSI 51.4 (bullish_momentum) ✅
+   - R:R: Entry $345.52, 52-week high $408.57 = reward $63.05; risk 10% = $34.55. R:R = 1.83:1 — fails 2:1 gate.
+   - Would need target >$414.56 (>52-week high) to pass 2:1. Possible on earnings beat, but not a clean setup.
+   - Decision: SKIP. Entry checklist fails on R:R gate. Revisit if GOOGL pulls back to ~$315 (R:R clears 2:1 vs $408 target).
+
+### Risk Factors
+- XLI/XLP/XLB sharp deterioration: Broad sector rotation out of prior leaders; macro weakness signal?
+- NVDA near 52-week high (90.5% range): Less room above; trailing stop provides 8.6% cushion below
+- Mega-cap earnings cluster (Oct 22–28): 4 of the biggest market caps report; sector volatility expected
+- No high-conviction entry meets full checklist today
+
+### Decision
+**HOLD (no new positions)**
+- VIX ~17: all rules active
+- NVDA: hold, thesis intact, stop intact at $209.889
+- MSFT: skip — R:R 0.64:1 (fails gate)
+- GOOGL: skip — R:R 1.83:1 (fails 2:1 gate)
+- Market-open workflow: no trades fired
+- Patience > activity. Next review opportunity: if GOOGL pulls back to ~$315 or a new earnings-season catalyst emerges with better entry geometry.
