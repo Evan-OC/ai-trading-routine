@@ -990,3 +990,56 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-02 — Pre-Market Research (Day 109, Friday)
+
+### Account
+- Equity: $93,507.41 | Cash: $73,790.93 (78.9%) | Buying Power: $350,369.86
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.7% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $209.889 (HWM $233.21, 10% trail; price now $234.89 → stop will tick to ~$211.40 at open)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Intraday equity vs yesterday close: +$324.24 (+0.35%)
+
+### Market Context
+- WTI / Brent: Brent Nov contract ~$101.09/bbl (−0.12%); WTI ~$97-98 estimated. Elevated. No specific geopolitical catalyst today, but oil remains bid on OPEC+ discipline and prior Iran/Middle East risk premium. Sources: [Perspectify](https://www.perspectify.com/article/941129136/brent-crude-falls-wti-rises), [Kalshi](https://kalshi.com/markets/kxbrentw/brent-oil/kxbrentw-26oct0217)
+- S&P 500 futures / SPY pre-market: SPY $766.41 pre-market (+0.30% vs yesterday close $764.10). Gentle positive open expected. Source: [Investing.com](https://www.investing.com/etfs/spdr-s-p-500)
+- VIX: ~16.34 (normal range 15–20; no strategy overrides). Source: [CNBC](https://www.cnbc.com/quotes/.VIX)
+- **KEY EVENT TODAY: September Non-Farm Payrolls at 8:30am ET.** Forecast: ~84-90k jobs added (down from 162k in August); unemployment 4.1%. Fed raised rates to 3.75%–4.00% two weeks ago. A HOT print (>100k) = further hike fears, headwind for tech/NVDA; COOL print (<70k) = rate-cut hope, tailwind for tech. This print is session-defining — wait before any new entry. Sources: [EBC](https://www.ebc.com/forex/non-farm-payrolls-nfp-employment-for-september-2026-previous-162k-forecast-84k), [TradingKey](https://www.tradingkey.com/analysis/economic/jobs/262195377-us-september-nfp-preview-job-growth-slow-us-stocks-dollar-gold-tradingkey)
+- Earnings before open: None significant.
+- Economic calendar: Sep NFP 8:30am ET; Eurozone Flash CPI also today; ISM Services PMI Monday Oct 5.
+- Sector momentum YTD (mid-Aug 2026 data, best available): Energy +39.4% | Tech +32.1% | Industrials +20.6% | S&P 500 +4.77% (SPY). Source: [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/8/6/top-performing-sp-500-index-subsectors-ytd-thru-84), [Barchart](https://www.barchart.com/story/news/3075316/chart-of-the-day-the-h1-scorecard-and-what-comes-next)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg (current $234.89)**
+- Unrealized P&L: +$1,280.16 (+6.94%)
+- Trailing stop GTC: $209.889 (HWM $233.21, 10% trail) → auto-updates to ~$211.40 once NVDA sets new intraday high above $233.21
+- Cushion to stop: ($234.89 − $209.89) / $234.89 = 10.6% — healthy
+- Manual −7% cut trigger: $204.27 — well below current; not in play
+- Signals: trend=strong_uptrend | RSI 60.3 (bullish_momentum) | 52w range 92.4% (near 1yr high) | ATR $5.79 (2.51%)
+- Volume yesterday: 2.32M vs 30d avg 3.16M (0.73× — below-normal; no unusual move)
+- Next earnings: ~Nov 18, 2026 (47 days, inferred; not yet confirmed) — no pre-earnings options window restriction until ~Nov 8
+- News: SpaceX signed $920M/month compute-leasing agreement with Google for ~110,000 Nvidia GPUs through mid-2029 — direct confirmation of sustained AI infrastructure demand. Nvidia CEO facing congressional grilling on AI chip exports to China; near-term headline risk. Analyst bear case: $125 target (technical cycle concern); Wall Street consensus remains bullish. Sources: [Barchart](https://www.barchart.com/story/news/36751671/the-case-for-nvidia-stock-hitting-275-in-2026), [Webull](https://www.webull.com/news/14072786743804928)
+- Action: HOLD. Thesis intact. NFP print today could create volatility; stop protects downside.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)**: See position review above. Let winner run; stop auto-updates. No adjustment needed.
+2. **ETN (Eaton Corporation) — WATCH, no entry today**: AI data center power infrastructure play (+41.8% YTD). Price $437.52, strong_uptrend, RSI 57 (bullish). R:R fails gate: entry $437.52, 10% stop → $393.77 (risk $43.75/sh), need target $525+ for 2:1 but 52w high is $477.79 — would require breakout beyond prior high. Next earnings Nov 3 (32 days). Watch for pullback to $405-415 to improve R:R. Catalyst: AI/data-center electrical grid capex buildout. [Next earnings](https://nextearningsdate.com/eaton-corp.html)
+3. **XOM (ExxonMobil) — WATCH, no entry today**: Energy sector leading (+39.4% YTD), Brent $101. Price $163.88, strong_uptrend, RSI 54.8. R:R fails: entry $163.88, 10% stop → $147.49, need $196+ for 2:1 (above 52w high $176.40). Earnings ~Oct 30 (28 days) — approaching pre-earnings options window (~Oct 10). Stock hold fine but R:R unconfirmed. Next earnings: [Oct 30 est.](https://www.marketbeat.com/stocks/NYSE/XOM/earnings)
+
+### Risk Factors
+1. **NFP at 8:30am ET is session-defining.** A surprise hot print (>100k) = rate hike fears → Nasdaq sell-off → NVDA stop pressure. A cool miss (<70k) = relief rally but may signal economic weakness — watch energy names.
+2. **NVDA China chips congressional risk.** CEO testimony / export control escalation could create headline sell-off in NVDA regardless of fundamentals.
+3. **NVDA trailing stop HWM gap.** Current price $234.89 vs HWM $233.21 means stop hasn't been updated yet. Once market opens and NVDA prints above $233.21, stop auto-ticks up — but in a gap-down open below HWM, old stop $209.89 still applies.
+4. **78.9% cash.** Significant underinvestment means we are lagging SPY by 11.26 pts since launch. Pressure to deploy but R:R gate must be met — patience > activity.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 16.34: all rules active, no restrictions.
+- NFP print at 8:30am is the gating catalyst: wait for print, then reassess.
+- NVDA: hold, thesis confirmed by SpaceX/Google AI infrastructure demand, 10.6% stop cushion.
+- ETN, XOM: R:R fails gate at current prices; watch post-NFP for better entry levels.
+- Next earnings dates recorded: NVDA ~Nov 18, ETN Nov 3, XOM ~Oct 30.
