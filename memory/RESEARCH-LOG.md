@@ -990,3 +990,67 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-02 — Pre-market Research (inline, no prior entry)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $93,579.65 |
+| Cash | $73,790.93 (78.8%) |
+| Buying Power | $350,572.14 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA 84 shares @ $219.65 avg |
+| Open Orders | 1 — NVDA trailing stop GTC $212.805 (HWM $236.45, 10% trail) |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$89–95/bbl; Brent ~$95–101/bbl — elevated; Strait of Hormuz risk premium persisting; OPEC+ discipline; Energy sector YTD +39% (leading)
+- **S&P 500:** ~+0.34% intraday; SPY $770.70 vs prior close $764.10 (+0.86%); Dow, Nasdaq higher
+- **VIX:** ~15.58–16.39 (−4.94%) — well below 25 threshold; no restrictions; calm despite bond-market stress
+- **NFP (Sep, released 8:30 AM ET today):** +29,000 vs +84,000 expected — large miss; unemployment 4.2% (up from 4.1%). Effect: Treasury yields falling, Oct FOMC rate hike odds sharply reduced. Soft labor but lower rate risk = mixed-to-constructive equity backdrop
+- **Today's earnings:** None before or after close. Q3 earnings season begins next week (PEP Oct 8, JPM Oct 13+)
+- **Economic calendar:** Only NFP today (already released); next major = CPI in ~2 weeks
+- **Fed:** Funds rate 3.75–4.00% (raised Sep 2026 — first hike since 2023); next FOMC Oct 27–28; weak NFP sharply reduces Oct hike probability → equity tailwind
+- **Sector momentum YTD:** Leading — Energy (XLE +39%), Technology (XLK +32%), Industrials (XLI +21%); Lagging — Consumer Staples, Real Estate, Communications, Consumer Discretionary
+
+### Current Position Review
+**NVDA — 84 shares @ $219.65 avg entry**
+- Current: $235.30 (+7.13% unrealized; +$1,314.60)
+- Trailing stop GTC: $212.805 (HWM $236.45, 10% trail) — created 2026-09-18
+- Stop tighten check: +15% threshold = $219.65 × 1.15 = $252.60 — NOT reached; no tighten needed
+- Signals: trend=strong_uptrend | RSI 64.2 (bullish_momentum) | MA50 $218.33 | MA200 $200.71 | 52w range 98.7% (near 52-week high $236.54) | ATR $5.76 (2.45%)
+- Next earnings: ~Nov 18, 2026 (inferred; 47 days — outside 5-day pre-earnings options window)
+- Action: HOLD. Thesis intact. Near 52-week high. Stop healthy at $212.805.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — Energy / YTD leader [WATCH — R:R FAILS]**
+   - Signals: trend=strong_uptrend | RSI 52.6 (bullish_momentum) | current $162.92 | MA50 $160.53 | MA200 $149.09 | 52w high $176.40 | ATR $3.34 (2.05%)
+   - R:R: target $176.40 (upside $13.48) vs 10% stop risk ($16.29) = **0.83:1 — FAILS 2:1 gate**
+   - Action: PASS — R:R does not qualify at current prices; need pullback to ~$148–152 for 2:1 with $176 target
+
+2. **CVX (Chevron) — Energy / YTD leader [WATCH — R:R FAILS]**
+   - Signals: trend=strong_uptrend | RSI 49.5 (neutral) | current $205.47 | MA50 $202.54 | MA200 $186.63 | 52w high $217.74 | ATR $3.87 (1.89%)
+   - R:R: target $217.74 (upside $12.27) vs 10% stop risk ($20.55) = **0.60:1 — FAILS 2:1 gate by wide margin**
+   - Action: PASS — Energy has run +39% YTD; both major names are overbought relative to R:R; sector thesis intact but entry discipline non-negotiable
+
+3. **NVDA — POSITION FULL**
+   - Already at 20% position cap; cannot add. Hold only.
+
+### Risk Factors
+- **NFP large miss (+29k vs +84k)**: soft labor market; if prolonged, earnings growth at risk; bond/credit markets may price recession scenario; monitor
+- **Energy entry levels stretched**: XOM and CVX both fail 2:1 R:R at current prices; don't chase after +39% YTD run; wait for 10–15% pullback
+- **NVDA near 52-week high ($236.54)**: momentum strong but overbought territory; trailing stop at $212.805 (9.6% cushion); watch for sell-the-news risk heading into Nov earnings
+- **Fed Oct meeting uncertainty**: soft NFP = hold likely, but PCE 3.7% still above target; any surprise hike = broad risk-off
+- **Portfolio drawdown**: −6.42% since launch vs SPY +5.35%; behind by 11.77 pts; patience needed, not desperation trades
+
+### Decision
+**HOLD** — No new positions.
+- VIX ~15.6: all rules normal; options technically permitted but no qualifying setup
+- NVDA: hold, thesis intact, strong_uptrend, stop healthy; let it run toward Nov earnings
+- XOM/CVX: both fail 2:1 R:R gate — energy has run too far; discipline requires waiting for pullback to entry zone
+- NFP miss + no earnings catalyst = not a day to force new entries; conviction gate rules
+- Options: No viable gate-clearing setup; no named catalyst + IV rank not verified for any name
