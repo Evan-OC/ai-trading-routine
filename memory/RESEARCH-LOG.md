@@ -990,3 +990,50 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-05 — Pre-market Research (Day ~109, Monday)
+
+### Account
+- Equity: $93,646.85 | Cash: $73,790.93 (78.8%) | Buying Power: $350,760.30
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg entry, current $236.38, unrealized +$1,405 (+7.62%)
+- Open orders: 1 — NVDA 10% trailing stop GTC, stop $214.08, HWM $237.87
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: Not confirmed live; prior Oct 2 context shows oil stabilized; no major escalation signal
+- S&P 500: ~7,750 area (SPY $770.91 today vs $769.65 prior close); sixth consecutive monthly gain; market at ATH range
+- VIX: ~15–18 — well below 25 threshold; no VIX-triggered restrictions; all strategy rules active normally
+- Today's catalysts: (1) ISM Services PMI Sept (10 AM ET) — primary event risk today; (2) FOMC minutes Oct 7 (mid-week risk)
+- Earnings before open: No major macro-relevant names identified
+- Economic calendar: ISM Services 10 AM ET dominant today; FOMC minutes Oct 7
+- Sector momentum YTD 2026: Leading — Energy (XLE +39.4%), Technology (XLK +32.1%), Industrials (XLI +20.6%); XLK has transitioned to leading tier since Aug/Sep
+- NVDA next earnings: November 18, 2026 (Q3 FY27) — ~44 days out; outside 21-day time-stop window, pre-earnings options blackout starts ~Nov 11
+
+### NVDA Position Review (existing)
+- 84 shares @ $219.65 avg entry (cost basis $18,450.60 = 19.7% of equity)
+- Current: $236.38 (+$1,405 / +7.62% unrealized)
+- Trailing stop GTC: $214.08 (HWM $237.87, 10% trail) — 9.5% cushion below current; no tighten needed (threshold is +15% = $252.60)
+- Signals: trend=strong_uptrend | RSI 65.6 (bullish_momentum) | 52w range 99.1% (near 52w high $237.84) | ATR $5.71 (2.41%)
+- Today's catalysts: OpenAI strategic partnership/investment deal announced; SpaceX signed $920M/month GPU compute lease with Google (110,000 NVDA GPUs through mid-2029) — AI demand narrative strengthening
+- Thesis: Blackwell GPU platform + agentic AI demand acceleration; confirmed thesis; no change
+- Action: HOLD. Do not add (position already at 19.7% cost / 21.2% market value — at 20% cap). Do not adjust stop. Let trail manage exit.
+
+### Trade Ideas
+1. **New positions** — No specific high-conviction catalyst identified for any new name today. ISM Services PMI at 10 AM creates event risk; market at ATH argues for patience. Leading sectors (Energy, Tech, Industrials) remain valid hunting grounds but no new entry clears the confidence gate this session (no named catalyst + dated event for new names).
+
+### Risk Factors
+- **ISM Services PMI at 10 AM ET (Oct 5):** Weak print = growth concerns → broad equity risk-off; hot print = rates-higher-longer → same
+- **NVDA near 52-week high ($237.84):** Resistance zone; any fade from ATH could test trailing stop cushion
+- **FOMC minutes Oct 7:** Mid-week volatility risk; avoid new positions before that
+- **ATH market tape:** Low margin for error; breadth narrowing at highs historically precedes pullbacks
+
+### Decision
+**HOLD** — No new positions today.
+- VIX ~15–18: all rules active (no restrictions)
+- NVDA: hold, thesis intact, stop at $214.08 (9.5% cushion)
+- New trades: confidence gate requires specific named catalyst — none identified for new names today; ISM Services + FOMC minutes mid-week = patience appropriate
+- Cash: $73,791 (78.8%) — ample dry powder available when next high-conviction setup emerges
+- NVDA earnings Nov 18 (~44 days): stock hold fine; options window open but no setup identified yet
