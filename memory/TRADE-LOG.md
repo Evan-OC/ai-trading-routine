@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 5 — EOD Snapshot (Day ~104, Monday)
+**Portfolio:** $93,861 | **Cash:** $73,791 (78.6%) | **Day P&L:** +$418 (+0.45%) | **Phase P&L:** −$6,139 (−6.14%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 84 | $219.65 | $238.91 | +2.12% | +$1,618 (+8.77%) | $216.09 GTC trail (HWM $240.10) |
+
+**Notes:** Day ~104 (Mon Oct 5, Week ~21). No trades today. NVDA surged +2.12% to $238.91 on above-normal volume (1.17× avg; 3.73M vs 3.19M 30d avg), approaching its 52-week high of $240.09 (98.5% of 52w range). Portfolio equity $93,861 — up $418 (+0.45%) from Friday's $93,443 close. SPY gained +0.69% today; we lagged by 0.24 pts. Since launch (May 7): Us −6.14% vs SPY +5.94%, behind by 12.08 pts. NVDA: strong_uptrend, RSI 67.0 (healthy momentum approaching overbought), trailing stop at $216.09 (HWM $240.10, 10% trail) = 9.6% cushion. Next NVDA earnings estimated Nov 18, 2026 (~44 days, Q3 FY27) — no event risk in hold window yet. Risk factor: Nvidia CEO facing congressional scrutiny over AI chip exports to China (export control headline risk). Cash 78.6%; scouting second high-conviction position in leading sectors. Stop tightens to 7% trail if/when NVDA reaches +15% from entry (~$252.60).
