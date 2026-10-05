@@ -990,3 +990,73 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-05 — Pre-Market Research (Day 103, Monday)
+
+### Account
+- Equity: $93,552.77 | Cash: $73,790.93 (78.9%) | Buying Power: $350,496.87
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 21.1% mkt value of equity)
+- Open orders: 1 — NVDA trailing stop GTC: sell 84 sh, stop $214.08, HWM $237.87, 10% trail (exp Dec 17, 2026)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Last equity (Oct 2 close): $93,442.73
+
+### Market Context
+- WTI crude: ~$90.62–$91.11/bbl (↓ ~0.5%); Brent: ~$102/bbl — Brent-WTI spread widened to $11+ on Hormuz Strait supply tension. Sources: [Sunday Guardian Live](https://sundayguardianlive.com/business/brent-crude-oil-price-today-october-5-brent-holds-above-102-wti-near-91-as-middle-east-supply-rises-check-latest-brent-crude-wti-oil-rates-today-299276), [Gulf News](https://gulfnews.com/world/americas/oil-prices-split-as-brent-tops-102-murban-hits-110-per-barrel-on-oct-5-2026-1.500698305)
+- S&P 500 futures (ES1!): ~+0.30% (range +0.15%–+0.77%) — modestly positive, carried by Friday's soft jobs report reducing rate-hike odds to 22.1% (CME FedWatch). Sources: [TradingStrategyGuides](https://tradingstrategyguides.com/monday-futures-preview-october-5-2026-equity-futures-signal-an-upbeat-open/), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-october-5-dow-sp-500-nasdaq-081220790.html)
+- VIX: 15.31 (Oct 2 close; down 6.6% from prior 16.39) — calm. All rules active, no restrictions. Source: [Cestrian Capital Research](https://cestriancapitalresearch.com/cestrian-daily-market-review-monday-5-october-2026)
+- Today's key data: ISM Services PMI (Sep) at 10:00 AM ET — consensus 55.7, prior 55.4. No CPI, NFP, or FOMC today. Sources: [Tickmill](https://tickmill.com/blog/daily-market-outlook-october-5-2026), [InvestingLive](https://investinglive.com/news/week-ahead-ism-services-fed-minutes-and-canadian-jobs-lead-the-economic-calendar-be-aware)
+- Earnings BMO today: None. Week ahead: PepsiCo (PEP) Thursday BMO ($2.30 EPS consensus), Delta Air Lines (DAL) Friday BMO. Fed minutes mid-week. Source: [Kiplinger](https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks)
+- 10-yr Treasury yield: ~5.26%; rate-cut odds improving post-soft payrolls. Source: [Bloomberg](https://www.bloomberg.com/news/articles/2026-10-04/asian-stocks-to-rise-as-hike-bets-ease-oil-climbs-markets-wrap?srnd=homepage-americas)
+- Sector momentum YTD: Energy +38.9% (leading) | Industrials +16% | Staples leading (defensive bid) | Materials positive | Tech negative | Discretionary −8.7%. Sources: [ChartRow](https://chartrow.com/sp500/sector-performance), [Schwab](https://www.schwab.com/learn/story/stock-sector-outlook)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg, re-entered Aug 17, 2026**
+- Last close (Oct 2): $233.95; pre-market today: $235.26 (+0.56%)
+- Unrealized P&L: +$1,311.24 (+7.11%)
+- Market value: $19,761.84 (21.1% of equity — slightly above 20% cap due to price appreciation; no add, no trim required per rules)
+- Trailing stop GTC: $214.08 (HWM $237.87, 10% trail) — 9.0% cushion below $235.26
+- Stop tighten check: +15% trigger = $252.60. Current +7.1% → keep 10% trail.
+- Q2 FY27 (Aug 26): $96.2B revenue (+106% YoY). Q3 guidance: $108B ± 2%.
+- $150B additional buyback auth ($235B total remaining). New ATH in early October.
+- OpenAI GPT-6 Astra running on Blackwell GPUs — direct demand validation for NVDA thesis.
+- Next earnings: Nov 17, 2026 (43 days). Options blackout (pre-earnings 5 trading days) starts ~Nov 3.
+- Signals: trend=strong_uptrend | RSI 63.0 (bullish_momentum) | 52w range 94.8% (near 1yr high) | ATR $5.86 (2.51%) | Prior session volume 3.86M vs avg 3.19M (1.21× avg — above-normal)
+- Action: HOLD. Thesis intact, strong_uptrend, stop 9% below current price.
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — WATCH, R:R fails at current price**
+   - Catalyst: Hormuz Strait geopolitical tension sustaining WTI ~$91, Brent ~$102. Energy YTD +38.9% (sector leader). XOM in strong_uptrend.
+   - Signals: trend=strong_uptrend | RSI 55.2 (bullish_momentum) | 52w range 81.4% (near 1yr high) | ATR $3.39 (2.06%) | Prior session volume 299,492 vs avg 404,971 (0.74× avg — below-normal)
+   - R:R check: Entry $164.11, stop 10% trail = $147.70, risk $16.41. Target $185-190 = reward ~$21-26 → R:R ~1.3–1.6:1. FAILS 2:1 gate.
+   - Conditional entry: Pullback to $148-150 (near MA200 $149.09) → R:R improves to ~2:1 targeting $185+.
+   - Next earnings: est. early Nov 2026 (verify before entry).
+   - Gate: sector ✅ | trend ✅ | catalyst ✅ | R:R ❌ at $164 | earnings to verify
+
+2. **ETN (Eaton Corp) — WATCH, conditional on pullback to MA50**
+   - Catalyst: Power grid / AI data-center electrical infrastructure demand (structural). Industrials XLI +12.8% YTD. Industrials Q3 EPS growth +15.7% YoY vs 7.9% consensus. Previously held Jul 6, stopped out.
+   - Signals: trend=strong_uptrend | RSI 56.1 (bullish_momentum) | 52w range 74.8% (mid range, upper end) | ATR $13.54 (3.11%) | Prior session volume 112,585 vs avg 106,303 (1.06× avg — about-normal)
+   - R:R check: Entry $436.02, stop 10% = $392.42, risk $43.60. To 52-week high $477.79 = reward $41.77 → R:R 0.96:1. To $510+: reward ~$74 → R:R 1.70:1. FAILS 2:1 gate at $436.
+   - Conditional entry: Pullback to MA50 ~$420-425 → stop ~$380, risk ~$42. Target $510+ → reward ~$85-88 → R:R ~2:1. Gate passes at ~$420.
+   - Next earnings: est. late Oct 2026 (verify before any entry — may be within 21 days).
+   - Gate: sector ✅ | trend ✅ | catalyst ✅ | R:R ❌ at $436, ✅ conditional at ~$420 | earnings to verify
+
+### Risk Factors
+1. **Hormuz Strait escalation**: Further tension → oil spike → equity risk-off. Top macro risk today.
+2. **ISM Services at 10 AM ET**: Hot print (>57) could revive rate-hike fears; headwind for tech/growth including NVDA.
+3. **NVDA at 21.1% of portfolio**: Slightly above 20% cap via appreciation. No new adds until naturally back under cap.
+4. **Boeing contagion to industrials**: BA −10.5% MTD dragging large-cap industrials; potential near-term headwind for ETN.
+5. **Fed minutes mid-week**: Hawkish tone would pressure rate-sensitive sectors.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 15.31: all rules active, no restrictions.
+- NVDA: hold, thesis intact, stop $214.08 (9% cushion), earnings Nov 17 (43 days).
+- XOM: R:R fails at $164 (1.3–1.6:1 vs 2:1 required). Watch for pullback to $148–150.
+- ETN: R:R fails at $436. Watch for pullback to MA50 ~$420-425.
+- ISM Services at 10 AM is session-defining — hold current position, wait for data before any new entry.
+- Patience > activity.
