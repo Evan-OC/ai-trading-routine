@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-06 — Market-Open Research (Day ~107, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $94,078.61 |
+| Cash | $73,790.93 (78.4%) |
+| Buying Power | $351,969.22 |
+| Open Positions | 1 — NVDA (84 shares @ $219.65 avg entry) |
+| Open Orders | 1 — NVDA 10% trailing stop GTC (HWM $243.34, stop $219.01) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+| Day P&L | +$220.08 (+0.23%) |
+| Phase P&L | −$5,921.39 (−5.92%) vs SPY +6.38% since launch |
+
+### Market Context
+- WTI / Brent: Not pulled (quiet macro day, no energy positions)
+- S&P 500: SPY $778.23 (+0.42% intraday from $774.97 prior close); near 52-week high
+- VIX: ~15 (estimated; below 25 threshold — no VIX-triggered restrictions)
+- Today's catalysts: Quiet macro day; no major US data; FOMC minutes release tomorrow Oct 7 (Sept meeting) — hold dry powder ahead of potential hawkish surprise
+- Earnings before open: None major identified
+- Sector momentum YTD: Leading — XLK (Technology +22-33%), XLI (Industrials +20%), XLE (Energy +21-31%); Lagging — XLC (Communications −5.5%)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry**
+- Current price: $241.51–242.02 (+1.27% intraday from $238.98 prior close)
+- Unrealized P&L: +$1,836 (+9.95%)
+- Trailing stop GTC: HWM $243.34 → stop $219.01 (10% trail, created Sep 18, 2026)
+- Stop tighten trigger (at +15%): $219.65 × 1.15 = $252.60 — not triggered (current +9.95%)
+- Signals: trend=strong_uptrend | RSI 69.0 (bullish_momentum) | 52w range 98% (near 1-yr high) | ATR $5.77 (2.39%)
+- Next earnings: **November 18, 2026** (~43 days — well outside 5-day pre-earnings window)
+- Action: HOLD. Thesis intact. Stop functioning correctly. No tighten needed yet.
+
+### Trade Ideas
+
+1. **AVGO (Broadcom) — PASS**
+   - Current price $366.40; trend = "weakening" (below MA50 $372.49 and MA200 $367.78)
+   - Fails confirmed-uptrend gate — no entry
+
+2. **Other XLI/XLK names — NO ENTRY TODAY**
+   - No specific dated catalyst identified for any new position
+   - FOMC minutes tomorrow (Oct 7) = binary volatility event; hold dry powder
+   - Without a named catalyst, confidence gate fails for all candidates
+
+### Risk Factors
+- FOMC minutes Oct 7: hawkish tone could pressure equities; hold ≥75% cash until post-minutes
+- NVDA at 98% of 52-week range with RSI 69 — approaching overbought; stop discipline critical
+- No new diversification added today (only 1 of max 6 positions active; 78.4% cash)
+
+### Decision
+**HOLD** — No new positions today.
+- VIX ~15: all rules active, no restrictions
+- NVDA: hold, strong_uptrend, stop at $219.01 (9.3% below current); no tighten needed until $252.60
+- No catalyst gate-clearing setup found for any new position
+- FOMC minutes tomorrow counsel patience — wait for post-minutes tape before adding capital
+- Patience > activity
