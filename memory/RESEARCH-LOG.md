@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-06 — Pre-Market Research (Day ~104, Tuesday)
+
+### Account
+- Equity: $94,072.73 | Cash: $73,790.93 (78.4%) | Buying Power: $351,952.76
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.6% of equity); pre-market $241.41 (+1.05% today)
+- Open orders: 1 trailing stop GTC — NVDA stop $216.09 (HWM $240.10, 10% trail); HWM will update to ~$241.41 at open since current price > HWM → new stop ~$217.27
+- Daytrade count: 0
+- API status: LIVE ✅
+- Last_equity (Oct 5 close): $93,858.53 → intraday gain pre-open: +$214.20 (+0.23%)
+- Phase P&L since launch (May 7): −$5,927.27 (−5.93%); SPY since launch +5.94% ($731.53 → $774.97)
+
+### Market Context
+- WTI: ~$91.26/bbl; Brent: ~$102.72/bbl — oil above $100 Brent on geopolitical risk (Iran tensions, Middle East instability). Source: [NewsOnAir](https://www.newsonair.gov.in/), [BaoLaoCai](https://baolaocai.vn/)
+- S&P 500 futures: No confirmed Oct 6 data; broader equity trend constructive — 6-month win streak into fall per Schwab Morning Watchlist. Source: [Schwab](https://schwab-network-morning-watchlist.beehiiv.com/)
+- VIX: ~16 last confirmed (July 2026 — lowest in 2026). Seasonal volatility risk elevated Oct–Nov historically. No strategy overrides triggered (VIX < 25). Source: [Pluang](https://pluang.com/en/news-feed/indeks-ketakutan-wall-street-vix-terendah-2026-tapi-risiko-masih-ada)
+- Today's key data: NFP reported Oct 2 (last Friday); market digesting that print. No confirmed tier-1 data releases today.
+- Earnings BMO: RPM International (RPM), Cal-Maine Foods (CALM), BillionToOne (BLLN) — no major S&P 500 names. Light day. Source: [Digrin](https://www.digrin.com/stocks/earnings_calendar/2026-10-06), [Seeking Alpha](https://seekingalpha.com/news/4505578-here-are-the-major-earnings-before-the-open-tuesday)
+- Sector YTD (Aug 14 data): Energy +39.4% ▶ Tech +32.1% ▶ Industrials +20.6% ▶ S&P 500 +5.9% ▶ Comm Services −3.8%. Source: [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/8/6/top-performing-sp-500-index-subsectors-ytd-thru-84), [Chartrow](https://chartrow.com/sp500/sector-performance)
+- NVDA news: Jensen Huang GTC (late Oct) — $500B Blackwell/Rubin GPU orders through 2026 "far exceeds analyst projections." SpaceX/Google compute-lease deal $920M/month for ~110k Nvidia GPUs through mid-2029. Congressional inquiry into AI chip China sales. Source: [Motley Fool](https://www.fool.com/investing/2025/11/05/ceo-jensen-huang-just-delivered-fantastic-news-for), [Yahoo Finance](https://finance.yahoo.com/news/nvidia-nvda-investment-intel-supports-111001416.html)
+- XLI (Industrials ETF) signals: trend=weakening (below both MA50 $176.58 and MA200 $172.41), RSI 44.3. Sector gate FAILS — no new industrials positions.
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry**
+- Pre-market: $241.41 (+1.05% today; Oct 5 close $238.98)
+- Unrealized P&L: +$1,828.13 (+9.91% from entry)
+- Cost basis: $18,450.60 = 19.6% of portfolio
+- Trailing stop GTC: stop $216.09 (HWM $240.10, 10% trail) → will update at open; new stop ~$217.27 as $241.41 > HWM
+- Stop tighten triggers: 7% trail at +15% ($252.60) — NOT YET; 5% trail at +20% ($263.58) — NOT YET
+- Signals: trend=strong_uptrend | RSI 67.0 (bullish_momentum) | 52w range 98.5% (near 1yr high $240.09) | ATR $5.88 (2.46%) | volume 1.16× (above-normal)
+- Next earnings: ~Nov 18, 2026 (est. Q3 FY2027, ~43 days; NOT officially confirmed). No new options on NVDA after ~Oct 24 (5 trading days prior).
+- Thesis intact: Blackwell GPU demand, $500B forward orders, Google/SpaceX $920M/month compute deal, AI infrastructure super-cycle.
+- Action: HOLD. Trail stop updates at open.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)** — see above.
+
+2. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Signals: trend=strong_uptrend | RSI 55.0 (bullish_momentum) | 52w range 81.2% (near 1yr high $176.40) | ATR $3.38 (2.06%) | volume 0.87× (about-normal); last_price $164.01
+   - Sector gate: Energy #1 YTD (+39.4%) ✅
+   - Catalyst: Brent $102.72 (above $100), Iran/Middle East geopolitical supply risk ✅
+   - R:R gate: Entry ~$164, 10% trail stop → risk $16.40, need 2:1 target = $196.80. XOM 52w high = $176.40. Target requires significant breakout above 52w highs → BORDERLINE ⚠️
+   - Next earnings: ~Oct 31 est. (~25 days). Stock fine to hold through; options gate closes ~Oct 24.
+   - Decision: WATCH. Better entry near $148-150 (improved R:R). No buy today.
+
+3. **CVX (Chevron) — WATCH (same rationale as XOM)**
+   - Signals: trend=strong_uptrend | RSI 51.2 (bullish_momentum) | 52w range 84.1% (near 1yr high $217.74) | ATR $3.98 (1.93%) | volume 0.94× (about-normal); last_price $206.45
+   - R:R: Entry $206.45, 10% stop → need $247.73 target. Same structural issue as XOM.
+   - Decision: WATCH.
+
+### Risk Factors
+1. NVDA Q3 earnings est. ~Nov 18 (43 days): options no-buy window opens ~Oct 24. Stock hold fine.
+2. NVDA at 98.5% of 52w range — running near top. RSI 67 (approaching overbought >70 threshold). Pullback risk if tech sentiment shifts.
+3. VIX seasonal risk: Oct-Nov historically volatile. If VIX > 25, tighten NVDA stop to 7% manually.
+4. Oil above $100 Brent: inflationary read-through; rates-higher narrative headwind for tech/growth if sustained.
+5. Congressional inquiry into Nvidia chip exports to China: regulatory headline risk.
+6. Single-position concentration: 100% equity sleeve = NVDA. No diversification but no higher-conviction name available.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~16: all rules active, no restrictions.
+- NVDA: hold, thesis strengthening (Jensen Huang GTC forward orders, Google/SpaceX deal). Trail stop updates at open.
+- Energy (XOM, CVX): compelling sector momentum but R:R gate requires 20%+ upside target not confirmed at current prices near 52w highs. WATCH.
+- XLI: weakening — sector gate fails.
+- Patience > activity: NVDA is running at +9.9%; no need to force a second position.
