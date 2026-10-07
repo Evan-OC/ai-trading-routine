@@ -925,6 +925,83 @@ We trail SPY by 7.49 points since launch.
 
 ---
 
+## 2026-10-07 — Pre-Market Research (Day ~106, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $93,831.83 |
+| Cash | $73,790.93 (78.6%) |
+| Buying Power | $351,278.25 (4× paper margin) |
+| Open Positions | 1 — NVDA 84 shares @ $219.65 avg, current $238.595, unrealized +$1,591 (+8.63%) |
+| Open Orders | 1 — NVDA trailing stop GTC, stop $219.006, HWM $243.34 (10% trail) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$55.26 (−0.06%) vs yesterday close $93,887.09.
+Phase P&L since launch (May 7, 2026): −$6,168 (−6.17%).
+SPY Oct 7 intraday: $775.245 vs yesterday close $779.10 = −0.49%.
+SPY since launch (May 7 ≈ $731.53): +5.97%.
+Us vs SPY today: beat by +0.43 pts ✅. Since launch: behind by 12.14 pts ⚠️.
+
+### Market Context
+- **WTI / Brent:** Oil spike ~+2.87% (crude) on US-Iran tensions escalating; energy sector and energy stocks surging. USO +8.36% pre-market per research. Oil recovery from ~$69 (July lows) back toward $80+.
+- **S&P 500 futures:** +0.35% pre-market; SPY intraday currently −0.49% from yesterday close. Mixed: futures positive but individual semis weak.
+- **VIX:** ~15–17 (last confirmed range; near multi-month lows). Well below 25 threshold. No VIX-triggered restrictions. Monitor if semis weakness spreads.
+- **Today's catalysts:**
+  1. **FOMC Minutes (2:00 PM ET)** — September 15–16 meeting minutes. Primary intraday risk event. Markets will parse for Oct 28 rate decision hints. DO NOT initiate new positions before 2:30 PM.
+  2. **US-Iran tensions escalating** — oil spike, semi/chip stocks under pressure simultaneously (sector rotation: tech → energy).
+  3. **Chip stocks weak:** Micron (MU) −4.32%, SanDisk −12.63%, Oracle −6.47% pre-market. Broad semi-sector rotation risk.
+- **Earnings before open:** No major macro-relevant names identified.
+- **Economic calendar:** FOMC minutes 2 PM ET only. No CPI, PPI, NFP, or FOMC decision today.
+- **Sector momentum YTD October 2026:**
+  - Leading: Energy (XLE) +39–43% ✅, Technology (XLK) +27–32% ✅, Industrials (XLI) +16–21% ✅, Materials (XLB) ~+16%
+  - Lagging: Communications (XLC) −3.8 to −6%, Consumer Discretionary (XLY) −0.8 to −2%
+
+### Current Position Review
+**NVDA — 84 shares @ $219.65 avg (stop created Sep 18, 2026)**
+- Current: $238.595 (+8.63% unrealized, +$1,591)
+- Intraday: −$0.645 (−0.27%) — in line with sector rotation
+- Trailing stop: $219.006 GTC (HWM $243.34, 10% trail) — 8.2% cushion
+- Stop tighten: +15% trigger at $252.60 (not reached), +20% at $263.58 (not reached)
+- Signals: trend=strong_uptrend | RSI 65.9 (bullish_momentum) | MA50 $220.61 | MA200 $201.68 | 52w range 93.8% (near 1yr high) | ATR $5.51 (2.31%)
+- Next earnings: **November 18, 2026** (Q3 FY27, ~42 days away). Options window: no new premium buying after ~Nov 11.
+- Thesis intact: Blackwell GPU ramp, Agentic AI demand acceleration, Q2 FY27 beat ($81.6B rev, Q3 guide $108B). Hold cleanly.
+- Action: **HOLD**. Broad semi-sector rotation drag today (MU −4.32%), not NVDA-specific. Thesis intact.
+
+### Trade Ideas
+
+1. **Energy names (XOM, CVX, XLE) — WATCH, no entry today**
+   - Catalyst: US-Iran tensions escalating → oil spike; Energy (XLE) #1 YTD (+39–43%); supply disruption thesis strengthening again
+   - Gate: Sector = Energy ✅ | Catalyst ✅ | R:R / entry price: UNKNOWN — need live price and full gate check
+   - Risk: FOMC minutes at 2 PM = rate path uncertainty; oil spike is already partially priced; entry discipline requires live R:R ≥ 2:1 check
+   - Action: **WATCH** — reassess post-FOMC minutes (2:30 PM+) if energy thesis still intact and R:R ≥ 2:1 achievable
+
+2. **NVDA — HOLD (see position review)**
+   - No new adds: already at $20,041 (21.4% of equity, slightly above 20% cap). Cannot add.
+
+3. **XLI / Defense-Industrials — WATCH**
+   - Catalyst: AI data-center capex + defense demand; XLI +16–21% YTD; sector leadership confirmed
+   - Gate: Sector ✅ | Need specific named catalyst and live gate check | R:R: TBD
+   - Action: **WATCH** — no entry without specific ticker catalyst and full gate check post-FOMC
+
+### Risk Factors
+- **FOMC minutes 2 PM ET** — hawkish signal could reprice rate cuts; XLK/growth selloff risk; hold dry powder until 2:30 PM
+- **Semi contagion risk** — MU −4.32%, SanDisk −12.63%, Oracle −6.47%; NVDA current −0.27% intraday (contained so far); watch for acceleration
+- **NVDA at 93.8% of 52-week range** — near all-time highs; profit-taking natural if semis stay weak
+- **Energy spike reversal risk** — any Iran de-escalation = energy flash-crash 5–10%; do not chase energy into spike
+- **Cash heavy (78.6%)** — strategic patience; but FOMC uncertainty today is not the day to deploy
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: hold, thesis intact, stop at $219.006 limits downside to −7.8% from current.
+- Energy: compelling sector but (1) oil already spiking = chasing into the move; (2) FOMC minutes at 2 PM = binary rate-path risk; (3) no pre-researched entry level with confirmed R:R ≥ 2:1.
+- Semis: broad weakness today; NVDA isolated so far but monitor.
+- FOMC minutes = session-defining event; deploy no new capital until 2:30 PM; reassess post-FOMC for energy/XLI entry if conditions remain favorable.
+- Trades this week (Mon Oct 5 – Wed Oct 7): 0 confirmed.
+
+---
+
 ## 2026-08-18 — Pre-Market Research (Day 70, Tuesday)
 
 ### Account
