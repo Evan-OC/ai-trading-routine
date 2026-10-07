@@ -990,3 +990,58 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-07 — Pre-Market Research (Day ~106, Wednesday)
+
+### Account
+- Equity: $93,756.01 | Cash: $73,790.93 (78.7%) | Buying Power: $351,065.94
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.7% at cost; 21.3% at market)
+- Open orders: 1 trailing stop GTC — NVDA stop $219.006 (HWM $243.34, 10% trail; 7.86% cushion below current $237.68)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$91.07/bbl; Brent: ~$102.53/bbl — elevated; geopolitical supply concerns, demand strong
+- S&P 500: ~7,666 (+11.78% YTD); no specific Oct 7 futures data retrieved; grind-higher trend intact into Q4
+- VIX: ~15.24 — comfortable; no strategy overrides triggered (>25 = no new options; >30 = no new positions)
+- Today's key event: FOMC Minutes 2:00 PM ET (Sep 15–16 meeting) — rate language could reset intraday momentum
+- Earnings today: No major reports before market open; RGP after close only
+- Sector momentum YTD 2026: Energy (XLE) +37.5% ▶ Tech (XLK) +27.1% ▶ S&P 500 +11.78% ▶ Health (XLV) +10.3% ▶ Comm Svcs +4.0%
+- Sources: [Tapeboard Oct 1 recap](https://tapeboard.com/blog/market-pulse-2026-10-01), [TheTrading.Tools VIX](https://www.thetrading.tools/vix-fear-index), [FedRateCalc Oct 2026](https://fedratecalc.com/us-economic-calendar/october-2026/)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry**
+- Pre-market price: $237.68 (−0.65% vs yesterday close $239.24)
+- Unrealized P&L: +$1,514.51 (+8.21% from avg entry)
+- Trailing stop GTC: $219.006 (HWM $243.34, 10% trail) — 7.86% cushion below current price
+- Stop tighten triggers not yet reached: +15% → $252.60; +20% → $263.58
+- Signals: trend=strong_uptrend | RSI 67.1 (bullish_momentum) | 52w range 94.7% (near 1yr high) | ATR $5.77 (2.41%)
+- Next earnings: November 18, 2026 (42 days) — no premium-buying restriction until ~Oct 28
+- News: Trump announced China regains partial Nvidia chip access — meaningful revenue unlock. $500B order backlog through end 2026. $5T market cap milestone. Congressional scrutiny on export policy ongoing.
+- Sources: [Motley Fool — Jensen Huang news](https://www.fool.com/investing/2025/11/05/ceo-jensen-huang-just-delivered-fantastic-news-for), [Webull Q2 FY2027 beat](https://www.webull.com/blog/304-Nvidia-Q2-FY2027-Earnings-Beats-Revenue-EPS-Estimates-Guides-Q3-to-108B)
+- Action: HOLD. Thesis intact. Stop in place.
+
+### Trade Ideas
+1. **NVDA — HOLD (existing position)** — see position review above.
+2. **Energy (XOM / XLE) — WATCH, no entry today**
+   - Catalyst: WTI $91, Brent $103+; Energy sector leading YTD (+37.5%); no supply relief in sight
+   - Gate check: sector ✅, macro catalyst ✅; individual stock signals unverified; R:R not checked
+   - Constraint: FOMC Minutes 2pm ET adds uncertainty; prefer to evaluate entry AFTER the minutes release
+   - Action: WATCH. If FOMC minutes are neutral-to-dovish and energy holds trend, evaluate XOM for Oct 8 entry after running full signal check.
+3. **No third idea passes the gate today.**
+
+### Risk Factors
+1. FOMC Minutes 2pm ET — if minutes signal more-hawkish-than-expected tone, tech/growth sells off (NVDA headwind)
+2. Congressional scrutiny on Nvidia China chip access — could reverse new positive catalyst if export restrictions tighten
+3. NVDA at 94.7% of 52-week range — extended; broad risk-off could accelerate pullback toward stop territory
+4. 78.7% in cash — opportunity cost if market grinds higher into Q4 without adding a second position
+
+### Decision
+**HOLD — no new trades before FOMC minutes (2:00 PM ET).**
+- VIX 15.24: all rules active, no restrictions.
+- NVDA: hold, thesis intact, stop $219.006 (7.86% cushion from $237.68 pre-market).
+- Energy (XOM): compelling sector setup; evaluate for Oct 8 entry after reviewing FOMC tone.
+- Patience > activity: one strong position running; don't chase the open.
