@@ -990,3 +990,75 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-08 — Pre-Market Research (Day ~109, Thursday)
+
+### Account Snapshot
+- Equity: $93,540.17 | Cash: $73,790.93 (78.9%) | Buying Power: $350,461.59
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.7% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $219.006 (HWM $243.34, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$89.25/bbl; Brent: ~$100.22/bbl — elevated; geopolitical tensions (Iran/Strait of Hormuz)
+  Source: https://baolaocai.vn/gia-xang-dau-hom-nay-610-dau-the-gioi-giam-khoang-2-ky-810-se-ra-sao-post911195.html
+- S&P 500 futures: Most recent reading Oct 6 +0.25%; no Oct 8 specific data found; light catalyst day
+  Source: https://investrade.com/?p=1598
+- VIX: ~15.24 (last confirmed reading July 10, 2026) — normal range; no strategy overrides
+  Source: https://historicaloptiondata.com/?p=67704
+- Today's releases: Light macro day; no major CPI/PPI/FOMC/jobs releases confirmed for Oct 8
+  Earnings before open: APOG (Apogee Enterprises), HELE (Helen of Troy) — small-cap, not market-moving
+  Source: https://www.digrin.com/stocks/earnings_calendar/2026-10-08
+- Sector YTD (through ~Sep 29, 2026): Energy +37.5% | Tech +27.1% | Industrials +20.6% | Health Care +10.3% | Comm Services +4.0%
+  Fed rate: 4.00% (hiked Sept 16 +25bps)
+  Source: https://www.ftportfolios.com/Commentary/MarketCommentary/2026/10/1/p-500-index-sector-prices-vs.-all-time-highs
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry**
+- Current price: $235.11 (−0.99% intraday from yesterday close $237.47)
+- Market value: $19,749.24 | Unrealized P&L: +$1,298.64 (+7.04%)
+- Trailing stop GTC: $219.006 (HWM $243.34, 10% trail) — 6.9% cushion below current price
+- Signals: trend=strong_uptrend | RSI 64.3 (bullish_momentum) | 52w range 92.5% (near 1yr high) | ATR $5.56 (2.34%)
+- Volume: prior session 2.62M vs avg 3.17M → 0.83× normal (below-normal volume)
+- Next earnings: ~Nov 18, 2026 (est., ~41 days) — no premium restriction; outside 21-day window
+  Sources: https://chartrow.com/quote/nvda/earnings | https://www.wallstreethorizon.com/nvidia-earnings-calendar
+- News: ~25% off July lows; $275 price target in circulation; ML model projects ~$248 by Oct 31
+  Sources: https://finbold.com/machine-learning-algorithm-sets-nvidia-nvda-stock-price-for-october-31-2026/
+           https://www.barchart.com/story/news/36751671/the-case-for-nvidia-stock-hitting-275-in-2026
+- Action: HOLD. Thesis intact. Pullback −0.99% intraday — normal noise after extended run.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)** — see position review above.
+
+2. **XOM (ExxonMobil) — WATCH, no entry today**
+   - Catalyst: Brent near $100/bbl; Iran/Strait of Hormuz geopolitical tensions; Energy sector #1 YTD (+37.5%)
+   - Signals: trend=strong_uptrend | RSI 54.8 (bullish_momentum) | 52w range 81.3% (near 1yr high) | ATR $3.33 (2.03%)
+   - Current price: $164.05 | 52w high: $176.40
+   - R:R at current price: stop −7% = $152.57; need 2:1 target = ~$187+. 52w high only $176.40 → fails 2:1 gate ❌
+   - Would need: pullback to ~$150–155 for better entry, OR oil spike driving new targets above $187+
+   - Gate: trend ✓, catalyst ✓, sector ✓, R:R ❌ at current price
+   - Action: WATCH. No entry until R:R clears or pullback arrives.
+
+3. **XLE (Energy ETF) — PASS**
+   - 52w range only 40.4% (mid-range) despite energy YTD headline. Possible distribution from highs ($92 → $63).
+   - Prefer XOM over broad ETF for direct oil exposure.
+
+### Risk Factors
+1. NVDA trailing stop at $219.006 — 6.9% cushion at current price. No immediate concern.
+2. Fed rate 4.00% (hiked Sept 16 +25bps) — rates-higher environment; mild headwind for growth
+3. Geopolitical: Iran/Hormuz → oil near $100 Brent; could escalate to broader risk-off
+4. VIX reading ~15 but last confirmed July 10 — confirm current level at open
+5. Portfolio 78.9% cash — underdeployed; but no high-conviction entry clears 2:1 gate today
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~15: all rules active, no restrictions.
+- NVDA: hold, thesis intact, +7.04% unrealized, 6.9% stop cushion.
+- XOM: compelling sector, but R:R fails at current $164 — watch for pullback.
+- Light macro day — no catalysts to move conviction.
+- Patience > activity.
