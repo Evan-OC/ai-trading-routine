@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 8 — EOD Snapshot (Day 106, Thursday)
+**Portfolio:** $93,176 | **Cash:** $73,791 (79.2%) | **Day P&L:** −$563 (−0.60%) | **Phase P&L:** −$6,824 (−6.82%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 84 | $219.65 | $230.79 | −2.81% | +$936 (+5.07%) | $219.01 GTC trail (HWM $243.34) |
+
+**Notes:** Day 106 (Thu Oct 8, Week 26). No trades today. NVDA fell −2.81% to $230.79 on above-normal volume (1.14× avg; 3.60M vs 3.17M 30d avg). Day P&L −$563 (−0.60%); SPY −0.42% today — we lagged by 0.18 pts ⚠️. Since launch (May 7): Us −6.82% vs SPY +5.79% (SPY launch $731.53 → $773.88 today), behind by 12.61 pts ⚠️. NVDA technical structure intact: strong_uptrend — above MA50 $221.40 and MA200 $201.92; RSI 54.6 (bullish_momentum). Trailing stop: HWM $243.34 → stop $219.01 (4.7% cushion below current $230.79). Next earnings est. ~Nov 18, 2026 (Q3 FY27, ~41 days). Trades today: 0. Trades this week (Mon Oct 5–Thu Oct 8): unknown — no committed snapshots for Oct 5–7. NOTE: EOD snapshots for Sep 3–Oct 7 not committed due to missing session runs; NVDA position rebuilt during this gap — changed from 83 sh @ $225.86 (Sep 2) to 84 sh @ $219.65 avg entry, consistent with a position re-entry at lower cost basis.
