@@ -990,3 +990,80 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-08 — Pre-market Research (Day ~110, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $93,462.47 |
+| Cash | $73,790.93 (78.9%) |
+| Buying Power | $350,244.03 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 1 — NVDA 84 shares @ $219.65 avg entry |
+| Open Orders | 1 — NVDA 10% trailing stop GTC (HWM $243.34, stop $219.006) |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): −$275.94 (−0.29%) vs yesterday's close $93,738.41.
+Phase P&L since launch (May 7, 2026): −$6,537.53 (−6.54%).
+SPY today: ~$774.91 (−0.29% from Oct 7 close $777.15).
+SPY since launch (May 7 = $731.53): +5.93%.
+We trail SPY by 12.47 points since launch.
+
+### Market Context
+- **WTI / Brent:** WTI ~$92/bbl (+4%); Brent >$105 (+4.9%) — Middle East shipping disruptions in Gulf / Strait of Hormuz driving renewed supply-risk premium. ([Reuters via Investing.com](https://ca.investing.com/news/stock-market-news/wall-st-futures-slide-as-rising-oil-yields-dampen-mood-4871353))
+- **S&P 500 futures:** −0.3% to −0.5%; Nasdaq-100 futures −0.5%; risk-off tone. Pullback from S&P 500 record 7,818.93 set Oct 5. Oct 7 close: S&P 7,801.77 (−0.22%). ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-08-2026))
+- **VIX:** ~16–17 (last confirmed close ~16; rising oil + yields pressuring sentiment, but below 25 threshold; no strategy overrides triggered).
+- **10Y Treasury:** ~5.28–5.32% (near 20-year highs); 30Y ~5.66%; bond yields headwind for all equities; compressing growth multiples. ([TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-08-2026))
+- **Today's catalysts:** (1) Oil surge — Brent +4.9% on Middle East shipping disruptions; (2) Fed Gov. Waller signaled more rate hikes may be needed; (3) FOMC Oct 7 minutes already released — hawkish; (4) Q3 earnings season opens next week (JPM, GS Oct 13; CPI Oct 14); no tier-1 economic data today.
+- **Earnings today:** PepsiCo (PEP) possibly today (TBC); no confirmed mega-cap. Big banks report Oct 13.
+- **Economic calendar:** Light today — no CPI, PPI, FOMC, or jobs data.
+- **Sector momentum (current):**
+  - Leading today: Energy (XLE) — oil surge dominant story; XLE strong_uptrend, RSI 60.1
+  - Lagging: Technology (XLK) — under pressure from yields + Broadcom debt deal headlines; chip names down 0.4–2% premarket
+
+### NVDA Position Review
+- 84 shares @ $219.65 avg entry | Current $234.12 | Unrealized +$1,225.80 (+6.64%)
+- Trailing stop GTC: HWM $243.34 → stop $219.006 (10% trail; 6.5% cushion below current)
+- Signals: trend=strong_uptrend | MA50 $221.47 | MA200 $201.94 | RSI 59.2 (bullish_momentum) | 52w range 88.3% (near 1yr high) | ATR $5.41 (2.31%)
+- Stop-tighten check: +15% trigger = $252.60; +20% trigger = $263.58 — NOT yet reached; keep 10% trail
+- Thesis intact: Blackwell GPU ramp; agentic AI demand; DGX SPARK 64GB AI system launch Oct 23 ($4,999; runs 100B-parameter models) is next near-term catalyst; $150B buyback authorized; proposed Hugging Face acquisition
+- Today's weakness: macro-driven (oil + yield headwinds), NOT NVDA-specific — hold
+- **Next earnings: ~Nov 18, 2026 (Q3 FY27, INFERRED — not yet officially confirmed)** — well outside 5-day pre-earnings window; options permitted
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - No stop adjustment needed; thesis intact; no action today
+   - Monitor Oct 23 DGX SPARK launch as catalyst for position review
+
+2. **XLE (Energy ETF) — WATCH, gates pass but defer entry**
+   - Catalyst: Oil surge today (Brent +4.9%) on named catalyst (Middle East shipping disruptions) ✓
+   - Sector: Energy leading ✓ | Trend: strong_uptrend ✓ | RSI 60.1 (bullish_momentum)
+   - 52w range: $43.77–$92.36; current $64.63 (42.9% of range — significant room vs. 52w high)
+   - R:R: entry $64.63; stop 10% = $58.17; target $77.55 (20% upside, well below 52w high) → R:R 2.0:1 ✓
+   - **Concern:** Entering on day of +5% oil spike = chasing intraday move. Prior pattern (May 2026): Brent $107 → $69 in 3 months on ceasefire; energy thesis broken by deescalation. Individual oil names (XOM 87.6%, CVX 90.2% of 52w range) priced near highs = broad energy sector not signaling fresh breakout entry opportunity today.
+   - Gate: PASSES technically but conviction gate fails on chasing risk
+   - Action: **WATCH** — revisit tomorrow pre-market if oil sustains above $105 with volume confirmation
+
+3. **XOM, CVX, OXY, COP, EOG — SKIP**
+   - All trading at 73–90% of 52w ranges; R:R to 52w highs fails 2:1 gate without confirmed analyst PTs above 52w highs
+   - OXY: best of the group (73% of range), but 52w high target gives only 1.3:1 R:R
+
+### Risk Factors
+- **Oil spike chasing risk:** Brent +4.9% today; entering on the spike buys the fear premium; past pattern shows rapid reversal on deescalation (May $107→July $69)
+- **Bond yields (10Y 5.32%):** Near 20-year highs; structural headwind compressing equity multiples; hawkish Fed commentary
+- **Broadcom debt deal (~$50B for OpenAI):** Negative read-across for XLK — capital competition fears
+- **Q3 earnings season starting:** Banks Oct 13; CPI Oct 14; potential for volatility next week
+- **NVDA stop proximity:** Stop $219.006 is 6.5% below current $234.12; within normal ATR range (~2.3% per day); one bad day could pierce; thesis must remain intact
+
+### Decision
+**HOLD** — No new positions today.
+- VIX ~16–17: all rules active, no restrictions.
+- NVDA: hold, thesis intact, stop at $219.006 (6.5% cushion). DGX SPARK launch Oct 23 is upcoming catalyst. Next earnings ~Nov 18.
+- Energy (XLE): Gates technically pass but entering on day of +5% oil spike is chasing. Prior pattern (May: $107→$69) argues for patience; wait for sustained close above $105 Brent with volume confirmation before initiating.
+- Individual energy names (XOM, CVX, OXY, COP, EOG): R:R gate fails at current prices (near 52w highs).
+- Cash: $73,790 (78.9%) preserved for better entry conditions.
+- Priority next session: Re-evaluate energy if oil sustains above $100; monitor XLK for any renewed leadership signal.
