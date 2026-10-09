@@ -989,4 +989,51 @@ We trail SPY by 7.49 points since launch.
 - NVDA: hold, thesis intact, 7.1% stop cushion.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
+
+---
+
+## 2026-10-09 — Pre-Market Research (Day ~108, Friday)
+
+### Account
+- Equity: $93,441.89
+- Cash: $73,790.93 (79.0%)
+- Buying power: $350,186.41
+- Daytrade count: 0
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,451 cost, 19.7% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $219.006 (HWM $243.34, 10% trail)
+- API status: LIVE ✅
+- Pre-market NVDA: $233.94 (+1.50% vs yesterday close $230.48)
+
+### Market Context
+- WTI / Brent: WTI ~$91/bbl; Brent ~$103/bbl — elevated. US-Iran conflict ongoing; Kalshi market shows 69% probability Brent above $100 today. Sources: [Kalshi](https://kalshi.com/markets/kxbrentw/brent-oil/kxbrentw-26oct0917), [NewsOnAir](https://www.newsonair.gov.in/global-crude-oil-prices-rise-over-1-brent-at-66-27-wti-at-62-59-per-barrel)
+- S&P 500 futures: No confirmed futures for Oct 9. SPY $773.88 (Oct 8 close, −0.42% yesterday); S&P 500 at 7,765. Near all-time highs but breadth weak (< 50% of stocks in uptrend). Worst week since August was Oct 2 week. Sources: [CNBC](https://www.cnbc.com/2026/10/02/stock-market-next-week-outlook-for-oct-5-9-2026-.html), [Benzinga](https://www.benzinga.com/markets/equities/26/10/62152897/sp-500-index-outlook-top-catalysts-for-us-stocks-this-week)
+- VIX: Not confirmed for Oct 9. Headwinds (yields >5%, oil) suggest elevated tension. Monitor at open.
+- Today's catalysts: Light calendar. Bond yields (10-yr >5%) and oil (~$91 WTI) are the session drivers.
+- Earnings before open: None confirmed. Q3 earnings season begins Oct 14 (big banks). Source: [FinanceCalendar](https://www.financecalendar.com/events/category/earnings-season/day/2026-10-09/)
+- Economic calendar: No major releases today. CPI Oct 14, PPI Oct 15, FOMC Oct 28. Jobs (Sep 2026): 29K added, unemployment 4.2% — soft; Fed likely holds at Oct 28 (75% probability steady). Source: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/october-2026/)
+- Sector momentum (YTD through Oct 2): Energy +38% ▶ Tech +30% ▶ S&P 500 +13% ▶ Comm Svcs +4% ▶ Financials/Discretionary lagging. Sources: [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap), [Tapeboard](https://tapeboard.com/blog/market-pulse-2026-10-02)
+
+### NVDA News (current position)
+- Q2 FY27 revenue $96.22B (+85% YoY), Q3 FY27 guidance $108B. Source: [Webull](https://www.webull.com/blog/304-Nvidia-Q2-FY2027-Earnings-Beats-Revenue-EPS-Estimates-Guides-Q3-to-108B)
+- RTX Spark consumer AI devices confirmed for Oct 2026 launch. Source: [WindowsCentral](https://www.windowscentral.com/tag/nvidia/page/3)
+- Next earnings: ~Nov 18, 2026 (Q3 FY27, estimated; ~40 days). Sources: [WallStreetHorizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar), [Days.to](https://days.to/nvidia-earnings)
+
+### Trade Ideas
+1. NVDA (existing) — HOLD. Price $233.94, +1.50% pre-market. Unrealized +$1,200 (+6.51%). Trailing stop $219.006 (HWM $243.34, 10% trail), 6.38% cushion. Next earnings ~Nov 18 (~40 days). No tightening triggered (<15% profit threshold). Action: hold.
+2. XOM — WATCH (no entry today). Price $168.55, MA50 $161.33, MA200 $150.07; trend=strong_uptrend; RSI 63.6 (bullish_momentum); 52w range 88.1%; ATR $3.45 (2.05%). Entry gate: sector ✅, trend ✅, catalyst ✅ (oil/Iran), R:R: entry $168.55 / stop $156.75 (-7%) / target $192.15 (+13.9%) = 2:1 ✅. BLOCK: near 52-week high ($176.40), earnings ~Oct 30 (21 days). Next earnings: ~Oct 30, 2026. Source: [EarningsWhispers](https://beta.earningswhispers.com/go/x/XOM). Wait for pullback to $162-165 or post-earnings entry.
+3. CVX — WATCH (no entry today). Price $211.56, MA50 $203.89, MA200 $187.83; trend=strong_uptrend; RSI 59.1 (bullish_momentum); 52w range 91.3%; ATR $4.27 (2.02%). Same thesis as XOM. Earnings Oct 30, 2026 (confirmed). Source: [Money365.Market](https://www.money365.market/news/latest/chevron-schedules-q3-earnings-call-for-october-30-34c9bacf). Prefer XOM if entering energy. Wait.
+
+### Risk Factors
+1. 10-year Treasury yields >5% — bond competition headwind for equities broadly
+2. Weak breadth (<50% of S&P 500 in uptrend) — narrow leadership, vulnerable to selloffs
+3. XOM/CVX earnings Oct 30 (21 days) — event risk within normal stock hold window
+4. Oil reversal risk — WTI/Brent could drop sharply on any Middle East de-escalation
+5. NVDA trailing stop $219.006 — 6.38% cushion from $233.94; ATR $5.70 means ~4 normal daily moves to stop
+6. Q3 earnings season (banks Oct 14) — miss risk could trigger broad risk-off
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: hold, trailing stop in place, thesis intact.
+- Energy (XOM/CVX): compelling sector + oil backdrop; both near 52-week highs with earnings in 21 days — wait for pullback or post-earnings entry.
+- No major data today → patience > activity.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
