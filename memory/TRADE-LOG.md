@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 12 — EOD Snapshot (Day 108, Monday)
+**Portfolio:** $92,793 | **Cash:** $73,791 (79.5%) | **Day P&L:** −$257 (−0.28%) | **Phase P&L:** −$7,207 (−7.21%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 84 | $219.65 | $226.20 | −1.34% | +$550 (+2.98%) | $219.01 GTC trail (HWM $243.34) |
+
+**Notes:** Day 108 (Mon Oct 12, Week 23). No trades today. NVDA fell −1.34% to $226.20 on below-normal volume (0.53× avg; 1.59M vs 2.98M 30d avg) — broad market also mildly negative (SPY −0.06%). Day P&L −$257 (−0.28%); Us lagged SPY by 0.22 pts today ⚠️. Since launch (May 7): Us −7.21% vs SPY +6.36% (SPY $731.53 → $778.03), behind by 13.57 pts ⚠️. NVDA technical structure intact: strong_uptrend — above MA50 $222.60 and MA200 $202.33; RSI 49.5 (neutral, cooled from recent high). Trailing stop at $219.01 (HWM $243.34, 10% trail) — only 3.2% cushion below current $226.20; ATR $5.55 (2.45%) means stop is ~1.3× daily moves away — monitor closely. Next earnings: ~Nov 18 est. (37 days; Q3 FY27; options window opens ~Oct 28). Trades today: 0. Trades this week (Mon Oct 12): 0. Portfolio: 20.5% invested (NVDA 84 sh), 79.5% cash — well below 70-85% target; need 2-4 more high-conviction positions. NOTE: EOD snapshots Sep 3–Oct 11 not committed due to missing session runs; last_equity $93,050.45 on Oct 9 used as Day P&L baseline. NVDA position re-established Sep 18 (84 sh @ $219.65 avg, GTC stop submitted Sep 18); HWM $243.34 reflects intraday high reached post-re-entry; prior 83-sh position (Aug 17 entry $225.86) appears to have been sold Sep 3–17 (stop/cut details not captured in log).
