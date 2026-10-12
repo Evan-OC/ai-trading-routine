@@ -990,3 +990,77 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-12 — Pre-Market Research (Day ~108, Monday)
+
+### Account
+- Equity: $93,003.41 | Cash: $73,790.93 (79.3%) | Buying Power: $348,958.66
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,450.60 cost, 19.8% of equity)
+- Open orders: 1 — NVDA trailing stop GTC $219.006 (HWM $243.34, 10% trail); cushion 4.3%
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$88-89/bbl (Kalshi implied ~$88.80 early Oct; Middle East/Iran Hormuz supply risk in Sept 2026). Source: [Kalshi WTI Oct](https://kalshi.com/markets/kxwtih/wti-hourly/kxwtih-26oct0717), [FXStreet oil](https://www.fxstreet.com/news/wti-drifts-higher-above-6200-as-opec-slows-production-growth-202509090002)
+- Brent: ~$92-93/bbl (est., ~$4 premium over WTI typical)
+- S&P 500 futures: No confirmed Oct 12 pre-market data found; SPY closed $778.51 on Oct 9 (near 52w high $781.59). Bloomberg premarket movers page unavailable for today. Source: [Bloomberg premarket archive](https://www.bloomberg.com/news/articles/2026-05-07/us-stock-futures-today-doordash-fortinet-mcdonald-s-whirlpool)
+- VIX: ~15-16 est. (market near all-time highs; last confirmed 19.17 in Apr 2026; SPY RSI 59.8 in strong uptrend suggests fear has subsided). Calm — no strategy overrides.
+- Columbus Day: US bond markets closed; equity markets OPEN. Expect lighter volume.
+- Key releases today: None (Columbus Day holiday — no economic data)
+- Key releases this week: CPI Sept → Wed Oct 14 8:30am ET; PPI Sept → Thu Oct 15 8:30am ET; FOMC rate decision → Wed Oct 28
+- Earnings today: No major US earnings before open Oct 12 (digrin.com: 6 reports scheduled, 0 confirmed before-open). Source: [digrin.com earnings Oct 12](https://www.digrin.com/stocks/earnings_calendar/2026-10-12)
+- BIG catalyst: JPM, GS, WFC, Citigroup all reporting before open TOMORROW (Oct 13). JPM consensus EPS $5.90, Rev $51.3B (+8.8% YoY). Source: [CMC Markets Week Ahead](https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-us-cpi-eurozone-cpi-jpmorgan-earnings), [Webull Bank Preview](https://www.webull.com/news/15220772761461760)
+- Sector momentum YTD (mid-Aug 2026 data, best available): Energy ~+39%, Tech ~+32%, Industrials ~+21%. Energy has pulled back from spring highs (XLE at 43.8% of 52w range). Source: [ChartRow sector performance](https://chartrow.com/sp500/sector-performance)
+
+### Current Position Review
+
+**NVDA — 84 shares @ $219.65 avg (core position)**
+- Price: $228.72 (Oct 9 close); intraday today: −0.24% ($228.72 → ~$228.17 est. pre-market)
+- Unrealized P&L: +$761.88 (+4.13% vs cost basis $18,450.60)
+- Trailing stop GTC: $219.006 (HWM $243.34, 10% trail) — 4.3% cushion; ~1.7× ATR ($5.63)
+- Signals: strong_uptrend | RSI 53.0 (bullish_momentum) | 52w range 82.3% (near high) | ATR $5.63 (2.46%)
+- Prior session volume: 2,316,630 vs 30d avg 2,984,239 = 0.78× (below-normal)
+- Next earnings: ~Nov 18, 2026 (est., ~37 days) — no pre-earnings options restriction until ~Nov 5
+- News: NVIDIA confirmed RTX Spark AI PCs launch Oct 2026 (multiple OEMs). NVIDIA announced ~$13B AI company acquisition (name undisclosed). Q3 FY27 guidance: $108B revenue (±2%). Sources: [Windows Central NVDA](https://www.windowscentral.com/tag/nvidia), [AF.NET NVDA earnings](https://af.net/cn/realtime/nvidia-earnings-spotlight-20-billion-cpu-sales-target-in-2026-concession-to-huawei-and-reporting-overhaul/)
+- Action: HOLD. Thesis intact (Blackwell ramp, AI infra). NOTE: stop cushion tight (4.3%); if NVDA dips below $222 on heavy volume, consider whether to raise stop manually.
+
+### Trade Ideas
+
+**1. NVDA — HOLD (existing)**
+- Thesis: Blackwell GPU platform ramping; Q3 FY27 guidance $108B; strong_uptrend intact
+- Entry N/A (already held @ $219.65)
+- Stop: $219.006 GTC | Target: $250-260 (approx.) | Unrealized: +4.1%
+- Gate status: Trend ✅ | Sector (XLK recovered) ✅ | Catalyst ✅ (AI demand, RTX Spark) | R:R ✅ | Earnings safe ✅
+- Decision: HOLD
+
+**2. XOM (ExxonMobil) — WATCH, no entry today**
+- Thesis: WTI ~$88-89/bbl (Middle East supply risk), energy leading YTD, Guyana 5th FPSO startup Q4 2026 (+250K bpd), Permian 9% CAGR
+- Signals: strong_uptrend | RSI 64.4 (bullish_momentum) | 52w range 88.8% (near high, $110.39-$176.40) | ATR $3.36 (1.99%)
+- Entry at $169.01: Stop 10% = $152.11; Target $190+ → Reward $21 / Risk $17 = 1.24:1 → FAILS 2:1 gate ❌
+- Next earnings: Oct 23 or Oct 30, 2026 (11-18 days) — gap risk if entering now ❌ (≤21 days = event risk)
+- Conclusion: Energy thesis valid; XOM quality name. But R:R gate fails at current $169 AND earnings proximity creates gap risk. Watch for post-earnings entry (beat→hold, miss→skip) OR pullback to ~$155-158 for 2:1 setup.
+- Sources: [Bullstory XOM earnings](https://bullstory.io/en/stocks/xom/earnings/2026-q3), [Open Capital Q2 results](https://www.opencapital.sh/stocks/xom/earnings/q2-2026)
+- Next earnings: Oct 23 est. (TipRanks, confirmed); Oct 30 (Unusual Whales). Use Oct 23 as conservative gate.
+
+**3. Banks (JPM/XLF) — WATCH, evaluate Oct 13 reaction**
+- JPM Q3 2026: consensus EPS $5.90 (+16.4% YoY), Rev $51.3B (+8.8%)
+- GS, WFC, C also reporting before open Oct 13
+- If beats → XLF or JPM momentum entry could meet gates. Evaluate tomorrow.
+- Source: [CMC Markets preview](https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-us-cpi-eurozone-cpi-jpmorgan-earnings)
+
+### Risk Factors
+1. **Bank earnings miss (Oct 13)**: Any JPM/GS disappointment = broad risk-off; NVDA correlates down with market
+2. **CPI hot print (Oct 14)**: September CPI beat → rates-higher narrative → tech/growth headwind → NVDA stop risk
+3. **NVDA stop proximity**: 4.3% cushion = ~1.7× ATR; one bad day (−2.5%) could clip us if stop doesn't trail up first
+4. **Columbus Day thin volume**: Lighter volume can exaggerate moves in either direction
+5. **XOM earnings uncertainty**: Date unconfirmed (Oct 23 vs Oct 30); gap risk higher than usual
+
+### Decision
+**HOLD** — No new trades today.
+- VIX ~15-16 est.: all rules active (no strategy overrides).
+- NVDA: hold, thesis intact, monitor stop closely ($219.006, 4.3% cushion).
+- Cash 79.3%: available for deployment post bank earnings (Oct 13) or post-CPI (Oct 14) clarity.
+- No new position clears the 2:1 R:R gate today at current prices.
+- Patience > activity — bank earnings + CPI = major week; wait for clarity.
