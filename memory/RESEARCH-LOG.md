@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-12 — Market-Open Research (Day ~110, Monday)
+
+### Account
+- Equity: $92,904.29 | Cash: $73,790.93 (79.4%) | Buying Power: $348,681.13
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,451 cost, 19.9% of equity)
+- Open orders: NVDA trailing stop GTC $219.006 (HWM $243.34, 10% trail)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: WTI ~$92.89/bbl (+1.1%), Brent ~$106/bbl (+1.2%) — Iran flagged US response to peace terms as "inadequate"; Middle East tensions re-escalated over weekend
+- S&P 500: ~7,819 (+0.1%), near all-time highs; Dow +0.3%, Nasdaq −0.1% (rotation from growth into value/energy)
+- VIX: ~15.4 (+3.5% from Friday close ~14.84) — Columbus Day (bond markets closed); no strategy restrictions triggered
+- Sector momentum YTD: Energy (XLE) +39-46% leading, Industrials (XLI) +9-13%, Materials (XLB) +9-15%, Consumer Staples (XLP) +7-8%; Technology (XLK), Communications, Discretionary, Financials lagging
+- Key catalysts THIS WEEK: Oct 13 — Big bank earnings (JPM, GS, C, WFC); Oct 14 — September CPI; Oct 15 — September PPI. These represent significant binary risk.
+
+### Current Position Review
+
+**NVDA — 84 shares @ $219.65 avg entry**
+- Current: $227.48 (+3.54% from entry)
+- Unrealized P&L: +$669.90 (+3.63%)
+- Trailing stop GTC: $219.006 (HWM $243.34, 10% trail) — 3.7% cushion below current price
+- Signals: trend=strong_uptrend | RSI 50.7 (bullish_momentum) | MA50 $222.62 | MA200 $202.34 | 52w range 79.9% (near 1yr high) | ATR $5.37 (2.36%)
+- News: Jensen Huang + Satya Nadella joint AI agent presentation Oct 7; $150B buyback authorized; in talks to acquire Reflection AI (~$25B, speculative early stage); approaching $6T market cap. Thesis intact.
+- Next earnings: ~late Nov 2026 (est. Q3 FY27) — no event risk in hold window
+- Action: HOLD. Strong_uptrend, buyback tailwind, no negative catalysts today.
+
+### Trade Ideas Evaluated
+
+1. **XOM (ExxonMobil) — FAIL R:R gate**
+   - Catalyst: Iran re-escalation, Brent $106, Energy sector leading YTD (+39-46%)
+   - Signals: trend=strong_uptrend | RSI 68.9 (near overbought) | 52w range 93.3% (near high $176.40) | price $171.98 | ATR $3.34
+   - R:R check: Entry $171.98 → 10% stop risk $17.20/share. Target = 52w high $176.40 = $4.42 reward. R:R = 0.26:1. FAILS 2:1 gate.
+   - Conclusion: Energy thesis intact but stock has already priced in most of the year's run. No entry.
+
+2. **COP (ConocoPhillips) — FAIL R:R gate**
+   - Catalyst: Same oil/Middle East thesis as XOM
+   - Signals: trend=strong_uptrend | RSI 63.8 (bullish_momentum) | 52w range 90.9% (near high $141.62) | price $136.53 | ATR $3.05
+   - R:R check: Entry $136.53 → stop risk $13.65/share. Target = 52w high $141.62 = $5.09 reward. R:R = 0.37:1. FAILS.
+   - Conclusion: Same issue as XOM — great sector, wrong price level.
+
+3. **ETN (Eaton Corporation) — FAIL R:R gate + trend signal**
+   - Catalyst: Industrials leading YTD; AI data center power infrastructure
+   - Signals: trend=pullback_in_uptrend (below MA50 $426.64) | RSI 49.6 (neutral) | 52w range 68.9% | price $426.21 | ATR $13.08
+   - R:R check: Entry $426.21 → stop risk $42.62/share. Target = 52w high $477.79 = $51.58 reward. R:R = 1.21:1. FAILS 2:1.
+   - Trend: below MA50 — pullback signal, not ideal entry.
+   - Conclusion: R:R marginal and trend in pullback — pass.
+
+### Risk Factors
+- CPI Wednesday (Oct 14) — binary event; hot print = tech and growth sell-off; headwind for NVDA
+- Bank earnings tomorrow (JPM, GS, C, WFC) — sets tone for the week; miss = broad sell-off
+- Iran re-escalation — binary: could push oil higher (energy breakout to new highs) OR surprise ceasefire = energy flash-crash
+- Energy at YTD highs — most names near 52w highs; limited near-term R:R at current prices without confirmed catalyst-driven breakout
+
+### Decision
+**HOLD** — No new positions.
+- VIX 15.4: all rules active (below 25 threshold).
+- NVDA: hold, thesis intact, stop cushion 3.7% ($219.006 stop, HWM $243.34).
+- Energy names (XOM, COP): thesis compelling but R:R fails 2:1 gate at current elevated prices.
+- ETN: pullback in uptrend, R:R 1.21:1 — fails gate.
+- Week has multiple binary events (bank earnings, CPI, PPI) — patience > activity.
+- Watch: if bank earnings beat and CPI soft Wednesday, energy names may pull back and reset R:R for entry. Also watch for Iran escalation that could push energy through 52w highs and set new technical targets.
