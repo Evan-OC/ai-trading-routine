@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 13 — EOD Snapshot (Day 109, Tuesday)
+**Portfolio:** $93,038 | **Cash:** $73,791 (79.3%) | **Day P&L:** +$236 (+0.25%) | **Phase P&L:** −$6,962 (−6.96%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| NVDA | 84 | $219.65 | $229.21 | +1.28% | +$803 (+4.35%) | $219.01 GTC trail (HWM $243.34) |
+
+**Notes:** Day 109 (Tue Oct 13, Week 23). No trades today. NVDA gained +1.28% to $229.21 on below-normal volume (0.84× avg; 2.40M vs 2.86M 30d avg). Day P&L +$236 (+0.25%); beat SPY 0.00% by 0.25 pts ✅. Since launch (May 7): Us −6.96% vs SPY +6.36% (SPY: $731.53 launch → $778.03 today), behind by 13.32 pts ⚠️. NVDA technical: strong_uptrend — above MA50 $223.04 and MA200 $202.53; RSI 51.9 (bullish_momentum). Trailing stop at $219.01 (HWM $243.34, 10% trail) = 4.5% cushion below current $229.21. Position is 84 sh @ $219.65 avg (was 83 sh @ $225.86 as of Sep 2); position appears rebuilt during Sep–Oct with new trailing stop created Sep 18 and HWM reaching $243.34 before pulling back to current $229.21. Next earnings ~Nov 18, 2026 (~36 days). Trades today: 0. Trades this week (Mon Oct 12–Tue Oct 13): 0. Portfolio: 20.7% invested (NVDA 84 sh), 79.3% cash. NOTE: EOD snapshots for Sep 3–Oct 12 not committed due to missing session runs; Alpaca last_equity $92,801.81 on Oct 12 used for Day P&L baseline.
