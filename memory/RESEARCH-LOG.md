@@ -990,3 +990,66 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-13 — Pre-market Research (Day ~115, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $92,566.61 |
+| Last equity (yesterday) | $92,801.81 |
+| Cash | $73,790.93 (79.7%) |
+| Buying Power | $347,735.62 (4× paper margin) |
+| Open Positions | 1 — NVDA 84 shares @ $219.65 avg entry |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $219.006, HWM $243.34 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L intraday: −$235.20 (−0.25%) | Phase P&L since launch: −$7,433.39 (−7.43%)
+SPY intraday: −0.04% ($778.03 → $777.72) | SPY since launch: +6.31% ($731.53 → $777.72)
+We trail SPY by 13.74 pts since launch.
+
+### Market Context
+- **WTI / Brent:** ~$82–85/bbl estimated (post-Hormuz normalization; oil has settled from spring highs near $107)
+- **S&P 500 / futures:** Market open; tape to be set by major bank earnings before open
+- **VIX:** ~15–16 (VIXY $15.92–15.93) — well below 25 threshold; no VIX-triggered restrictions
+- **Today's catalysts:**
+  1. **Bank earnings before open (JPM, GS, C, WFC, JNJ, UNH)** — set the morning tone; Financials sector LAGGING YTD
+  2. **SEMICON West Oct 13–14 (San Francisco)** — chip sector news flow possible; watch for Nvidia exec appearances
+  3. **Existing Home Sales 10 AM ET** — secondary macro data
+  4. **CPI tomorrow (Oct 14)** — THE week's dominant event; pre-CPI positioning = muted risk-taking today
+- **Sector momentum YTD (Oct 2026 est.):**
+  - Leading: XLE (Energy) ~+39%, XLK (Technology) ~+32%, XLI (Industrials) ~+21%
+  - Lagging: XLP (Staples), XLF (Financials), XLC, XLY
+
+### Current Position Review
+**NVDA — 84 shares @ $219.65 avg entry**
+- Current: $223.61 (−1.27% today; −$2.66 from yesterday $226.32)
+- Unrealized P&L: +$319.62 (+1.73%)
+- Trailing stop GTC: HWM $243.34 → stop $219.006 (10% trail)
+- Stop cushion: $4.60 below current (2.06%) — tight; within one ATR ($5.39)
+- Signals: trend=strong_uptrend | RSI 46.2 (neutral) | MA50 $222.94 | MA200 $202.51 | 52w range 75.0% (near high)
+- Next earnings: est. ~Nov 18, 2026 (36 days) — stock hold fine; no pre-earnings options restriction yet (≥5 days away)
+- Action: **HOLD** — thesis intact; trailing stop in place; no stop adjustments needed (profit <+15% trigger)
+
+### Trade Ideas
+No high-conviction setups identified today:
+1. **Banks (JPM/GS/C/WFC)** — Financials sector LAGGING → sector gate fails; no entry
+2. **XLE names (XOM, CVX)** — Energy leading but no named catalyst today; no specific setup
+3. **NVDA add** — already at 20.3% of portfolio (~20% cap); no room to add
+
+### Risk Factors
+- **CPI tomorrow (Oct 14):** Major macro event; hot print → rates-higher-longer → tech/growth headwind; NVDA could sell off
+- **NVDA stop tightness:** Stop $219.006 is 2.06% below current price, within one normal daily move ($5.39 ATR); position could be auto-stopped on any significant intraday drop
+- **NVDA below HWM:** Fell from $243.34 to $223.61 (−8.1% from peak); trailing stop tracking correctly but thesis at risk if drop continues
+- **VIX low (~15-16):** Complacency risk; any macro surprise can spike vol
+
+### Decision
+**HOLD** — No new positions.
+- VIX ~15-16: all strategy rules active; no VIX overrides
+- NVDA: hold, stop correctly placed, thesis intact; monitor for manual -7% cut from entry ($219.65 × 0.93 = $204.27 — not triggered)
+- No new position clears the catalyst + sector + R:R gate today
+- Pre-CPI patience is correct — preserve 79.7% cash for post-print opportunity tomorrow
+- Next action: assess CPI print Wed Oct 14 at pre-market; if soft, look for XLK/XLE entries
