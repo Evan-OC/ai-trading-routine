@@ -990,3 +990,66 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-13 — Pre-market Research
+
+### Account
+- Equity: $92,644.73 | Cash: $73,790.93 (79.6%) | Buying Power: $347,954.36
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,451 cost, 19.9% of equity); MV $18,858; unrealized +$407 (+2.2% from entry)
+- Open orders: NVDA trailing stop 10% GTC — HWM $243.34, stop $219.006 (only 2.4% below current $224.50) ⚠️
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI / Brent: Live feed not available this session; estimated Brent ~$104/bbl — tanker attack Oct 8 pushed crude to multi-month highs, geopolitical supply bid intact. Source: [Investrade Oct 8](https://investrade.com/?p=1601)
+- S&P 500 futures: Premarket data not confirmed for Oct 13; S&P 500 near record highs through early October (+12.6% YTD as of Oct 2). Source: [Tapeboard Oct 2](https://tapeboard.com/blog/market-pulse-2026-10-02)
+- VIX: Live reading not available; estimated 15–20 range. Context: 10-year Treasury yield hit 5.34% on Oct 5 (highest since 2002); ISM Services Prices Paid 74.0 (highest since July 2022); ~25% chance of October Fed hike. Sources: [Investrade Oct 5](https://investrade.com/?p=1598), [Investrade Oct 8](https://investrade.com/?p=1601)
+- Today's catalysts: JPMorgan (JPM) Q3 earnings before open (~$5.82 EPS consensus); Goldman Sachs (GS) Q3 earnings before open (~$16.42 EPS consensus); Domino's (DPZ); Albertsons (ACI). No major US economic data today — quiet day before CPI. Source: [Digrin calendar](https://www.digrin.com/stocks/earnings_calendar/2026-10-13)
+- **KEY EVENT TOMORROW: CPI September prints Wed Oct 14 at 8:30 AM ET** — primary binary risk for the week. Source: [TheRightTrader](https://therighttrader.com/economic-calendar/cpi)
+- Earnings before open: JPM, GS, DPZ, ACI (plus others). Source: [Digrin](https://www.digrin.com/stocks/earnings_calendar/2026-10-13)
+- Economic calendar: No major releases today; CPI (Sept) tomorrow 8:30 ET; PPI + retail sales + jobless claims + Philly Fed Thursday Oct 15. Source: [InvestingLive](https://investinglive.com/news/week-ahead-us-inflation-and-retail-sales-lead-a-busy-economic-calendar-be-aware/)
+- Sector momentum YTD 2026: Energy +40% (leading, #1), Technology +30% (#2 — major comeback from -3.8% in Aug), S&P 500 +12.6%, Financials ~+10%, Materials/Utilities weak in Q3, Comm Svcs +4% (lagging). Sources: [Pluang/Seeking Alpha](https://pluang.com/en/news-feed/dua-sektor-unggul-lebih-baik-dari-indeks-sp-500), [FT Portfolios Oct 6](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry**
+- Yesterday close: $226.32; current mark (pre-market): ~$224.50 (−0.8%)
+- Unrealized P&L: +$407 (+2.2% from $219.65 entry)
+- Trailing stop GTC: $219.006 (HWM $243.34, 10% trail) — ⚠️ only $5.49 (2.4%) cushion below current price; ATR $5.55 means one normal session could trigger the stop
+- Signals: trend=strong_uptrend | MA50 $222.60 | MA200 $202.33 | RSI 49.5 (neutral) | 52w range 78.6% (near 1yr high) | ATR $5.55 (2.45%) | prior volume 1.59M (0.56× avg — below normal)
+- Next earnings: ~Nov 18, 2026 (36 days; Q3 FY27 revenue guidance $108B). Sources: [Wall Street Horizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar), [Manifold](https://manifold.markets/Terminator2/what-will-nvidias-q3-fiscal-2027-re)
+- NVDA Q2 FY27 result (Aug 26): Revenue $96.22B vs $92.27B est (+104% YoY) — strong beat; Blackwell ramp accelerating. Source: [NVDA 2Q27 summary](https://transcripts.platformaeronaut.com/summaries/NVDA-2Q27-AI-Summary)
+- Action: HOLD. Thesis intact (AI demand, Blackwell ramp, strong_uptrend). Stop mechanically correct — do not interfere. Technology now the #2 sector YTD (+30%) — sector gate passes.
+
+### Trade Ideas
+
+1. **NVDA — HOLD (existing position)**
+   - Gate check: uptrend ✅ | catalyst ✅ (Blackwell ramp, Nov 18 earnings ahead) | sector ✅ (Tech +30% YTD) | stop in place ✅ | no new options (earnings 36 days away; options window closes Nov 11)
+
+2. **XOM (Exxon Mobil) — WATCH, no entry today**
+   - Catalyst: Energy #1 YTD (+40%), Brent ~$104 on tanker geopolitics, strong_uptrend expected
+   - Gate check: uptrend likely ✅ | catalyst ✅ (oil/geopolitics) | sector ✅ | R:R unverified — need fresh signals
+   - Entry: after CPI tomorrow; pull signals at market-open Wed; need 2:1 R:R (was failing at ~1:1 in Aug at $160)
+   - Target deployment: up to $18,528 (20% of $92,644 equity)
+
+3. **JPM (JPMorgan Chase) — WATCH, no entry today**
+   - Catalyst: Reports before open today; EPS ~$5.82 est; 10yr yield 5.34% benefits NII; if strong beat → financials inflection
+   - Gate check: sector ✅ (if confirmed leading post-earnings) | catalyst ✅ | trend/R:R unverified
+   - Entry: evaluate after CPI tomorrow; confirm beat, sector momentum, 2:1 R:R
+
+### Risk Factors
+1. **CPI tomorrow (Oct 14)** — binary event; hot print → rates spike → NVDA near stop; cool print → relief rally opportunity
+2. **NVDA stop extremely tight** — only $5.49 (2.4%) cushion; ATR $5.55 means one volatile session could auto-close the position; trailing stop working correctly — do not move
+3. **10yr yield at 5.34%** (Oct 5, highest since 2002) — sustained headwind for growth/tech valuations even with strong earnings
+4. **ISM Services Prices Paid 74.0** — services inflation extremely sticky; ~25% Fed hike probability; rate volatility elevated
+5. **Oil overextension risk** — Brent ~$104 on geopolitics; if tanker situation resolves, energy bid could unwind quickly
+6. **Cash heavy (79.6%)** — underinvested vs 70-85% equity target; however CPI binary risk justifies patience today
+
+### Decision
+**HOLD** — No new positions today.
+- CPI tomorrow is binary and creates unnecessary entry risk
+- NVDA: hold, thesis intact, monitor stop at $219.006
+- XOM and JPM: both compelling — evaluate with fresh signals post-CPI on Wednesday
+- Patience > activity: deploy capital Thursday after seeing CPI + Thursday's macro data (PPI, retail sales, claims)
