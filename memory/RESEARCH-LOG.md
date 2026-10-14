@@ -990,3 +990,82 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-14 — Pre-market Research (Day ~113, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $92,657.33 |
+| Cash | $73,790.93 (79.6% of portfolio) |
+| Buying Power | $347,989.64 (4× margin) |
+| Open Positions | 1 — NVDA 84 shares @ $219.65 avg entry |
+| Open Orders | 1 — NVDA 10% trailing stop GTC, stop $219.006, HWM $243.34 (created Sep 18, 2026) |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day/Intraday P&L: ($92,657.33 − $92,986.61) / $92,986.61 = −$329.28 (−0.35%)
+Phase P&L since launch (May 7): ($92,657.33 − $100,000) / $100,000 = −$7,342.67 (−7.34%)
+
+### Market Context
+- **WTI / Brent:** WTI ~$94.71/bbl; Brent ~$105–$106/bbl — elevated; Middle East supply risk and Hormuz tanker incidents sustaining the bid; energy component drove majority of today's CPI beat ([FXStreet](https://fxstreet.com/news/wti-falls-to-near-9300-as-opec-output-surges-russian-diesel-agreement-looms-202610140924), [Worldoilmonitor](https://worldoilmonitor.com/wti))
+- **S&P 500:** Oct 13 close 7,805.64; Oct 14 futures opened +0.10–0.15% but turned cautious after hot CPI print — Dow slightly negative, S&P near flat, Nasdaq −0.15% ([FXStreet](https://fxstreet.com/news/dow-jones-futures-advance-as-us-treasury-yields-oil-prices-ease-202610140848), [US News](https://money.usnews.com/investing/news/articles/2026-10-14/s-p-500-dow-futures-rise-ahead-of-big-bank-results-cpi-data))
+- **VIX:** ~15.2–15.3 — low, well below 25 threshold; no VIX-triggered restrictions; options sleeve permitted ([Saxo](https://home.saxo/en-ch/content/articles/options/sectors-pull-apart-the-index-holds---options-brief---14-october-2026-14102026), [Investing.com](https://www.investing.com/indices/volatility-s-p-500))
+- **September CPI (8:30 AM ET):** 3.7% YoY ACTUAL vs 3.6% expected (HOT MISS). Core +0.3% MoM / +2.6% YoY (above 2.5% est). Gasoline/energy +5.2% MoM = primary driver. NY Fed's Williams: "another hike this year remains possible." Hawkish read — negative for high-multiple tech. ([CNBC](https://cnbc.com/2026/10/14/cpi-inflation-report-september-2026.html))
+- **Earnings today BMO:** Bank of America (BAC), Morgan Stanley (MS), BlackRock (BLK), ASML (critical semiconductor equipment read). ASML results are binary for chip/AI sector sentiment today. ([EarningsWhispers](https://www.earningswhispers.com/calendar/20261014))
+- **Earnings today AC:** Taiwan Semiconductor (TSM) — major catalyst for tomorrow's open; TSMC Q3 results will set tone for NVDA/AMD/AVGO demand narrative.
+- **Sector momentum YTD (Oct 12, 2026 close):** Leading — XLE Energy +50.6% (#1, FAR leader), XLK Technology +36.9% (#2), XLV Healthcare +12.5%; Lagging — XLC −4.5%, XLY −5.4%, XLU −0.4%. XLI/XLP/XLB data incomplete but roughly in-line. ([Chartrow](https://chartrow.com/sp500/sector-performance))
+
+### Current Position: NVDA
+- 84 shares @ $219.65 avg entry | Current $224.61 | Unrealized +$416.64 (+2.26%)
+- Trailing stop GTC: $219.006 (HWM $243.34, 10% trail) — **TIGHT at 2.49% below current price; within 1 ATR**
+- ATR: $5.44 (2.42%) — normal daily move nearly covers the stop gap; be aware
+- Trend: strong_uptrend (price $224.61 > MA50 $223.29 > MA200 $202.70)
+- RSI 47.2 (neutral); 52-week range: 76.3% (near 1-year high)
+- Next earnings: ~Nov 17, 2026 (34 days) — 5-day options blackout ~Nov 10; stock hold fine through earnings
+- Position size: $18,867 / $92,657 = **20.4% of equity — AT THE 20% CAP**
+- Action: HOLD. Stop is valid per rules; can only move up, not down; no manual cut trigger breached (entry $219.65, −7% = $204.27; current $224.61 is +$20 above cut).
+
+### Trade Ideas
+
+1. **NVDA — XLK Technology / Add to existing position [BLOCKED — POSITION CAP]**
+   - Thesis: Strongest single candidate — earnings Nov 17 (34d, named catalyst), XLK #2 leading sector, analyst consensus $328.72 (62 analysts), R:R 3.2–4.4:1 vs 10% trailing stop
+   - Gate: Catalyst ✓ | Sector = XLK ✓ | R:R ✓ | **Position size = 20.4% → AT 20% CAP ✗**
+   - Next earnings: Nov 17, 2026 ([Wall Street Horizon](https://belangertrading.com/articles/nvidia-earnings))
+   - Action: **BLOCKED** — cannot add to NVDA; already at position cap. Hold existing 84 shares.
+
+2. **AVGO (Broadcom) — XLK Technology / New position [WATCH — DEFER TO TOMORROW]**
+   - Catalyst: AI custom silicon demand acceleration; Q4 FY27 earnings December 2026 (~60d); Google TPU + Meta ASIC contracts; AVGO FY ends October — Q4 report Dec 2026
+   - Signals: Not pulled today (deferred); trend expected strong_uptrend based on Aug 2026 data (+11.59% unrealized at prior hold)
+   - Analyst target: ~$531.31 per StockAnalysis (~49% upside from recent prices); R:R ~4.9:1 vs 10% stop
+   - Gate partial: Sector = XLK ✓ | R:R ✓ (if confirmed) | Named 30-60d catalyst: Q4 earnings December **borderline 60d window** | VIX ✓ | Hot CPI headwind ⚠️
+   - TODAY VETO: Hot CPI (3.7%) → hawkish; chip stocks under pressure pre-market (Chinese competition narrative); ASML results BMO = binary for chip sentiment; TSM results AC = binary for NVDA/AI demand; entering XLK BEFORE these two clearing events violates conviction gate
+   - Action: **WATCH — defer entry decision to Oct 15 pre-market after ASML and TSM results are known**
+
+3. **XOM / CVX — XLE Energy [PASS — R:R FAILS]**
+   - Sector: XLE +50.6% YTD ✓ (leading)
+   - XOM: consensus target ~$175–177; current ~$169–175; implied upside ~4% — **fails 15-25% gate ✗**
+   - CVX: consensus target ~$227; current ~$215; implied upside ~6% — **fails 15-25% gate ✗**
+   - Energy has already run the play; analyst targets reflect most of the gain; R:R gate fails for both
+   - Action: **PASS** — no actionable entry in XLE at current levels
+
+### Risk Factors
+- **Hot CPI (3.7% vs 3.6% est)** — hawkish; gasoline +5.2% MoM; another rate hike in 2026 now explicitly on table per Fed's Williams; multiple compression headwind for XLK
+- **ASML binary this morning** — ASML reports BMO; semiconductor equipment demand read-through; if miss or cautious guide, chip stocks could sell off hard; if beat, XLK sentiment clears
+- **TSM binary after close** — TSMC Q3 results tonight; N2 ramp, Apple/NVDA demand commentary critical; NVDA is directly dependent on TSMC capacity; miss = negative overhang
+- **NVDA trailing stop tight (2.49%)** — HWM $243.34, stop $219.006; current $224.61; one bad day (ATR $5.44) nearly covers the gap; stop could fire on normal volatility; cannot move stop down per rules
+- **Chinese competition narrative** — chip stocks under pressure from domestic China AI competition headlines; adds uncertainty to XLK near-term
+- **Energy CPI driver** — oil at $94+ feeding inflation; hawkish Fed = headwind for all equities if rate hike materializes
+- **AVGO confirmation needed** — Q4 FY27 earnings date needs direct IR confirmation before entry; if December 2026, falls at 60-day window edge
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 15.2: all rules active, no restrictions.
+- NVDA: hold existing 84 shares, thesis intact (strong_uptrend, Nov 17 earnings catalyst, analyst target $328+). Stop tight at $219.006 but per rules: cannot move down; will auto-trail up if price recovers above $243.34.
+- NVDA add: blocked by 20% position cap. Cannot enter.
+- AVGO: strong candidate confirmed (XLK leading, R:R 4.9:1, AI catalyst) but today has two binary chip events (ASML BMO + TSM AC); hot CPI is a short-term headwind; conviction gate requires clarity before entry. Reassess Oct 15 pre-market.
+- Energy (XOM, CVX): R:R gate fails — analyst targets already nearly reached; no viable entry.
+- Options: VIX 15.2 permits; but hot CPI + binary ASML/TSM = IV uncertainty; NVDA pre-earnings blackout begins ~Nov 10 (26 days away — sufficient time but wait for clarity first); no options trades today.
+- **Priority for Oct 15 AM:** Pull AVGO signals + confirm earnings date; assess ASML and TSM results; if XLK clears chip-sentiment headwind, initiate AVGO with ≤20% position.
