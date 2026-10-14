@@ -990,3 +990,62 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-14 — Pre-Market Research (Day ~111, Wednesday)
+
+### Account Snapshot
+- Equity: $92,909.33 | Cash: $73,790.93 (79.4%) | Buying Power: $348,695.24
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg entry ($18,450.60 cost, 19.9% of equity); current $227.60; unrealized +$667.80 (+3.62%)
+- Open orders: 1 — NVDA trailing stop GTC $219.006 (HWM $243.34, 10% trail; stop cushion 3.78%)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Intraday P&L: −$77.28 (−0.08%) vs yesterday close $92,986.61
+- Since-launch P&L: −$7,090.67 (−7.09%) vs SPY since-launch +6.36% ($731.53 → $778.03); behind by 13.45 pts
+
+### Market Context
+- **WTI:** ~$95/bbl; **Brent:** ~$106/bbl — OPEC+ September output surged +900K bbl/day (supply overhang) despite Middle East tensions. Source: [Investing.com](https://www.investing.com/commodities/crude-oil), [FXStreet](https://www.fxstreet.com/news/wti-falls-to-near-9300-as-opec-output-surges-russian-diesel-agreement-looms-202610140924)
+- **S&P 500 futures:** +0.22%; Nasdaq 100 futures: +0.27% — mild risk-on ahead of CPI. Source: [Benzinga](https://www.benzinga.com/markets/prediction-markets/26/10/62344736/stock-market-will-sp-500-open-up-or-down-today-57)
+- **VIX:** ~15.3 — normal range (15–20); no strategy overrides. Source: [Saxo Options Brief](https://home.saxo/en-sg/content/articles/options/sectors-pull-apart-the-index-holds---options-brief---14-october-2026-14102026)
+- **Key event today:** CPI (Sept) at 8:30 AM ET — headline forecast 3.6% YoY, core 2.5%. Fed Beige Book 2:00 PM. Next FOMC: Oct 27–28. Sources: [XTB](https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-us-cpi-inflation-data-in-focus-14-10-2026), [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- **Earnings BMO today:** BAC ($0.91 EPS, miss vs $1.10 est; $1.21B AML fine); BlackRock (beat, adj. EPS $15.93, $205B net inflows); ASML (chip sector catalyst); MS, STT scheduled. Sources: [EarningsWhispers](https://secure.earningswhispers.com/calendar/20261014), [CNBC](https://www.cnbc.com/2026/10/13/bank-earnings-live-updates.html)
+- **Sector momentum YTD 2026:** Energy (XLE) +50.6% ▶ Tech (XLK) +36.9% ▶ Health Care +12.5% ▶ S&P 500 ~+12% | Lagging: Consumer Discretionary −5.4%. Source: [Chartrow](https://chartrow.com/sp500/sector-performance)
+
+### NVDA (Current Position Review)
+- 84 shares @ $219.65 avg entry; current $227.60; unrealized +$667.80 (+3.62%); cost 19.9% of portfolio
+- Signals: strong_uptrend | RSI 51.9 (bullish_momentum) | 52w range 81.2% (near high) | ATR $5.55 (2.43%)
+- Trailing stop: $219.006 (HWM $243.34, 10% trail) — 3.78% cushion below current
+- Next earnings: **November 20, 2026** (~37 days) — no premium buying until ~Nov 12
+- News: Jensen Huang at Paris event, $2B+ European investments announced; Nvidia taking stakes in French AI startups (Doctolib, Genesis AI, Pigment, Entalpic); $250M compute donation for UK AI safety. Cantor Fitzgerald Overweight, PT $350 (reiterated Oct 1). Source: [Investing.com NVDA](https://www.investing.com/equities/nvidia-corp-news)
+- Action: HOLD — thesis intact, stop correctly placed
+
+### Trade Ideas
+1. **CVX (Chevron) — WATCH, no entry today**
+   - Catalyst: Energy #1 YTD (+50.6%), WTI $95, Middle East tensions; strong_uptrend, RSI 67.1 (bullish_momentum), 98.7% of 52-week range
+   - Entry gate: sector ✅ trend ✅ catalyst ✅ RSI ✅ | R:R ❌ (at 52w high, needs +20% for 2:1; $217.82 → $261 target too stretched)
+   - Watch for post-CPI pullback toward $200–205 for better entry
+   - Next earnings: ~late Oct 2026 (verify before any options)
+
+2. **XOM (ExxonMobil) — WATCH only**
+   - RSI overbought (71.6) at 96.5% of 52-week range → fails RSI gate
+   - Same energy catalyst, even less room above current ATH $176.40
+   - No entry; revisit on pullback or RSI cooling
+
+3. **NVDA add — NOT possible today**
+   - Current 84 shares = 19.9% of portfolio → at 20% cap; no add allowed
+
+### Risk Factors
+1. **CPI at 8:30 AM ET today** — hot print (>3.6%) reprice rates, Nasdaq headwind (NVDA hurt); soft print could spark tech rally
+2. **NVDA stop cushion:** 3.78% above stop $219.006 — ~1.6× normal daily ATR ($5.55); monitor
+3. **OPEC+ supply surge:** WTI elevated but +900K bbl/day output caps energy upside; headwind for XOM/CVX bull thesis
+4. **BAC earnings miss + $1.21B AML fine:** Bank sector weakness, possible broader market drag
+5. **Energy at 52-week highs:** XOM/CVX both near ATH → R:R gates fail for new entries today
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 15.3: all strategy rules active, no restrictions.
+- NVDA: hold, thesis intact, stop properly placed.
+- Energy (XOM, CVX): sector leading but at 52-week highs; R:R gate fails at current prices. Watch for post-CPI pullback.
+- CPI at 8:30 AM is session-defining — wait for the print before committing new capital.
+- Patience > activity.
