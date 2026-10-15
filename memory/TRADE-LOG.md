@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 15 — EOD Snapshot (Day ~112, Thursday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** −$572 (−0.62%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day ~112 (Thu Oct 15, Week ~23). No positions; portfolio 100% cash at $91,808. NVDA (83 sh @ $225.86 avg, trailing stop $207.42 as of Sep 2 with HWM $230.47) trailing stop triggered at some point between Sep 2 and today — account shows no positions and cash only. Sessions between Sep 2 and Oct 15 did not commit EOD snapshots to git; history gap of ~43 calendar days (~31 trading days). Day P&L −$572 (−0.62%) per Alpaca last_equity $92,380.13 (Oct 14 close). SPY +0.28% today (close $771.77, prior $769.65) — we lagged by 0.90 pts ⚠️. Since launch (May 7): Us −8.19% (−$8,192) vs SPY +5.50% ($731.53 → $771.77), behind by 13.69 pts ⚠️. Trades today: 0. Trades this week (Mon Oct 12–Thu Oct 15): 0. No high-conviction entry identified; all-cash, full sector re-scan required before re-entry. NOTE: EOD snapshots Sep 3–Oct 14 not committed due to missing session runs.
