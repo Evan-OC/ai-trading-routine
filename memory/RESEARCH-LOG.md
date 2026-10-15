@@ -990,3 +990,80 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-15 — Pre-Market Research (Day ~113, Thursday)
+
+### Account
+- Equity: $92,088.72 | Cash: $73,790.93 (80.1%) | Buying Power: $346,397.52
+- Open positions: 1 — NVDA 84 shares @ $219.65 avg ($18,451 cost basis, 20.0% of equity)
+- Open orders: 1 trailing stop GTC — NVDA stop $219.006 (HWM $243.34, 10% trail)
+- ⚠️ STOP TRIGGER ALERT: NVDA pre-market $217.83 is BELOW stop $219.006 — stop will almost certainly fire at market open
+- Daytrade count: 0
+- API status: LIVE ✅
+- Pre-market position prices: NVDA $217.83 (−1.57% vs yesterday close $221.30)
+- Scoreboard: Us −0.32% intraday | −7.91% since launch vs SPY +5.21% since launch (behind by 13.12 pts)
+
+### Market Context
+- WTI: ~$96.60/bbl (unconfirmed live; Iran geopolitical risk premium active per Oct 12 reports). Source: [Interactive Brokers Oct 12](https://www.interactivebrokers.com/campus/?p=258846)
+- S&P 500 futures: No confirmed Oct 15 premarket data; SPY yesterday (Oct 14) closed -1.08% ($778.03 → $769.65). Source: [Tapeboard](https://tapeboard.com/blog/market-pulse-2026-10-02)
+- VIX: ~16 (latest confirmed Jul 31, 2026 — "Normal" zone 15–20). No Oct data found. Source: [thetrading.tools](https://www.thetrading.tools/vix-fear-index)
+- Today's key releases (8:30am ET): PPI Sept (consensus +0.5% MoM), Retail Sales Sept (consensus +0.30% MoM), Jobless Claims, Philadelphia Fed manufacturing. Source: [FedRateCalc Oct 2026 calendar](https://fedratecalc.com/us-economic-calendar/october-2026/)
+- Earnings before open: Bank of America (BAC, consensus $1.18 EPS / ~$31.2B rev), Morgan Stanley (MS) — large-bank Q3 earnings in play. Source: [Digrin earnings calendar](https://www.digrin.com/stocks/earnings_calendar/2026-10-14)
+- Sector momentum YTD 2026: Energy +38% (leader) ▶ Tech +28% ▶ Industrials +18% ▶ S&P 500 +13% ▶ Health Care +10% ▶ Comm Services +4%. Source: [FT Portfolios Oct 6](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap)
+- Market breadth note: Fewest sectors beating the S&P 500 since 1990 — Energy + Tech dominating. Source: [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap)
+
+### Current Position Review
+
+**NVDA (Nvidia) — 84 shares @ $219.65 avg entry**
+- Pre-market: $217.83 (−1.57% vs yesterday close $221.30)
+- Unrealized P&L: −$152.81 (−0.83% from entry); Intraday P&L: −$291.41
+- ⚠️ TRAILING STOP IMMINENT: Stop at $219.006 (HWM $243.34, 10% trail). Pre-market $217.83 is $1.18 below stop. GTC order fires during regular hours → expect fill at/near $219 at 9:30am ET open unless NVDA gaps up above $219.006
+- If stop fills at ~$219: realized P&L ≈ −$54 to −$152 (−0.3% to −0.8% on position) — minimal loss, stop working as designed
+- Signals: trend=pullback_in_uptrend | RSI 44.0 (neutral) | 52w range 72.4% (mid range) | ATR $5.78 (2.61%)
+- Prior session volume: 3,432,102 vs 2,839,435 avg = 1.21× (above-normal — meaningful sell pressure yesterday)
+- Next earnings: est. Nov 18, 2026 (~34 days). Source: [ChartRow](https://chartrow.com/quote/nvda/earnings)
+- News: Geopolitical risk (export restrictions concern) cited as valuation overhang; RTX Spark device launches ongoing Oct 2026. Source: [AF.NET](https://af.net/cn/realtime/nvidia-earnings-spotlight-20-billion-cpu-sales-target-in-2026-concession-to-huawei-and-reporting-overhaul/)
+- Action: Let trailing stop execute per strategy rules. Do NOT cancel. If fills at open, portfolio goes ~100% cash.
+
+### Signal Scans — Trade Idea Tickers
+
+**XOM (ExxonMobil)** — signals pulled 2026-10-15
+- trend=strong_uptrend | RSI 74.9 (overbought) | 52w range 99.3% (at 52-week high $177.41) | ATR $3.32 (1.88%)
+- Prior session volume: 379,350 vs 388,941 avg = 0.98× (about-normal)
+- Gate check: Trend ✅ | Sector ✅ | Catalyst (Iran/oil) ✅ | R:R ❌ (at all-time high, RSI overbought, stop 10% = $159.27, target needs $213+ = new ATH beyond 52w high $177.41; R:R only 1:1) | → FAILS GATE
+
+**XLE (Energy ETF)** — signals pulled 2026-10-15
+- trend=strong_uptrend | RSI 71.3 (overbought) | 52w range 49.1% (mid range) | ATR $1.23 (1.83%)
+- Prior session volume: 2,491,771 vs 2,863,610 avg = 0.87× (below-normal)
+- Note: XLE range at 49.1% despite Energy being YTD leader is unusual — suggests the 52w range low was recent/lower. Current $67.62 with 52w high $92.36 and low $43.77.
+- Gate check: RSI overbought 71.3 → wait for pullback before entry
+
+**PLTR (Palantir)** — signals pulled 2026-10-15
+- trend=strong_uptrend | RSI 63.3 (bullish_momentum) | 52w range 88.8% (near 1-year high) | ATR $6.65 (3.31%)
+- Prior session volume: 604,456 vs 570,805 avg = 1.06× (about-normal)
+- Next earnings: est. ~early Nov 2026 (Q3 FY2026; verify before entry — if within 5 trading days, no options)
+- Gate check: Trend ✅ | RSI not overbought ✅ | Sector (Tech #2 YTD) ✅ | Catalyst: AI/defense AIP platform, government contract wins ✅ | Stop: 7% below entry $201 = $186.93; target for 2:1 = $228.07 → requires new 52w high break above $212.91 ⚠️
+- R:R: 2:1 achievable at $228 but requires significant new breakout. Better entry on pullback to $185-190.
+- Action: WATCH — interesting but not compelling at current price. Wait for pullback or post-data entry.
+
+### Trade Ideas
+1. **NVDA — LET STOP RUN** — trailing stop at $219.006 will fire at open. No action needed.
+2. **PLTR — WATCH, no entry today** — AI/defense leader, healthy momentum, but at 88.8% of 52w range near all-time high; better entry on pullback to $185-190 for 2:1 R:R. Catalyst: AIP government deployments, AI data-analytics secular tailwind. Invalidation: below $186. Source: [BNN Bloomberg Oct 6](https://www.bnnbloomberg.ca/video/shows/market-call/2026/10/06/kim-boltons-market-outlook-technology-stocks/)
+3. **Energy (XOM/XLE) — WAIT FOR PULLBACK** — overbought RSI (XOM 74.9, XLE 71.3); XOM at 99.3% of 52-week range; no R:R with entries at all-time highs. Revisit on 3-5% sector pullback.
+
+### Risk Factors
+1. **NVDA stop trigger**: Trade exits at open; ~$18,300 repatriated to cash.
+2. **PPI/Retail Sales at 8:30am ET**: Hot PPI print → rates-higher narrative → headwind for growth names (PLTR, tech).
+3. **Drawdown trajectory**: −7.91% since launch vs SPY +5.21%; behind by 13.12 pts. Need a sustained winner.
+4. **SPY pulled back -1.08% yesterday** (Oct 14): Possible continuation of risk-off if data disappoints.
+5. **NVDA earnings est. Nov 18** (~34 days): Options window for NVDA closes in ~3 weeks per 5-day rule.
+6. **Narrowing breadth**: Energy + Tech dominating; rotation risk if either corrects.
+
+### Decision
+**HOLD — no new entries today. Let NVDA stop execute.**
+- VIX ~16: no strategy overrides (rules active, all positions allowed).
+- NVDA: stop will fire at open — let it. Loss is minimal; trailing stop working as designed.
+- No new entries until: (1) NVDA stop filled and portfolio is in cash, (2) PPI/Retail data digested post-8:30am, (3) PLTR pullback to entry zone or energy pullback that restores R:R.
+- Patience > activity. After 113 trading days, -7.91% vs SPY +5.21% — the priority is protecting remaining capital and waiting for a truly high-conviction setup.
