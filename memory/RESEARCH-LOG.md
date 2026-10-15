@@ -990,3 +990,51 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-15 -- Pre-Market Research (Day ~113, Thursday)
+
+### Account
+- Equity: $91,808.19 | Cash: $91,808.19 (100%) | Buying Power: $367,232.76
+- Open positions: 0 (all-cash -- NVDA stopped out prior to this session)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE
+
+### Market Context
+- WTI / Brent: ~$85-89 WTI (elevated -- Iran/Hormuz risk premium; IEA Oil Market Report Oct 14)
+- S&P 500: -0.55% today (SPY $765.45 vs $769.65 close); Nasdaq-100 -1%+; hot CPI yesterday (+3.6% YoY) driving risk-off
+- VIX: ~17.5 -- up ~3.4% on day; well below 25 threshold; no strategy restrictions
+- Today's catalysts: PPI (Sep, 8:30 AM ET) binary risk; Retail Sales (Sep, 8:30 AM ET); FCX Q3 earnings today (before open -- avoid)
+- Next earnings dates: FCX TODAY; XOM Oct 22-23 (7-8 days); HON Oct 22 (7 days); ETN Nov 3 (19 days); CAT Nov 4 (20 days); NVDA est. late Nov 2026
+- Sector momentum (live signals at market open):
+  - Energy (XLE): strong_uptrend -- RSI 67 (bullish momentum), 48% of 52w range
+  - Consumer Staples (XLP): strong_uptrend -- RSI 72.6 OVERBOUGHT, 85% of 52w range
+  - Industrials (XLI): weakening -- below both MAs
+  - Materials (XLB): weakening -- below MA50
+  - SPY: pullback_in_uptrend -- RSI 45.7, below MA50 $768
+
+### Individual Stock Gate Checks
+
+1. **XOM -- SKIP**: trend=strong_uptrend, RSI 74.1 OVERBOUGHT, 97.2% of 52w range ($176.72 vs $178.63 high). R:R: only $1.91 upside to 52w high vs $17.67 stop = 0.11:1. FAILS R:R gate badly. Earnings Oct 22-23.
+2. **CVX -- SKIP**: trend=strong_uptrend, RSI 70.2 OVERBOUGHT, 98.1% of 52w range ($221.57 vs $223 high). R:R fails. Near all-time high.
+3. **OXY -- SKIP**: trend=strong_uptrend, RSI 61.8 (bullish momentum). 52w high $67.45, current $61.45. For 2:1 R:R need target >$73.73 -- above 52w high, not justified without confirmed analyst PT >= $74.
+4. **ETN -- SKIP**: trend=weakening (price $388, MA50 $424, MA200 $393 -- below both). Fails uptrend gate. Watch for trend recovery into Nov 3 earnings.
+5. **CAT -- SKIP**: trend=weakening, RSI 28.1 (oversold falling knife). Fails uptrend gate.
+6. **FCX -- ABSOLUTE SKIP**: Reports Q3 earnings today.
+7. **NVDA -- SKIP**: pullback_in_uptrend, RSI 37.5. R:R = 1.35:1 (upside to 52w high $243 = $29, stop risk $21.40). Fails 2:1 gate.
+8. **KO / WMT -- SKIP**: RSI 73-74 overbought, near 52w highs. R:R fails.
+
+### Risk Factors
+- Hot CPI +3.6% YoY yesterday + PPI today = persistent inflation overhang
+- SPY pulling back, Nasdaq -1%+ -- market in risk-off mode
+- All leading-sector individual names overbought at/near 52-week highs
+- Industrials sector (XLI) weakening -- no viable entry
+
+### Decision
+**HOLD -- No new positions today.**
+- VIX 17.5: no restrictions active.
+- All evaluated names fail at least one gate: overbought/near-highs (XOM, CVX, OXY, KO, WMT), weakening trend (ETN, CAT, XLI sector), earnings today (FCX), R:R fails (NVDA, OXY without justified target above 52w high).
+- Energy sector is leading but individual names are overextended -- need pullback for re-entry.
+- Watch: OXY for pullback toward $55-57 (2:1 R:R clears with realistic target); ETN for trend recovery above MA50 $424 after Nov 3 earnings beat; NVDA above MA50 $223 for re-entry.
