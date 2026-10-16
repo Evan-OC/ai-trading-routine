@@ -990,3 +990,47 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-16 — Market-Open Research (Day ~115, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA trailing stop (HWM $230.47, stop $207.42) triggered sometime between Sep 2 and today; all cash since then. Estimated stop-fill: ~$17,216 → equity ~$91,808 (confirmed live).
+
+### Market Context
+- VIX: Unknown (no confirmed Oct 16 reading; estimated <25 based on calm SPY action near highs)
+- SPY: $772.35 (bid), intraday +0.08% vs yesterday close $771.77; strong_uptrend, RSI 52.0 (bullish_momentum), MA50 $768.66, MA200 $725.03
+- SPY since launch (May 7, $731.53): +5.58% → We're behind by 13.77 pts
+- WTI crude: ~$95/bbl (Oct 13 reference); Energy sector leading YTD
+- **Sector momentum (as of Oct 2, 2026):** Only two sectors beating S&P 500 (+12.8% YTD): Energy (+40.4%) and Technology (+30.2%); Lagging: Comm Services (+4.0%), Industrials, Materials, Financials (−10%), Discretionary (−9%)
+- Major rotation: Energy and Tech are the ONLY leading sectors as of Q3-Q4 2026
+
+### Candidates Evaluated
+
+1. **XOM** — SKIP: strong_uptrend ✓, Energy sector ✓ — RSI 70.8 (overbought) ✗, 52w range 97.2% ✗; Entry $176.70, target ~$185, R:R 0.47:1 — fails 2:1 gate
+2. **CVX** — SKIP: strong_uptrend ✓, Energy sector ✓ — RSI 69.4 (near overbought) ✗, 52w range 99.9% (at 52-week HIGH $223.40) ✗; no room for R:R
+3. **COP** — SKIP: strong_uptrend ✓, Energy sector ✓ — RSI 72.0 (overbought) ✗, 52w range 99.8% ✗; R:R fails
+4. **NVDA** — SKIP: Tech sector ✓ (leading), above MA200 $202.98 ✓, pullback_in_uptrend, RSI 39.2 (neutral) — Entry $216.25, stop $194.63 (risk $21.62), target 52w high $243.34 (reward $27.09); R:R 1.25:1 — fails 2:1 gate. Need $259+ target for 2:1; no confirmed Oct 2026 analyst target at that level. Next earnings ~Nov 17-18 (32 days)
+5. **AVGO** — SKIP: downtrend ✗, RSI 38.0, 52w range 23%; fails trend gate
+6. **ETN** — SKIP: pullback_in_uptrend, RSI 37.2 — Industrials sector no longer in leading half ✗
+7. **SLB** — SKIP: weakening trend ✗, RSI 44.6
+8. **MSFT** — WATCH: strong_uptrend, RSI 64.9, 52w range 93%; near highs, need R:R check before entry
+
+### Risk Factors
+- All energy names overbought at 52-week highs — new entries have negative R:R
+- NVDA best setup (pullback in leading sector) but target = old 52-week high → R:R only 1.25:1
+- VIX unconfirmed; assuming normal conditions
+- Phase P&L −8.19% vs SPY +5.58% — urgently need a winner to close the 13.77-pt gap
+- NVDA earnings ~Nov 17-18: approaching 5-day pre-earnings window around Nov 10-11
+
+### Decision
+**HOLD** — No trades today.
+- No candidate clears all gates (sector ✓, trend ✓, stop ✓, R:R ≥ 2:1 ✓)
+- Energy: overbought + at 52-week highs across all names (XOM, CVX, COP) — R:R fails
+- NVDA: pullback setup in leading sector but R:R = 1.25:1; needs $259+ target or deeper pullback for 2:1
+- Watch for: energy pullback creating better R:R entries; NVDA deepening toward $205–210 improving R:R; new analyst upgrades setting $260+ NVDA targets; any fresh catalyst
+- NVDA pre-earnings blackout starts ~Nov 10-11 — decision window is narrow if planning entry

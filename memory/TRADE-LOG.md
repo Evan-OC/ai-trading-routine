@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 16 — Market-Open Snapshot (Day ~115, Friday)
+**Portfolio:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** All cash. NVDA trailing stop (GTC, $207.42, HWM $230.47) triggered between Sep 2 and Oct 16 — exact date not captured in a committed session. Estimated fill ~$207 → realized loss ~$1,530 on 83 shares. Account equity $91,807.80 confirmed live today. No positions. Market-open scan evaluated XOM, CVX, COP (all overbought at 52-week highs, R:R <0.5:1), NVDA (pullback_in_uptrend in leading Tech sector, but R:R 1.25:1 fails 2:1 gate with $243 target), AVGO (downtrend), ETN (Industrials no longer leading). No trade meets all gates. Sector rotation: Energy (+40% YTD) and Technology (+30% YTD) are the only two sectors now outperforming SPY. Trades today: 0. Trades this week: 0. SPY since launch: +5.58% ($731.53 → $772); us behind by 13.77 pts. Watching NVDA for deeper pullback improving R:R, or energy pullback off highs.
