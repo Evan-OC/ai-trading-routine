@@ -990,3 +990,67 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-16 — Pre-Market Research (Day ~116, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (all cash)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- No positions open since NVDA trailing stop triggered (between Sep 2 and today per account equity drift from $93,461 → $91,807.80)
+
+### Market Context
+- **WTI/Brent oil:** ~$75-78/bbl WTI / ~$78-81 Brent (estimated — live data unavailable; last reliable read June 2026 showed Brent $78.67/WTI $75.46; Iran-Hormuz disruption narrative continues supporting prices). Sources: [NewsonAir](https://newsonair.gov.in/oil-prices-rise-as-brent-hits-75-wti-nears-72)
+- **S&P 500 futures:** Pre-market data unavailable; last close $771.77 (SPY, Oct 15). SPY dropped ~1.1% on Oct 14 after hot CPI print, partially recovered +0.28% Oct 15. Index sitting below its recent Oct 9 high of $779.38.
+- **VIX:** No confirmed live reading. Based on market behavior (1.1% SPY drop Oct 14, modest recovery Oct 15), estimated 16-20 range — "nervous" zone. No confirmed VIX > 25 trigger. Strategy: all standard rules apply.
+- **CPI Sept 2026 (released Oct 14, 2 days ago):** +3.7% YoY vs +3.6% expected; +0.6% MoM vs +0.4% prior. Gasoline drove >50% of monthly gain. Core CPI +0.3% MoM, +2.6% YoY vs +2.5% est. Dollar surged 0.6%, equities sold off. This was the LAST CPI before FOMC Oct 27-28. Sources: [Kiplinger](https://www.kiplinger.com/investing/economy/cpi-report-september-2026-what-to-expect), [IQOption](https://blog.iqoption.com/en/us-cpi-september-2026-market-reaction/)
+- **Retail Sales / PPI (released Oct 15, yesterday):** Sep retail sales consensus was +0.3% MoM. Sep PPI also released. Actual numbers not confirmed in search data; SPY partial +0.28% recovery Oct 15 suggests data was not a major negative.
+- **Today's economic releases (Oct 16):** Import & Export Price Indexes (Sep) at 8:30am ET — minor data release.
+- **Upcoming key event:** FOMC meeting Oct 27-28. Hot CPI makes a rate cut unlikely. Sources: [fedratecalc.com](https://fedratecalc.com/us-economic-calendar/october-2026/)
+- **Earnings calendar:** CVX Oct 30; XOM ~Oct 23 (estimated); NVDA ~Nov 18 (estimated). Sources: [Money365](https://www.money365.market/news/latest/chevron-schedules-q3-earnings-call-for-october-30-34c9bacf), [Bullstory](https://bullstory.io/en/stocks/xom/earnings/2026-q3)
+- **Sector momentum YTD (as of Oct 2, 2026):** Energy +40.4% (leading), Technology +30.2%, S&P 500 ~+12.8%. Communication Services lagging (~+4% as of late Sept). Sources: [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap), [HeyGoTrade](https://www.heygotrade.com/en/blog/sp-500-outlook-2026/)
+
+### Signal Data
+**XOM (ExxonMobil):** Price $174.72 | trend=strong_uptrend | RSI 68.3 (bullish_momentum) | 52w range 94.3% (near 1yr high) | ATR $3.44 (1.97%) | MA50 $163.21, MA200 $151.43 | prior vol 276,408 vs avg 389,548 (0.71× below normal) | **Next earnings: ~Oct 23, 2026 (5 trading days) — event risk ⚠️**
+
+**CVX (Chevron):** Price $219.37 | trend=strong_uptrend | RSI 65.5 (bullish_momentum) | 52w range 95.3% (near 1yr high) | ATR $4.26 (1.94%) | MA50 $206.43, MA200 $189.50 | prior vol 196,717 vs avg 300,142 (0.66× below normal) | **Next earnings: Oct 30, 2026 (11 trading days)**
+
+**NVDA (Nvidia):** Price $217.33 | trend=pullback_in_uptrend | RSI 40.1 (neutral) | 52w range 67.1% (mid range) | ATR $5.98 (2.75%) | MA50 $223.19, MA200 $202.83 | prior vol 3,955,576 vs avg 2,807,431 (1.41× above normal) | **Next earnings: ~Nov 18, 2026 (33 days)**
+
+**SPY:** Price $771.77 | trend=strong_uptrend | RSI 51.8 (bullish_momentum) | 52w range 93.6% | MA50 $768.59, MA200 $724.60
+
+### Trade Ideas
+
+1. **XOM — WATCH, no entry today**
+   - Gate check: sector ✅ (Energy #1 YTD), trend ✅ (strong_uptrend), catalyst ✅ (geopolitical oil + sector momentum), RSI ⚠️ (68.3, approaching overbought >70), R:R ❌ (near 52w high $178.63, can't get 2:1 at current price), earnings ⚠️ (~Oct 23, 5 trading days)
+   - Entry trigger: pullback to $160-165 range (near MA50 support) where 2:1 R:R works: risk 10% = $16 → need target $195+ = achievable vs $178 high breakout scenario
+   - Invalidation: oil drops below $68 (demand demand reversal) or XOM breaks MA50 decisively
+
+2. **CVX — WATCH, no entry today**
+   - Same sector setup as XOM; RSI slightly cooler (65.5); also near 52w high
+   - Entry trigger: pullback to $200-208 (MA50 $206.43) for better R:R
+   - Earnings Oct 30 (11 days): stock hold through earnings is fine per strategy rules
+
+3. **NVDA — WATCH, weak signal**
+   - In pullback (below MA50 $223.19); RSI 40 neutral; hot CPI = headwind for tech
+   - Gate fail: trend gate = pullback_in_uptrend (not confirmed uptrend); R:R difficult at $217 (need $260+ for 2:1)
+   - Re-entry trigger: price recovers above MA50 (~$223) with volume ≥ 1.5× average
+
+### Risk Factors
+1. **Hot CPI + FOMC Oct 27-28:** No rate cut anticipated; rates-higher narrative = ongoing headwind for growth equities and broad market
+2. **Energy names near all-time highs:** XOM and CVX both 94-95% of 52-week range; chasing highs violates 2:1 R:R discipline
+3. **NVDA in pullback:** Below MA50; tech sector selling on rates narrative
+4. **100% cash for 44 days:** Significant opportunity cost vs. market up ~13% YTD; need high-conviction entry at right price, not forced action
+5. **Geopolitical tail risk:** Iran-Hormuz situation volatile; energy could spike or collapse on headline
+
+### Decision
+**HOLD — all cash, no entries today.**
+- No trade idea meets the full 2:1 R:R gate + confirmed uptrend at current prices.
+- VIX level unconfirmed but market behavior post-CPI suggests elevated caution is warranted.
+- Energy sector (XOM, CVX) is the cleanest sector play but needs a pullback to MA50 for acceptable risk/reward.
+- FOMC Oct 27-28 is a 10-day risk event — patience justified.
+- Watch for XOM/CVX to pull back toward $160-165 / $200-207 before sizing in.
