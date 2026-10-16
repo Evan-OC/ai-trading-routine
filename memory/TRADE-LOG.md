@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 16 — EOD Snapshot (Day 112, Friday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 112 (Fri Oct 16, Week 23). No trades today; 0 trades this week (Mon Oct 12–Fri Oct 16). Portfolio fully in cash. NVDA trailing stop (last known stop $207.42, HWM $230.47 as of Sep 2) triggered between Sep 3 and today — exact date/price unknown due to missing EOD sessions (31 trading days without a committed snapshot); inferred exit ~$204/share based on cash balance ($91,808 = prior cash $74,855 + estimated NVDA proceeds ~$16,953). EOD snapshots missing Sep 3–Oct 15 (31 trading days). SPY: −1.09% today ($771.77 → $763.34); us 0.00% (all cash) — beat SPY by +1.09 pts ✅. Since launch (May 7): Us −8.19% vs SPY +4.35%, behind by 12.54 pts ⚠️. No open positions, no open orders. Next week: NFLX earnings Oct 20 (AH), TSLA earnings Oct 21 (AH), KO expected next week — no new position today, no high-conviction setup with named catalyst.
