@@ -101,3 +101,65 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-10-16
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,807.80 |
+| Week return | +$0 (0.00%) |
+| S&P 500 week | -1.95% (Oct 9 close 778.51 → Oct 16 close 763.34) |
+| Bot vs S&P | +1.95% (we outperformed by staying in cash) |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*Account fully in cash all week at $91,807.80. No positions opened or closed. NVDA(2) trailing stop exited sometime in Sep–Oct (not committed to log), bringing account to current all-cash state. Since-launch: Us −8.19% vs SPY +4.35% (−12.54 pts behind).*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | All cash |
+
+### What Worked
+- Cash preservation: 0.00% return outperformed SPY's −1.95% decline this week
+- No rule violations: no chasing, no overtrading in a weak tape
+- Technology/chip selloff (Chinese AI competition headlines) vindicated staying out of tech
+- Trailing stop system exited NVDA(2) before further drawdown (estimated exit ~$204–207 range)
+- Patience discipline held even without a clear pre-market research process running
+
+### What Didn't Work
+- Zero entries for another extended stretch: account is −8.19% since launch vs SPY +4.35%
+- No active management this week: cash preservation is survival, not alpha generation
+- Missing EOD snapshots from Sep 3 through Oct 11 leave a blind spot in the audit trail
+- No pre-market research sessions running: sector rotation not being tracked systematically
+- Cumulative gap of −12.54 pts vs SPY since May 7 is material and growing
+
+### Key Lessons
+- Passive cash is not alpha — six-plus weeks of all-cash after NVDA(2) stop-out is too long
+- The strategy requires PRE-MARKET sessions to identify entries; without them, we will sit in cash forever
+- Correct individual decisions (staying in cash each week SPY falls) do not add up to a winning strategy if we never re-enter with a winner
+- The chip selloff this week (AI competition / Chinese models) may signal sector rotation — need to identify what is now leading
+- Sector scan must resume immediately; cannot pick entries without a current leading-sector read
+
+### Adjustments for Next Week
+- Run full pre-market sector scan Monday Oct 19: identify leading vs lagging sectors post-chip selloff
+- Evaluate tech/semiconductor selloff: buying opportunity or trend break? VIX level determines
+- Identify 2–3 high-conviction entry candidates with specific price levels, stops, and R:R before Tuesday
+- If no entry by Wednesday midday, run midday scan and force a decision: TRADE or explicit HOLD with reason
+- Commit to logging every trade and EOD snapshot — no more gaps in the audit trail
+- If account hits −10% ($90,000) floor, mandatory strategy review before any new position
+
+### Overall Grade: C
+*Beat SPY by 1.95 pts this week via cash, but that is survival not success. Portfolio is −12.54 pts behind SPY since launch. No active management occurred — no entries, no research sessions logged, no sector scan. Correct to be in cash while SPY fell this week; incorrect to have no plan for getting back in. Fix the pre-market workflow and get a high-conviction entry on the board.*
