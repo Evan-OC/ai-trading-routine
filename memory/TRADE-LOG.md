@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 19 — EOD Snapshot (Day ~115, Monday, Week 24)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~115 (Mon Oct 19, Week 24). No trades today. Portfolio fully in cash since NVDA stopped out in the Sep–Oct gap. SPY closed +0.43% today ($763.34 → $766.60); we held $0 equity exposure so Day P&L = $0. Since launch (May 7): Us −8.19% vs SPY +4.79%, behind by 12.98 pts ⚠️. **Gap note:** No EOD snapshots between Sep 2 (Day 81) and today (6+ weeks of missing sessions). NVDA (83 sh, entry $225.86, trailing stop $207.42 as of Sep 2) stopped out during that window; implied exit ~$204/sh based on cash reconciliation ($74,855 Sep 2 cash → $91,808 today, delta $16,953 ÷ 83 sh ≈ $204.25/sh), realized loss ~−$1,770. Phase P&L: −$6,539 (Sep 2) → −$8,192 (today) = ~−$1,653 additional loss from NVDA exit. Current state: 100% cash, zero open positions. SPY trend: pullback_in_uptrend, RSI 47.2 (neutral) — no high-conviction entry identified today. Trades today: 0. Trades this week (Mon Oct 19): 0.
