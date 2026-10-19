@@ -990,3 +990,79 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-19 — Pre-market Research (Day ~113, Monday)
+
+### Account
+- **Equity:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Buying Power:** $367,231.20 (4× paper margin)
+- **Positions:** 0 | **Open Orders:** 0 | **Daytrade Count:** 0
+- **API Status:** LIVE ✅
+- **Note:** NVDA trailing stop triggered between Sep 2 and Oct 19 (exact date unknown — no EOD sessions ran during this period). Estimated exit ~$204.25/share; realized loss ~−$1,794. Account now 100% cash.
+
+### Market Context
+- **VIX:** 19.99 (Oct 16 close — spiked +21.45% on the day, intraday high 22.31; highest since June 11). Elevated but below 25 threshold. Options technically permitted but VIX is in cautious zone. Estimate ~18–20 today.
+- **SPY:** 767.30 (+0.52% intraday vs Oct 16 close 763.335) | Trend: pullback_in_uptrend (below MA50 768.36, above MA200 725.41) | RSI 47.8 (neutral) | 52-week range 90.5%
+- **Catalyst for Oct 16 VIX spike:** September inflation data (CPI/PPI) came in hot → Fed rate-hike expectations repriced → bond yields spiked → broad tech/growth selloff
+- **Fed:** Rate hike in September 2026; no rate cuts expected; 10Y yields elevated; structural headwind for growth multiples
+- **Sector momentum YTD (early Oct 2026):**
+  - Leading: **Energy (XLE) +40% YTD** | **Technology (XLK) +30% YTD** — only 2 sectors beating the index; narrowest leadership since 1990
+  - Lagging: Communication Services +4%, Healthcare, Utilities −12.4% QTD (rate-sensitive), Materials −2.4% QTD, Financials
+- **Earnings this week:** NFLX (Oct 20 AC — XLC sector LAGGING, skip); XOM (Oct 23 BMO, tentative); GE (Oct 20 BMO); RTX (Oct 20 BMO)
+- **Macro:** GTC Berlin (NVDA product/partnership event) expected "next week" — potential NVDA catalyst for next session
+
+### Trade Candidates Evaluated
+
+1. **XOM — Energy / strong_uptrend [SKIP — R:R FAILS]**
+   - Signals: trend=strong_uptrend | RSI 72.0 (OVERBOUGHT) | 52-week range 99.2% (at prior high) | price $178.60
+   - Entry: $178.60 | Stop: $160.74 (−10%) | Risk: $17.86
+   - Target: Limited upside to new highs; 52-week high $179.15 only $0.55 away
+   - R:R at 52-week high: ($179.15 − $178.60) / $17.86 = 0.03:1 — FAILS hard
+   - Gate: Sector ✓ | Trend ✓ | R:R ✗ (overbought near ATH) | Catalyst: earnings Oct 23 (within 5-day window for options; stock sleeve fine but price makes R:R impossible)
+   - **Decision: SKIP**
+
+2. **CVX — Energy / strong_uptrend [SKIP — R:R FAILS]**
+   - Signals: trend=strong_uptrend | RSI 70.0 (overbought) | 52-week range 99.1% (at prior high) | price $224.60
+   - Same R:R problem as XOM — at 99.1% of 52-week range; no room to run to justify 10% stop risk
+   - **Decision: SKIP**
+
+3. **NVDA — Technology XLK / pullback_in_uptrend [SKIP — no specific dated catalyst; R:R borderline]**
+   - Signals: trend=pullback_in_uptrend | RSI 39.6 (neutral/approaching oversold) | 52-week range 65.1% | price $215.74 | MA50 $222.93 | MA200 $203.11
+   - Entry: $215.74 | Stop: $194.17 (−10%) | Risk: $21.57
+   - Target for 2:1 R:R: $258.88 (above 52-week high $243.34)
+   - At 52-week high $243.34: R:R = 1.28:1 — FAILS; need stretch target $259+ (no fundamental anchor)
+   - Catalyst check: RTX Spark laptop launch (today) — laptop launch not a data-center level catalyst; GTC Berlin next week = better catalyst but not today
+   - Next earnings: ~Nov 18, 2026 (well outside 5-day window) ✓
+   - Gate: Sector ✓ | Trend ✓ (pullback) | R:R ✗ (borderline with stretch target, no clean level) | Catalyst ✗ (no specific named event today)
+   - **Decision: SKIP — revisit if GTC Berlin produces specific announcement next week**
+
+4. **MSFT — Technology XLK / strong_uptrend [SKIP — R:R FAILS near ATH]**
+   - Signals: trend=strong_uptrend | RSI 58.5 (bullish_momentum) | 52-week range 89.1% | price $531.30
+   - R:R: (553.63 − 531.30) / 53.13 = 0.42:1 — FAILS; need target $637.56 (+20%) for 2:1
+   - No specific catalyst today
+   - **Decision: SKIP**
+
+5. **GE, RTX — Industrials [SKIP — weakening trends]**
+   - Both in `weakening` trend (below both MA50 and MA200) — fails uptrend gate
+   - **Decision: SKIP**
+
+### Risk Factors
+- **VIX elevated (~20):** Approaching cautious zone; September inflation surprise suggests rates stay higher longer; bond yields headwind for growth equities
+- **SPY in pullback_in_uptrend:** Broad market below its 50-day MA — not a strong entry environment
+- **Hot September inflation data:** October CPI/PPI reports could repeat; watch for Nov macro events
+- **Energy at 52-week highs (XOM/CVX at 99%+ of range):** No R:R available; do not chase
+- **NVDA earnings Nov 18:** Pre-earnings window opens ~Nov 11; no options from that date
+
+### Decision
+**HOLD** — No new positions today.
+- VIX ~20: below 25 threshold but elevated; all rules technically active but environment is cautious
+- No candidate clears the full confidence gate (R:R fails on energy names; no specific dated catalyst for NVDA today)
+- Patience > activity — wrong environment to force a position
+- **Watch for:** NVDA at GTC Berlin (next week) — if specific AI/data-center announcement, revisit with fresh catalyst; XOM/CVX on pullback to improve R:R (need ~15% pullback from current levels)
+- **Next earnings to watch:** XOM Oct 23 BMO, MSFT earnings likely late Oct (approach with caution if report date confirmed)
+
+### Next Earnings (from research)
+- NVDA: ~Nov 18, 2026 (inferred; not yet official)
+- XOM: ~Oct 23 BMO (tentative per TipRanks) or Oct 30 BMO (per Earnings Whispers) — unresolved
+- NFLX: Oct 20 AC (XLC sector lagging — not a candidate)
