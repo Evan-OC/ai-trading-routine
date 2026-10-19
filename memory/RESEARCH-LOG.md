@@ -990,3 +990,98 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-19 — Pre-market Research
+
+### Account
+- Equity: $91,807.80
+- Cash: $91,807.80 (100% — fully in cash, no open positions)
+- Buying power: $367,231.20 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: none
+- Last EOD snapshot: Sep 2 (Day 81), equity $93,461. NVDA and ETN stopped out between Sep 2 and Oct 16; Alpaca balance_asof Oct 16 shows $91,807.80 — sessions missed.
+
+### Market Context
+- WTI: ~$100.40 (−1.0%), Brent: ~$107.80 (−1.9%) — falling on Trump administration Russia sanctions waiver announcement; Middle East shipping disruptions keep a floor under prices. [HDFC Sky](https://hdfcsky.com/news/brent-crude-oil-price-today-october-19-2026-brent-falls-1-9percent-to-107-8-wti-drops-1percent-to-100-4-as-trump-eases-russia-sanctions)
+- S&P 500 futures: +0.4–0.5% pre-market (bounce from Fri −1.09% selloff on AI financing fears); tech/AI rebound driving bid ahead of Big Tech earnings week. [CNBC](https://www.cnbc.com/2026/10/18/stock-market-today-live-updates.html)
+- VIX: ~18.54 (closed 19.99 Friday, spiked to 22 intraday) — nervous territory; below 20 Monday morning but elevated. [MarketScreener](https://www.marketscreener.com/news/vix-jumps-21-what-impact-will-it-have-on-markets-ce785cdbd98ff526)
+- Today's catalysts:
+  1. Russia sanctions waiver — oil supply expectations rise, energy stocks may face headwind
+  2. Big Tech earnings week begins — MSFT, GOOGL, META later this week; pre-market optimism
+  3. AI debt/financing fears — CoreWeave −11.9%, Twilio −10.6% Fri; concerns about AI credit risk
+  4. Sep inflation elevated (CPI 3.7%, import prices +1.1% MoM) — rate-cut timeline pushed out
+  5. FOMC decision Oct 28 (next week)
+- Earnings before open today: CLF (Cleveland-Cliffs), FITB (Fifth Third Bancorp) — small names; no major market movers
+- Economic calendar: Light day. NAHB Housing Index (~31 est), weekly jobless claims (~199K). China Q3 GDP. No CPI/PPI/FOMC today. FOMC meeting Oct 27–28.
+- Sector momentum YTD 2026: Energy (XLE) +51%, Technology (XLK) +33–37%, Health Care +12.5%, S&P 500 +14.1%, Consumer Discretionary −5.4%. Industrials and Materials mid-table. [ChartRow](https://chartrow.com/sp500/sector-performance)
+
+### SPY Scoreboard Reference
+- SPY launch-day close (May 7): $731.53
+- SPY Oct 16 close (last session): $763.335
+- SPY pre-market last: $763.34 (~0.0% intraday)
+- SPY since-launch: +4.35%
+- Us since-launch: ($91,807.80 − $100,000) / $100,000 = −8.19%
+- Gap vs SPY: −12.54 points ⚠️
+
+### Signals Pulled
+**XLE** (Energy sector ETF):
+- trend=strong_uptrend | RSI 69.2 (bullish_momentum) | 52w range 50.3% (mid range) | ATR $1.30 (1.91%)
+- prior session volume: 3,337,586 vs 30d avg 2,913,711 = 1.15× (above-normal)
+
+**CVX** (Chevron):
+- trend=strong_uptrend | RSI 70.8 (overbought) | 52w range 99.6% (near 52w HIGH $225.29) | ATR $4.38 (1.95%)
+- Next earnings: Oct 30, 2026 (11 days) — inside 21-day caution window; no options
+- prior session volume: 391,637 vs 30d avg 308,172 = 1.27× (above-normal)
+
+**XOM** (ExxonMobil):
+- trend=strong_uptrend | RSI 73.2 (overbought) | 52w range 99.8% (near 52w HIGH $179.15) | ATR $3.51 (1.96%)
+- Next earnings: Oct 30, 2026 (11 days) — inside 21-day caution window; no options
+- prior session volume: 514,060 vs 30d avg 394,149 = 1.30× (above-normal)
+
+**ETN** (Eaton Corp):
+- trend=weakening | RSI 34.9 (neutral) | 52w range 47.8% (mid range) | ATR $14.65 (3.74%)
+- Sold off −4.5% on Oct 14 (investor rotation out of AI infrastructure names)
+- Q3 2026 earnings pending; RBC Outperform PT $526, Citi PT $498 (no position currently)
+
+**XLI** (Industrials ETF): trend=weakening — sector gate FAILS for Industrials plays today
+
+**XLP** (Consumer Staples ETF): trend=strong_uptrend | RSI 72.1 (overbought) | 52w range 83.3% | volume 2.5× avg (unusual — possible defensive rotation bid Friday)
+
+**XLB** (Materials ETF): trend=pullback_in_uptrend | RSI 58.2 (bullish_momentum) | 52w range 16.2% (near 52w LOW)
+
+### Trade Ideas
+
+1. **XLE — WATCH, conditional entry**
+- Catalyst: Energy sector #1 YTD (+51%); oil elevated ($100 WTI) despite today's Russia-related dip; AI data-center power demand secular tailwind; no single-stock earnings risk (ETF)
+- Entry: ~$68–69 if WTI holds above $100 after open and SPY follows through on pre-market bounce
+- Stop: 10% trailing (~$61.40 from $68)
+- Target: $82–85 (+20–25% from entry based on mid-range 52w position with room to prior highs)
+- R:R: ($85 − $68) / $6.80 = 2.5:1 ✓
+- Position size: ~270 shares @ $68 = $18,360 (20% of portfolio)
+- Gate check: sector ✅, trend ✅, catalyst ✅, stop identified ✅, R:R ✅, VIX < 25 ✅
+- Gate concern: oil falling today (−2%) on Russia news may cap near-term upside; wait for confirmation
+- Action: WATCH. Enter only if WTI stabilizes >$100 by 9:45am and XLE holds above $67.50.
+
+2. **CVX — WATCH ONLY, no entry today**
+- Strong uptrend but RSI 70.8 (overbought), near 52w high ($225 vs $225.29 peak)
+- Earnings Oct 30 (11 days) — adds event risk; no options allowed within 5 trading days of Oct 30 (that window opens Oct 23)
+- Wait for post-earnings pullback or RSI cooldown to 55–65 range before entry
+- Action: HOLD watchlist
+
+### Risk Factors
+1. Oil falling on Russia sanctions waiver — direct headwind for energy stocks today
+2. VIX elevated (~18–20); AI financing fears from Friday not fully resolved; Big Tech earnings could disappoint
+3. Inflation elevated (CPI 3.7%); FOMC Oct 28 — rate-cut hopes fading, keeps growth/rate-sensitive names under pressure
+4. We're −8.2% since launch vs SPY +4.4% — 12.5 point deficit; temptation to over-trade to catch up is a risk in itself
+5. Both CVX and XOM report Oct 30 — if we open energy position, it rides into earnings (acceptable for stock, no options)
+
+### Decision
+**HOLD** — No new positions today.
+- Patience > activity. Energy is the right sector but entry timing is poor today (oil falling, names overbought).
+- XLE watch for conditional entry: requires WTI >$100 and XLE >$67.50 confirmation post-open (market-open routine will re-evaluate).
+- VIX 18.54: all strategy rules active (options permitted if gates met; no restrictions below 25).
+- Fully in cash; no positions to manage.
+
+---
