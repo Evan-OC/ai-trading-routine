@@ -990,3 +990,58 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-20 — Pre-market Research (Day ~117, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Phase P&L since launch (May 7): −$8,192.20 (−8.19%)
+SPY since launch (May 7 close ~$731.53 → today $766.08): +4.72%
+We trail SPY by 12.91 pts since launch.
+
+### Market Context
+- **WTI / Brent:** Brent ~$110/bbl — Hormuz tensions resurgent; elevated geopolitical risk premium
+- **S&P 500 / Nasdaq:** Futures down ~0.2% / −0.6%; risk-off tone at open; semis/AI names leading decline
+- **VIX:** ~15–18 estimated (VIXY ~$17.34); well below 25 threshold; no VIX restrictions triggered
+- **Asia:** South Korea Kospi −4.3% overnight; elevated risk-off sentiment across Asia-Pacific
+- **Today's catalysts:** (1) GE Aerospace Q3 2026 earnings BMO; (2) 3M earnings BMO; (3) GM earnings BMO; (4) Netflix / SpaceX earnings AC; (5) Industrial Production released stronger than expected
+- **Sector momentum (YTD estimate):** Leading — Energy (XLE ~+22–39%), Industrials (XLI ~+21%), Technology (XLK ~+32% but under pressure today); Lagging — XLC, XLF, XLY
+
+### Trade Ideas Screened
+
+1. **GE Aerospace — Industrials / Q3 earnings [SCREENED, FAILED]**
+   - Signals: trend=**weakening** (price $299.39 below MA50 $327.90 AND MA200 $323.72); RSI 34.1 (neutral); 52w range 25.4% (near 1-year LOW); ATR $7.73 (2.58%)
+   - Gate result: **FAIL** — weakening trend disqualifies regardless of earnings beat; stock is below both moving averages and near 52-week low
+   - Next earnings: Q3 2026 reporting today BMO
+   - Action: PASS — no entry
+
+2. **XOM (ExxonMobil) — Energy / Hormuz catalyst [SCREENED, FAILED]**
+   - Catalyst: Brent ~$110, Hormuz tensions ✓ | Sector = Energy ✓ (leading)
+   - Signals: trend=strong_uptrend; RSI 71.2 (**overbought**); 52w range 97.3% (near 52-week HIGH of $180.24); price $178.40; ATR $3.30 (1.85%)
+   - R:R check: Entry $178.40; stop 10% = $160.56; risk $17.84. For 2:1 R:R, target must be ≥$214 (+20%+ from current 52-week high zone) — no technical basis for $214+ target. **R:R FAILS**
+   - Additional concern: RSI overbought at 71.2; stock already near all-time range high
+   - Action: PASS — R:R gate fails at current price; would need pullback to ~$148–155 for 2:1 to work
+
+### Risk Factors
+- Risk-off tape (Nasdaq −0.6%, semis leading decline) — not the environment to chase entries
+- Energy names overbought / near 52-week highs — poor R:R math
+- GE weakening trend disqualifies despite earnings catalyst
+- Netflix / SpaceX earnings AC could move broader sentiment overnight
+- No confirmed VIX level; if VIX spikes above 25 intraday, no new options and tighten stops
+
+### Decision
+**HOLD** — No new positions today.
+- No qualifying setup found. Both screened candidates failed gates (GE: weakening trend; XOM: R:R fails, overbought).
+- Patience > activity. We are 100% cash — wait for a pullback in energy names to improve R:R, or a leading-sector name with a fresh confirmed uptrend and clean 2:1 R:R.
+- Revisit pre-market Wednesday with fresh sector scan.
