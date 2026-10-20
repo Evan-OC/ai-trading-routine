@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-20 — Pre-market Research
+
+### Account
+- Equity: $91,807.80
+- Cash: $91,807.80 (100% — all cash)
+- Buying power: $367,231.20 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: none
+- Note: NVDA trailing stop triggered between Sep 2 and Oct 19 (stop was $207.42; NVDA hit a low, stop fired, NVDA has since recovered to $217.09). Net realized from last NVDA position: reflects in $91,807.80 account balance vs $93,461 on Sep 2.
+
+### Market Context
+- WTI / Brent: WTI ~$97.70 (Oct 19 close), Brent ~$100-101 (estimated); WTI up ~70% YTD driven by Persian Gulf supply disruptions. Source: [ConvexTrade](https://convextrade.com/today/oil-price), [Investing.com](https://www.investing.com/commodities/crude-oil-historical-data)
+- S&P 500: Oct 19 closed +0.41% at 7,690.73; SPY $766.60; prior week lost ~2% (worst week since late June); tech rebounded Mon. Source: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-mixed-amid-volatile-week-112734828.html)
+- VIX: 18.44 (Oct 19 close, down from ~20 intraweek); week-over-week rose 5 pts on demand for downside protection ahead of mega-cap earnings. Source: [CBOE Insights](https://www.cboe.com/insights/posts/week-of-10-19-2026-scramble-for-downside-hedges-fuels-vix-surge-ahead-of-mega-cap-earnings)
+- S&P 500 futures Oct 20: Not available pre-open; prior day Nasdaq +1.11%, S&P +0.41%.
+- Today's catalysts: (1) Heavy earnings day — KO, RTX, VZ, DHR, LMT, MMM, GM, NOC all before open; (2) FOMC Oct 27-28 rate decision looming — markets in wait-and-see mode; (3) Big tech earnings this week: Tesla, Meta
+- Earnings before open Oct 20: Coca-Cola (KO), RTX Corp, Verizon (VZ), Danaher (DHR), Lockheed Martin (LMT), 3M (MMM), General Motors (GM), Northrop Grumman (NOC) — 28 names before open total. Source: [Digrin earnings calendar](https://www.digrin.com/stocks/earnings_calendar/2026-10-20)
+- Economic calendar: No major macro releases today. FOMC meeting Oct 27-28 (rate decision Wed Oct 28). CPI Sep: released ~Oct 14-15 (past). Source: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/october-2026/)
+- Sector momentum YTD (early Oct): Energy +40.4% ▶ Technology +30.2% ▶ S&P 500 +13.8% ▶ Industrials ~+12% ▶ Communication Services +4.0%. Source: [Seeking Alpha/Pluang](https://pluang.com/en/news-feed/dua-sektor-unggul-lebih-dari-indeks-sp-500), [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap)
+
+### Current Position Review
+No open positions.
+
+### Ticker Signals
+**NVDA (Nvidia) — no position, WATCH:**
+- Last price: $217.09 | MA50: $222.96 | MA200: $203.12
+- trend: pullback_in_uptrend | RSI 41.4 (neutral, slight downward bias)
+- 52w range: 66.8% (mid range; 52w high $243.34, low $164.28)
+- ATR: $5.90 (2.72%) | Prior session volume: 2.37M vs 30d avg 2.79M (0.85×)
+- Next earnings: ~Nov 18, 2026 (estimated Q3 FY27; not officially confirmed). Source: [Manifold Markets / days.to](https://days.to/nvidia-earnings)
+- Prior quarter: Q2 FY27 reported Aug 26 — $96.22B revenue (+106% YoY), beat $92.27B consensus; Q3 guide $108B ±2%
+
+**XOM (ExxonMobil) — AVOID, near-term:**
+- Last price: $178.22 | MA50: $164.20 | MA200: $152.00
+- trend: strong_uptrend | RSI 71.0 (overbought) | 52w range: 98.5% (near 1-yr high $179.26)
+- ATR: $3.40 (1.91%) | Prior session volume: 349k vs 30d avg 392k (0.89×)
+- Next earnings: Oct 23 or Oct 30 (conflicting sources — TipRanks "confirmed" Oct 23 before open). Source: [TipRanks](https://www.tipranks.com/stocks/mx:xom/earnings), [EarningsWhispers](https://beta.earningswhispers.com/go/x/XOM)
+- 2026 context: XOM +40%+ YTD driven by oil spike to $98 (Persian Gulf disruption)
+
+**LMT (Lockheed Martin) — WATCH post-earnings today:**
+- Reports Q3 2026 before open today (Oct 20)
+- Last price: $548.37 | MA50: $542.39 | MA200: $564.96
+- trend: bouncing_off_lows | RSI 62.3 (bullish_momentum)
+- 52w range: 43.7% (mid range; 52w high $691.23, low $437.51)
+- ATR: $11.40 (2.08%) | Prior session volume: 62.2k vs 30d avg 43.1k (1.44× — elevated pre-earnings)
+
+### Trade Ideas
+1. **NVDA — WATCH, no entry today** — pullback within confirmed uptrend, above MA200 support ($203), AI thesis intact (Q3 guide $108B). RSI 41.4 is too weak for a confidence entry. Best entry post-FOMC (Oct 28) if RSI recovers above 50 and SPY stabilizes. Entry target: $212-218 if RSI bounces, 10% trailing stop ~$196, target $240+ (near prior HWM). R:R better than 2:1 if targeting 52w high. No options on NVDA until RSI and sector gates met.
+2. **XOM — AVOID** — RSI overbought at 71, at 52-week high (98.5%), earnings potentially Oct 23 (3 days). Gap-down risk on earnings miss or oil pullback from $98 elevated levels. Poor R:R at current price (target needs $196+ for 2:1 R:R from $178 entry with 10% stop at $160). All gates fail.
+3. **LMT (post-earnings) — WATCH** — Defense spending elevated. If beats today and stock gaps up through MA200 ($564.96) on volume ≥1.5×, consider entry in the $550-570 zone. Sector (Industrials/Defense) supported by geopolitical backdrop. No pre-earnings entry.
+
+### Risk Factors
+1. FOMC Oct 27-28: rate decision pending; markets cautious. If hawkish surprise, broad selloff possible.
+2. Oil at $98 (+70% YTD): already pricing significant risk premium; any ceasefire or demand weakness → sharp energy reversal.
+3. S&P 500 prior week lost 2%: market technically pulling back; SPY pullback_in_uptrend with RSI 47.2 neutral.
+4. Big tech earnings this week (Tesla, Meta): could move indices ±1-2%.
+5. VIX rose 5pts w/w ahead of mega-cap earnings: demand for downside hedges elevated; potential volatility spike.
+6. Narrow market breadth: only 2 S&P 500 sectors beating the index YTD (Energy, Tech) — concentration risk.
+
+### Decision
+**HOLD** — No trades today.
+- VIX 18.44: all rules active, no restrictions (< 25).
+- All cash (100%): appropriate while market is in pullback mode pre-FOMC.
+- NVDA: RSI 41.4 too weak; wait for bounce confirmation post-FOMC (Oct 28).
+- XOM: overbought + earnings this week — avoid.
+- LMT: watch post-open for earnings reaction only.
+- Patience > activity.
+
