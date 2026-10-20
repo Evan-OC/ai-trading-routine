@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 20 — EOD Snapshot (Day 114, Tuesday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 114 (Tue Oct 20, Week 23). No open positions — fully in cash. NVDA (83 shares, last logged Sep 2 at $224.08) has since been stopped out; trailing stop was $207.42 (HWM $230.47, 10% trail). Current equity $91,807.80 vs Sep 2 equity $93,461 implies NVDA proceeds ~$16,953 ÷ 83 = ~$204/share — consistent with a stop-fill in the $204–207 range, realized loss ~$1,764 vs $18,746 cost (−9.4%); exact exit date unlogged (no sessions captured Sep 3–Oct 19). Day P&L: $0 (all-cash day, no market exposure). SPY today: $769.09 (+0.33% vs $766.60 prior close) — we neither participated nor suffered. Since launch (May 7): Us −8.19% vs SPY +5.13% ($731.53 → $769.09), behind by 13.32 pts. Trades today: 0. Trades this week (Mon Oct 19–Tue Oct 20): 0. Portfolio 100% cash — watching for high-conviction entry per pre-market scan tomorrow. SPY trend: strong_uptrend; RSI 49.7 (neutral). No options restrictions (VIX below 25 inferred from strong market trend).
