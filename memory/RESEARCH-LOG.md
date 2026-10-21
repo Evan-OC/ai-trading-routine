@@ -990,3 +990,70 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-21 — Pre-market Research (Day ~108, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20 (4× paper margin)
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position (83 sh @ $225.86, opened Aug 17) stopped out between Sep 2–Oct 21; equity fell from $93,461 (Sep 2) to $91,807.80.
+
+### Market Context
+- WTI: ~$90s/bbl (estimated; Oct 1 anchor $93.16; oil declining from Aug–Sep highs on partial Hormuz normalization + OPEC+ supply increases)
+- S&P 500 futures: Slightly positive; index up ~15% YTD (7,712–7,731 area Oct 20); 8 of 11 sectors ended negative Oct 20 but index edged +0.3%; Q3 2026 earnings season broadly strong
+- VIX: ~17.31 (Oct 20 close, −6.1%); well below 25 threshold; no strategy overrides; options sleeve technically permitted
+- Today's catalysts: Light macro day — FOMC (Oct 28) and PCE (Oct 29) are the key upcoming events; Oct 21 itself has no major US data releases confirmed. Q3 earnings season continues (KO, RTX, LMT, MMM, GM reported yesterday Oct 20)
+- Economic calendar: Quiet; no CPI, PPI, FOMC today. Next major event: FOMC Oct 28, PCE Oct 29
+- Sector momentum YTD (Oct 2026):
+  - **Leading:** XLE Energy ~+37% YTD, XLK Technology ~+37% YTD (co-leaders); XLV Healthcare strongest past month (+5.61%)
+  - **Lagging:** XLF Financials (~+1.7% YTD), XLC Communications, XLY Consumer Discretionary, XLRE Real Estate
+
+### Live Signals Summary
+| Ticker | Price | Trend | RSI | 52w Range % | ATR% |
+|--------|-------|-------|-----|-------------|------|
+| NVDA | $219.74 | pullback_in_uptrend | 45.2 | 70.1% | 2.67% |
+| AVGO | $336.47 | downtrend | 40.1 | 22.7% | 3.23% |
+| XOM | $177.29 | strong_uptrend | 68.3 | 95.7% | 1.88% |
+| SPY | $770.15 | strong_uptrend | 50.8 | 92.5% | 0.87% |
+
+### Trade Ideas
+
+1. **NVDA — XLK Technology / Pullback re-entry [CONSIDERED, SKIPPED]**
+   - Catalyst: XLK = co-leading sector YTD +37%; AI/agentic demand ongoing; Q3 FY27 earnings ~late Nov (well outside 5-day window). No specific dated catalyst for Oct 21 specifically.
+   - Signals: trend=pullback_in_uptrend (price $219.74 < MA50 $222.98, but MA50 $222.98 > MA200 $203.42); RSI 45.2 neutral; 52w range 70.1% (mid-to-upper); ATR $5.88 (2.67%); prior session volume 2,760,246 ≈ avg (0.99×).
+   - Entry: ~$219.74 current; 10% stop = $197.77 (risk $21.97/sh)
+   - Target for 2:1 R:R: $219.74 + 2×$21.97 = $263.68 (+20%) — exceeds 52-week high $243.34; requires confirmed analyst PT >$263
+   - Gate check: Sector XLK ✓ | Trend: pullback_in_uptrend (price below MA50 ✗ for calls/options, marginal for stock) | Catalyst: general AI demand, NO specific dated catalyst ✗ | R:R: 2:1 requires $263+ target, no confirmed PT ✗
+   - Next earnings: ~late Nov 2026 (Q3 FY27); no options restriction today
+   - **Decision: SKIP** — confidence gate fails (no specific dated catalyst; R:R 2:1 unconfirmed without analyst PT >$263). Re-evaluate with a specific news catalyst or analyst PT update.
+
+2. **XOM — XLE Energy / Strong uptrend [SKIPPED]**
+   - Signals: trend=strong_uptrend; RSI 68.3 (bullish_momentum, near overbought); price $177.29 at 95.7% of 52-week range (52w high $180.24 = +1.7% away)
+   - Entry $177.29, stop 10% trail = $159.56 (risk $17.73/sh); target for 2:1: $177.29 + 2×$17.73 = $212.75 (+20%)
+   - **Decision: SKIP** — R:R gate fails; price within 1.7% of 52-week high with RSI near overbought; no clear path to $212+ target. Re-evaluate on pullback toward MA50 $164.91.
+
+3. **AVGO — XLK Technology [SKIP]**
+   - Trend: downtrend (below both MA50 $360.51 and MA200 $368.01); RSI 40.1; 52w range 22.7% (near low)
+   - **Decision: SKIP** — downtrend fails direction gate outright. No buy until above both MAs.
+
+### Risk Factors
+- **FOMC Oct 28 (one week):** Rate decision is the dominant near-term macro event; hold dry powder; do not build a full position book ahead of it.
+- **Portfolio at -8.19% since launch** vs SPY +5.28%; behind by 13.47 points — need high-conviction entries, not forced trades.
+- **Quiet macro day + Oct 21:** Light earnings, no major data → low-edge environment; patience > activity.
+- **NVDA pullback:** Price below MA50 without a fresh catalyst makes this a "nice setup but no trigger" situation; wait for a named catalyst.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 17.31: all rules active, no restrictions.
+- No position passes all entry gates (specific catalyst, sector ✓, R:R ≥ 2:1, stop identified).
+- FOMC Oct 28 — one week out; reasonable to hold elevated cash through the decision.
+- Dry powder ($91,807 in cash) ready to deploy on the next high-conviction setup with a specific catalyst.
+- Re-check: Watch for NVDA analyst PT update >$263, specific AI catalyst, or a clear sector-leading name with 2:1 R:R — then act immediately.
+- **Next earnings research target:** NVDA Q3 FY27 ~late Nov — verify exact date before any options.
+
+### Next Earnings (for future pre-market reference)
+- NVDA: ~late Nov 2026 (Q3 FY27 — verify via WebSearch before any trade)
+- XOM: unknown — research before any entry
