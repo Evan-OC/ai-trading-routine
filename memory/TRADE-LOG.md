@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 21 — EOD Snapshot (Day ~116, Wednesday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day ~116 (Wed Oct 21, Week ~23). No positions; 100% cash. No trades today or this week (Mon Oct 19–Wed Oct 21). Day P&L flat at $0 — no positions or trades. Phase P&L since launch (May 7): −$8,192 (−8.19%) vs SPY +5.69% (SPY: $731.53 launch → $773.13 today); behind by 13.88 pts ⚠️. NVDA position (83 shares @ $225.86, entered Aug 17) was closed by trailing stop sometime between Sep 2 and Oct 21 — exact close date unlogged due to missing session runs between those dates; account reflects fully-cash state. SPY closed +0.53% today ($769.09 → $773.13) on below-normal volume (0.86× avg; 1.08M vs 1.25M 30d avg); SPY in strong_uptrend (above MA50 $768.33 and MA200 $726.27), RSI 53.5 (bullish_momentum). Watching for high-conviction entry signals in leading sectors. Trades today: 0. Trades this week: 0.
