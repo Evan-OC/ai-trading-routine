@@ -990,3 +990,76 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-21 — Pre-Market Research (Day ~116, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20 (4× margin)
+- Open positions: None | Open orders: None | Daytrade count: 0
+- balance_asof: 2026-10-20 | last_equity: $91,807.80
+- **Note:** NVDA (83 shares, $225.86 avg, Sep 2 close $224.08, stop $207.42) exited between Sep 2 and Oct 21 — no committed EOD snapshots exist for that span. Estimated exit near stop level; account now fully in cash.
+- API status: LIVE ✅
+
+### Market Context
+- **WTI Oil**: ~$96/bbl (estimated; Iran/Middle East geopolitical risk premium persists; earlier 2026 reports showed spike to multi-month highs). [Interactive Brokers Oct 12](https://www.interactivebrokers.com/campus/?p=258846)
+- **S&P 500 futures**: No precise Oct 21 data; Oct 12 context: stocks drifting with bonds driving direction. SPY Oct MTD: +0.88% ($762.34 → $769.09)
+- **VIX**: ~16 (estimate; last confirmed Jul 31 at 16.0; market trending calmly in strong uptrend suggests normal zone)
+- **Key event this week**: FOMC meeting Oct 27–28; rate decision Wednesday Oct 28 at 2:00 PM ET. No major US data today (CPI released Oct 14; PPI Oct 15; next jobs Nov 6)
+- **Earnings**: Q3 season in full swing; Oct 20 had 95 reports (KO, RTX, VZ, DHR, LMT pre-open); Oct 21 likely heavy — no confirmed specific reporters for today found
+- **Sector momentum YTD (Sep 29, 2026)**: Energy +37.5% ▶ Tech +27.1% ▶ Industrials ~+20% ▶ Health Care +10.3% ▶ Comm Services +4.0%. Source: [FT Portfolios Oct 1 2026](https://www.ftportfolios.com/Blogs/MarketBlog/2026/10/1/p-500-index-sector-prices-vs.-all-time-highs)
+
+### Signal Cards
+
+#### XOM (ExxonMobil)
+- last_price: $177.88 | MA50: $164.56 | MA200: $152.28
+- Trend: 📈 strong_uptrend — above both MAs
+- RSI: 70.0 (overbought — running hot, may need a breather) ⚠️
+- 52w range: $112–$180.24 | 96.5% (near 1-year high)
+- ATR: $3.54 (1.99%)
+- Next earnings: **October 30, 2026** (9 days) — event risk approaching
+- Volume: 0.97× prior session — about-normal
+- Gate check: strong_uptrend ✅ | Energy leading ✅ | RSI overbought ⚠️ | Earnings 9 days ⚠️ | R:R at $178 ~1.2:1 ❌ (fails 2:1 minimum)
+
+#### NVDA (Nvidia)
+- last_price: $216.41 | MA50: $222.94 | MA200: $203.26
+- Trend: ↩️ pullback_in_uptrend — below MA50, above MA200
+- RSI: 40.7 (neutral — slight downward bias)
+- 52w range: $164.28–$243.34 | 65.9% (mid range)
+- ATR: $5.89 (2.72%)
+- Next earnings: ~November 18, 2026 (~28 days)
+- Volume: 0.99× prior session — about-normal
+- Gate check: pullback_in_uptrend (trend incomplete — below 50-day) ⚠️ | Tech sector 2nd leading ✅ | RSI neutral ✅ | Earnings 28 days ✅ | Needs MA50 reclaim ($222.94+) for full trend confirmation
+
+#### ETN (Eaton Corp)
+- last_price: $381.80 | MA50: $421.31 | MA200: $394.81
+- Trend: ⚠️ weakening — below both MAs (fails trend gate outright)
+- Volume: 1.44× elevated — but trend is broken
+- Gate check: FAIL — do not consider
+
+#### CVX (Chevron)
+- last_price: $225.66 | MA50: $208.52 | MA200: $190.58
+- Trend: 📈 strong_uptrend | RSI: 70.9 (overbought) ⚠️
+- 52w range: 98.2% (near 52-week high) | Next earnings: October 30, 2026 (9 days)
+- Volume: 0.65× (below-normal, weak conviction) ⚠️
+- Gate check: FAIL — RSI 71 + earnings 9 days + weak volume
+
+### Trade Ideas
+1. **XOM (WATCH — wait for pullback)** — Energy sector leading YTD; strong uptrend intact. RSI 70 overbought and earnings Oct 30. Entry sweet spot: $168–170 (near MA50). Stop: 10% trailing (~$152 at that entry). Target: $200+ (2.0:1 R:R). Current price ($178) fails 2:1 gate. Watch list only.
+2. **NVDA (WATCH — wait for MA50 reclaim)** — AI infrastructure thesis; pullback in uptrend. Entry trigger: close above $223 on ≥1.5× volume (~4.2M+ shares). Stop: 10% trailing (~$200). Target: $260 (2.0:1 R:R at $223 entry). Catalyst: FOMC dovish/pause Oct 28 → tech rally. Invalidation: break below MA200 $203.
+3. **CVX (PASS)** — RSI 71 + earnings Oct 30 + below-normal volume. Poor risk/reward. No setup.
+
+### Risk Factors
+1. **FOMC Oct 27–28**: Surprise hawkish tone would hit all sectors; wait for rate decision clarity before deploying
+2. **XOM/CVX earnings Oct 30**: Energy names priced for perfection near 52-week highs; gap risk on any miss
+3. **Oil spike reversal**: Iran ceasefire or diplomatic breakthrough could erase $96 oil premium rapidly
+4. **NVDA below 50-day MA**: May signal broader tech correction; if AI capex commentary disappoints in Q3 earnings, could break further
+5. **Portfolio deficit**: Down 13.32 points vs SPY since launch (-8.19% vs +5.13%); no room for low-conviction desperation trades
+
+### Decision
+**HOLD — no new entries today.**
+- XOM/CVX: RSI overbought at 52-week highs + earnings Oct 30 = risk/reward insufficient
+- NVDA: Below 50-day MA; wait for confirmed trend resumption on volume
+- FOMC Oct 27–28 is the week's defining event; holding ~$92K cash until post-FOMC clarity
+- Patience > activity. One disciplined setup beats three rushed ones.
