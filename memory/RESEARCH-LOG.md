@@ -990,3 +990,67 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-22 — Pre-Market Research (Day ~117, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — all cash since MU/NVDA stops triggered earlier (last position NVDA exited prior to this session)
+- Open orders: none
+- Daytrade count: 0 (from Alpaca; PDT rule does not apply at >$25k equity)
+- API status: LIVE ✅
+
+### Market Context
+- S&P 500: SPY $766.97 (−0.80% intraday vs yesterday close $773.13); Nasdaq −1.4%; broad risk-off selloff
+- SPY since launch (May 7, 2026, $731.53): +4.71%
+- VIX: ~18–19 (estimated from VIX futures / market commentary) — below 25 threshold; all strategy rules active, no overrides triggered
+- Today's catalysts: (1) Tech earnings disappointments — LRCX −7%+ on weak guidance, TSLA −3.8% on reduced capex, META −3%+ on elevated expectations despite beat + 2-for-1 split; (2) Middle East escalation — WTI spiking, energy getting a bid; (3) 10-year Treasury ~5% — headwind for growth/tech
+- Earnings before open: Several mid-caps; no major market-moving names pre-market today
+- Sector momentum (YTD 2026 estimates): Energy +19–32% ▶ Healthcare hitting record highs ▶ Industrials (defense strong) | Tech actively selling off today; Financials lagging
+- Notable: Healthcare sector hitting record highs in October 2026 (EBC report); defense names (RTX) strong on Middle East bid
+
+### Trade Ideas Evaluated
+
+1. **RTX (Raytheon Technologies)** — SKIPPED: R:R fails 2:1 gate
+   - Catalyst: Q3 2026 beat Oct 20 (EPS $2.26 vs $1.77 est, +27.7% surprise); raised FY guidance; Middle East geopolitical defense tailwind; XLI Industrials leading YTD
+   - Signals: trend=pullback_in_uptrend | RSI 57.5 (bullish_momentum) | price $195.35 | MA50 $197.70 | MA200 $195.15 | 52w range 47.6% (mid range) | ATR $4.16 (2.13%) | prior session volume 2.31× avg (strong conviction yesterday)
+   - Entry $195.35, stop 10% trail = $175.82, risk $19.53/share
+   - Target: 52w high $226.82 → reward $31.47 → R:R = 31.47/19.53 = **1.61:1** → FAILS 2:1 gate ❌
+   - Next earnings: ~late Jan 2027 (Q4 2026) — no earnings restriction now
+   - Gate result: catalyst ✅ | sector ✅ | trend ✅ | R:R ❌
+
+2. **UNH (UnitedHealth Group)** — SKIPPED: R:R fails + approaching overbought
+   - Catalyst: Q3 2026 beat Oct 13 (EPS $4.69 vs $4.14 est); raised FY2026 guidance (≥$20.50 EPS); XLV Healthcare sector hitting record highs in October 2026
+   - Signals: trend=strong_uptrend | RSI 69.8 (approaching overbought at 70) | price $419.67 | MA50 $388.06 | MA200 $360.62 | 52w range 79.9% (near 1yr high) | ATR $10.81 (2.58%)
+   - Entry $419.67, stop 10% trail = $377.70, risk $41.97/share
+   - Target: 52w high $460.95 → reward $41.28 → R:R = 41.28/41.97 = **0.98:1** → FAILS 2:1 gate ❌
+   - Next earnings: ~mid-Jan 2027 (Q4 2026) — no earnings restriction now
+   - Gate result: catalyst ✅ | sector ✅ | trend ✅ | RSI near overbought ⚠️ | R:R ❌
+
+3. **XOM (Exxon Mobil)** — SKIPPED: RSI overbought + at 52-week high, R:R fails
+   - Signals: trend=strong_uptrend | RSI 71.1 (OVERBOUGHT) | price $178.69 | 52w range 97.6% (near 52w high $180.29) | ATR $3.41 (1.91%)
+   - At 97.6% of 52w range — no room to run. R:R math impossible toward $180 target on $17.87 stop risk.
+   - Gate result: trend ✅ | RSI OVERBOUGHT ❌ | R:R ❌
+
+4. **CVX (Chevron)** — SKIPPED: RSI overbought + at 52-week high, R:R fails
+   - Signals: trend=strong_uptrend | RSI 72.9 (OVERBOUGHT) | price $227.88 | 52w range 98.6% (near 52w high $229.04) | ATR $4.16 (1.83%)
+   - At 98.6% of 52w range — near all-time high. Same issue as XOM.
+   - Gate result: trend ✅ | RSI OVERBOUGHT ❌ | R:R ❌
+
+### Risk Factors
+- Broad tech earnings selloff (LRCX, TSLA, META) dragging Nasdaq −1.4% — poor tape for new entries in growth
+- 10-year Treasury ~5% — rates headwind for high-multiple growth names
+- Middle East escalation → oil spike → energy names at 52w highs but overbought
+- All evaluated candidates either overbought or have insufficient R:R at current prices
+- Market is in a downswing day — entering on a down tape increases slippage risk and whipsaw potential
+
+### Decision
+**HOLD** — No trades today.
+- VIX ~18–19: all rules active; options technically permitted but no setup identified
+- RTX: compelling fresh catalyst but R:R only 1.61:1 — gate fails. Watch for pullback toward $168–170 where 2:1 R:R clears vs $226 target
+- UNH: strongest trend setup but overbought RSI + sub-1:1 R:R at current price. Watch for pullback toward $370–380 where 2:1 R:R clears vs $460+ target
+- Energy (XOM/CVX): overbought and at 52w highs — no favorable entry after oil spike
+- Down-tape day (Nasdaq −1.4%) — patience > activity. No position has a clean entry today
+- Next earnings: RTX Q4 ~late Jan 2027; UNH Q4 ~mid-Jan 2027; no imminent restrictions
