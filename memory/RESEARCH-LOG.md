@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-22 — Pre-Market Research (Day ~118, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 |
+| Open Positions | 0 — all cash |
+| Open Orders | 0 |
+| Daytrade Count | N/A (no positions) |
+| API Status | **LIVE ✅** |
+
+**Position tracking gap:** Last committed EOD was Sep 2 (NVDA 83 sh @ $225.86, equity $93,461). Between Sep 2 and Oct 22, NVDA trailing stop GTC auto-triggered (no session logs for that span). Back-computed exit: ~$204/share (($91,807 cash − $74,855 Sep 2 cash) / 83 = ~$203.80). This implies NVDA dipped below the HWM-$230.47 10%-trail stop ($207.42) at some point, possibly when it fell below MA50, then partially recovered to current $221.90. Net realized loss on NVDA (Aug 17 entry $225.86 → ~$204 exit): ~−$1,800. Running phase P&L: −$8,192 (−8.19%).
+
+### Market Context
+- **WTI / Brent:** Live data unavailable via WebSearch for Oct 22. Energy sector YTD +40.4% (leading all sectors through Oct 2) suggests sustained oil strength. Most recent confirmed: WTI ~$75/bbl (June 2026). Given energy leadership and Q3 earnings season, WTI likely $72–80 range.
+- **S&P 500 futures:** Live pre-market futures unavailable. SPY last close $773.13 (Oct 21), strong_uptrend, RSI 53.5 (bullish_momentum), 94.4% of 52w range. Market structure: constructive near 52w highs. No major risk-off signal visible.
+- **VIX:** Live data unavailable. Last confirmed: 14.25 (Aug 18). Given SPY near 52w highs and bullish momentum, estimated ~15–18. No VIX >25 restriction triggered.
+- **Today's catalysts:** Q3 earnings season active (big tech—MSFT, AMZN beat; AAPL cautious; META under pressure per available data). No major US macro releases confirmed for Oct 22. Key upcoming: FOMC Oct 28 (6 days), XOM/CVX Q3 earnings Oct 30 (8 days), NVDA Q3 FY27 earnings ~Nov 18 (~27 days).
+- **Earnings before open Oct 22:** Calendar data unavailable for exact date. Prior week (Oct 20) had KO, RTX, VZ, DHR, LMT before open.
+- **Economic calendar:** September CPI released Oct 14; September PPI Oct 15-16. No CPI/PPI/FOMC/NFP on Oct 22. FOMC policy decision Oct 28 is next major macro event.
+- **Sector momentum YTD (through ~Oct 2, 2026):** Energy +40.4% ▶ Technology +30.2% ▶ S&P 500 +12.8% ▶ Health Care +10.3% ▶ Communications +4.0%. Energy and Tech are the only two sectors beating the index — narrowest breadth since 1990 (per Morgan Stanley).
+
+### Current Holdings Review
+None — all cash.
+
+### Trade Ideas
+
+1. **NVDA — WATCH (no entry today)**
+   - Signal: trend=pullback_in_uptrend | RSI 47.8 (neutral, slight downward bias) | 52w range 72.9% (mid range) | ATR $5.88 (2.65%) | last $221.90, MA50 $223.03, MA200 $203.43
+   - Catalyst: Blackwell GPU ramp; Q3 FY27 earnings ~Nov 18 (27 days; long runway for stock thesis). Tech sector now #2 YTD (+30.2%) — leading tier.
+   - Gate fail: Price below MA50 ($221.90 < $223.03) → options confidence gate (confirmed uptrend) fails for calls. For stock sleeve: pullback_in_uptrend is borderline — trend not broken but momentum softened.
+   - Entry zone: Wait for reclaim of MA50 $223 on above-normal volume as confirmation signal. Alternatively, post-Nov 18 earnings for a fresh thesis entry.
+   - Stop / invalidation: 10% trailing GTC (~$200 from current); invalidation = close below MA200 $203.43.
+   - Target: $260–270 on continued Blackwell ramp and AI data center demand (+17–22%). R:R: ($270 − $221.90) / ($221.90 − $199.71) = $48.10 / $22.19 = 2.17:1 — qualifies if entry at current levels and target holds.
+   - Next earnings: ~Nov 18, 2026 (est., ~27 days). No pre-earnings options window restriction until ~Nov 11.
+   - Action: WATCH. Sector gate ✓ (Tech leading), catalyst ✓, but price confirmation missing. Do not buy below MA50 without reclaim signal.
+
+2. **XOM — WATCH (no entry today; wait for post-earnings pullback)**
+   - Signal: trend=strong_uptrend | RSI 70.3 (OVERBOUGHT) | 52w range 96.8% (near 1-year high) | ATR $3.50 (1.97%) | last $178.08, MA50 $164.93, MA200 $152.54
+   - Catalyst: Energy sector YTD leader (+40.4%). Oil supply dynamics and global demand remain supportive. Q3 2026 earnings Oct 30 (8 days, confirmed by XOM investor relations Oct 16 announcement).
+   - Gate fails: RSI 70.3 = overbought → chasing highs, violates momentum discipline. Earnings Oct 30 (8 days) = entering a new stock position 8 days before earnings is acceptable under rules, but overbought + near 52w high makes the R:R unattractive.
+   - R:R check: $178 entry, 10% stop = $160.27 risk. Analyst consensus ~$185–195 (source unavailable for today). With 52w high at $180.24, upside is capped near term. R:R likely < 2:1 → fails.
+   - Post-earnings opportunity: If Q3 beat is strong but stock gaps or extends, a pullback to $165–170 post-Oct 30 would restore 2:1+ R:R vs $195+ target and allow fresh entry without chasing.
+   - Action: WATCH. Strong trend thesis intact (energy leading), but RSI overbought + near 52w high + imminent earnings = not a clean entry today. Alert at $170 (post-earnings pullback zone).
+
+### Risk Factors
+- **All cash — no active P&L management.** No stops to tighten, no losers to cut. Purely capital preservation + entry discipline phase.
+- **FOMC Oct 28 (6 days):** Rate decision could move all sectors sharply; avoid deploying large capital this week.
+- **Energy overbought:** XOM RSI 70.3, CVX RSI 71.9 — both near 52w highs with earnings Oct 30. The typical post-earnings gap-and-fade pattern could create a better entry window next week.
+- **NVDA below MA50:** pullback_in_uptrend means trend not broken but conviction not confirmed. A failed reclaim = further pullback possible.
+- **Narrow market breadth:** Only 2 of 11 sectors beating the index in 2026. Rotation risk is elevated — any macro catalyst could sharply shift sector leadership.
+- **Phase underperformance: −8.19% vs SPY +5.69% (behind by 13.88 pts):** Pressure to deploy capital, but patience > activity. Wrong entry now compounds the deficit.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX estimated ~15–18: No VIX-triggered restrictions.
+- NVDA: compelling long-term thesis but below MA50; wait for price confirmation.
+- XOM: overbought RSI + 8 days to earnings; better entry likely post-Oct 30 earnings event.
+- FOMC Oct 28 = major macro risk in 6 days; deploying capital ahead of an unknown rate decision is poor risk management.
+- Re-evaluate Monday Oct 26 pre-market: check if NVDA has reclaimed MA50, check energy price action into earnings week.
