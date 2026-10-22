@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 22 — EOD Snapshot (Day 117, Thursday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** +$0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 117 (Thu Oct 22, Week 24). No trades today. Portfolio fully in cash at $91,807.80 — no open positions. NVDA trailing stop triggered sometime between Sep 3 and Oct 21 (Days 82–116); EOD snapshots for that span were not committed due to missing session runs. Inferred NVDA exit: ~$204 (backfill: Sep 2 cash $74,855 + NVDA proceeds ≈ $91,808 total; cost basis $18,746, realized loss ≈ −$1,793, −9.6%). Day P&L: $0 (0.00%) — flat in cash while SPY fell −1.18% ($773.13 → $764.03); beat the market by +1.18 pts today ✅. Phase P&L since launch (May 7): −$8,192 (−8.19%) vs SPY since-launch +4.44% (SPY: $731.53 on May 7 → $764.03 today); behind by 12.63 pts ⚠️. Trades today: 0. Trades this week (Mon Oct 19–Thu Oct 22): 0. Portfolio: 100% cash, 0 open positions. Watch for high-conviction re-entry: check sector momentum and VIX at next pre-market session.
