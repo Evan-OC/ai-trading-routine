@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 23 — EOD Snapshot (Day 117, Friday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 117 (Fri Oct 23, Week 24). No trades today; no open positions — 100% cash. NVDA trailing stop (GTC) triggered at some point between Sep 3–Oct 22 (7 weeks of EOD sessions missed, exact date not logged). Inferred exit: 83 shares at approx $204.25 avg fill (gap-down through $207.42 stop level, HWM $230.47), realizing approx −$1,794 (−9.57%) from $225.86 entry. Cash reconciliation: $74,855 (Sep 2) + ~$16,953 proceeds = $91,808 current. SPY today: $764.03 → $759.83 = −0.55%; we held cash → beat market by 0.55 pts ✅. Since launch (May 7, 2026): Us −8.19% vs SPY +3.87%, behind by 12.06 pts ⚠️. Trades today: 0. Trades this week (Mon–Fri): 0. No high-conviction new entry identified — semiconductor sector under pressure (PHLX −11% recently), XLK below sector gate. Watching energy (XLE/XOM/CVX) for R:R entry and any sector momentum shift into Nov earnings season.
