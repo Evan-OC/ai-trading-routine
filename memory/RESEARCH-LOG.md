@@ -990,3 +990,103 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-23 — Pre-Market Research (Day ~116, Friday)
+
+### Account Snapshot
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (100% cash) | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- Intraday (pre-market): +$0.00 / 0.00% (cash position, no change)
+- Since launch (May 7, 2026): −$8,192.20 (−8.19%) vs SPY +4.44% — behind by 12.63 pts ⚠️
+- Note: Last logged position was NVDA 83 shares @ $225.86, stop $207.42 (Sep 2 log). Account now fully cash; NVDA likely stopped out Sep–Oct (no EOD logs exist for Sep 3–Oct 22). NVDA now at $212.27 (pullback_in_uptrend, above MA200 $203.55).
+
+### Market Context
+- WTI: ~$79.26/bbl — down from ~$90/bbl in Sept; geopolitical risk premium unwinding. Source: eToro
+- Brent: ~$82/bbl (est.)
+- S&P 500: Week of Oct 19–23 fell ~−1.97%; Nasdaq −4.4% for the week. Pre-market futures for today not confirmed. Source: GoodReturns
+- VIX: Estimated 18–22 (unconfirmed for today; elevated vs. summer lows of ~14). No strategy overrides confirmed, but caution warranted until exact level known.
+- Economic calendar Oct 23: Light — no major releases today. Key events next week: FOMC Oct 28–29, Q3 GDP advance estimate Oct 29. Source: days.to
+- Earnings Oct 23: Very light (~1 report). Major tech earnings (META, AMZN) likely Oct 27–29 — VERIFY before any trade. Source: Earnings Watcher
+
+### Sector Scorecard YTD (Oct 2026)
+- Energy (XLE): ~+38%
+- Tech (XLK): ~+28%
+- Industrials (XLI): ~+15%
+- S&P 500: ~+13%
+- Healthcare (XLV): ~+10%
+- Financials (XLF): ~+10%
+- Source: First Trust Portfolios (Oct 6, 2026)
+
+### Ticker Signals
+
+**NVDA ($212.27)**
+- Trend: pullback_in_uptrend | RSI 39.0 (neutral) | 52w: 60.7% (mid-range)
+- ATR $6.22 (2.93%) | MA50: $222.79 | MA200: $203.55
+- Volume: 1.60× prior session (4.57M vs 2.85M avg) — elevated, meaningful interest
+- Next earnings: est. ~Nov 19, 2026 (Q3 FY27, ~27 days) — outside 5-day options window. Verify before options.
+- Notes: Pulled back ~12% from $243.34 52-week high. Blackwell GPU ramp intact. Tech sector leading YTD +28%.
+
+**META ($648.76)**
+- Trend: pullback_in_uptrend | RSI 37.0 (neutral/weak) | 52w: 49.5% (mid-range)
+- ATR $26.74 (4.12%) | MA50: $662.86 | MA200: $632.55
+- Volume: 1.94× prior session (1.44M vs 744K avg) — elevated, meaningful interest
+- Next earnings: est. ~Oct 28–29, 2026 (Q3 FY26) — UNVERIFIED. If confirmed, within 5 trading days → NO options premium purchase. Earnings gap risk on stock too.
+- Notes: Down from $779.80 52-week high to mid-range. AI-driven ad targeting + Llama model ecosystem growth.
+
+**XOM ($178.19)**
+- Trend: strong_uptrend | RSI 70.5 (overbought) | 52w: 96.9% (near 52w high)
+- ATR $3.66 (2.05%) | MA50: $165.30 | MA200: $152.83
+- Volume: 0.86× (below normal)
+- Next earnings: est. Q3 2026 late Oct/early Nov — VERIFY. No options until confirmed date.
+- Notes: Energy sector leading YTD (+38%) but RSI overbought at near-52w-high. Oil pulled back from $90 → $79 — geopolitical premium unwinding. Not a good entry at current price.
+
+**CVX ($226.58)**
+- Trend: strong_uptrend | RSI 71.4 (overbought) | 52w: 97.0% (near 52w high)
+- ATR $4.43 (1.96%) | MA50: $209.72 | MA200: $191.24
+- Volume: 0.83× (below normal)
+- Notes: Same dynamic as XOM — sector leadership but technically overbought + oil headwind.
+
+**AMZN ($250.39)**
+- Trend: pullback_in_uptrend | RSI 45.1 (neutral) | 52w: 59.6% (mid-range)
+- ATR $6.83 (2.73%) | MA50: $255.99 | MA200: $243.25
+- Volume: 1.59× prior session — elevated
+- Next earnings: est. ~Oct 26–27, 2026 (Q3 FY26) — UNVERIFIED. Likely within 5 trading days. No trade.
+
+### Trade Ideas
+
+1. **NVDA — WATCHLIST (no entry today)**
+   - Catalyst: Blackwell GPU ramp + AI data-center demand; tech sector leading YTD (+28%). No near-term earnings risk (est. Nov 19).
+   - Entry zone: $210–215 (current pullback, above MA200 $203.55)
+   - Stop: ~$191 (10% trailing from $212)
+   - Target: $234+ for 2:1 R:R ($212 entry − $21 risk × 2 = $254 ideal, $234 minimum)
+   - Gate check: trend ✅, catalyst ✅ (Blackwell), sector ✅ (tech YTD leader), R:R marginal (needs $234+), RSI ✅ (39, not overbought), VIX unconfirmed ⚠️
+   - Why wait: FOMC Oct 28–29 + GDP Oct 29 = macro risk next week. Wait for post-FOMC clarity.
+
+2. **META — WATCHLIST (no entry today)**
+   - Catalyst: AI advertising + Llama models + WhatsApp monetization. RSI 37 + 1.94× volume = potential selling exhaustion.
+   - Entry zone: $645–655 (above MA200 $632.55)
+   - Stop: ~$584 (10% below entry)
+   - Target: $779.80 (52-week high); R:R = ($780−$648) / ($648−$584) = 2.06:1 ✅
+   - Gate check: trend ✅, catalyst ✅, sector ✅, R:R ✅
+   - Blocker: Earnings ~Oct 28–29 (UNVERIFIED) — gap risk. Post-earnings entry preferred.
+
+3. **XOM / CVX — PASS**
+   - RSI 70–71 (overbought). Oil $79 (down $11 from $90 peak). Technical risk at near-52w-highs with declining oil.
+
+### Risk Factors
+1. FOMC Oct 28–29: Hawkish surprise → VIX spike, tech selloff. No new positions before the decision if VIX trends higher.
+2. Q3 GDP Oct 29: Weak print = stagflation risk; strong print = rates-higher narrative. Either could move markets.
+3. Meta / Amazon earnings: Q3 reports likely Oct 26–29. Gap risk in both directions; no options.
+4. Oil declining ($90→$79): Rotation risk out of energy sector (YTD leader). Energy names overbought at highs.
+5. Nasdaq −4.4% this week: Falling knife risk; wait for stabilization before re-entering tech.
+6. VIX unconfirmed: If >25 confirmed, no new options allowed; if >30, no new positions at all.
+
+### Decision
+**HOLD — no new trades today.**
+- FOMC + GDP + mega-cap earnings all arrive next week — too many events to commit capital today.
+- NVDA and META are best candidates post-events, both in pullback_in_uptrend with improving R:R.
+- Re-evaluate Monday Oct 26 (post-weekend news), then post-FOMC Oct 29.
+- 100% cash is a disciplined, defensible position ahead of event-dense week.
