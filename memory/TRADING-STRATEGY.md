@@ -43,6 +43,13 @@ Treat the account as two sleeves with separate rules.
 7. Follow sector momentum (currently leading: Energy, Staples, Industrials,
    Materials per latest scan — refresh each pre-market)
 8. Exit a sector after 2 consecutive failed trades
+8a. **Individual Stock Re-Entry Gate (added 2026-10-23):** After 2 consecutive
+    losing trades in the same ticker, that ticker is RESTRICTED for 30 calendar
+    days from the second exit date. Re-entry after the restriction period requires
+    a materially different catalyst (new earnings beat, new product launch, new
+    analyst upgrade, confirmed sector rotation). This prevents serial re-entry
+    into a repeatedly failing name. Current restriction: NVDA restricted until
+    2026-11-14 (5 consecutive losses; last exit Oct 15, 2026).
 9. Patience > activity — conviction is the gate, not the calendar
 
 ## Options Rules (the new part — read carefully)
