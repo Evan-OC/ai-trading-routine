@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-23 — Pre-market Research (Day ~120, Friday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× paper) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 (inferred — no positions) |
+| API Status | LIVE ✅ |
+
+Day P&L: $0.00 (0.00%) — fully in cash.
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%).
+SPY intraday (prior close $764.03 → current ~$760): −0.53%.
+SPY since launch ($731.53 → ~$760): +3.89%.
+
+### Market Context
+- **SPY:** $759.46 (last bar 9:30am open); prior close $764.03 — down ~0.53% intraday. Trend=pullback_in_uptrend (price below MA50 $767.79, above MA200 $726.98). RSI 41.7 (neutral).
+- **VIX (VIXY proxy):** ~$18.37 — estimated VIX ~18–19; well below 25 threshold; no VIX-triggered restrictions. All strategy rules active normally.
+- **Semiconductor / XLK:** Chip rout ongoing — worst selloff since April 2025 tariff meltdown; AI demand narrative weakening near-term. XLK sector degraded from "leading" to likely neutral/pullback.
+- **Energy (XLE):** Leading YTD (~+39%) — XOM at 52-week high $180 (RSI 72.9 overbought). Earnings Oct 30 (7 days away). Options FORBIDDEN. Stock entry fails R:R at current overbought levels.
+- **Industrials (XLI):** HON bouncing_off_lows $215, R:R 1.69:1 (fails 2:1). CAT in downtrend ($684, RSI 26.4) — gate fails.
+- **Consumer Staples (XLP):** KO strong_uptrend $94.73 (97.7% of 52-week range — essentially at high). R:R near zero. Pass.
+- **10Y Treasury:** ~5.14% — elevated; Warsh hawkish Fed; zero rate-cut bets for 2026. Structural headwind.
+- **FOMC October 28:** Major event 5 days away — market cautious. Do not deploy significant capital ahead of this.
+- **Big Tech earnings week (Oct 28–30):** META, MSFT, AMZN, GOOGL all reporting. NVDA options OK (earnings ~Nov 18, 26 days out) but XLK sector degraded and R:R fails (1.53:1).
+
+### Earnings Calendar (pre-earnings options forbidden within 5 trading days)
+- **XOM:** Oct 30 — options FORBIDDEN today; stock entry possible but R:R fails (overbought)
+- **MSFT:** ~Oct 28 — options FORBIDDEN
+- **META:** ~Oct 28 — options FORBIDDEN
+- **AMZN:** ~Oct 29 — options FORBIDDEN
+- **NVDA:** ~Nov 18 — options technically OK (26 days out); stock R:R 1.53:1 fails
+- **HON/CAT:** Late Oct (unconfirmed) — verify before any entry
+
+### Signal Cards for Candidates Reviewed
+| Ticker | Price | Trend | RSI | 52w% | R:R (10% stop) | Decision |
+|--------|-------|-------|-----|------|-----------------|----------|
+| XOM | $180.04 | strong_uptrend | 72.9 overbought | 99.1% | ~0:1 (at 52w high) | FAIL |
+| KO | $94.73 | strong_uptrend | 69.8 bullish | 97.7% | ~0:1 (at 52w high) | FAIL |
+| HON | $215.61 | bouncing_off_lows | 56.6 bullish | 44.2% | 1.69:1 | FAIL R:R |
+| CAT | $684.04 | **downtrend** | 26.4 oversold | 30.5% | — | FAIL trend |
+| NVDA | $211.10 | pullback_in_uptrend | 38.1 neutral | 59.2% | 1.53:1 | FAIL R:R |
+
+### Risk Factors
+- **FOMC Oct 28 (5 days):** Binary event; hold dry powder until post-decision
+- **Big Tech earnings week:** META/MSFT/AMZN/GOOGL all within 5-day windows — options forbidden on major names
+- **Chip rout:** XLK semis deteriorating; NVDA below MA50; AI demand narrative under pressure
+- **XOM/KO at 52-week highs:** Entering at top of range with RSI overbought = worst timing; would need a pullback of 10–15% to restore R:R
+- **CAT downtrend:** Caterpillar at 30-month lows — construction/capex softness signal; Industrials sector gate may be weakening
+- **10Y yield 5.14%:** Persistent compression of equity multiples; higher-for-longer reinforced by Warsh Fed
+
+### Decision
+**HOLD** — No new positions today.
+- VIX ~18–19: rules active; no VIX overrides.
+- Zero candidates pass the full gate (Catalyst + Sector + R:R ≥ 2:1 + Stop + Trend).
+- XOM and KO are at 52-week highs with RSI overbought — worst entry timing; pass.
+- CAT in confirmed downtrend — gate fails.
+- HON R:R 1.69:1 — below the 2:1 floor.
+- NVDA R:R 1.53:1 + chip rout + XLK sector degraded — pass.
+- FOMC Oct 28 + Big Tech earnings starting Oct 28 = two large binary events 5 days out; preserve 100% dry powder.
+- Patience > activity. Revisit pre-market Monday Oct 26 with post-FOMC positioning and fresh sector scan.
+- Watch for: (1) XOM pullback to $160–165 range (restores 2:1 R:R post-earnings Oct 30); (2) NVDA retest of MA200 $203 as potential dip-buy entry if XLK sector stabilizes; (3) HON pullback to $200 for improved R:R.
