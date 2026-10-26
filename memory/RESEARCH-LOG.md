@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-26 — Pre-Market Research (Day ~119, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: Last committed TRADE-LOG EOD was Sep 2 (Day 81). NVDA stop likely triggered Sep–Oct 2026 based on balance differential ($93,461 → $91,808). Account all-cash since ~mid-Sep; unlogged sessions Sep 3–Oct 25.
+
+### Market Context
+- WTI: ~$72.88/bbl (best estimate; live data unconfirmed for today)
+- S&P 500: Last SPY close Oct 23 $759.83; pullback_in_uptrend, RSI 42.0 (neutral). No live futures confirmed.
+- VIX: ~15–20 estimated (last confirmed ~15 mid-Jul 2026; one undated reading spiked ~27). No live VIX today.
+- **⚠️ EXTREME EVENT-RISK WEEK: FOMC decision Wed Oct 28 + Q3 GDP & PCE Thu Oct 29**
+- Sector momentum YTD 2026 (Aug data, most recent available): Energy +36.3% ▶ Tech +29.3% ▶ Industrials +19.7% ▶ S&P 500 +13.8%
+- Sector signals NOW: XLP strong_uptrend (RSI 64.1); XLI downtrend (RSI 35.0); XLB strong_uptrend but near 52-week low (17% range); XLE strong_uptrend (RSI 69.5)
+- Key earnings this week: KO Oct 27 BMO, XOM Oct 30 (5:30am CT) — both within 5-trading-day pre-earnings window
+
+### Current Position Review
+- **No open positions.** All-cash $91,807.80.
+- NVDA (last held 83 shares @ $225.86 avg, opened Aug 17): trailing stop likely triggered Sep–Oct 2026; account gap in TRADE-LOG for Sep 3–Oct 25. Current NVDA price $211.02 (Oct 23 close) — below MA50 $222.50, above MA200 $203.66.
+
+### Signal Cards — Candidates
+
+**KO (Coca-Cola) — WATCH post-earnings**
+- trend=strong_uptrend | RSI 59.7 (bullish_momentum) | 52w range 90.5% (near 1-year high) | ATR $1.55 (1.67%)
+- Next earnings: **Oct 27, 2026 TOMORROW BMO** — ⚠️ within 5 trading days (options forbidden; stock entry the day before earnings is poor risk management)
+- Volume: 1.24× avg — above-normal; prior session 1,298,315
+- Decision: NO trade today. Watch post-earnings: if beats EPS est. $0.87–0.88 and holds $92+, potential entry target $93–94, stop $83–85 (10% trail), target $107–110 (+15%). R:R ~2:1. Source: [Coca-Cola IR](https://www.coca-colacompany.com/media-center/the-coca-cola-company-announces-timing-of-third-quarter-2026-earnings-release)
+
+**XOM (ExxonMobil) — AVOID**
+- trend=strong_uptrend | RSI 76.3 (overbought) | 52w range 99.3% (at 52-week high) | ATR $3.79 (2.07%)
+- Next earnings: **Oct 30, 2026 (Friday, 5:30am CT)** — ⚠️ this Friday; overbought at highs
+- Decision: NO trade. RSI 76 + 99% of 52w range = poor R:R. Earnings in 4 days. Source: [ExxonMobil IR](https://investor.exxonmobil.com/company-information/press-releases/detail/1212/exxonmobil-to-release-third-quarter-2026-financial-results)
+
+**CVX (Chevron) — AVOID**
+- trend=strong_uptrend | RSI 77.0 (overbought) | 52w range 99.4% (at 52-week high) | ATR $4.62 (1.98%)
+- Next earnings: ~Oct 29–31 est (not confirmed; follows XOM schedule)
+- Decision: Same as XOM — overbought + earnings risk
+
+**NVDA (Nvidia) — WATCH post-FOMC**
+- trend=pullback_in_uptrend | RSI 38.1 (neutral) | 52w range 59.1% (mid range) | ATR $6.03 (2.86%)
+- MA50 $222.50 | MA200 $203.66 | Last price $211.02 (Oct 23) — below MA50
+- Next earnings: ~late Nov 2026 (Q3 FY27) — no earnings risk
+- Decision: NOT YET. Below MA50 = trend gate fails for a new entry. Watch for recovery above $222 after FOMC clarity. If holds $203 (200-day MA) through FOMC + GDP, re-evaluate for market-open Nov 3.
+
+**XLI (Industrials) — AVOID**
+- trend=downtrend (below both MAs $172.23 / $173.16) | RSI 35.0 | Fails sector momentum gate
+
+### Risk Factors
+1. FOMC Wed Oct 28 — Fed rate decision; hawkish surprise spikes VIX + pressures rate-sensitive names
+2. Q3 GDP + PCE Thu Oct 29 — growth + inflation combo; ±2% SPY move possible
+3. XOM Q3 earnings Fri Oct 30 — energy sector bellwether; could reset YTD narrative
+4. KO Q3 earnings tomorrow — if miss, XLP staples sector could sell off
+5. VIX unknown: if > 25, no new options; if > 30, no new positions at all — check live at market open
+6. SPY pullback_in_uptrend (RSI 42, below MA50 $767.80) — broad market caution
+
+### Decision
+**HOLD — no new trades this week (pre-FOMC/GDP).**
+- KO is the best technical setup (XLP strong_uptrend, RSI 59.7, near 52-week high) but reports tomorrow → wait for post-earnings reaction Oct 27.
+- Energy names overbought (RSI 76–77) at 52-week highs with earnings this week → pass.
+- NVDA below MA50 → gate fails; watch for recovery post-FOMC.
+- Patience > activity: do not enter positions before a double-macro event (FOMC + GDP/PCE same week).
+- Re-evaluate Friday Oct 31 with fresh signals once earnings and FOMC dust settles.
