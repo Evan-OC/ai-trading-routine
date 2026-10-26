@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Oct 26 — EOD Snapshot (Day ~120, Monday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~120 (Mon Oct 26, Week ~22). All-cash, no positions. Day P&L: $0.00 (flat; 100% cash). Phase P&L since launch (May 7): −$8,192 (−8.19%) vs SPY +4.61% (SPY: $731.53 on May 7 → $765.23 today); behind by 12.80 pts. SPY today +0.71% (prior close $759.83 → $765.23); we were flat — lagged by 0.71 pts. No trades today; no trades this week yet. NVDA trailing stop (GTC $207.42 from Sep 2 snapshot, HWM $230.47) presumably triggered sometime between Sep 3 and Oct 23 — Alpaca confirms account fully cash at $91,807.80 with zero open positions or orders as of Oct 23 close. EOD snapshots for Sep 3–Oct 25 not committed due to missing session runs.
