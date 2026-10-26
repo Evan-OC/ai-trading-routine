@@ -990,3 +990,92 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-26 — Pre-market Research (Day ~116, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (all cash)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: NVDA position (83 shares @ $225.86, entered Aug 17) was stopped out between Sep 2 and Oct 23 sessions. Trailing stop was at $207.42 (HWM $230.47) as of Sep 2. Estimated exit ~$207–210, contributing to current equity of $91,807.80.
+
+### Market Context
+- WTI crude: ~$101.00/bbl (−2.0% today); Brent: ~$108–110/bbl. Iran war premium spiking oil — WTI rose +4% Friday on reports of potential US strikes on Iran; pulling back today as Trump ruled out immediate strikes, per FXStreet Oct 26. Sources: [FXStreet](https://www.fxstreet.com/news/wti-drops-to-near-10100-as-trump-rules-out-immediate-iranian-strikes-202610260102), [TradingKey](https://www.tradingkey.com/analysis/commodities/oil/262238566-trump-iran-oil-drops-wti-2-percent-brent-below-110-tradingkey)
+- S&P 500: Opened +0.33%; Dow +0.47%; Nasdaq +0.24%. Futures were +0.3% pre-market. Driven by Anthropic IPO enthusiasm and positioning ahead of mega-cap tech earnings. Sources: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-26-2026), [CNBC](https://www.cnbc.com/2026/10/25/stock-market-today-live-updates.html)
+- VIX: ~19.45 (Oct 23 close), estimated ~19.11 intraday today (below 25 threshold — all strategy rules active, no restrictions). Source: Yahoo Finance / Investing.com
+- This week's major catalysts:
+  - **Tuesday Oct 27:** FOMC meeting begins
+  - **Wednesday Oct 28:** FOMC rate decision 2pm ET (80% hold, ~20% 25bps cut); GOOGL + MSFT Q3 earnings after close
+  - **Thursday Oct 29:** AMZN + AAPL Q3 earnings after close
+  - **Friday Oct 30:** XOM Q3 earnings before open
+- Premarket movers: RRC +10–12% (EQT acquisition); XP −47.7% (Brazil financial sector sell-off); Surgery Partners +20% (take-private deal). Source: [Benzinga](https://benzinga.com/trading-ideas/movers/26/10/62582848/why-surgery-partners-shares-are-trading-higher-by-over-20-here-are-20-stocks-moving-premarket)
+- Economic calendar: FOMC meeting day 1 (no release today); GDP (advance Q3) likely this week; Consumer Confidence possible
+
+### Sector Signals (live data, 2026-10-26 open)
+| Sector | ETF | Price | Trend | RSI | 52w% | Decision |
+|--------|-----|-------|-------|-----|------|----------|
+| Energy | XLE | $68.95 | strong_uptrend | 66.9 | 51.8% | Watch — XOM earnings Fri within 5d window |
+| Healthcare | XLV | $180.26 | strong_uptrend | 65.5 | 95.1% | Watch — near 52w high, no named catalyst |
+| Consumer Staples | XLP | $88.25 | strong_uptrend | 63.9 | 87.4% | Watch — near 52w high, no named catalyst |
+| Technology | XLK | n/a | n/a | n/a | n/a | Avoid — GOOGL/MSFT/AMZN earnings Wed-Thu |
+| Industrials | XLI | $165.78 | **downtrend** | 39.7 | 45.4% | ❌ Gate fails — skip sector |
+| S&P 500 | SPY | $763.28 | pullback_in_uptrend | 45.4 | 88.0% | Neutral — below 50d MA $767.54 |
+
+### Trade Ideas Evaluated
+
+**1. XOM (Exxon Mobil) — Energy / SKIP**
+- Price: $181.80 | Trend: strong_uptrend | RSI: 72.0 (overbought) | 52w range: 97.3% (near HIGH)
+- Stop invalidation: $181.80 × 0.90 = $163.62 | Target: 52w high $183.70 (already near it) — R:R fails 2:1
+- CRITICAL: Q3 2026 earnings **Friday Oct 30** = 4 trading days = within 5-day pre-earnings window
+- Oil fell -2% today (Iran strikes ruled out by Trump) → energy headwind today
+- Gate status: trend ✅ | sector ✅ | catalyst (oil/Iran) ✅ | RSI overbought ⚠️ | R:R < 2:1 ❌ | earnings window ❌ (options blocked; stock entry inadvisable this close)
+- **SKIP — R:R fails + within pre-earnings window**
+- Earnings: Friday Oct 30, 2026 (ExxonMobil investor calendar confirmed). Source: [ExxonMobil IR](https://investor.exxonmobil.com/news-events/ir-calendar/detail/20261030-3q-2026-earnings-call)
+
+**2. ETN (Eaton Corp) — Industrials / SKIP**
+- Price: $368.42 | Trend: **weakening** (below MA50 $414.77 AND MA200 $395.81) | RSI: 32.3
+- Gate status: trend ❌ — immediate disqualification
+- **SKIP — weakening trend fails uptrend gate**
+- (Note: We previously held ETN in July; it has broken down significantly from our ~$418 entry area)
+- Earnings: Est. late Oct / early Nov 2026 (unverified today — research before any future entry)
+
+**3. XLV individual names (Healthcare) — WATCH, not actionable today**
+- XLV ETF: strong_uptrend, RSI 65.5, near 52w high (95.1%)
+- No specific named catalyst identified for individual healthcare names
+- Gate status: sector trend ✅ | named catalyst ❌ (required for confidence gate)
+- **WATCH — revisit with specific catalyst (earnings beat, FDA approval, etc.)**
+
+**4. XLP individual names (Consumer Staples) — WATCH, not actionable today**
+- XLP ETF: strong_uptrend, RSI 63.9, near 52w high (87.4%)
+- No specific named catalyst for individual names
+- Gate status: sector trend ✅ | named catalyst ❌
+- **WATCH — defensive rotation bid, revisit after FOMC**
+
+### Risk Factors
+1. **FOMC Wednesday**: Rate decision 2pm ET. Even a "hold" can move markets on language/dot plot. 80% probability hold, 20% cut. Markets rallying into it — downside risk on hawkish hold.
+2. **Mega-cap tech earnings (Wed-Thu)**: GOOGL, MSFT, AMZN, AAPL all reporting mid-week. Consensus: Azure growth 44-45%, AWS beat expected. Beat = tech sector surge; miss = broad selloff.
+3. **XOM earnings Friday**: Within 5-day window for energy. All energy names face event risk this week.
+4. **Oil pullback today (-2%)**: WTI from ~$103 to ~$101 on Iran-strike headlines reversing. Reduces energy tailwind.
+5. **SPY in pullback_in_uptrend**: Below 50d MA ($767.54), RSI 45.4 — not a strong uptrend backdrop. Market needs FOMC/earnings confirmation to resume trend.
+6. **Account drawdown**: -8.19% from $100k start. Strategy says at -10% halt new entries for review. We're at -8.19% — not there yet, but limited margin for further losses. Heightens selectivity requirement.
+
+### Next Earnings (from research today)
+- XOM: October 30, 2026 ✅ confirmed
+- GOOGL: October 28, 2026
+- MSFT: October 28, 2026
+- AMZN: October 29, 2026
+- AAPL: October 29, 2026 (unconfirmed — single calendar source)
+- ETN: Not confirmed — est. late Oct / early Nov 2026
+
+### Decision
+**HOLD — No new positions today.**
+- VIX ~19.45: all rules active; no VIX override.
+- No setup clears the full confidence gate: overbought XOM (RSI 72) + earnings Fri; weakening XLI; no named catalyst for XLV/XLP names.
+- FOMC (Wed) + mega-cap tech earnings (Wed–Thu) + XOM earnings (Fri) create multi-day event risk — entering positions now means riding into all three blind.
+- Account at -8.19% drawdown: selectivity is paramount; no forced trades.
+- Plan: Reassess Thursday afternoon after FOMC + GOOGL/MSFT earnings clarity. Sector rotation post-earnings may create fresh clean entries in leading sectors.
+- **Patience > activity.**
