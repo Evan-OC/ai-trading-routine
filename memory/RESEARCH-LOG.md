@@ -990,3 +990,86 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-27 — Pre-Market Research (Day 122, Tuesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20 (4× margin; cash BP $91,807.80)
+- Open positions: 0 — fully in cash
+- Open orders: 0
+- Daytrade count: 0
+- Since-launch P&L: −$8,192.20 (−8.19%)
+- **Note:** NVDA trailing stop triggered between Sep 2 and Oct 26 (stop ~$207.42 → actual fill ~$204/share inferred from account reconciliation; 83 shares @ avg $225.86 entry → realized loss ~−$1,793). Position closed prior to this session; exact date not logged in prior sessions.
+
+### Market Context
+- **Oil:** WTI ~$96–97, Brent ~$103–104 (elevated; geopolitical supply tensions from Middle East; sources semi-current). Sources: [oilpriceapi.com](https://www.oilpriceapi.com/oil-prices-today)
+- **S&P 500:** SPY closed $765.225 yesterday (+0.71% vs Oct 23 close of $759.83). Trend: pullback_in_uptrend (below MA50 $767.57, above MA200 $727.36). Oct 22 saw ~1% overnight drop on AI spending concerns (Meta earnings + SK Hynix −6%, Tokyo Electron −6%). Futures cautious/risk-off heading into FOMC. Sources: [Tapeboard Oct 21](https://tapeboard.com/blog/market-pulse-2026-10-21)
+- **VIX:** Est. ~15–17 (mid-July read was 16.0; elevated slightly in October on tech selloff; no confirmed Oct 27 print). Strategy rules: all active (no restriction below 25).
+- **Key events TODAY:** FOMC meeting STARTS today (Oct 27–28); rate decision TOMORROW Oct 28 at 2:00 PM ET — dominant binary event of the week. Source: [FedRateCalc](https://fedratecalc.com/us-economic-calendar/october-2026/)
+- **Earnings before open TODAY:** Coca-Cola (KO) — Q3 2026, consensus EPS $0.88 / revenue $12,901M (vs $12,410M Q3 2025). Investor call 8:30 AM ET. Source: [Coca-Cola IR](https://investors.coca-colacompany.com/news-events/press-releases/detail/1173/the-coca-cola-company-announces-timing-of-third-quarter-2026-earnings-release)
+- **Upcoming data:** GDP Q3 2026 advance estimate Thu Oct 29 at 8:30 AM ET (Q2 was +2.2% ann.). PCE also expected this week.
+- **Sector momentum YTD 2026:** Energy +37–40% (leading) | Tech +27–30% (recent Oct pullback) | S&P 500 +12.6–13.8% | Health Care +10% | Comm Svcs +4% | Real Estate −18%. Source: [FT Portfolios Oct 6](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap), [Tapeboard Oct 2](https://tapeboard.com/blog/market-pulse-2026-10-02)
+
+### Current Position Review
+No open positions. All cash since NVDA trailing stop triggered.
+
+### Ticker Signals
+
+**NVDA (Nvidia) — WATCH, no entry today**
+- Price: $216.01 | MA50: $222.32 | MA200: $203.82 | Trend: pullback_in_uptrend
+- RSI 44.1 (neutral) | ATR $6.08 (2.81%) | 52w range 65.4% (mid range)
+- Volume: prior session 3.25M vs 30d avg 2.92M → 1.11× (above-normal)
+- October news: down ~7% from ~$228 (Oct 13) to ~$212–216 on Meta Q3 earnings AI capex concerns (sector fear, not NVDA-specific). AI infrastructure thesis long-term intact. Sources: [HeyGoTrade Oct 20](https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-october-20-2026/), [HeyGoTrade Oct 23](https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-october-23-2026/)
+- Next earnings: ~Nov 18, 2026 (inferred Q3 FY27; not confirmed by Nvidia IR yet). Source: [WallStreetHorizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar)
+- Gate check: trend ✅ (pullback_in_uptrend, above MA200) | catalyst ✅ (Blackwell ramp) | sector ✅ (Tech +27% YTD) | R:R at $216 ❌ (stop at $194 gives target $238+ OK; stop at $204 = only 1.1:1 to 52w high $243; needs entry at $205-210 for clean 2:1)
+- **Watch for:** entry near MA200 ~$205–210 for R:R 2:1 to $240–243 target. Not chasing at $216 ahead of FOMC.
+
+**ETN (Eaton Corporation) — DO NOT ENTER**
+- Price: $371.73 | MA50: $414.84 | MA200: $395.82 | Trend: weakening (below both MAs)
+- RSI 34.2 (neutral, oversold approach) | 52w range 36.0%
+- Our Jul 6 entry $417.77, stop $378.22 was breached. Position closed via trailing stop.
+- Q3 2026 earnings: Nov 3, 2026. Source: [Ad-hoc News](https://www.ad-hoc-news.de/boerse/news/corporate-news/eaton-stock-rbc-raises-target-to-usd-526-00/70375407)
+- **Do not re-enter:** trend = weakening, below both MAs. Failed trade. Sector gate fails.
+
+**XOM / CVX (Energy) — OVERBOUGHT, DO NOT CHASE**
+- XOM: strong_uptrend, RSI 77.6 (overbought), 99.9% of 52w range — at all-time high
+- CVX: strong_uptrend, RSI 74.1 (overbought), 97.7% of 52w range
+- Sector XLE: RSI 70.5 (overbought). Will watch for post-FOMC pullback.
+
+**PG (Procter & Gamble) — WATCH, no entry today**
+- Price: $159.93 | MA50: $148.68 | MA200: $148.60 | Trend: strong_uptrend
+- RSI 61.3 (bullish_momentum) | ATR $3.10 (1.94%) | 52w range 75.4% (near 1-year high)
+- Q1 FY27 reported Oct 22: EPS $2.00 beat, organic sales +4%, guidance maintained. Source: [P&G IR](https://s204.q4cdn.com/332108499/files/content_files/FY2627-Q1-JAS-Press-Release-Final.pdf)
+- Next earnings: ~Jan 2027 (Q2 FY27)
+- Gate check: trend ✅ | sector ✅ (XLP strong_uptrend) | catalyst ✅ (defensive rotation) | R:R ❌ (52w high $167.22 caps upside; at $160 with 10% stop, reward to 52w high is only 4.5% vs risk 10% = 0.45:1 R:R — fails gate badly)
+- **Watch for:** pullback to $145–150 where R:R improves, or 52w high breakout on volume.
+
+**KO (Coca-Cola) — Reports today, elevated volume — monitor only**
+- Price: $92.71 | Trend: strong_uptrend | RSI 59.7 | volume 1.58× yesterday
+- Earnings today before open: consensus $0.88 EPS. If strong beat → potential XLP sector lift → PG, XLP names could rally.
+- 90.5% of 52w range → near highs, not a fresh entry.
+
+**SPY signals (for context):**
+- Trend: pullback_in_uptrend | RSI 47.2 (neutral) | ATR $7.24 (0.95%) | 52w range 89.3%
+
+### Trade Ideas
+1. **NVDA — WATCH** for entry near MA200 ($205–210). Not today.
+2. **PG / XLP — WATCH** for pullback. Not today.
+3. **Energy (XOM/CVX) — WATCH** for post-FOMC pullback. Not today.
+
+### Risk Factors
+1. FOMC rate decision tomorrow Oct 28 — dominant binary event; hawkish surprise could spike VIX and sink equities broadly.
+2. AI capex concerns persist: Meta earnings raised doubts about near-term AI spend growth → headwind for NVDA, hyperscaler capex names.
+3. Energy sector overbought (XOM RSI 77.6, CVX RSI 74.1) — chasing near 52w highs is poor R:R.
+4. GDP advance estimate Thursday Oct 29 — another macro binary event.
+5. ETN weakening (below both MAs) — sector rotation out of infrastructure/AI plays underway.
+
+### Decision
+**HOLD** — no new positions today.
+- All energy overbought; no entry with good R:R.
+- NVDA needs $205–210 entry, currently $216.
+- PG 52w high caps R:R — gate fails at current price.
+- FOMC rate decision tomorrow: patience > activity around binary macro events.
+- VIX est. ~15–16: rules all active; but discipline says wait.
