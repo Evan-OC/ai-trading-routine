@@ -166,3 +166,37 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Sep 14 — Trade Exit: NVDA trailing stop (Day ~89, Monday)
+**Sold NVDA** | 83 shares | Exit: $209.48 avg | Realized P&L: −$1,360 (−7.25%)
+**Stop triggered:** HWM $230.47, trail 10% → stop $207.42; filled $209.48 (slightly above stop, no gap).
+**Entry:** $225.86 (Aug 17 buy) | Cost: $18,746 | Proceeds: $17,386
+**Thesis broken:** NVDA declined from HWM $230.47 through trailing stop level; no specific new catalyst — broad semiconductor pullback.
+
+---
+
+### Sep 18 — Trade Entry: NVDA re-buy (Day ~91, Thursday)
+**Bought NVDA** | 84 shares | Entry: $219.65 | Cost: $18,452 (20.1% of ~$92k equity)
+**Stop:** 10% trailing GTC placed same session; HWM $219.65, initial stop $197.69
+**Thesis:** Blackwell GPU ramp intact; Q3 FY27 earnings ~late Nov; re-entered on technical reset.
+
+---
+
+### Oct 15 — Trade Exit: NVDA trailing stop (Day ~113, Thursday)
+**Sold NVDA** | 84 shares | Exit: $214.49 avg (34 sh @ $214.89, 50 sh @ $214.22) | Realized P&L: −$433 (−2.35%)
+**Stop triggered:** HWM $243.34, trail 10% → stop $219.006; filled $214.49 avg (gap-down through stop, −2.1% slippage).
+**Entry:** $219.65 (Sep 18 buy) | NVDA had rallied +10.8% to HWM $243.34 before reversing.
+**Thesis:** Trailing stop auto-exit. Account all-cash after fill.
+
+---
+
+### Oct 28 — EOD Snapshot (Day 121, Wednesday)
+**Portfolio:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192.20 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day 121 (Wed Oct 28, Week 25). No trades today; account fully in cash. Gap since last committed EOD (Sep 2, Day 81): two additional NVDA cycles — (1) existing 83-share position (entry $225.86) trailing stop triggered Sep 14 at $209.48 avg (−$1,360 realized, −7.25%); (2) new 84-share position opened Sep 18 at $219.65, rallied to HWM $243.34 (+10.8%), trailing stop triggered Oct 15 at $214.49 avg (−$433 realized, −2.35%; gapped through stop of $219.006). Account all-cash since Oct 15 at $91,807.80. Day P&L $0 (no positions, no overnight exposure). SPY today +0.34% (close $772.28 vs prior $769.70); Us 0.00% — lagged 0.34 pts (cash drag). Phase P&L since launch (May 7): −$8,192.20 (−8.19%) vs SPY +5.57% ($731.53→$772.28) — behind by 13.76 pts. FOMC rate decision announced today (Oct 28). Tomorrow: Q3 GDP first estimate, PCE/Personal Income, initial jobless claims. Trades today: 0. Trades this week (Mon Oct 26–Wed Oct 28): 0. No positions to manage; watching for next high-conviction entry in leading sectors.
