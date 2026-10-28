@@ -925,6 +925,64 @@ We trail SPY by 7.49 points since launch.
 
 ---
 
+## 2026-10-28 — Pre-market Research (Day ~118, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× paper margin) |
+| Daytrade Count | 0 |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: $0.00 (0.00%) — 100% cash, no positions.
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%).
+SPY today (intraday): $770.66 (+0.12% vs yesterday close $769.70).
+SPY since launch (May 7 ≈ $731.53): +5.35%.
+We trail SPY by ~13.54 points since launch.
+
+### Market Context
+- **WTI / Brent:** Not pulled live; energy thesis not active.
+- **S&P 500:** +0.3% intraday (~7,745); Nasdaq +0.4% — constructive but muted ahead of Fed.
+- **VIX:** Not available via Alpaca paper (404). Market tone calm — estimated 15–19 based on price action.
+- **Today's catalysts:**
+  1. **Federal Reserve decision (2 PM ET)** — expected hold; Warsh press conference is the real event; rate-hike probability rising due to persistent inflation; binary risk for all equities
+  2. **MSFT + GOOGL earnings after close** — both reporting AC today; major AI spending read-across; tech sector movement uncertain until tonight
+  3. Market in "wait and see" mode; low early volume (SPY volume_ratio 0.05×)
+- **Sector momentum (current):** Leading — XLE (Energy) +~39% YTD, XLK (Technology) +~32% YTD, XLI (Industrials) +~21% YTD; XLK now firmly in leading tier since July 2026.
+- **NVDA signals:** price $218.98, MA50 $222.16, MA200 $204.15, trend=pullback_in_uptrend, RSI 47.4 (neutral), 52w range 69.2%, ATR $5.63 (2.57%), prior session volume 2.38M vs 30d avg 2.94M (0.81×).
+- **NVDA next earnings:** Q3 FY27 — estimated ~late Nov 2026 (outside 5-day pre-earnings window today).
+
+### Trade Ideas
+
+1. **NVDA — XLK Technology / Pullback entry [WATCH, R:R FAILS]**
+   - Trend: pullback_in_uptrend (below MA50 $222.16, above MA200 $204.15)
+   - Entry: ~$218.98 current
+   - Stop: 10% trailing (~$197)
+   - Target: 52-week high $243.34
+   - R:R: ($243.34 − $218.98) / ($218.98 × 0.10) = $24.36 / $21.90 = 1.1:1 — **FAILS 2:1 gate**
+   - Sector gate: XLK ✅ (leading) | R:R ❌ | Catalyst: none specific today
+   - Action: **WATCH** — need pullback toward $200–205 (200-day MA) to achieve 2:1 R:R vs $243 target
+
+### Risk Factors
+- **Fed decision (2 PM ET):** Warsh hawkish press conference could reprice rate expectations; equities risk-off if hike signaled; major binary event
+- **MSFT + GOOGL AC earnings:** Both reporting tonight; tech sector sentiment and AI capex narrative will shift materially; NVDA directly affected by read-across
+- **No confirmed catalyst for any watchlist name:** Confidence gate requires specific named catalyst; entering ahead of binary Fed + earnings events is not conviction-driven
+- **NVDA R:R fails:** At current $218.98 with 10% stop and $243.34 target, R:R is only 1.1:1 — must wait for deeper pullback
+
+### Decision
+**HOLD** — No new positions today.
+- Fed decision at 2 PM = undefined binary; no new positions ahead of it per conviction gate
+- MSFT/GOOGL tonight = tech sector (primary watchlist) direction unknown; entering NVDA pre-results is speculative, not high-conviction
+- NVDA R:R fails at current price (1.1:1 vs 2:1 required)
+- 100% cash is correct positioning ahead of two simultaneous binary events today
+- **Priority for tomorrow (Oct 29):** Assess NVDA after Fed tone + MSFT/GOOGL results confirmed; if Fed holds/dovish + MSFT/GOOGL beat AI spend → NVDA could re-establish toward MA50 $222; check R:R with updated target; XLK sector gate remains clear
+
+---
+
 ## 2026-08-18 — Pre-Market Research (Day 70, Tuesday)
 
 ### Account
