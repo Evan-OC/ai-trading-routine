@@ -990,3 +990,76 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-28 — Pre-Market Research (Day ~120, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: None | Open orders: None
+- Daytrade count: 0
+- API status: LIVE ✅
+- Balance as-of: 2026-10-27 (yesterday close)
+- Note: Previous positions (ETN, NVDA×2) all stopped out between Sep 2 and today via trailing stops; account fully in cash since late Oct
+
+### Market Context
+- WTI crude: ~$81/bbl | Brent: ~$86/bbl (estimates; geopolitical bid has softened from spring highs). Source: [OilPriceAPI](https://www.oilpriceapi.com/oil-prices-today)
+- S&P 500 futures: No confirmed live data; market expected to be in wait-and-see mode pre-FOMC
+- VIX: ~18-19 (estimated from recent trend) — normal range; no strategy overrides triggered. Source: [Plus500](https://www.plus500.net/en/instruments/vix)
+- **BIG EVENT TODAY: FOMC rate decision at 2:00 PM ET** — Fed meeting (Oct 27-28) concludes today. This is the dominant session catalyst; expect elevated volatility post-2pm. Source: [FedRateCalc Oct 2026](https://fedratecalc.com/us-economic-calendar/october-2026/)
+- Tomorrow Oct 29: GDP Q3 advance estimate + September PCE inflation (8:30 AM ET) — positioning risk begins today
+- Earnings season: Q3 earnings season ongoing; heavy week. XOM + CVX report Friday Oct 30 pre-market (confirmed). Source: [ExxonMobil IR](https://investor.exxonmobil.com/news-events/ir-calendar/detail/20261030-3q-2026-earnings-call), [Money365](https://www.money365.market/news/latest/chevron-schedules-q3-earnings-call-for-october-30-34c9bacf)
+- Sector YTD 2026: Energy (XLE) +37-39% 🏆 | Tech (XLK) +32-37% | S&P 500 +13-14% | Health Care +7% | Comm Services weak (~-4%). Source: [FT Portfolios Oct 2026](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap), [ChartRow](https://chartrow.com/sp500/sector-performance)
+
+### Candidate Signals
+
+**XOM (Exxon Mobil) — POST-EARNINGS WATCH**
+- trend=strong_uptrend | RSI 64.6 (bullish_momentum) | Price $179.88 | MA50 $166.64 | MA200 $153.74
+- 52w range 93.1% (near 1-year high $184.84) | ATR $3.81 (2.12%) | Volume 1.61× normal (elevated)
+- Entry scenario: ~$180 | Stop 10% trail: ~$162 (risk ~$18) | Target 2:1 R:R: ~$216 (+20%)
+- **Next earnings: Oct 30, 2026 (2 days) — NO options permitted; stock entry carries event risk**
+- Action: WATCH. Re-evaluate after Q3 report Friday. If beat, entry on Monday.
+
+**CVX (Chevron) — POST-EARNINGS WATCH**
+- trend=strong_uptrend | RSI 66.1 (bullish_momentum) | Price $228.27 | MA50 $211.58 | MA200 $192.32
+- 52w range 93.5% (near 1-year high $233.99) | ATR $4.49 (1.97%) | Volume 0.88× normal
+- Entry scenario: ~$228 | Stop 10% trail: ~$205 (risk ~$23) | Target 2:1 R:R: ~$274 (+20%)
+- **Next earnings: Oct 30, 2026 (2 days) — NO options permitted; stock entry carries event risk**
+- Action: WATCH. Same as XOM — re-evaluate after Q3 report.
+
+**NVDA (Nvidia) — WATCH, not ready**
+- trend=pullback_in_uptrend (below MA50 $222.18, above MA200 $203.98) | RSI 46.2 (neutral)
+- Price $217.87 | 52w range 67.8% (mid range) | ATR $5.90 (2.71%) | Volume 0.81× normal
+- Recent news: Jensen Huang outlined modular AI factory reference design Oct 21; NVDA fell ~4.4% Oct 23 in broad chip sell-off tied to Meta AI spending concerns. Source: [HeyGoTrade Oct 23](https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-october-23-2026/)
+- **Next earnings: ~Nov 18, 2026 (estimated, ~21 days)** — approaching 5-day options blackout (~Nov 11); stock hold fine. Source: [Wall Street Horizon](https://www.wallstreethorizon.com/nvidia-earnings-calendar)
+- Fails trend gate for new entry: needs to reclaim MA50 ($222.18) for confirmed uptrend
+- Action: WATCH. Entry only after reclaiming MA50 with volume confirmation.
+
+**ETN (Eaton Corporation) — SKIP**
+- trend=weakening (price $384.25 below MA50 $413.41 AND MA200 $396.12) | RSI 41.0 (neutral)
+- **Next earnings: ~Nov 3, 2026 (6 days)** — within no-options window; earnings event risk imminent
+- Down ~17% from recent highs; elevated valuation concerns (P/E 41.6×). Source: [Trefis ETN](https://www.trefis.com/data/companies/ETN)
+- Action: SKIP. Fails trend gate + near earnings.
+
+### Trade Ideas
+1. **XOM — WATCH, no entry today** (Q3 earnings Oct 30 — 2 days out; see above)
+2. **CVX — WATCH, no entry today** (Q3 earnings Oct 30 — 2 days out; see above)
+3. **NVDA — WATCH, no entry today** (below MA50; needs trend gate re-qualification)
+
+### Risk Factors
+1. **FOMC today at 2pm** — Fed rate decision creates session-wide volatility risk; entering any position pre-decision is low-conviction
+2. **XOM/CVX earnings Oct 30** — energy names are the best setup but carry event risk this week; no options (within 5 trading days)
+3. **GDP + PCE tomorrow Oct 29** — if PCE inflation sticky, rates stay higher longer; if GDP misses, oil demand outlook weakens → energy headwind
+4. **No positions = no compounding** — every day fully in cash we cannot gain on the S&P; need a clean entry soon
+5. **NVDA below MA50** — tech sector noisy after Meta AI spending concerns; no clean setup until trend gate re-qualifies
+6. **Energy analyst consensus** — XLE consensus target only ~1.1% above current price; oil glut concerns could cap upside. Source: [WalnutInvest XLE](https://walnutinvest.com/etf/xle/forecast)
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~18-19: all rules fully active. No strategy-level overrides.
+- FOMC at 2pm is the session-defining event — patience outweighs activity.
+- XOM and CVX are the strongest technical setups (strong_uptrend, bullish RSI, elevated volume) but report Q3 earnings Oct 30. No options within 5 trading days. Stock entry today would carry earnings event risk — not warranted given FOMC uncertainty on the same day.
+- Post-FOMC + post-earnings re-evaluation: if XOM/CVX beat Q3 on Friday and market reacts positively, enter 1-2 energy positions on Monday with 10% trailing stops.
+- NVDA needs MA50 ($222.18) reclaim before re-entry. Next earnings ~Nov 18.
+- Patience beats activity. Most compelling idea this week is to wait for clear air post-earnings.
