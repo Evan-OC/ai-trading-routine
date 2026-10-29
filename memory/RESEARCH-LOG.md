@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-29 — Market-Open Research (Day ~119, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position (83 shares, held from Sep 2) fully liquidated at some point after Sep 2 EOD; no session commits between Sep 2 and today.
+
+### Portfolio Scoreboard
+- Day P&L: $0.00 (0.0%) — all cash, no positions
+- Phase P&L since launch (May 7, 2026): −$8,192 (−8.19%)
+- SPY intraday: −0.46% (SPY $768.72 vs yesterday close $772.28)
+- SPY since launch: +5.08% (SPY launch $731.53 → $768.72 today)
+- **vs SPY today:** Us 0.0% vs SPY −0.46% — we beat by 0.46 pts ✅ (cash is flat)
+- **vs SPY since launch:** Us −8.19% vs SPY +5.08% — behind by 13.27 pts ⚠️
+
+### Market Context
+- WTI / Brent: Not confirmed — XOM $182.65 near 52-week high suggests oil still elevated
+- S&P 500: −0.56% intraday (~7,700); S&P closed at 7,743.98 yesterday (+0.28%, 3rd straight win)
+- Nasdaq: −1.79% intraday — Alphabet (GOOGL) Q3 2026 reported Oct 28 after close; results missed estimates, weighing on XLK names
+- VIX: ~16.98 (intraday) — well below 25 threshold; no VIX-triggered restrictions
+- Fed: Held rates steady 10-2 on Oct 27-28; hawkish tilt ("one more 25bp hike before year-end possible"); no rate cuts expected near-term
+- MSFT: Beat Q1 FY27 (EPS $4.89 vs $4.73 est); stock +3% on beat; strong_uptrend, RSI 59.3
+- Alphabet (GOOGL): Q3 miss → dragging Nasdaq −1.79%; XLK headwind today
+- Sector momentum (latest available, Aug 14, 2026): XLE +39.4% YTD, XLK +32.1% YTD, XLI +20.6% YTD; today XLK under pressure from GOOGL miss
+
+### Ticker Signals Pulled
+| Symbol | Price | Trend | RSI | 52w Range% | ATR% | Gate Status |
+|--------|-------|-------|-----|-----------|------|-------------|
+| XOM | $182.65 | strong_uptrend | 68.0 (bullish) | 97.0% (near high $184.84) | 2.02% | R:R fails — near 52w high |
+| MSFT | $536.01 | strong_uptrend | 59.3 (bullish) | 92.5% (near high $551.08) | 2.04% | No clear 2:1 target above 52w high |
+| ETN | $394.80 | weakening | 46.1 (neutral) | 50.0% | 3.67% | Fails uptrend gate |
+
+### Trade Ideas
+1. **XOM (Energy) — PASS**
+   - Catalyst: WTI elevated (inferred from price near 52w high); Energy sector leading YTD
+   - Entry: $182.65; Stop 10% trail = $164.39; Risk $18.26; Target for 2:1 = $219 (20%+ above, 18%+ above 52w high)
+   - R:R: FAILS — no resistance-based target above 52w high; RSI 68 running hot; volume 0.36× (light)
+   - Gate: Sector ✅ | Trend ✅ | RSI ⚠️ (approaching overbought) | R:R ❌
+
+2. **MSFT (Technology) — PASS today**
+   - Catalyst: Q1 FY27 beat (EPS $4.89 vs $4.73); Azure AI growth; XLK sector YTD leader
+   - Entry: $536; Stop 10% trail = $482; Risk $54; Target for 2:1 = $644 (20%+ above, 17% above 52w high)
+   - R:R: Borderline — near-term upside unclear; no resistance-based target above 52w highs
+   - Headwind: Nasdaq broadly −1.79% today on GOOGL miss — not ideal entry day for XLK names
+   - Gate: Sector ✅ | Trend ✅ | Catalyst ✅ | R:R ❌ (no clear 2:1 target) | Market context ⚠️
+   - Next earnings: Next quarter ~Jan 2027; no near-term window risk
+   - Watchlist: revisit if GOOGL fallout stabilizes and MSFT consolidates near $530–535
+
+3. **ETN (Industrials) — PASS**
+   - Trend: weakening (below MA50 $412.05, barely above MA200 $396.75) → fails confirmed-uptrend gate
+
+### Risk Factors
+- Alphabet Q3 miss dragging Nasdaq −1.79% — XLK names broadly under pressure today
+- Fed hawkish tilt: one more hike possible; rates-higher-longer headwind for growth equities
+- XOM near 52-week highs with RSI 68 — no room for 2:1 R:R without speculative price extrapolation
+- Portfolio at −8.19% phase P&L vs SPY +5.08% — significant lag; urgency to find high-conviction entries but must not lower the conviction bar to trade
+- Big Tech earnings week: Apple and Meta likely still to report; market volatility elevated; not ideal for new entries until earnings dust settles
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 16.98: all rules normal, no restrictions.
+- Market is broadly risk-off (Nasdaq −1.79%) on Alphabet miss; buying into a broad selloff without a specific positive catalyst violates discipline.
+- XOM: R:R fails at 97th percentile of 52-week range; RSI approaching overbought.
+- MSFT: Beat catalyst is real but market headwind + no 2:1 target above 52w high = pass today; reassess if pulls back to $520–530 range.
+- ETN: Weakening trend, gate fails.
+- Patience > activity. Wait for earnings dust to settle (Apple/Meta likely this week) and look for post-earnings consolidation entry in XLK or Energy names.
+- Next priority watchlist: MSFT dip to $520–530 (if Nasdaq selloff deepens); XOM pull to $170–175 (restores 2:1 R:R); any XLI name in confirmed strong_uptrend with specific catalyst
