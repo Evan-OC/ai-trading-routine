@@ -990,3 +990,62 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+- Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-29 — Pre-Market Research (Day ~122, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- WTI: ~$100.80/bbl — Houthi missile struck Saudi Ras Tanura refinery overnight; supply-disruption spike. [FXStreet](https://fxstreet.com/news/wti-oil-eases-from-highs-on-iran-peace-hopes-but-remains-above-10000-202610290925)
+- Brent: ~$114.81/bbl. [OilPriceAPI](https://www.oilpriceapi.com/oil-prices-today)
+- S&P 500 futures: −0.3% | Nasdaq-100 futures: −1.1% — tech-led drag from Alphabet earnings miss. [Bloomberg](https://bloomberg.com/news/articles/2026-10-28/stock-market-today-dow-s-p-live-updates)
+- VIX: ~19 (estimated from recent data; nervous range)
+- FOMC: Held rates 3.75–4% on Oct 28 (yesterday) — no shock.
+- Today's key data: Q3 GDP Advance Estimate + Weekly Jobless Claims at 8:30 ET; PCE tomorrow Oct 30.
+- Earnings before open: Caterpillar (CAT), Eli Lilly (LLY), Merck (MRK). After close: Alphabet (GOOGL), Microsoft (MSFT), Meta (META). [Digrin calendar](https://www.digrin.com/stocks/earnings_calendar/2026-10-29)
+- Sector YTD (as of Oct 6): Energy (XLE) +37%, Tech (XLK) +37%, S&P 500 +13.8%, Healthcare +6.9%, CommServices +4.0%. [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap)
+
+### Signals Pulled Today
+**XOM:** last $182.08 | trend=strong_uptrend | MA50=$166.97 MA200=$154.03 | RSI 67.3 (bullish_momentum) | 52w range 96.2% (near 1yr high) | ATR $3.81 (2.09%) | prior vol 1.23× avg
+- Next earnings: ~late Oct/early Nov 2026 Q3 ExxonMobil — likely this week; event risk
+
+**NVDA:** last $215.34 | trend=pullback_in_uptrend | MA50=$222.09 MA200=$204.13 | RSI 43.8 (neutral) | 52w range 64.6% (mid range) | ATR $5.87 (2.73%) | prior vol 0.92× avg
+- Next earnings: ~late November 2026 Q3 FY27 (estimated)
+
+**CAT:** last $714.45 | trend=downtrend | MA50=$790.48 MA200=$809.95 | RSI 36.8 | 52w range 34.8% | reporting Q3 earnings today — no entry (downtrend + earnings)
+
+**SPY:** last $772.28 | trend=strong_uptrend | MA50=$767.61 MA200=$728.12 | RSI 53.3 (bullish_momentum) | 52w range 93.9% | since-launch (May 7 $731.53): +5.57%
+
+### Trade Ideas
+1. **XOM — WATCH, no entry at current price**
+   - Thesis: Oil $100+ (Houthi/Saudi refinery strike), energy #1 sector YTD, strong_uptrend, RSI 67.
+   - Gate check: Trend ✅ | Sector ✅ | Catalyst ✅ (geopolitical oil spike) | R:R ❌
+   - R:R math: Entry $182, stop 10% trail → $163.87 (risk $18.21). Target for 2:1 → $218.50 — exceeds 52w high ($184.84). Fails 2:1 gate hard.
+   - Action: Need pullback to ~$162-165 (near MA50 support) for 2:1 R:R to work.
+
+2. **NVDA — WATCH, no entry today**
+   - Thesis: AI infrastructure buildout intact, above 200-day ($204), prior position closed at cost.
+   - Gate check: Trend=pullback_in_uptrend (below MA50 $222) ❌ | MSFT/GOOGL/META earnings AH today create Nasdaq volatility
+   - Action: Wait for NVDA to reclaim MA50 ($222) on strong volume after tonight's tech earnings. If tech prints are strong and NVDA rebounds → potential re-entry.
+
+### Risk Factors
+1. Three mega-cap earnings AH (MSFT, GOOGL, META) — can swing Nasdaq ±2-3% tomorrow
+2. GDP advance estimate 8:30 ET — below +2.0% = risk-off open
+3. Oil at $100+ with no position in energy — missed upside vs SPY
+4. VIX ~19, approaching nervous territory; one bad print could push toward 25
+5. PCE tomorrow (Sept) — two-day macro uncertainty window
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~19: all rules active, no VIX overrides triggered.
+- XOM: compelling story, but R:R fails 2:1 at $182 — wait for pullback to $162-165.
+- NVDA: thesis intact, but below MA50 and facing Nasdaq pressure from tech earnings — wait for MA50 reclaim.
+- GDP + three mega-cap earnings today = too much uncertainty to commit capital.
+- Patience > activity: no setup clears the 2:1 bar. Cash is a position.
