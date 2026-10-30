@@ -990,3 +990,97 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-10-30 — Pre-Market Research (Day ~128, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — fully in cash
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- Since launch (May 7, $100,000): −$8,192.20 (−8.19%)
+
+### Market Context
+- S&P 500 futures: −1.0% to −1.1%; Nasdaq-100 futures: −2.4% — tech-led selloff on Amazon/Intel earnings disappointment. Sources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-10-29/stock-market-today-dow-s-p-live-updates), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-083236552.html)
+- WTI crude: ~$97/bbl; Brent: ~$104/bbl — Strait of Hormuz tensions, OPEC+ discipline keeping supply tight. Source: [Octagon AI](https://www.octagonai.co/markets/commodities/oil-gas/oil-price-wti-on-sep-2-2026.md), commodity price trackers
+- VIX: estimated ~20-22 (elevated, market sell-off — no confirmed quote; last known ~18-22 range in Oct)
+- FOMC (Oct 28): Fed held rates at 3.75%–4.00% in a 10-2 vote. Markets pricing December hike — hawkish hold. Source: [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates), [InvestingLive](https://investinglive.com/central-banks/fomc-decision-oct-28/)
+- Q3 GDP advance estimate (Oct 29, 8:30 AM ET): +3.6% annualized (consensus); Atlanta Fed GDPNow was tracking +4.03%. Strong economy but hot PCE. Source: [ThriveInMarkets](https://thriveinmarkets.com/calendar/2026-10-26/), [EdgeX](https://pro.edgex.exchange/en-US/news/article/atlanta-fed-gdpnow-q3-2026-gdp-estimate)
+- Core PCE (Oct 29): consensus ~3.1% YoY — above Fed 2% target, supports hawkish stance.
+- Major earnings (Oct 29 after close): Amazon — record Q3 operating income $28.1B (13.9% margin, Amazon's highest ever), BUT stock −7% premarket on heavy AI capex spending concerns. Source: [SEC EDGAR](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm), [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262260652-intel-amazon-stock-drop-memory-stocks-sandisk-gold-price-tradingkey)
+- Intel (INTC): Q3 results weak, Q4 guidance disappointing on PC demand slump — stock −25% premarket. Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-30-2026)
+- Energy positive: XOM and CVX both beat Q3 earnings and are UP premarket. Source: [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/262260652-intel-amazon-stock-drop-memory-stocks-sandisk-gold-price-tradingkey)
+- Sector YTD (thru early Oct): Energy +37.5% ▶ Tech +27.1% ▶ Staples ~+16% ▶ Industrials +11.9% ▶ S&P 500 +12.6%; Comm Services negative. Source: [FT Portfolios](https://www.ftportfolios.com/blogs/MarketBlog/2026/10/6/sector-performance-via-market-cap), [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Current Position Review
+No open positions. Fully in cash.
+
+NVDA trailing stop triggered between Sep 2 (EOD: $224.08, stop $207.42) and today. Account equity $91,807.80 confirms NVDA was stopped out. Last equity logged in Sep 2 snapshot was $93,461 (NVDA 83 sh + $74,855 cash); current all-cash $91,807.80 implies stop fill ~$207–210 range (83 × ~$207.40 + $74,855 ≈ $92,069).
+
+### Signal Cards
+
+**NVDA (Nvidia) — current price $213.70**
+- Trend: pullback_in_uptrend — below MA50 ($222.01), above MA200 ($204.27)
+- RSI: 42.2 — neutral, slight downward bias
+- 52w range: 62.5% — mid range ($164.28 to $243.34)
+- ATR: $5.68 (2.66% daily move typical)
+- Next earnings: Nov 17, 2026 (18 days) ⚠️ event risk — options gate closes ~Nov 10
+- Not holding (all cash)
+- Volume: 0.89× — about-normal (prior session Oct 29; today not open yet)
+
+**XOM (ExxonMobil) — current price $183.16**
+- Trend: strong_uptrend — above MA50 ($167.34) and MA200 ($154.31)
+- RSI: 68.6 — healthy upward momentum (50–70)
+- 52w range: 97.7% — near the 1-year high ($112.58 to $184.84)
+- ATR: $3.77 (2.06% daily move typical)
+- Next earnings: Just reported Q3 today. Next ~Feb 2027.
+- Not holding
+- Volume: 1.21× — above-normal (prior session); elevated today expected on earnings
+
+**AMZN (Amazon) — current price $243.76 (premarket ~$226.48)**
+- Trend: pullback_in_uptrend (but premarket -7% breaks below MA200 $243.37 → trend degrading)
+- RSI: 40.7 — neutral (falling toward oversold zone)
+- 52w range: 52.3% — mid range ($196.13 to $287.17)
+- ATR: $6.67 (2.73% daily move typical)
+- Next earnings: Just reported Q3 (Oct 29). Next ~Feb 2027.
+- Not holding
+- Volume: 2.06× — unusual volume (earnings day Oct 29)
+
+### Trade Ideas
+
+1. **XOM — WATCH, no entry today**
+   - Catalyst: Q3 beat + energy sector leadership (+37.5% YTD) + oil ~$97 (Hormuz) + OPEC+ discipline
+   - R:R at $183 entry: stop at −7% = $170.19, risk $12.81/share. For 2:1 → need target $209+. That's +14% upside from 97.7% of 52w range. Marginal — possible but requires clean breakout to new highs.
+   - Issue: Entering near 52w high ($184.84) on a broad risk-off day. RSI 68.6 approaching overbought. Market headwind from tech rout.
+   - Gate status: sector ✅, trend ✅, catalyst ✅ (earnings beat + oil), R:R ❓ (marginal at current price), VIX ❓ (estimated elevated)
+   - Watch entry: $175–180 pullback would improve R:R to $205+ for 2:1 (risk ~$12.25 → reward $25–30)
+
+2. **NVDA — WATCH, not ready**
+   - Below MA50 ($222.01), trend is pullback_in_uptrend. RSI 42.2 neutral.
+   - Nasdaq futures −2.5% today → NVDA likely opens lower, risk of testing MA200 ($204.27)
+   - Next earnings Nov 17 (18 days) — stock hold fine; no new options after ~Nov 10
+   - Entry only if/when NVDA reclaims MA50 on above-average volume
+
+3. **AMZN — PASS**
+   - Down 7% premarket → breaking below 200-day MA ($243.37) → trend weakens
+   - Despite record Q3 margins, AI capex fears dominating. No entry when trend is deteriorating.
+
+### Risk Factors
+1. Nasdaq futures −2.5% — tech rout spreading; could widen to other sectors intraday.
+2. FOMC hawkish hold (Dec hike possible) — structural headwind for high-multiple growth names.
+3. Intel −25% premarket → PC demand warning could read through to broader chip ecosystem.
+4. VIX likely elevated (20+) today — if VIX crosses 25, no new options allowed; if 30+, no new positions.
+5. Amazon AI capex selloff → meta-narrative: market skeptical of AI capex returns → NVDA headwind.
+6. Month-end Oct 30 — institutional rebalancing flows can exaggerate intraday moves.
+
+### Decision
+**HOLD** — no new positions today.
+- Fully in cash; no active positions to manage.
+- XOM is the only name meeting most of the entry gate but R:R marginal at 97.7% of 52w range + risk-off macro backdrop.
+- NVDA below MA50, heading into earnings (Nov 17), broad market headwind.
+- AMZN trend weakening post-earnings.
+- Best action: watch XOM for pullback to $175–180 range (better R:R); watch NVDA for reclaim of MA50 ($222) post-earnings (Nov 17).
+- Patience > activity — fully-in-cash is a defensible position in a risk-off, post-FOMC hawkish environment.
