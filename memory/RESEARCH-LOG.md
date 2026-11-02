@@ -990,3 +990,85 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-02 — Pre-Market Research (Day ~127, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — fully in cash
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA trailing stop triggered at some point between Sep 2 and Oct 30 (equity fell from $93,461 to $91,807.80). Position fully closed. Net realized loss on NVDA (Aug 17 entry @ $225.86): approx −$1,653 vs Sep 2 equity of $93,461.
+
+### Market Context
+- WTI: estimated $70s–$80s range (exact Nov 2 price unavailable; last reliable data was Aug 2026 at ~$85/bbl; energy stocks XOM/CVX near 52-week highs suggesting oil remains elevated). Sources: last available research logs.
+- Brent: estimated ~$5-6/bbl premium to WTI.
+- S&P 500 futures: pre-market data unavailable for exact Nov 2 reading. SPY last close Oct 30 at $755.72 (−1.79% on the day vs Oct 29 close $769.49) on 2.02× normal volume — significant selling. Trend: pullback_in_uptrend (below 50-day $767.48, above 200-day $728.82).
+- VIX: estimated ~18-22 (VXX2026 futures quoted ~19; exact spot unavailable Nov 2). Oct 30 high-volume SPY selloff suggests VIX spike. No override triggered if <25.
+- Today's key data: **ISM Manufacturing PMI (Oct) at 10:00 AM ET** — September was 54.5 (expanding). No jobs data today; NFP is Nov 6.
+- Recent macro: Fed held rates at 3.75%–4.00% on Oct 28 (10-2 vote, two hawks wanted hike). Next FOMC: Dec 9, 2026. Markets pricing possible December hike — headwind for growth/tech. Sources: [InvestingLive](https://investinglive.com/central-banks/fomc-decision-oct-28/), [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates), [Manifold](https://manifold.markets/sun/will-the-feds-october-28-2026-fomc).
+- Sector momentum YTD (Aug 2026 data, most recent available): Energy (XLE) +39.4% ▶ Tech (XLK) +32.1% ▶ Industrials (XLI) +20.6% ▶ Comm Services (XLC) −3.8%. Source: [ChartRow](https://chartrow.com/sp500/sector-performance).
+- NVDA next earnings: **Nov 17, 2026** (15 days). Q3 FY27 consensus: $109B revenue (~+13% QoQ from $96.2B Q2). Sources: [EarningsToday](https://www.earningstoday.com/stocks/NVDA/earnings-date), [UnusualWhales](https://unusualwhales.com/stock/NVDA/earnings), [TheRightTrader](https://therighttrader.com/earnings-calendar/nvda).
+- XOM next earnings: Q3 2026 likely reported Oct 30, 2026 (results not confirmed in search). Source: [NemoMoney](https://explore.nemo.money/llms.txt/stocks/XOM).
+
+### Ticker Signals
+
+**NVDA (Nvidia)**
+- Last: $204.76 | MA50: $221.77 | MA200: $204.38 | Trend: pullback_in_uptrend
+- RSI: 35.0 (neutral, near oversold) | 52-week range: 51.2% (mid range)
+- ATR: $6.19 (3.02%) | Prior session vol: 4,650,693 vs avg 3,001,869 (1.55× — elevated)
+- Next earnings: **Nov 17, 2026** (15 days — event risk inside any hold window)
+- Entry gate: catalyst ✅ | trend ⚠️ (below 50-day) | sector (tech +32.1% YTD) ✅ | 200-day MA support ✅ | R:R at $250 target: ($250-$204.76)/($204.76×0.10) = $45.24/$20.48 = 2.21:1 ✅ (barely)
+- Note: price is AT the 200-day MA ($204.38). This is the key support level. Earnings Nov 17 = risk window approaching.
+
+**XOM (ExxonMobil)**
+- Last: $187.26 | MA50: $167.76 | MA200: $154.60 | Trend: strong_uptrend
+- RSI: 73.0 (overbought — "running hot, may need a breather") | 52-week range: 98.4% (near 1-year high)
+- ATR: $3.88 (2.07%) | Prior session vol: 618,399 vs avg 406,017 (1.52× — elevated)
+- Next earnings: Q3 likely just reported Oct 30. Gate status: R:R ❌ (near 52-week high, overbought, poor entry). PASS.
+
+**CVX (Chevron)**
+- Last: $235.64 | MA50: $213.16 | MA200: $193.34 | Trend: strong_uptrend
+- RSI: 73.0 (overbought) | 52-week range: 99.1% (near 52-week high of $236.44)
+- ATR: $4.38 (1.86%) | Volume: 0.88× (below normal)
+- Gate status: R:R ❌ (near 52-week high, overbought, only $0.80 from 52-week high). PASS.
+
+**ETN (Eaton Corp)**
+- Last: $369.85 | MA50: $411.12 | MA200: $396.94 | Trend: weakening (below BOTH MAs)
+- RSI: 37.2 | Prior session vol: 1.91× (elevated selling pressure)
+- Gate status: trend ❌ (weakening = below both MAs). PASS. Prior holding stopped out.
+
+**SPY (benchmark)**
+- Last: $755.72 | MA50: $767.48 | MA200: $728.82 | Trend: pullback_in_uptrend
+- RSI: 40.2 (neutral) | Prior session vol: 2.02× (unusual selling Oct 30)
+
+### Trade Ideas
+
+1. **NVDA — WATCH, conditional entry**
+   - Catalyst: Q3 FY27 earnings Nov 17 with $109B revenue consensus; AI GPU demand structural
+   - Entry: ~$200-205 if 200-day MA ($204.38) holds at open; stop 10% trailing (~$184)
+   - Target: $245-250 (prior high / analysts post-Q3 beat); R:R ~2.2:1 at $250 target
+   - Invalidation: Close below 200-day MA ($204) → thesis structurally broken
+   - Risk: Earnings in 15 days creates binary event; Fed hawkish signals headwind for tech; trend below 50-day
+   - Max size: $18,360 (89 shares at $206) = 20% of equity per strategy cap
+   - Decision: CONDITIONAL. Wait for (a) ISM PMI 10:00 AM print, (b) price holds $200+ at open.
+
+2. **No energy entry today** — XOM and CVX both at RSI 73 and within pennies of 52-week highs. Energy sector remains leading but individual names overbought. Wait for a pullback to better R:R.
+
+### Risk Factors
+1. **Fed rate hike risk**: Oct 28 vote was 10-2; two hawks want hike. December meeting Dec 9. Markets may price higher rates → headwind for tech/growth.
+2. **NFP Nov 6**: Jobs report in 4 trading days. Strong jobs = more rate hike fears. Avoid over-committing before that print.
+3. **ISM PMI today**: If below 50 (contraction), adds to macro concern. Wait for 10 AM print.
+4. **NVDA earnings Nov 17**: If we buy stock today, we hold through a major earnings event. Gap-down risk on any miss vs $109B consensus.
+5. **SPY technical**: Oct 30 high-volume selloff (2.02×) with RSI falling to 40.2. Next support: 200-day at $728. If SPY loses the 50-day and can't reclaim, broader correction risk.
+
+### Decision
+**HOLD — no new positions today (pre-market).**
+- VIX estimated ~18-22: all rules active, no overrides.
+- Watching NVDA for 200-day MA hold at the open. If price stabilizes $200+, ISM is favorable, consider entry at market open or shortly after.
+- Energy names (XOM, CVX): overbought, near highs, skip until pullback.
+- NFP Nov 6 and possible December rate hike mean we want dry powder.
+- Patience > activity.
