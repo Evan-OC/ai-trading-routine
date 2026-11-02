@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 2 — EOD Snapshot (Day ~121, Monday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~121 (Mon Nov 2, Week 25). No trades today. Account fully in cash ($91,807.80). NVDA trailing stop triggered sometime between Sep 2 and Oct 30 (gap in daily runs — 39 sessions unlogged). Reconstructed exit: 83 shares × ~$204.25 = $16,953 proceeds → cash $74,855 + $16,953 = $91,808 ✓. Realized loss on NVDA: ~−$1,794 (entry $225.86, exit ~$204.25, −9.6%). NVDA trailing stop trigger was at $207.42 (HWM $230.47 as of Sep 2); exit below stop price suggests gap-down fill — consistent with NVDA Q3 FY27 earnings in late Nov and possible pre-earnings volatility or broader market event. Day P&L: $0 (0.00%) — all cash, no exposure; SPY fell −0.11% today (Oct 30 close $755.72 → Nov 2 close $754.90) → we outperformed by +0.11 pts ✅. Phase P&L since launch (May 7): −$8,192 (−8.19%) vs SPY since-launch +3.19% (SPY: $731.53 launch → $754.90 today); behind by 11.38 pts ⚠️. Trades today: 0. Trades this week (Mon Nov 2): 0. No open positions; 100% cash. EOD snapshots for Sep 3–Oct 31 not logged (missing session runs); Alpaca balance_asof 2026-10-30 confirms Oct 30 equity $91,807.80.
