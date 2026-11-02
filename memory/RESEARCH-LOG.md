@@ -925,6 +925,66 @@ We trail SPY by 7.49 points since launch.
 
 ---
 
+## 2026-11-02 — Pre-Market Research (Day ~125, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | **$91,807.80** (LIVE — all cash) |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× paper margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | **LIVE ✅** |
+
+**Phase P&L since launch (May 7, 2026): −$8,192 (−8.19%) vs SPY +3.93%**
+
+### Market Context
+- **WTI / Brent:** Brent ~$108.37 (−4.4% today) — Iran/Qatar peace talks Day 3; oil weakness easing inflation pressure; flash-crash risk for energy sector if deal closes
+- **S&P 500 / SPY:** SPY $760.24 intraday, +0.60% from Oct 30 close $755.72 — bouncing after Friday selloff (Nasdaq −2%)
+- **VIX:** ~19.07 — elevated but well below 25 threshold; no strategy restrictions triggered; options sleeve technically permitted
+- **Today's catalysts:** Heavy earnings week — Apple, AMD, Pfizer, McDonald's, Palantir reporting; Intel −28.6% premarket (weak Q4 guide), semiconductor headwind; Iran/Qatar peace talks = energy binary risk; US midterm elections this week (policy uncertainty)
+- **Earnings before open:** No major macro-relevant names before open today
+- **Economic calendar:** Fed speakers scheduled; no FOMC meeting or CPI this week
+- **Sector momentum YTD (as of late Oct 2026):** Leading — Energy (XLE +~36%), Technology (XLK +~30%), Industrials (XLI +~20%); Lagging — Communications (XLC +4%), Consumer Discretionary (XLY ~−1%), Financials (XLF)
+
+### Trade Ideas & Gate Checks
+
+1. **XOM (ExxonMobil) — Energy sector / PASS**
+   - Signals: trend=strong_uptrend | RSI 73.0 (OVERBOUGHT >70) | Price $187.26 | 52w high $188.47 (98.4% of range — at top) | ATR $3.88 (2.07%)
+   - R:R: Entry $187.26, 10% stop = $168.53 risk $18.73. Target = 52w high resistance at $188.47 = $1.21 upside. **R:R = 0.06:1 — FAILS hard.**
+   - Energy sector risk: Iran/Qatar peace talks Day 3 → deal = energy flash-crash 5–15%
+   - Gate: R:R ✗ | RSI overbought ✗ | Catalyst risk (Iran deal) ✗
+   - **SKIP** — overbought at 52w high, R:R broken, sector binary risk
+
+2. **CAT (Caterpillar) — Industrials sector / PASS**
+   - Signals: trend=DOWNTREND (below MA50 $783.25 AND MA200 $809.92) | RSI 23.8 (oversold) | Price $622.77 | 52w range 15.9% (near low) | ATR $29.58 (4.75%)
+   - Down 42% from 52w high $1,073.46 — in a confirmed downtrend; not a momentum long entry
+   - Gate: Trend ✗ (downtrend) | Sector = Industrials technically but price action disqualifies
+   - **SKIP** — downtrend; rule requires trend + momentum names in leading sectors
+
+### Risk Factors
+- **Iran peace deal binary** — energy sector flash-crash risk if deal closes; no energy longs appropriate
+- **Intel −28.6% premarket** — chip sector sentiment headwind; any XLK names carry spill-over risk
+- **Heavy earnings week** — Apple (Tue), AMD (Tue), Pfizer (Tue), Palantir (Mon) creating binary risk on individual names; pre-earnings buying = IV-crush trap
+- **VIX ~19 rising from summer lows** — approaching 20; watch for any spike triggering the 25 threshold (no new options rule)
+- **Portfolio at −8.19% since launch** — behind SPY by 12+ pts; pressure to recover; must NOT force low-conviction trades
+
+### Next Earnings (from research)
+- NVDA: Q3 FY27 est. ~late Nov 2026
+- XOM: Q3 2026 est. ~Oct 31 (may have already reported — verify before entry)
+
+### Decision
+**HOLD** — No new positions today.
+- No setup passes the full confidence gate (specific catalyst + trend + sector + R:R ≥ 2:1 + stop)
+- XOM overbought at 52w high; R:R fails; Iran energy risk
+- CAT in downtrend; trend gate fails for stock long
+- Heavy earnings week = avoid new positions ahead of binary events
+- Patience > activity; wait for a pullback in a leading-sector name with 2:1+ R:R and a specific named catalyst
+
+---
+
 ## 2026-08-18 — Pre-Market Research (Day 70, Tuesday)
 
 ### Account
