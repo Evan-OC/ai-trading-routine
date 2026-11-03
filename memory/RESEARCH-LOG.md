@@ -990,3 +990,92 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-03 — Pre-Market Research (Day ~127, Tuesday — Election Day)
+
+### Account Snapshot
+- **Equity:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Buying Power:** $367,231.20
+- **Open positions:** None (all cash)
+- **Open orders:** None
+- **Daytrade count:** 0
+- **Phase P&L:** −$8,192.20 (−8.19% since $100,000 launch May 7, 2026)
+- **API status:** LIVE ✅
+- **Note:** NVDA trailing stop (HWM $230.47, stop $207.42) appears to have triggered between Sep 2 and now; account moved from $93,461 (Sep 2 EOD) to $91,807.80. No EOD snapshots recorded for Sep 3 – Nov 2 due to missing session runs.
+
+### Market Context
+- **Oil:** WTI ~$97/bbl, Brent ~$101–105/bbl. Geopolitical risk (Middle East) supporting prices; energy sector leading YTD.
+  Sources: [soldionline.it](https://www.soldionline.it/notizie/forex-commodities/petrolio-in-calo-wti-a-9726-dollari-e-brent-a-10522), [perspectify.com](https://www.perspectify.com/article/941129136/brent-crude-falls-wti-rises)
+- **S&P 500 / SPY:** Last close $752.04 (Nov 2); down from $778 high in mid-Oct (-3.4% in 2 weeks). Pullback_in_uptrend: price below MA50 $767.21, above MA200 $729.12. RSI 38 (neutral/borderline oversold). No pre-market futures data confirmed.
+- **VIX:** No confirmed reading for today. Most recent data Jul 31 = 16.0; estimated ~18–22 given SPY -3.4% pullback and election-day uncertainty. No VIX>25 trigger confirmed — normal rules apply, but exercise caution.
+  Source: [thetrading.tools/vix-fear-index](https://www.thetrading.tools/vix-fear-index)
+- **Today's key events:**
+  - 🗳️ **US Midterm Elections** — polls open nationwide. Market open as normal. Historical context: post-midterm 12-month period favors cyclical/growth sectors (Tech, Industrials, Energy per Ameriprise).
+  - 📊 **JOLTS job openings** — 10:00 AM ET (labor market read, could move rates narrative)
+  - **Jobs Report (Oct NFP)** — Friday Nov 6, 8:30 AM ET (week's biggest macro risk)
+  - **No FOMC today.** Next FOMC: Dec 9, 2026.
+  Sources: [simianx.ai](https://www.simianx.ai/stories/us-economic-calendar-this-month-in-your-time-zone), [fedratecalc.com](https://fedratecalc.com/us-economic-calendar/november-2026/)
+- **Earnings today (16 before open):** AMD mentioned with consensus EPS ~$1.94, rev ~$13.0B (timing unconfirmed pre/post). No holdings affected.
+  Source: [digrin.com](https://www.digrin.com/stocks/earnings_calendar/2026-11-03)
+- **Sector momentum YTD 2026 (~Sept 25 data, most recent available):**
+  - Energy (XLE): ~+36%, Tech (XLK): ~+36%, Industrials (XLI): ~+21%, Healthcare (XLV): ~+10%
+  - Communication Services: ~-4% (lagging)
+  - SPY since launch (May 7): +2.80% ($731.53 → $752.04)
+  Sources: [tapeboard.com](https://tapeboard.com/blog/market-pulse-2026-09-25), [barchart.com](https://www.barchart.com/story/news/568251/where-should-you-put-10-000-today-look-at-these-3-sectors-that-are-winning-while-tech-slumps)
+
+### Current Position Review
+- **No open positions.** NVDA trailing stop (stop $207.42) likely triggered Sep–Oct; account at $91,807.80 all cash.
+
+### Ticker Signals
+
+**XOM (ExxonMobil)**
+- Last price: $179.77 | Trend: strong_uptrend | RSI: 57.2 (bullish_momentum)
+- MA50: $168.05, MA200: $154.85 (well above both)
+- 52w range: 88.5% (near 1-year high: $188.47) | ATR: $4.14 (2.30%)
+- Volume: 1.32× avg (above-normal)
+- Q3 2026 earnings: REPORTED Oct 30 (GAAP EPS $3.72, adj $4.23) — no earnings risk
+- Next earnings: Q4 2026 ~late Jan / early Feb 2027
+- Source: [investor.exxonmobil.com](https://investor.exxonmobil.com/news-events/ir-calendar/detail/20261030-3q-2026-earnings-call)
+- **R:R gate:** FAILS — entry $179.77, stop $161.79 (10% trail), risk $17.98. Target for 2:1 = $215.73, which is 19.6% above current and 14.5% above 52w high ($188.47). Not achievable near-term.
+
+**CVX (Chevron)**
+- Last price: $227.84 | Trend: strong_uptrend | RSI: 58.7 (bullish_momentum)
+- MA50: $213.62, MA200: $193.65 (well above both)
+- 52w range: 90.4% (near 1-year high: $236.44) | ATR: $4.63 (2.03%)
+- Volume: 1.08× avg (about-normal)
+- Q3 2026 earnings: REPORTED Oct 30 (adj EPS $5.28 vs $4.82 est — beat) — no earnings risk
+- Next earnings: Q4 2026 ~late Jan / early Feb 2027
+- Source: [SEC 8-K](https://www.sec.gov/Archives/edgar/data/0000093410/000009341026000196/cvx-20261030.htm)
+- **R:R gate:** FAILS — entry $227.84, stop $205.06, risk $22.78. Target for 2:1 = $273.40, which is 15.6% above 52w high ($236.44). Not achievable near-term.
+
+**NVDA (Nvidia)**
+- Last price: $202.21 | Trend: WEAKENING | RSI: 33.3 (neutral/borderline oversold)
+- MA50: $221.52, MA200: $204.46 — price BELOW both MAs
+- 52w range: 48.0% (mid-range) | ATR: $6.34 (3.14%)
+- Volume: 1.39× avg (above-normal — elevated selling pressure implied)
+- Next earnings: **Nov 17, 2026** (Q3 FY27) — 14 days away. No-options window begins ~Nov 10.
+- ~$13B AI acquisition announced (target unnamed). Source: [windowscentral.com](https://www.windowscentral.com/tag/nvidia)
+- **Trend gate: FAILS** — weakening trend (below MA50 AND near/below MA200). Not a clean entry.
+
+### Trade Ideas
+1. **XOM — WATCH (no entry):** Strong uptrend, energy sector leading, post-beat earnings. Gate failure: R:R = 1.1:1 at realistic target ($200) vs 2:1 required. Wait for pullback to $155–165 range for better R:R.
+2. **CVX — WATCH (no entry):** Similar thesis to XOM but even closer to 52w high. Gate failure: R:R < 1:1 at realistic target. No entry.
+3. **NVDA — AVOID:** Trend weakening (below both MAs), earnings Nov 17 (pre-earnings options window closes ~Nov 10), prior position stopped out. Re-evaluate after earnings.
+
+### Risk Factors
+1. **Market pullback ongoing:** SPY -3.4% from mid-Oct highs, RSI 38 — further downside possible
+2. **Election uncertainty:** Midterm results will be known tonight/tomorrow; policy shifts could re-rank sectors
+3. **JOLTS at 10am:** Hot labor data = rates-higher narrative → tech/growth headwind
+4. **NFP Friday:** Week's biggest macro event — don't commit capital before the print
+5. **VIX unknown:** Could be >20 given pullback; no new options without confirmation <25
+6. **NVDA earnings Nov 17:** Semis remain event-risk heavy; avoid new entries in semis sleeve
+
+### Decision
+**HOLD — no new trades today.**
+- Both energy names (XOM, CVX) fail the 2:1 R:R gate at current prices (near 52w highs)
+- NVDA trend weakening; earnings 14 days out
+- Market in pullback with election + JOLTS + NFP (Friday) as near-term uncertainty events
+- VIX unconfirmed — cannot rule out >20 environment
+- Portfolio all-cash; patience is the correct position
+- Re-evaluate: post-election clarity + after NFP Friday; energy pullback to better R:R; post-NVDA earnings for semis
