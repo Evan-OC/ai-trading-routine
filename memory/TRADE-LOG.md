@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 4 — EOD Snapshot (Day ~122, Wednesday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~122 (Wed Nov 4, Week ~25). No trades today — portfolio 100% cash. Day P&L $0 (0.00%); SPY rallied +1.75% today ($754.38 → $767.56) — we lagged by 1.75 pts holding cash ⚠️. Since launch (May 7): Us −8.19% vs SPY +4.93% (SPY launch $731.53 → $767.56 today), behind by 13.12 pts ⚠️. NVDA trailing stop was triggered at some point between Sep 3 and Nov 3 — Alpaca shows zero positions and account equity $91,807.80 (Sep 2 snapshot was $93,461 with 83 sh NVDA; implied NVDA exit near stop $207.42 → ~$17,216 proceeds + $74,855 cash = ~$92,071, consistent with current balance). No open positions or open orders as of market close. EOD snapshots for Sep 3–Nov 3 not committed due to missing session runs. SPY in strong_uptrend (above both MAs, 52W at 90.8%, RSI 51.2). Market up strongly today — need to identify new high-conviction entry in leading sectors. Trades today: 0. Trades this week (Mon Nov 2–Wed Nov 4): 0.
