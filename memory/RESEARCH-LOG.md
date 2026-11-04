@@ -990,3 +990,87 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-04 — Pre-Market Research (Day 181, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (all cash)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA trailing stop (GTC $207.42, HWM $230.47) auto-triggered between Sep 2 and today; account has been all-cash since then. NVDA current price $206.56 (below former stop level, confirming fill).
+
+### Market Context
+- WTI / Brent: Live data unavailable (search yielded no reliable Nov 4, 2026 quote). Last known data: WTI ~$85 (Aug 18 research). No specific energy catalyst found for today.
+- S&P 500 futures: Mixed post-election. Dow futures +0.6%, S&P 500 futures +0.2%, Nasdaq-100 near flat (conflicting sources). Democrats swept both House and Senate in midterm results overnight — dominant macro catalyst. TSLA/SpaceX down ~4-5%, NVDA down >1%, AAPL down ~3.75% on Democratic sweep concerns. AMD up ~6% (earnings beat). ANET up ~9.75% (earnings beat). [TheStreet](https://thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-04-2026), [Benzinga](https://www.benzinga.com/markets/equities/26/11/62854452/stock-market-today-dow-jones-sp-500-futures-rise-as-democrats-take-control-of-congress-amd-amgn-nvo-in-focus)
+- VIX: ~20-22 estimated (ycharts undated snapshot ~22.22; no confirmed live reading for today). Post-election uncertainty partially resolved; typical post-election VIX drop may occur today. All strategy rules remain active (no >25 restriction). Source: [ycharts.com (undated)](https://ycharts.com/indicators/vix_volatility_index)
+- Today's catalysts: (1) US midterm results — Democrats control House + Senate; (2) ADP private payrolls 8:15 AM ET; (3) ISM Services PMI 10:00 AM ET; (4) NVDA earnings in ~10 trading days (Nov 17-18 projected)
+- Earnings before open: AMD (reported Q3 2026 AH Nov 3 — beat, up ~6% premarket). ANET/Arista Networks (reported Nov 3 AH — beat, up ~9.75% premarket). XOM (reported Q3 on Oct 30 — already past). No major S&P 500 names scheduled BMO today.
+- Economic calendar: ADP employment (8:15 AM ET), ISM Services PMI (10:00 AM ET). CPI Nov 10, PPI Nov 13. FOMC next meeting in December. [calendarx.com](https://www.calendarx.com/schedule/economic-calendar)
+- Sector momentum (YTD through Sept 29, 2026): Energy +37.5% ▶ Tech +27.1% ▶ S&P 500 +12.9% ▶ Health Care +10.3%. Post-election risk: Democratic sweep may pressure Energy (regulations/climate), Banks (new rules), and Tech (AI/data center oversight). [FT Portfolios](https://www.ftportfolios.com/Commentary/MarketCommentary/2026/10/1/p-500-index-sector-prices-vs.-all-time-highs)
+
+### Current Position Signal Cards
+
+**NVDA (Nvidia) — no longer held; exited via trailing stop between Sep 2 and today**
+- Current price: $206.56 | MA50: $221.48 | MA200: $204.56
+- Trend: pullback_in_uptrend (below MA50, barely above MA200 — only $2 buffer)
+- RSI: 38.9 (neutral)
+- 52w range: 53.5% (mid range, $164–$243)
+- ATR: $6.38 (3.09%)
+- Next earnings: projected Nov 17-18, 2026 (~10 trading days) ⚠️ event risk approaching
+- Volume: 1.02x avg (normal)
+
+### Trade Ideas
+
+1. **AMD (Advanced Micro Devices) — WATCHLIST, no entry today**
+   - Catalyst: Q3 2026 earnings beat (reported Nov 3 AH); up ~6% premarket
+   - Signal: trend=pullback_in_uptrend | RSI 38.4 (neutral) | 52w: 62.9% | ATR $30.45 (6.29%)
+   - MA50: $548.70 (last price $484.07 → after 6% gap ~$513 — still below MA50)
+   - Entry (gap-up): ~$513
+   - Stop (10% trail): ~$462 | Risk: $51/share
+   - For 2:1 R:R: target $615 — above 52w high ($658 possible but requires MA50 reclaim first)
+   - Gate check: Sector (XLK lagging YTD) ⚠️ | Trend (below MA50) ⚠️ | Earnings past ✅ | R:R marginal
+   - Decision: PASS — buying gap-up day-of-earnings with stock below MA50 fails discipline gate. Add to watchlist; re-evaluate if AMD reclaims MA50 $548 on volume.
+   - Next earnings: reported Nov 3, 2026 (past). Next report est. Feb 2027.
+
+2. **ANET (Arista Networks) — WATCHLIST, no entry today**
+   - Catalyst: Q3 2026 earnings beat; up ~9.75% premarket (prior session volume 2.6x avg)
+   - Signal: trend=pullback_in_uptrend | RSI 38.5 | 52w: 53.8% | ATR $8.58 (5.05%)
+   - MA50: $194.37 (last price $169.89 → after 9.75% gap ~$186.45 — still below MA50)
+   - Entry (gap-up): ~$186
+   - Stop (7% manual): ~$173 | Risk: $13/share
+   - For 2:1 R:R: target $212 — below 52w high $217.31 (achievable if MA50 reclaims)
+   - Gate check: Sector (networking/tech) ⚠️ | Trend (below MA50) ⚠️ | Earnings past ✅ | R:R marginal
+   - Decision: PASS — same logic as AMD; gap-up buys after earnings with sub-50-day trend are low-conviction setups. Watchlist candidate.
+   - Next earnings: reported Nov 3, 2026 (past). Next report est. Feb 2027.
+
+3. **XOM (ExxonMobil) — WATCHLIST, no entry today**
+   - Catalyst: Energy sector YTD #1 leader; Q3 2026 earnings (reported Oct 30 — already past)
+   - Signal: trend=strong_uptrend ✅ | RSI 53.5 (bullish_momentum) ✅ | 52w: 85.6% (near 1-yr high) | ATR $4.06 (2.29%)
+   - MA50: $168.32 | MA200: $155.09 | Last price: $177.51
+   - Entry: $177.51
+   - Stop (7% manual): $165.08 | Risk: $12.43/share
+   - For 2:1 R:R: target $202.37 — requires new 52-week high territory
+   - Gate check: Sector ✅ | Trend ✅ | Near 52w high ⚠️ | R:R marginal from current prices | Election headwind for energy ⚠️
+   - Decision: PASS — Democratic sweep historically negative for traditional energy (regulations). XOM is at 85% of 52w range; stretched. Would need a pullback to ~$158–165 for better R:R entry.
+   - Next earnings: reported Oct 30, 2026 (past). Next report est. Jan/Feb 2027.
+
+### Risk Factors
+1. **Election policy shock**: Democratic control of both chambers → risk of data center regulation, AI oversight legislation, energy regulations, corporate tax increases. Broad tech/energy headwind.
+2. **ADP + ISM Services today (8:15 AM / 10:00 AM ET)**: Two consecutive hot economic prints could push yields higher, pressuring growth stocks.
+3. **NVDA earnings Nov 17-18**: Window is narrowing. Any NVDA re-entry thesis must account for event risk within 10 trading days.
+4. **SPY in pullback**: SPY below MA50 ($767.03), RSI 40.3 — market in a pullback. Not optimal for new long entries without clear catalysts.
+5. **All cash**: 100% uninvested since NVDA stop-out. Opportunity cost of staying out is mounting but patience > bad trades.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX ~20-22: strategy rules active, no overrides.
+- SPY in pullback (below MA50); election uncertainty adds noise.
+- Three trade ideas all fail one or more gates (trend below MA50, R:R marginal, election headwind).
+- AMD/ANET: compelling stories but buying gap-ups day-of-earnings below the 50-day is low discipline. Watchlist for MA50 reclaim.
+- XOM: strong trend but near 52w high + election risk for energy sector.
+- Two major data prints today (ADP, ISM) — wait for clarity.
+- Patience > activity. All-cash is the correct posture until a clean setup emerges.
