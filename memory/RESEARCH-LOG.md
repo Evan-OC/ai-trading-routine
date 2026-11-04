@@ -990,3 +990,98 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-04 — Pre-market Research (Day ~127, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× paper margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: $0 (pre-open, all cash).
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%).
+SPY since launch (May 7 $731.53 → today $754.38): +3.12%.
+We trail SPY by 11.31 pts since launch.
+
+**NOTE:** NVDA position (83 sh @ $225.86, stop $207.42) appears to have been stopped out between Sep 2 and today; account went from $93,461 (Sep 2 EOD) to $91,807.80 all-cash today. Estimated realized loss ~−$1,530 on NVDA exit.
+
+### Market Context
+- **WTI / Brent:** Not confirmed today; estimated ~$80–86/bbl range based on trend (Oct energy surge context); energy sector leading YTD.
+- **S&P 500 / SPY:** SPY $754.38 (Nov 3 close). Futures not confirmed — search returned ~flat premarket. S&P 500 had been range-trading 750–779 through October.
+- **VIX:** ~20.83 (Nov 3 close, down from 21.15 Nov 2). Elevated from Oct AI-capex sell-off that briefly pushed VIX above 22. Below 25 threshold — no strategy overrides triggered. Options permitted. Monitor closely.
+- **Sector rotation (confirmed Oct 2026):** XLK (Technology) LAGGING — had ~5% single-session selloff Oct 30 on AI capex doubts. Energy (XLE) LEADING — +54.5% YTD through October, +10% in October alone. Healthcare (XLV) entering leadership. Consumer staples (XLP) also leading. Equal-weight S&P +5% in October vs cap-weight S&P −0.9% — broad breadth rotation out of mega-cap tech.
+- **NVDA next earnings:** Estimated Nov 18, 2026 (Q3 FY27; Wall Street Horizon, inferred). 5-day pre-earnings window starts ~Nov 11. 14 calendar days away; stock sleeve entry still technically open today, but time window is closing.
+- **Economic calendar:** US jobs report falls within options window ending Nov 6 per one source. No specific macro event confirmed for today.
+
+### Live Signals Pulled
+| Ticker | Price | Trend | RSI | 52w Range % | ATR | Volume Ratio |
+|--------|-------|-------|-----|-------------|-----|--------------|
+| XOM | $177.51 | strong_uptrend | 53.5 (bullish) | 85.6% | $4.06 (2.29%) | 1.18× |
+| XLE | $66.70 | strong_uptrend | 50.0 (neutral) | 47.2% | $1.43 (2.15%) | 1.19× |
+| NVDA | $206.56 | pullback_in_uptrend | 38.9 (neutral) | 53.5% | $6.38 (3.09%) | 1.02× |
+| LLY | $1,409.39 | strong_uptrend | 75.9 (overbought) | 93.7% | $42.63 (3.02%) | 0.96× |
+| UNH | $403.91 | strong_uptrend | 53.4 (bullish) | 72.2% | $10.73 (2.66%) | 0.74× |
+| SPY | $754.38 | pullback_in_uptrend | 40.3 (neutral) | 82.1% | $7.82 (1.04%) | 1.19× prior |
+
+### Trade Ideas
+
+1. **XOM (ExxonMobil) — Energy / Leading Sector [EVALUATED — PASS]**
+   - Catalyst: Energy sector leading YTD, sector rotation into value/energy vs tech; strong_uptrend confirmed.
+   - Entry: $177.51
+   - Stop: −10% trailing → $159.76
+   - Target: 52-week high $188.47 (highest analyst target Piper Sandler $186)
+   - R:R: $10.96 reward / $17.75 risk = **0.62:1 — FAILS ≥2:1 gate**
+   - **PASS** — price already near analyst consensus targets; R:R structurally negative at current price.
+
+2. **XLE (Energy ETF) — Energy / Leading Sector [EVALUATED — PASS]**
+   - Catalyst: Sector rotation into energy; strong_uptrend; RSI 50 (neutral, not overbought).
+   - Entry: $66.70, Stop: $60.03 (−10%), Target: $80 for 2:1 R:R (needs 20%+ move)
+   - R:R at $80 target: **2.0:1 (borderline passes)**
+   - **Gate fails:** No specific named catalyst identified beyond "sector rotation." Strategy requires specific dated catalyst. Strategy also prefers individual names over ETFs.
+   - **PASS** — no named catalyst to satisfy confidence gate.
+
+3. **NVDA (Nvidia) — Technology [EVALUATED — PASS]**
+   - Price: $206.56, just above 200-day MA $204.56 (same setup as Jul 7 entry)
+   - R:R: $36.78 reward to 52-week high / $20.66 risk = **1.78:1 — FAILS ≥2:1 gate**
+   - **Gate fails:** (1) XLK sector LAGGING after Oct 30 AI capex selloff; (2) Earnings Nov 18 est (~14 days); (3) R:R sub-2:1; (4) AI capex doubt cloud is a named catalyst in the WRONG direction.
+   - **PASS** — multiple gates fail simultaneously.
+
+4. **LLY (Eli Lilly) — Healthcare [EVALUATED — PASS]**
+   - RSI 75.9 (overbought); 52-week range 93.7% (near 1-year high). Poor entry timing.
+   - **PASS** — buying overbought near 52-week high violates entry discipline.
+
+5. **UNH (UnitedHealth) — Healthcare [EVALUATED — PASS]**
+   - R:R: $57.04 reward / $40.39 risk = **1.41:1 — FAILS ≥2:1 gate**; volume 0.74× (below normal).
+   - **PASS** — R:R and volume gates fail.
+
+### Risk Factors
+- **VIX 20.83 approaching caution zone** — not at 25 threshold but elevated from Oct AI sell-off; watch for further rise
+- **NVDA earnings Nov 18 (est)** — 5-day pre-earnings window opens ~Nov 11; stock entry window closing; options window closes after Nov 11
+- **Tech sector selling off** — AI capex doubts (Oct 30 selloff −5% in XLK); broad rotation out of mega-cap growth
+- **Energy at high valuations** — XOM near analyst consensus targets; R:R failed
+- **Portfolio trailing SPY by 11.31 pts** — below-benchmark performance; patience-not-forced-trades is the correct response
+- **Account all-cash** — $91,807.80; no open positions, no stops to manage
+
+### Decision
+**HOLD — No new positions. No qualifying setups.**
+
+Confidence gate requires ALL criteria simultaneously. No stock today clears all gates:
+- Energy (XOM): sector ✅, trend ✅, catalyst ✅ (sector rotation) — but R:R **0.62:1** ❌
+- Energy (XLE ETF): sector ✅, trend ✅, R:R borderline — but no specific named catalyst ❌ + ETF preference ❌
+- NVDA: 200-day support setup — but sector LAGGING ❌, R:R 1.78:1 ❌, earnings 14 days ❌
+- Healthcare names: either overbought (LLY) or R:R fails (UNH)
+
+VIX 20.83 counsels patience. All-cash position is the right stance when no setups clear all gates. Next window to revisit: pre-market tomorrow with fresh sector scan; watch for XLK re-entry if AI doubts fade and energy name pulls back to improve R:R.
+
+**Priority watchlist:**
+1. XLE / XOM — wait for 15–20% pullback from 52-week high to restore R:R; energy thesis intact
+2. NVDA — monitor through Nov 11 (last day before 5-day pre-earnings window); need XLK re-rating to leading tier AND R:R improvement to 2:1+
+3. Healthcare (XLV) — LLY pullback from overbought levels or UNH pullback to improve R:R
