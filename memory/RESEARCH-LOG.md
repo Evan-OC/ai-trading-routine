@@ -990,3 +990,73 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-05 — Pre-Market Research (Day ~125, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — all cash
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Balance as of: 2026-11-04
+
+### Market Context
+- **WTI crude oil:** ~$67 est (down ~8% from ~$73 pre-election on Nov 4); midterm election results (Democrats won Nov 3) triggered sharp crude selloff on policy/supply expectation reset. Source: [Note.com Nov 4 recap](https://note.com/cherio2016/n/ndb36e14762ba), [StreetStats Volatility](https://streetstats.finance/markets/volatility)
+- **S&P 500:** Big election relief rally Nov 4 — SPY +1.45% ($755.72 → $766.73). Futures data for today (Nov 5) unavailable; market likely digesting yesterday's move. Source: [Schwab market update](https://www.schwab.com/learn/story/stock-market-update-open)
+- **VIX:** ~16.61 (closed Nov 4, fell ~20% on election day — lowest since summer). Normal range (15–20), no strategy overrides triggered. Source: [StreetStats](https://streetstats.finance/markets/volatility)
+- **Key release today:** No major macro data confirmed for Nov 5. JOLTS was Nov 3; ISM likely past.
+- **KEY RELEASE TOMORROW:** October Nonfarm Payrolls (NFP) — Friday Nov 6 at 8:30 AM ET. Biggest macro event of the week. Do NOT deploy capital today ahead of this print. Source: [CalendarX](https://www.calendarx.com/events/jobs-report-november-2026)
+- **FOMC:** No confirmed FOMC decision today or Nov 5; next scheduled meeting TBD.
+- **Midterm election recap (Nov 3):** Democrats won the midterms per market reaction. Stocks rallied hard (Dow +1,569 pts Nov 4), oil sold off 8%, VIX crushed. Post-election relief — uncertainty removed. Source: [Note.com](https://note.com/cherio2016/n/ndb36e14762ba), [Mott Capital](https://mottcapitalmanagement.com/wall-street-got-its-post-election-stock-market-rally)
+- **Sector momentum YTD (through Sep 29, 2026):** Energy +37.5%, Information Technology +27.1%, Healthcare +10.3%. Energy and IT led H1; some Q4 rotation as oil pulled back. Source: [First Trust Oct 1](https://www.ftportfolios.com/Commentary/MarketCommentary/2026/10/1/p-500-index-sector-prices-vs.-all-time-highs)
+- **S&P 500 index:** Hit ATH 7,798.99 on Aug 13, 2026; closed Sep 29 at 7,670.84; range-bound since. SPY closed Nov 4 at $766.73.
+
+### Ticker Research
+
+**NVDA (Nvidia) — signals pulled 2026-11-05 pre-market**
+- Last price: $200.17 | MA50: $221.22 | MA200: $204.67
+- Trend: weakening (below both MAs, 50-day still above 200-day)
+- RSI: 34.3 (neutral, slight downward bias)
+- 52w range: $164.28–$243.34 (45.4% from low = mid range)
+- ATR: $6.43 (3.21%) | Volume ratio (yesterday): 1.95× avg (6.22M vs 3.19M avg)
+- **Next earnings: November 17, 2026** (confirmed by Nvidia on Oct 28; Q3 FY27 guidance $108B ±2%). Source: [CME Elite Group](https://www.cmelitegroup.com/knowledge-hub/nvidia-earnings-date-fiscal-q3-2027-report-time-guidance-and-expected-move/)
+- Signal: NVDA fails trend gate (weakening, below MA200). Options gate: within ~8 trading days of earnings — options pre-earnings blackout begins ~Nov 10. No new options or stock entry until trend recovers above MA200 ($204.67).
+
+**XOM (ExxonMobil) — signals pulled 2026-11-05 pre-market**
+- Last price: $169.46 | MA50: $168.50 | MA200: $155.28
+- Trend: strong_uptrend (above both MAs, 50-day > 200-day)
+- RSI: 42.7 (neutral, slight downward bias)
+- 52w range: $112.58–$188.47 (74.9% from low = mid range, approaching top)
+- ATR: $4.49 (2.65%) | Volume ratio (yesterday): 2.52× avg (1.05M vs 0.42M avg)
+- **Next earnings: Q3 2026 already reported Oct 30** — $15.4B profit ($4.23 adj EPS, beat est. $4.12); next event ~Dec 10 (possible investor day) or Q4 ~Jan/Feb 2027. Source: [ExxonMobil investor relations](https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results), [BoE Report](https://boereport.com/2026/10/30/exxonmobil-announces-third-quarter-2026-results/amp/)
+- Signal: trend gate PASSES (strong_uptrend). BUT R:R FAILS at $169.46 — 10% stop = $152.51 risk of $16.95; target 52w high $188.47 = gain of $19.01. R:R = 1.1:1, below required 2:1. No entry today.
+
+**ETN (Eaton Corp) — signals pulled 2026-11-05 pre-market**
+- Last price: $352.96 | MA50: $408.59 | MA200: $397.42
+- Trend: weakening (below both MAs)
+- RSI: 36.8 (neutral) | 52w range: 24.7% from low = near the 1-year low
+- Volume ratio (yesterday): 2.44× avg — elevated institutional activity
+- Signal: Trend gate FAILS. ETN down sharply from prior entry at $417.77 (Jul 6). No re-entry until trend recovers.
+
+### Trade Ideas
+1. **XOM — WATCH** | catalyst: AI energy demand + oil rebalancing post-election | entry trigger: pullback to $155–162 to achieve 2:1 R:R; stop at MA200 ($155), target $188+ | gate status: trend ✅, sector ✅, catalyst ✅, R:R ❌ at current price, NFP event risk tomorrow
+2. **NVDA — WATCH** | post-earnings catalyst potential on Nov 17 | gate status: trend ❌ (weakening, below MA200), earnings window ⚠️ | watch for close above $204.67 (200-day) after earnings; re-evaluate as entry if trend recovers
+3. No third idea meets the full gate today.
+
+### Risk Factors
+1. **NFP tomorrow (Nov 6 8:30am ET):** Hot payrolls → higher rates → tech/growth sell-off. Weak payrolls → recession fears → broad sell-off. High binary risk — stay in cash.
+2. **Oil bear case:** If Democratic election win signals sustained oil-price headwinds (OPEC dynamics, Iran diplomacy), energy sector loses its leadership position and XOM thesis weakens.
+3. **NVDA technical breakdown:** At $200, only $5 above its 200-day MA ($204 — actually below it). If NVDA breaks $164 (52w low), thesis is fully broken.
+4. **Post-election hangover:** Big one-day rallies often retrace partially. SPY gained 1.45% yesterday; some giveback likely before next leg.
+
+### Decision
+**HOLD — no new positions today.**
+- VIX 16.6: all rules active, no restrictions.
+- XOM: compelling long-term setup, but R:R fails at current price; watch for deeper pullback post-NFP.
+- NVDA: weakening trend fails gate; earnings Nov 17 adds risk; wait for post-earnings trend recovery.
+- ETN: weakening trend, near 52w low — no re-entry.
+- NFP jobs report TOMORROW = do not deploy capital today.
+- Patience > activity: 100% dry powder ready for the right setup.
