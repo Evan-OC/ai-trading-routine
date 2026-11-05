@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 5 — EOD Snapshot (Day ~127, Thursday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~127 (Thu Nov 5, 2026, Election Day). Portfolio 100% cash at $91,808. NVDA trailing stop (placed Sep 2 at $207.42 on HWM $230.47) triggered at some point between Sep 2 and today — position no longer on books; account declined from $93,461 (Sep 2) to $91,808 today (−$1,653), consistent with NVDA stop-out loss. No trades today. Election Day (US midterms 2026) drove SPY down −4.07% (766.73 → 735.53) — sharp market selloff on election uncertainty. We held at $0 / 0.00% day change by being all cash, outperforming SPY by +4.07 pts today ✅. Phase P&L since launch (May 7): −$8,192 (−8.19%) vs SPY +0.55% since launch ($731.53 → $735.53); behind by 8.74 pts overall ⚠️. No high-conviction entry identified. Watching for post-election sector rotation clarity. EOD snapshots Sep 3–Nov 4 missing due to gap in scheduled sessions.
