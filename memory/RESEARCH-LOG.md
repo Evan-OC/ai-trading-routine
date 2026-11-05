@@ -990,3 +990,93 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-05 — Market-Open Research (Day ~125, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | ~$367,231 (4× paper margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+**NOTE:** NVDA trailing stop (HWM $230.47, stop $207.42) must have triggered between Sep 2 and today — account fully in cash. Last confirmed equity in TRADE-LOG was $93,461 (Sep 2). Current $91,808 implies NVDA exit realized approximately −$1,653 from that snapshot. TRADE-LOG entries for Sep 3–Nov 4 are missing; backfill required.
+
+### Market Context
+- **WTI / Brent:** Oil fell sharply yesterday on Democrats winning Congress (clean energy/regulation narrative); WTI directionally lower — no energy thesis today.
+- **S&P 500:** SPY yesterday close $766.73 (+1.6% on Nov 4 election rally — Dow +1,569 pts, +3.03%, best day since Apr 9, 2025). Today premarket ~$767.38 — flat, digesting the surge.
+- **VIX:** Data unavailable via API today; prior readings showed ~15–18 range; well below 25 threshold; no VIX overrides assumed.
+- **Today's catalysts:**
+  1. **US Midterm Election results (Nov 3–4)** — Democrats won Congress; broad market rally +3% yesterday; today is follow-through/digestion.
+  2. **Q3 Productivity + Initial Jobless Claims (8:30 AM ET)** — secondary; labor market read.
+  3. **QCOM post-earnings:** Beat Q4 estimates but fell ~10% premarket — chip sector under pressure (sell-the-news pattern).
+  4. **ARM Holdings:** Beat Q2 estimates but lower premarket — further chip pressure.
+  5. **Airbnb (ABNB):** Reports Q3 AC today ($2.85 EPS / $4.75B rev est) — not actionable at open.
+- **Earnings before open:** No major market-moving names confirmed before open.
+- **Economic calendar:** Q3 Productivity + Initial Claims (8:30 AM ET); no FOMC, CPI, PPI today.
+- **Sector momentum (most recent data, Oct 26 StockCharts ranking):** Leading — XLE(1), XLK(2), XLV(3), XLF(4); Lagging — XLI, XLY, and others in bottom half.
+
+### Individual Signals (as of Nov 4 close)
+| Ticker | Trend | RSI | 52w Range % | Notes |
+|--------|-------|-----|-------------|-------|
+| AAPL | strong_uptrend | 57.7 | 95.6% | Near ATH $354.47; R:R insufficient |
+| MSFT | strong_uptrend | 64.3 | 98.5% | At ATH $559.12; R:R insufficient |
+| AMZN | strong_uptrend | 59.9 | 76.9% | Q3 beat; PTs $329-350; sector gate uncertain |
+| NVDA | weakening | 34.3 | 45.4% | Below MA50 $221 and MA200 $204; no entry |
+| META | weakening | 40.2 | 42.2% | Below MA50 $673; no entry |
+| GOOGL | downtrend | 30.3 | 13.2% | Below both MAs; near 52w low; no entry |
+| JPM | strong_uptrend | 63.2 | 83.9% | R:R insufficient near ATH zone |
+| UNH | strong_uptrend | 56.9 | 74.8% | R:R insufficient (1.26:1 max) |
+| XOM | strong_uptrend | 42.7 | 74.9% | R:R ~1.1:1 to 52w high; insufficient |
+| SPY | pullback_in_uptrend | 50.6 | 90.2% | Below MA50 $767.05 |
+
+### Trade Ideas
+
+1. **AMZN — Consumer Discretionary (XLY) / Post-Q3 Beat [EVALUATED — GATE FAIL]**
+   - Catalyst: Q3 earnings beat (search confirmed "top analysts raise AMZN PT on Q3 earnings beat"); Morgan Stanley PT $350, Wells Fargo $329, consensus ~$296-319.
+   - Signals: trend=strong_uptrend ✓ | RSI 59.9 ✓ | 76.9% of range (not at extreme) ✓ | Vol 2.78× yesterday ✓
+   - Entry: ~$266 | Stop: 10% = $239 | Target: $329-350
+   - R:R: ($329-$266) / ($266-$239) = 2.3:1 ✓ or ($350-$266) / 27 = 3.1:1 ✓ — qualifies on R:R
+   - **Gate fail: Sector = Consumer Discretionary (XLY) — Oct 26 StockCharts ranking placed XLY outside top 4 (XLE, XLK, XLV, XLF). XLY likely in lagging tier.**
+   - Next earnings: Already reported Q3 (beat); next report ~Jan-Feb 2027.
+   - Action: **PASS** — revisit if XLY rotates into leading half; set watchlist alert.
+
+2. **MSFT / AAPL — Technology (XLK) / AT ATH [PASS]**
+   - Both in strong_uptrend with bullish RSI; XLK is currently #2 leading sector ✓
+   - **Gate fail: R:R insufficient.** MSFT at 98.5% and AAPL at 95.6% of 52-week range. With 10% trailing stop, need 20%+ upside to clear 2:1. No credible analyst PT clears 2:1 from these levels for near-term swing trade.
+   - Action: **PASS** — no entry at ATH without clear 2:1 R:R.
+
+3. **XOM — Energy (XLE) / Post-Election Oil Fade [PASS]**
+   - XLE ranked #1 leading sector (Oct 26) ✓; XOM in strong_uptrend ✓; RSI 42.7 (not overbought) ✓
+   - **Gate fail: R:R.** Target = 52-week high $188.47; entry $169.46; risk $16.95 (10%); reward $19.01. R:R = 1.12:1 — fails 2:1 gate.
+   - Democrats winning also adds regulatory risk to fossil fuels.
+   - Action: **PASS** — insufficient R:R.
+
+### Risk Factors
+- **Post-election digestion:** Market up 3% yesterday; follow-through is mixed/flat today; not an ideal entry session.
+- **Chip sector weakness today:** QCOM and ARM both down on results despite beats — semiconductor pressure; NVDA already in weakening trend.
+- **Most leading names at ATH:** XLK(1), XLF(2), XLV(3) names are priced for perfection; R:R gate fails across the board.
+- **Missing TRADE-LOG entries Sep 3–Nov 4:** Account drawdown of ~$1,653 from Sep 2 snapshot; NVDA stop was triggered at some point; exact date/price unknown. Consider backfilling on next run.
+
+### Decision
+**HOLD** — No new positions at market open.
+- No setup clears all 6 confidence gates simultaneously.
+- AMZN has the most compelling setup (Q3 beat + 2.3-3.1:1 R:R) but XLY sector gate fails.
+- Near-ATH tech names (AAPL, MSFT) fail R:R gate.
+- Energy (XOM) fails R:R gate; oil thesis weakening post-election.
+- Chip stocks (NVDA, META) in confirmed weakening/downtrend.
+- Patience > activity — conviction gate rules.
+
+### Next-earnings watch (for pre-earnings options gate)
+| Ticker | Next Earnings |
+|--------|---------------|
+| AMZN | ~Jan-Feb 2027 (Q4 FY26) |
+| NVDA | ~Nov 19, 2026 est (Q3 FY27) |
+| MSFT | ~Jan 2027 |
+| AAPL | ~Nov 2026 (check exact date before any AAPL options) |
