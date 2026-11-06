@@ -990,3 +990,52 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-06 — Pre-Market Research (Day ~132, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: NVDA position (83 sh @ $225.86, stop $207.42, last logged Sep 2 at $224.08) no longer in account; trailing stop fired at some point Sep–Nov. Final P&L not committed to TRADE-LOG — gap in record.
+
+### Market Context
+- **WTI / Brent:** Not confirmed; oil demand narrative secondary today.
+- **S&P 500:** Crashed −4.34% yesterday (Nov 5) to $733.43 — worst day since April 2025 tariff shock; Nasdaq −5.52% entering correction; Dow −1,833 pts (−3.44%); $2.3T in tech market cap erased; all 11 sectors closed lower. Today pre-market: SPY ~$734.80 (+0.19% from $733.43 close). Nasdaq 100 futures +1.4%, S&P 500 futures +0.1%.
+- **VIX:** Closed Nov 5 at **28.17** (+69.7% on day) — 8-month high. Confirmed VIX > 25 → NO new options trades; stock positions allowed; **7% trailing stops required on any new stock position**.
+- **Cause of selloff:** Democratic midterm wins → AI regulation fears (data-center construction restrictions, stricter AI governance). XLK Nasdaq entered correction. Philly Semiconductor Index −12%.
+- **Today's catalyst:** October Payrolls (NFP, 8:30 AM ET) — primary macro event; could spike VIX above 30 on hot number, eliminating even stock entries.
+- **Sector momentum:**
+  - Leading: XLP Consumer Staples (strong_uptrend, RSI 64.5 bullish_momentum, 88.4% 52-week range) ✅
+  - Lagging: XLK Technology (weakening — Nasdaq in correction) ❌
+  - Mixed: XLU Utilities (bouncing_off_lows, below 200-day MA) ⚠️
+- **Chip stocks pre-market bounce:** NVDA +3.6%, Micron +7.5%, Lam Research +9%; market questioning whether worst is over.
+
+### Trade Ideas
+
+1. **NVDA — Oversold bounce [NO ENTRY]**
+   - Signals: price $181.59, trend=weakening (below 50d MA $220.66 and 200d MA $204.66), RSI 25.1 (oversold), 52-week range 21.9% (near low), ATR $7.31 (4.02%), prior session volume 3.18× avg (capitulation). Pre-market +3.6%.
+   - Gate failures: Sector XLK weakening/correction ❌; trend=weakening ❌; no specific named dated catalyst (oversold bounce ≠ gated event) ❌; VIX 28.17 blocks all options ❌; Democratic AI regulation risk = structural XLK headwind
+   - **Next earnings:** Unknown; research before any entry.
+   - Conclusion: RSI oversold and capitulation volume are interesting, but all strategy gates fail. PASS.
+
+2. **XLP component — Defensive rotation [NO ENTRY]**
+   - XLP $91.29, strong_uptrend, RSI 64.5, 52-week high $93.40 (88.4% range position — near high).
+   - Gate failure: VIX >25 requires 7% trailing stop. With entry at $91.29, 7% stop = $84.90 (risk $6.39). Target for 2:1 R:R = $104.07 — well above 52-week high of $93.40. R:R fails 2:1 gate ❌; no specific named catalyst ❌
+   - Conclusion: Leading sector, solid trend — but near-high entry with tighter stop (7% rule) makes R:R impossible. PASS.
+
+### Risk Factors
+- **VIX 28.17:** Elevated fear; no options permitted; 7% stop rule active for stocks
+- **NFP at 8:30 AM ET:** Hot number could spike VIX above 30 → NO new positions at all (strategy rule)
+- **AI regulation tail risk:** Democratic midterm control → potential data-center restrictions, AI legislation; XLK structural headwind for weeks/months
+- **Bounce fading:** SPY only +0.19% pre-market despite Nasdaq 100 futures +1.4% — weak follow-through; fear still elevated
+- **Post-crash volatility:** Whipsaws common; not a clean entry environment
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 28.17 (yesterday close) → options blocked; stock sleeve technically open but NFP risk could push VIX above 30 before we can even enter
+- No high-conviction setup passes the confidence gate: sector gate, R:R gate, and catalyst gate all fail for available candidates
+- Patience > activity; best posture is 100% cash until (1) AI regulation picture clarifies, (2) VIX returns below 20, (3) a clean high-conviction sector setup with 2:1+ R:R presents itself
+- Revisit pre-market Monday with fresh sector scan and earnings calendar
