@@ -990,3 +990,85 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-06 — Pre-Market Research (Day ~131, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — all cash
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA trailing stop (GTC $207.42, 10% below HWM $230.47) almost certainly triggered between Sep 2 and Nov 5 as NVDA declined from $224 → $181. Account equity consistent with an NVDA exit around $207–210. No EOD snapshots committed for Sep 3–Nov 5.
+
+### Market Context
+- **WTI oil**: ~$75–80/bbl (estimate; multiple conflicting sources, could not confirm exact figure for today)
+- **S&P 500 futures**: +0.2–0.4% (Nasdaq futures +1.1%) — mild bounce after yesterday's historic selloff. Sources: [Benzinga](https://benzinga.com/markets/prediction-markets/26/11/62966566/stock-market-will-sp-500-open-up-or-down-today-74), [Globe and Mail](https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-nasdaq-futures-rise-after-steep-ai-selloff-as-chip-stocks-stabilize/)
+- **VIX**: ~26.7–28.2 — ELEVATED. Closed yesterday at 28.2 (up from 16.6, +70% in one session). Strategy override: NO new options. Tighten stops to 7%. Source: [The Adaptive Trader](https://theadaptivetrader.substack.com/p/pre-market-note-november-6-2026)
+- **YESTERDAY (Nov 5) summary**: S&P 500 −4.4% (worst day since Apr 2025), Nasdaq −5.5% (correction territory), Dow −1,800 pts, $2.5T wiped. NVDA −8.3%, AMD −16%, PhilSemiconductor Index −12%. Cause: Democratic midterm gains → AI regulation fears, slower federal AI infrastructure spending. All 11 S&P sectors closed lower. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-plunge-chip-stocks-melt-down-193726491.html), [CNN](https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges), [CNBC](https://www.cnbc.com/2026/11/05/stock-market-selloff-ai-fears.html)
+- **TODAY's key event**: Nonfarm Payrolls (Oct) at 8:30 AM ET. Consensus ~65K (after Sep's weak +29K). ADP came in at +86K. This print is session-defining — wait before entering any position. Source: [FXMacroData](https://fxmacrodata.com/usd/labor/non-farm-payrolls/releases/usd_non_farm_payrolls_2026-11-06), [TIO Markets](https://tiomarkets.com/article/nfp-nonfarm-payrolls-preview-november-2026)
+- **Premarket chip recovery**: NVDA +3.6–4.3%, AMD +7%, AVGO +13%, Broadcom +13%, Micron +5–8%. Sources: [Seeking Alpha](https://seekingalpha.com/news/4667921-ai-and-chip-stocks-rebound-in-premarket-after-steep-selloff), [TipRanks](https://www.tipranks.com/news/ai-chip-stocks-nvidia-intel-amd-rebound-in-premarket-after-thursdays-bloodbath-whats-behind-the-recovery), [Invezz](https://invezz.com/news/2026/11/06/nvidia-amd-and-intel-stocks-rebound-sharply-is-wall-streets-ai-panic-easing/)
+- **Sector momentum YTD 2026** (as of Aug 2026; tech has since pulled back materially):
+  - Energy (XLE): ~+33% — leader
+  - Technology (XLK): ~+32% (Aug); estimated ~+25% now after Nov 5 Nasdaq −5.5% cascade
+  - Industrials (XLI): ~+20%
+  Sources: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Signals Pulled (pre-market)
+
+**NVDA** — $181.59 (yesterday close); premarket +4% ≈ $189
+- trend=weakening | RSI 25.1 (oversold) | 52w range 21.9% (near 1-year low) | ATR $7.31 (4.02%) | prior vol 11,076,400 (3.18× avg — panic selling)
+- MA50 $220.66, MA200 $204.66 — price below BOTH
+- Next earnings: **Nov 17, 2026** (~11 days) — massive catalyst; Q3 FY27 consensus ~$2.47 EPS, ~$108–109B revenue
+
+**AVGO** — $291.48 (yesterday close); premarket +13% ≈ $329
+- trend=downtrend | RSI 31.4 (neutral) | 52w range 0.7% (at 52-week low!) | ATR $14.11 (4.84%)
+- Downtrend, near 52-week low — FAILS trend gate for new entry
+
+**XOM** — $165.32 (yesterday close)
+- trend=pullback_in_uptrend | RSI 38.4 (neutral) | 52w range 69.0% (mid range) | ATR $4.76 (2.88%) | prior vol 727,248 (1.71× avg)
+- MA50 $168.64, MA200 $155.44 — above 200-day but below 50-day
+- Earnings: Reported Oct 30, 2026 (already past). Next: ~Jan 2027. No earnings event risk.
+- Analyst consensus: Buy, avg PT $173.17 (20 analysts). Source: [Benzinga](https://www.benzinga.com/node/62447738)
+- R:R (7% VIX-adjusted stop): Risk = $11.57, target $188 (52w high) = reward $22.68 → R:R ≈ 1.96:1 (barely passes)
+
+**SPY** — $733.43 (yesterday close)
+- trend=pullback_in_uptrend | RSI 33.7 (neutral/near oversold) | MA50 $766.40, MA200 $730.12
+- 52w range 68.4% (mid range) | prior vol 3,556,374 (2.71× avg — huge capitulation volume)
+
+### Trade Ideas
+
+1. **XOM — WATCH, potential entry after NFP clarity**
+   - Catalyst: Energy sector YTD leader; XOM Q3 beat (Oct 30) confirmed refining margin improvement; oil prices stable to elevated; pullback-in-uptrend setup.
+   - Entry zone: $163–166. Stop (7% VIX-adjusted): $153–154. Target: $188 (52w high, +14%) → R:R 1.96:1 ≈ 2:1 ✓
+   - Gate check: sector ✅ (energy #1 YTD), trend ✅ (pullback_in_uptrend), catalyst ✓ (refining margins, sector momentum), R:R ✅ (barely), no earnings event ✅, stop defined ✅
+   - Democratic midterm risk: potential longer-term headwind for fossil fuels (Dem regulation); short-to-medium term demand unchanged.
+   - Action: WATCH. Wait for NFP at 8:30. If print is soft (bullish for equities), re-evaluate XOM entry.
+
+2. **NVDA — WATCH for post-earnings entry, NOT today**
+   - Catalyst: Oversold (RSI 25.1), near 52w low, AI panic oversell. Earnings Nov 17 is a massive binary event. If Q3 beats (~$108B revenue, $2.47 EPS), could retrace to $210+.
+   - Entry zone: pre-earnings entry carries huge binary risk. Trend is weakening; below both MAs.
+   - Gate check: trend ✗ (weakening), catalyst ✓ (earnings), sector ✓ (tech still top-tier YTD)
+   - R:R (7% stop from $189): Risk $13.23, target $215 for 2:1 → requires 14% move to above both MAs.
+   - Action: WATCH. No entry today. Post-earnings entry (after Nov 17) cleaner if beat confirmed.
+
+3. **AVGO — NO ENTRY**
+   - Downtrend + at 52-week low ($291 vs 52w low $290). Too damaged to touch.
+
+### Risk Factors Today
+1. **NFP at 8:30 AM**: Strong print → rates-higher narrative → further risk-off; weak print → Fed pivot hopes → rally. Wait for it.
+2. **VIX 26–28**: No options (rule). 7% stops required (rule). Close to 30-threshold which would halt all new positions.
+3. **Democratic midterm regulation risk**: Slower federal AI spending, potential energy regulation — both themes need time to digest.
+4. **Earnings season continues**: NVDA Nov 17. Any pre-earnings volatility could trap an early entry.
+5. **AI selloff not necessarily over**: Jefferies called it "reactionary"; Dan Ives sees another 10–12% downside for chips. Unclear which is right.
+
+### Decision
+**HOLD — no trades today.**
+- VIX > 25: options OFF. 7% stop rule active.
+- NFP at 8:30: session-defining. Wait for the print.
+- XOM is the best-looking candidate (clean sector, pullback setup, earnings past). Revisit after NFP if energy holds up.
+- NVDA is oversold but in a weakening trend — better to wait for earnings event (Nov 17) and trend confirmation.
+- We protected capital through yesterday's historic -4.34% SPY day. That's the right call in hindsight.
+- Patience > activity. The opportunity will be clearer after NFP and VIX settles below 25.
