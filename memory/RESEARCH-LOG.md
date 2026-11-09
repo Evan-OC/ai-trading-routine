@@ -990,3 +990,100 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-09 — Pre-Market Research (Day ~133, Monday)
+
+### Account Snapshot
+- **Equity:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Buying Power:** $367,231.20
+- **Open positions:** None (0 stocks, 0 options)
+- **Open orders:** None
+- **Daytrade count:** 0
+- **API status:** LIVE ✅
+- **Notes:** NVDA position (83 sh @ $225.86) logged as of Sep 2 EOD was stopped out between Sep 2 and Nov 6 — trailing stop at $207.42 would have triggered during the late-Oct/early-Nov selloff (SPY fell from ~$778 Oct-12 to $733 Nov-5). Last_equity $91,807.80 as of 2026-11-06.
+
+### Scoreboard
+- **Us since launch:** −8.19% (equity $91,807.80 vs starting $100,000)
+- **SPY since launch:** +0.53% ($731.53 May-7 → $735.40 Nov-6)
+- **Behind SPY by:** 8.72 pts ⚠️
+- **Intraday (pre-market):** Us 0% (100% cash) | SPY est. +0.5% (futures up ~0.5%)
+
+### Market Context
+
+**Oil:**
+- WTI: ~$88.17/bbl (down nearly 3% premarket on Nov 9; Brent ~$102 Nov-6, trending lower)
+- Drivers: Democratic midterm sweep (Nov 3) → diplomatic signals → potential Iran deal → supply fear premium fading. Brent fell from ~$105 Nov-3 → ~$102 Nov-6 → ~$98 est. Nov-9. Sources: [5paisa](https://www.5paisa.com/blog/crude-oil-price-today-03-nov-2026), [Globe and Mail premarket](https://theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-stocks-edge-up-but-nvidia-woes-pose-a-fresh-test-oil-falls)
+
+**Indices:**
+- S&P 500 futures: +0.5% premarket; Dow futures +0.9%; Nasdaq 100 futures +0.3% — cautiously risk-on despite NVDA drag
+- SPY technical: price $735.40 | MA50 $765.68 (above price) | MA200 $730.36 (below price) → pullback_in_uptrend | RSI 35.0 (near oversold)
+- SPY ATR: $10.04 (1.37% daily typical move)
+- Last week: Midterm elections Tue Nov 3 → big +1.64% rally Nov 4 → sharp -4.35% selloff Nov 5 (reasons unclear; possibly tariff/China news + energy sector crash -4.8%) → marginal recovery Nov 6 +0.27%
+- Sources: [CNN post-election rally](https://www.cnn.com/2026/11/04/investing/us-markets-midterm-elections), [CNBC premarket Nov 9](https://www.cnbc.com/2026/11/09/nvidia-jensen-huang-chinese-spy-investigation.html)
+
+**VIX:**
+- Estimated ~20-22 (actual not available; spiked near 32 during Nov-5 selloff per market sources, crushed lower on partial recovery). From Jun 2026: 19.44; Jul 31: 16.0. Post-Nov-5 selloff expect elevated.
+- **Strategy rule check:** If VIX >25 → no new options; if VIX >30 → no new positions. Treat as ~20 until confirmed: no VIX override triggered, but options gate remains cautious.
+- Sources: [xtb.com VIX crush reference](https://www.xtb.com/int/market-analysis/news/vix-hits-1-month-low-as-wall-street-rebound-triggers-32-implied-volatility-crush)
+
+**Macro calendar:**
+- **TOMORROW Tue Nov 10, 8:30 AM ET: October CPI** — this is the defining event of the week. No position should be opened pre-CPI when cash-to-deploy is available. Sources: [BLS/thriveinmarkets](https://thriveinmarkets.com/calendar/dates/cpi-2026/), [financecalendar.com](https://www.financecalendar.com/event/us-cpi-report-october-2026/)
+- Veterans Day Nov 11 (Wed): US bond markets closed, equities open but lighter volume
+- Next FOMC: Dec 9, 2026 (est.)
+- Earnings this week: 115+ reports Nov 9-13 per TheStreet
+
+**Sector momentum (YTD as of Aug 14, most recent available):**
+- Energy (XLE): +39.4% — leading YTD but falling hard post-election (oil -9% Nov-4)
+- Tech (XLK): +32.1% — NVDA CEO probe creates near-term headwind
+- Industrials (XLI): +20.6%
+- Utilities (XLU): +4.5%
+- Communication Services (XLC): -3.8%
+- Consumer Discretionary (XLY): -0.8%
+- Source: [ChartRow / Westmount Fundamentals Aug 2026](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+
+### Top Story: Nvidia CEO Jensen Huang Investigation
+
+Nvidia's board opened an independent probe on Nov 8, 2026, after Huang admitted an affair with Alice Huang, a Megaspeed (Singapore) executive whom U.S. intelligence concluded was a Chinese spy. Board says "no reason to believe national security or NVIDIA secrets were compromised," but independent counsel is reviewing all interactions. NVDA down ~4-5% premarket Nov 9.
+
+**NVDA Signals:**
+- Price: $186.70 | MA50: $219.83 | MA200: $204.67 → **WEAKENING trend** (below both MAs!)
+- RSI: 30.6 (near oversold) | 52-week range: 28.4% (near 1-year low end)
+- ATR: $7.73 (4.14%) | Volume ratio: 1.74× (elevated selling)
+- Conclusion: Thesis broken, leadership risk, below both MAs. **DO NOT enter NVDA.**
+- Sources: [CNBC](https://www.cnbc.com/2026/11/09/nvidia-jensen-huang-chinese-spy-investigation.html), [CNN](https://www.cnn.com/2026/11/08/business/nvidia-investigation-ceo-jensen-huang)
+
+### Trade Idea Analysis
+
+**1. AMD — WATCH, entry deferred to post-CPI**
+- Catalyst: Q3 earnings beat Nov 3 (revenue +45% YoY to $13.4B, adj EPS $2.09 vs $1.94 est); Q4 guide $17B; Lisa Su says 2027 revenue +80%. Potential Nvidia beneficiary if Huang resigns or company loses government contracts.
+- AMD Signals: price $447.46 | MA50 $546.76 | MA200 $415.96 → pullback_in_uptrend
+  RSI: 38.2 (neutral, near oversold) | 52-week range: 55.1% (mid-range)
+  ATR: $36.46 (8.15% daily typical move!) | Volume ratio: 2.21× (unusual volume prior session — conviction)
+- R:R analysis: Entry ~$450. Stop at MA200 $416 = risk $34. Target: recovery to MA50 $547 = reward $97. R:R ≈ 2.9:1 ✅
+- Next earnings: Q3 just reported Nov 3 — next earnings ~Feb 2027 (90 days) ✅
+- Gates check: trend ✅ (above MA200), catalyst ✅ (strong earnings + Nvidia transfer), sector ✓ (tech YTD +32%), R:R ✅, liquidty ✅
+- **WAIT:** CPI tomorrow is binary. If hot → tech retreats further, AMD could break below MA200. Enter ONLY after CPI confirmation. Gate not met today because of CPI uncertainty.
+- Sources: [InvestingLive AMD Q3](https://investinglive.com/stocks/amd-shares-rise-after-hours-as-q4-revenue-outlook-of-17bn-tops-forecasts-on-ai-ramp/), [StockTwits AMD outlook](https://stocktwits.com/news-articles/markets/equity/amd-expectations-for-80-percent-revenue-jump-in-2027/cNGXj5vR9dK)
+
+**2. Energy sector (XOM, CVX) — SKIP**
+- Democrats won → oil falling → Energy no longer leading sector. Oil (WTI) -3% to $88 today. Energy sector dropped -4.8% on Nov 4. Sector tailwind reversal. SKIP until oil stabilizes.
+
+**3. Healthcare (XLV) — SKIP**
+- Democrats = Medicare negotiation risk for pharma. No clear uptrend catalyst.
+
+### Risk Factors
+1. **CPI hot print (Tue 8:30 ET):** If October CPI exceeds est., rates expectations spike → growth/tech selloff; AMD below MA200 possible.
+2. **NVDA CEO outcome:** If Huang exits or deeper probe findings emerge, broader AI/tech sentiment hit.
+3. **Post-election tariff risk:** Snippets suggest possible Trump tariff action on China after Dem midterm win — market hasn't fully priced this.
+4. **SPY technical weakness:** Below 50-day MA, RSI 35 — another leg down possible before stabilization.
+5. **VIX uncertainty:** If VIX is at 25+, options sleeve completely shut per strategy rules.
+
+### Decision
+**HOLD — no new trades today.**
+- 100% cash. Patience > activity.
+- CPI tomorrow is the week's fulcrum: soft print opens AMD entry; hot print extends the wait.
+- NVDA: thesis broken (below both MAs, CEO probe). Do not re-enter.
+- AMD: compelling but wait for CPI clarity before committing capital.
+- Energy: sector tailwind reversed with oil falling on Democratic win.
+- VIX unknown — treat as elevated (caution posture appropriate).
