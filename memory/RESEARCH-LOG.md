@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-09 — Pre-market Research (Day ~127, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 (confirmed live) |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L (intraday): $0 (100% cash, no change yet)
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%) vs SPY +0.53% ($731.53→$735.40); we trail by 8.72 pts.
+Last known equity close: $91,807.80 (Nov 6, balance_asof).
+
+### Market Context
+- **WTI / Brent:** Brent ~$96.75/bbl (−1.6% overnight) — geopolitical tension easing; oil off recent highs.
+- **S&P 500 futures:** Dow +0.9%, S&P 500 +0.5%, Nasdaq +0.6% — rebound after last week's −4.4% crash on Nov 5. S&P 500 rose to ~7,403 on Nov 9 (+0.36% from prior session). SPY prior close $735.40.
+- **VIX:** ~25.6–27 (elevated; down from ~28+ spike on Nov 5) — **ABOVE 25 THRESHOLD**: no new options trades; tighten stock stops to 7% (not 10%). ([xtb.com](https://xtb.com/market-analysis/vix-trims-today-rally-almost-in-half-to-27-as-wall-street-rebounds-from-multi-month-lows))
+- **Nov 5 crash context:** S&P −4.4%, Nasdaq −5.5% — worst day since Apr 2025. Driver: post-midterm AI/tech selloff; Democrats' wins raised concerns about AI spending slowdown; ~$2.5T in market cap wiped. ([CNN](https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges), [Fox Business](https://www.foxbusiness.com/markets/stocks-nov-5-2026))
+- **NVDA specific:** Board opened investigation into CEO Jensen Huang's relationship with an alleged Chinese spy — NVDA down 5.5–7% pre-market. Major negative catalyst for tech leadership thesis. ([TipRanks](https://tipranks.com/news/stock-market-today-nov-9-nvidia-stock-falls-on-probe-into-ceo-huang-focus-on-inflation-data-ai-earnings))
+- **Economic calendar this week:** CPI and PPI data due (dates to confirm) — primary volatility events; Cisco and CoreWeave earnings also in focus. No major release confirmed at open today. ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-november-9-dow-sp-500-nasdaq-nvidia-090535419.html))
+- **Sector momentum (current):** Defensive rotation underway. Consumer Staples (#1), Healthcare (#2) leading; Technology is now the WEAKEST sector. ([thetrading.tools](https://www.thetrading.tools/manuals/sector-rotation), [pcthematic.substack.com](https://pcthematic.substack.com/p/daily-market-report-november-6-2026))
+
+### Sector Signals (live)
+| ETF | Trend | RSI | 52w Range | Vol Ratio |
+|-----|-------|-----|-----------|-----------|
+| XLV (Healthcare) | strong_uptrend | bullish_momentum (62.8) | 85.1% | 1.08× |
+| XLP (Consumer Staples) | strong_uptrend | bullish_momentum (59.4) | 81.9% | 1.70× |
+| SPY | pullback_in_uptrend | neutral (35.0) | 69.7% | 1.45× |
+
+### Trade Candidates Screened
+
+**Consumer Staples (XLP — leading):**
+- **KO**: strong_uptrend, RSI bullish_momentum, 94.3% of 52w range (near ATH ~$97); ATR 1.86%; vol 1.04×. R:R issue: at 94.3% range, 7% stop = $88.97, need 14% upside ($109) to clear 2:1 — requires breaking above 52w high without specific catalyst. SKIP.
+- **PG**: strong_uptrend, RSI bullish, 84.5% range; similar R:R constraint at current price. SKIP.
+- **WMT**: trend=recovering (not strong uptrend) — fails confirmed uptrend gate. SKIP.
+- **PEP**: bouncing_off_lows — fails gate. SKIP.
+
+**Healthcare (XLV — leading):**
+- **LLY**: strong_uptrend, RSI bullish_momentum, 83.7% range; ATR 3.33%; vol 1.79× (elevated — meaningful interest). Best technical setup. No confirmed specific catalyst found pre-open. WATCH.
+- **JNJ**: strong_uptrend, RSI bullish, 94.3% range (near 52w high); R:R same constraint as KO. SKIP.
+- **ABBV**: strong_uptrend, RSI bullish, 89.8% range; vol 0.81× (below normal). SKIP.
+- **UNH**: strong_uptrend but RSI neutral; 67.4% range; ATR 3.05%. UNH had Berkshire exit ($1.6B stake) in prior session — institutional headwind. SKIP.
+
+### Risk Factors
+- **VIX ~27 (above 25 threshold):** Options sleeve completely closed; stock stops must be 7% (tighter = higher risk of noise-out); normal daily volatility can exceed stop cushion faster.
+- **CPI/PPI data this week:** Binary events; entering before the print adds inflation surprise risk; a hot CPI could send VIX back toward 30+ and halt all new entries.
+- **NVDA CEO investigation:** Significant negative headline for the AI/tech thesis; could weigh on broad market sentiment if investigation expands.
+- **R:R constraint on defensive names:** Leading sector names (KO, JNJ) are near 52-week highs; with 7% stop (not 10%), the 2:1 R:R target requires 14%+ upside that pushes above ATHs — achievable but needs a specific catalyst.
+- **Market rebounding on open:** Chasing a rebound in a VIX-elevated environment is a classic momentum trap; better to wait for stabilization.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX > 25 → options forbidden, 7% stop rule applies; no options trade is correct.
+- Defensive rotation into XLV/XLP is real (both strong_uptrend + bullish RSI) but specific named catalysts not confirmed pre-open.
+- CPI/PPI data this week = do not build book ahead of binary events.
+- Candidates are near 52-week highs; R:R with 7% stop is tight; wait for a pullback in XLV/XLP names or a confirmed catalyst.
+- LLY is best single-name setup (elevated volume, strong trend, not at ATH); WATCH for catalyst or pullback to improve R:R.
+- Market rebounds are tradeable but conviction gate requires more than "sector rotation." Return to this list post-CPI/PPI.
+- Trades this week so far: 0. Open positions: 0. 100% cash preserved for a higher-conviction entry.
+
+### Next-earnings Lookup (for any potential LLY trade)
+- LLY next earnings: requires WebSearch before initiating any position.
