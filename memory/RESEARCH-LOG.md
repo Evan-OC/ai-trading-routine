@@ -990,3 +990,85 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-10 — Pre-Market Research (Day ~131, Tuesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231 | Daytrade count: 0
+- Open positions: None (all cash)
+- Open orders: None
+- API status: LIVE ✅
+- Note: NVDA 83-share position (last logged Sep 2 at $224.08, stop $207.42 / HWM $230.47) no longer held. NVDA peaked ~$243.37 (Oct 7); trailing stop trailed to ~$219 and auto-triggered on the subsequent decline. Exact exit date unlogged (most likely October). Account settled at $91,808 all-cash by Nov 9 close. No EOD snapshots logged Sep 3 – Nov 9 due to missing session runs.
+- SPY yesterday close: $752.72 | SPY since-launch (May 7, $731.53): +2.90% | Us since-launch: −8.19% | Behind SPY by 11.1 pts
+
+### Market Context
+- **Oil**: WTI ~$97/bbl (est.), Brent ~$102/bbl — falling on US-Russia-Ukraine peace talks in Abu Dhabi (today + tomorrow). Oil down from recent highs as supply-disruption fears ease. Sources: [Khaleej Times](https://www.khaleejtimes.com/business/oil-prices-ease-to-nearly-four-week-low-amid-peace-talks), [OilPrice.com](https://oilprice.com/Energy/Crude-Oil/Trump-Bombs-Iran-Talks-Peace-and-Sends-Oil-Prices-Tumbling.html)
+- **S&P 500**: SPY closed $752.72 Nov 9 (+2.35% from Nov 6 close $735.40). Still in pullback_in_uptrend (below MA50 $765.35, above MA200 $730.67). RSI 45.8 (neutral). Pre-market futures unavailable — peace talks may provide risk-on lift. Prior session: big bounce after election-day plunge.
+- **VIX**: Spiked to ~28 on Nov 5 election day (Democrats unexpectedly won both chambers; AI regulation fears drove NVDA −9.3%). Since recovered significantly — xTB cited "VIX hits 1-month low" with "32% implied volatility crush" post-election. Estimated range today: 18–22. No live reading available pre-market. ⚠️ Treat stock stops as 7% (tighter) until VIX confirmed <25 at open. Sources: [TheTrading.Tools](https://www.thetrading.tools/chart-of-the-day/2026-11-05-vix-up-70-percent-in-a-day), [xTB](https://www.xtb.com/int/market-analysis/news-and-research/vix-hits-1-month-low-as-wall-street-rebound-triggers-32-implied-volatility-crush)
+- **Key release**: CPI (Oct) — possibly 8:30am ET today. One source confirms (Simian X); others cite Dec 10. Treat as uncertain — monitor at open.
+- **No FOMC today**: FOMC minutes Nov 18. Next rate decision Dec 9.
+- **Post-election context**: Democrats won both House and Senate on Nov 5 (unexpected). AI regulation concerns triggered election-day selloff (NVDA −9.3%, XLK −7.9% from Oct levels). Market has partially recovered. Key risk: policy uncertainty around AI sector.
+- **Peace talks (key macro catalyst today)**: US-Russia-Ukraine in Abu Dhabi Nov 10–11. If progress = risk-on, oil falls further, Staples underperform. If talks collapse = oil spikes, volatility.
+- **Sector performance this week (Nov 3–9 post-election, most recent data)**:
+  - XLP (Consumer Staples): +2.17% — strong_uptrend ✅ LEADING
+  - XLE (Energy): −7.11% — pullback_in_uptrend ⚠️ (oil falling on peace talks)
+  - XLI (Industrials): −1.46% — downtrend ❌
+  - XLK (Tech): −3.19% — mixed (NVDA/AI drag)
+  - SPY: −0.22%
+
+### Current Position Review
+- **No open positions.** NVDA trailing stop triggered (est. October 2026, ~$219 based on HWM $243.37 × 0.90). Exit ~$18,100 (83 shares). Portfolio fully in cash at $91,808.
+
+### NVDA (Nvidia) — Monitoring only; not held
+- Last price: $178.64 (Nov 9 close). Down from Sep 2 $224 and Oct 7 peak $243.37 (−26.6% from peak).
+- Trend: weakening (below MA50 $219.05 and MA200 $204.62) ❌ — fails trend gate
+- RSI: 27.2 (oversold) — massive Nov 5 volume (5.87× average; 25.2M vs 4.3M avg) = conviction selling
+- Q3 FY27 earnings: **November 17 (Monday), after close** — 5 trading days → **options blackout in effect now**. No new NVDA options this week.
+- Next steps: Monitor post-earnings for potential recovery entry if trend reestablishes (needs price above MA50 $219+). Revenue consensus ~$108B; Huang says cloud GPUs "sold out." Bearish setup until tech selloff stabilizes.
+
+### Trade Ideas
+
+#### 1. WMT (Walmart) — WATCH; conditional stock entry after CPI
+- Sector: XLP (Consumer Staples) strong_uptrend ✅
+- Trend: recovering (price $125.61 above MA50 $112.93 and MA200 $118.75; MA50 still below MA200 ✓) ✅
+- RSI: 63.5 (bullish_momentum) ✅
+- 52w: low $98.91 / high $135.14 / current 73.7% (mid range)
+- ATR: $3.00 (2.39%)
+- Catalyst: Defensive rotation into Staples; Q1 FY27 EPS beat (May $0.66 vs $0.65); consumer resilience. No specific dated event today — waiting for CPI confirmation. ⚠️ (gate b borderline)
+- Entry: $125–$127 (buy on benign CPI at or below expectations)
+- Stop: $113.50 (10% trailing GTC) → risk $12/share
+- Target: $151+ (2:1 R:R; requires break of 52w high $135.14 and new ATH run)
+- Earnings: **Nov 19 BMO (9 days)** — stock hold through earnings fine; ⚠️ options blackout starts Nov 12
+- Gate: Sector ✅ | Trend ✅ | Catalyst ⚠️ (sector rotation but no specific event today) | R:R ✅ | Earnings (stock) ✅
+- Next earnings found: November 19, 2026 BMO; consensus $187B rev, EPS $0.64. Source: [TipRanks/days.to](https://days.to/walmart-earnings)
+
+#### 2. PG (Procter & Gamble) — WATCH for breakout
+- Sector: XLP (Consumer Staples) strong_uptrend ✅
+- Trend: strong_uptrend (price $168.38 above MA50 $152.50 and MA200 $149.48) ✅
+- RSI: 67.3 (bullish_momentum — healthy, not overbought) ✅
+- 52w: low $137.63 / high $170.50 / current 93.6% (near 1-year high)
+- ATR: $3.36 (2.00%)
+- Catalyst: Sector leadership; PG outperforming sector (+3.9% this week vs XLP +2.2%). Resistance at $170.50. No specific catalyst to push through. ⚠️ (gate b fails; needs breakout trigger)
+- Entry: Only on confirmed breakout above $170.50 on volume ≥1.5× avg (650K+ shares)
+- Stop: $151.54 (10% trailing) → risk $16.84/share
+- Target: $202+ (2:1 R:R)
+- Earnings: ~January 2027 — no event risk in hold window ✅
+- Next earnings: ~Jan 2027 (Q2 FY2025 cycle; last report ~Oct 2026). Source: standard P&G quarterly cycle.
+- Gate: Sector ✅ | Trend ✅ | Catalyst ⚠️ (needs breakout trigger; resistance at 52w high) | R:R ✅ | Earnings ✅
+
+### Risk Factors
+1. **CPI uncertainty**: Possibly 8:30am ET today. Hot print → all equities fall; cold print → risk-on, possible Staples underperform.
+2. **VIX recovery unconfirmed**: Spiked to 28 on Nov 5. Estimated 18–22 today but no live reading. If still >25: no new options, tighten stock stops to 7%.
+3. **Peace talks wildcard**: Abu Dhabi talks today. Success = risk-on = Staples money rotates to tech. Failure = oil spikes, volatility back.
+4. **NVDA earnings Nov 17**: Options blackout now. Post-earnings volatility could spill into broader tech.
+5. **WMT earnings Nov 19**: 9 days away. Any WMT entry carries earnings event risk (stock fine; options blocked from Nov 12).
+
+### Decision
+**HOLD — no trades today.**
+- VIX recovery unconfirmed (likely <25 but not verified live).
+- No specific dated catalyst clears the full entry gate for WMT or PG.
+- CPI possibly at 8:30am ET — wait for the print before committing capital.
+- Patience > activity. All-cash is correct heading into CPI + peace talks + NVDA earnings week.
+- **Revisit this afternoon**: If CPI is benign + VIX confirms <20 + WMT shows momentum above $127, re-evaluate WMT stock entry before Nov 12 options blackout.
