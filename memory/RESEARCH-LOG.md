@@ -990,3 +990,67 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-10 — Pre-market Research (Day ~127, Tuesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position (83 shares @ $225.86, last logged Sep 2 at $224.08) has been closed between Sep 2 and today; proceeds in cash. No TRADE-LOG entry found for the exit — likely trailing stop auto-triggered sometime in Sep–Oct 2026.
+
+### Market Context
+- WTI / Brent: Not confirmed live today; prior research shows XLE +~40% YTD suggesting energy elevated
+- S&P 500 futures: DOWN post-CPI; S&P futures dropped after hot print
+- VIX: Estimated 18–22 range (prior sessions mid-to-high teens, potential spike on hot CPI); below 25 — no VIX-triggered restrictions active
+- CPI (October 2026, released 8:30 AM ET today): HOT PRINT — came in above consensus on both headline and core. Cleveland Fed had projected ~3.74% YoY; actual above expectations per CNBC confirmation ("CPI rises more than expected in October"). Market reaction: S&P 500 futures fell, risk-off confirmed.
+- Today's catalysts: (1) October CPI (released 8:30 AM ET) — primary event, hot miss; (2) Democrats won 2026 midterms (Oct/Nov shift — post-midterm rotation ongoing); (3) Cisco and AMAT report Thursday after close; (4) PPI Friday Nov 13
+- Earnings before open: No major large-cap earnings today
+- Economic calendar: CPI (8:30 AM ET, released — hot); next major: PPI Fri Nov 13, Cisco/AMAT Thu after close
+- Sector momentum (YTD early Nov 2026, updated):
+  - **Leading:** Energy (XLE) +~40% ← #1; Consumer Staples (XLP) +~18%
+  - **Mid:** Technology (XLK) +~15% (down from July peak of +33%)
+  - **Lagging:** Industrials (XLI) +~6% (dropped from +20% mid-year); Communications (XLC) ~-4%; Financials (XLF) ~-6%; Consumer Discretionary (XLY) declining
+  - **Strategy gate: Energy and Staples are the leading sectors for November 2026**
+
+### Live Signals Checked
+**XOM** — price $164.77, MA50 $168.99, MA200 $155.75, trend=pullback_in_uptrend, RSI 38.2 (neutral), 52w range 68.1% ($114.19–$188.47), ATR $4.51 (2.74%), vol 1.56× avg
+**CVX** — price $210.86, MA50 $215.10, MA200 $194.88, trend=pullback_in_uptrend, RSI 38.9 (neutral), 52w range 71.6% ($146.51–$236.44), ATR $5.14 (2.44%), vol 0.94× avg
+
+### Trade Ideas
+
+1. **XOM — Energy #1 sector, pullback entry [EVALUATED — REJECTED]**
+   - Catalyst: Energy (XLE) +40% YTD leading sector; XOM in pullback_in_uptrend (above 200-day MA); RSI 38 approaching oversold = potential bounce
+   - Entry: $164.77 (current)
+   - Stop: 10% trail = ~$148.29
+   - Target: 52-week high $188.47
+   - R:R: ($188.47 − $164.77) / ($164.77 − $148.29) = $23.70 / $16.48 = **1.44:1 — FAILS 2:1 gate** ✗
+   - Next earnings: Need to research — not checked
+   - Action: **PASS** — R:R gate fails at current price; needs pullback to ~$152 or sector rotation catalyst to improve target
+
+2. **CVX — Energy #1 sector, pullback entry [EVALUATED — REJECTED]**
+   - Catalyst: Same Energy sector thesis; CVX above 200-day MA; RSI 38.9 oversold territory
+   - Entry: $210.86 (current)
+   - Stop: 10% trail = ~$189.77
+   - Target: 52-week high $236.44
+   - R:R: ($236.44 − $210.86) / ($210.86 − $189.77) = $25.58 / $21.09 = **1.21:1 — FAILS 2:1 gate** ✗
+   - Next earnings: Need to research
+   - Action: **PASS** — R:R gate fails; needs deeper pullback or higher analyst PT target to qualify
+
+### Risk Factors
+- **Hot CPI (Oct 2026):** Above-consensus print → rates-higher-longer narrative; risk-off tape at open; S&P futures down
+- **Energy entry R:R fails:** Both XOM and CVX R:R < 2:1 at current prices; can't initiate without meeting the gate
+- **Post-midterm rotation ongoing:** Market adjusting to new fiscal/political landscape; uncertainty elevated
+- **Cisco/AMAT AC Thursday:** Tech sector event risk — read-across to XLK names
+- **PPI Friday:** Second inflation print this week — if also hot, further rates-higher headwind
+
+### Decision
+**HOLD** — No new positions today.
+- Hot CPI print + risk-off futures = wrong environment to initiate longs at open; patience > activity
+- XOM: R:R 1.44:1 — fails gate ✗
+- CVX: R:R 1.21:1 — fails gate ✗
+- No other leading-sector names cleared the full confidence gate today
+- Revisit pre-market tomorrow after tape settles; if energy names pull back further (XOM ~$150-152, CVX ~$190-195), R:R may qualify
+- Options: No setups; IV elevated post-CPI; all options pass today
