@@ -990,3 +990,87 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-11 — Pre-Market Research (Day ~131, Wednesday — Veterans Day)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: NONE — fully in cash
+- Open orders: NONE — no trailing stops active
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position (83 sh @ $225.86) was stopped out after Sep 2 (stop was $207.42 GTC). Current NVDA price $168.78 confirms execution well below stop. No sessions committed between Sep 2 and today.
+
+### Market Context
+- **WTI oil:** ~$90–92/bbl (est.); Brent ~$97–98/bbl — elevated vs year-ago levels; Brent averaged $97.01/b in Q3 per IEA. Exact Nov 11 quote unconfirmed pre-market. Sources: [5paisa Oct 28](https://www.5paisa.com/blog/crude-oil-price-today-27-oct-2026)
+- **S&P 500 / Futures:** SPY $749.93 (prior close); below MA50 $765.01, above MA200 $730.96 — pullback_in_uptrend. Nov 5 drop: −4.3% (SPY $766.73 → $733.43) driven by AI-regulation fears post-midterm elections. Partial recovery Nov 9 (+2.4%) but Nov 10 −0.37%. Futures direction unclear pre-market.
+- **VIX:** Estimated 18–23 (uncertain). Was ~16.0 on Jul 31; Nov 5 spike likely pushed to 20–25 range; partial recovery but above pre-selloff levels. No strategy overrides confirmed without exact reading — verify at open.
+- **Veterans Day:** Bond market closed; equities open with lighter volume expected.
+- **CPI (Oct 2026):** Released yesterday Nov 10 at 8:30am ET. Prior reading: Sep CPI 3.7% YoY (vs 3.6% est — hot). Oct preview expected 0.3% monthly rise. Fed rate hike odds climbing per multiple sources. Sources: [Political.org Nov 9](https://political.org/2026/11/09/inflation-stays-hot-ahead-of-key-october-cpi-report-as-fed-rate-hike-odds-climb-before-december-meeting/), [Kiplinger](https://www.kiplinger.com/investing/economy/october-2026-cpi-report-what-to-expect)
+- **PPI (Oct 2026):** Friday Nov 13 at 8:30am ET — do not commit new capital before this release.
+- **FOMC minutes:** Nov 18, 2026 at 2:00pm ET.
+- **Midterm elections (Nov 5):** Results drove AI-regulation fears — NVDA −9.3% and broader tech selloff. Potential stricter rules on AI data-center construction. Source: [Trefis Nov 6](https://www.trefis.com/stock/nvda/articles/623367/whats-going-to-happen-with-nvidia-stock-soon/2026-11-06)
+- **NVDA earnings:** Nov 17, 2026 AH — 6 days away. Q3 FY27 guidance ~$108B revenue (+/−2%), gross margin ~74%. Stock within 5-trading-day pre-earnings blackout — NO new options on NVDA. Source: [InsiderFinance](https://www.insiderfinance.io/news/nvidia-stock-nov-17-earnings)
+- **Sector momentum (est., mid-Aug data + recent observation):** Energy was +39.4% YTD through Aug; recent pullback (XOM −12% from highs) but still likely leading. Tech (XLK) deteriorating sharply — YTD potentially near flat/negative. Industrials (XLI) also gave back gains (ETN −25% from Aug high).
+
+### Signals Snapshot
+
+**XOM (ExxonMobil) — WATCH only**
+- Price: $164.42 | Trend: pullback_in_uptrend (MA50 $169.06 / MA200 $155.90)
+- RSI 37.8 (neutral, approaching oversold) | 52w range: 67.6% (mid range)
+- ATR: $4.53 (2.76%) | Volume: 0.84× normal (about-normal)
+- Q3 earnings Oct 30: $4.23/sh adjusted — robust beat. Next Q4 ~late Jan 2027 (no earnings risk near-term).
+- Entry gate: trend ✅ | sector ✅ | catalyst ✅ (oil elevated, geopolitical) | R:R ❌ (1.46:1 with 52w high $188.47 as target; need $197.30 for 2:1) | Conclusion: WATCH — R:R gate fails
+- Next earnings: Q4 2026 estimated late Jan / early Feb 2027. No near-term earnings risk.
+
+**CVX (Chevron) — WATCH only**
+- Price: $211.21 | Trend: pullback_in_uptrend (MA50 $215.19 / MA200 $195.10)
+- RSI 39.4 (neutral) | 52w range: 71.9% (mid range)
+- ATR: $5.18 (2.45%) | Volume: 0.89× normal (about-normal)
+- Same thesis as XOM. R:R even tighter: needs $253 for 2:1 vs 52w high $236.44. WATCH.
+- Next earnings: Q4 2026 estimated late Jan / early Feb 2027.
+
+**NVDA (Nvidia) — NO ENTRY**
+- Price: $168.78 | Trend: WEAKENING (below MA50 $218.01 AND MA200 $204.54) ❌
+- RSI 23.7 (oversold — beaten down) | 52w range: 5.7% (near 1-year low ⚠️)
+- ATR: $8.67 (5.14%) | Volume: 3.76× normal — massive recent selling
+- Earnings Nov 17 AH: within 5-trading-day blackout (NO options). Stock trend gate fails (weakening).
+- Decision: DO NOT TRADE. Neither stock (weakening trend) nor options (blackout + IV likely elevated).
+
+**ETN (Eaton) — NO ENTRY**
+- Price: $354.24 | Trend: WEAKENING (below MA50 $403.42 AND MA200 $397.65) ❌
+- RSI 41.7 (neutral) | 52w range: 25.5% (near lower range)
+- Trend gate fails. No entry.
+
+### Trade Ideas
+1. **XOM — WATCH, do not buy today**
+   - Catalyst: Elevated oil prices (Brent ~$97/b), energy sector YTD leader, Q3 beat.
+   - Entry: ~$164–165. Stop (10% trail): ~$148. Target: $197+ needed for 2:1 R:R — above 52w high $188.47.
+   - Gate: trend ✅, sector ✅, catalyst ✅, R:R ❌ — do not buy until R:R gate is met.
+   - Better entry: pullback to $148–152 (makes 52w high a 2:1+ target) OR breakout above MA50 $169 on volume ≥1.5× with $197 target path.
+
+2. **CVX — WATCH, do not buy today**
+   - Same thesis as XOM. R:R gate fails at current prices. Wait for deeper pullback or MA50 reclaim.
+
+3. **NVDA post-earnings (Nov 17) — monitor from sidelines**
+   - If NVDA reports a beat on Nov 17 and stock gaps up through MA50/MA200, could re-enter on the second day. Too early now; watch the earnings reaction.
+
+### Risk Factors
+1. VIX unknown exactly — if >25, no new options and tighten all stock stops to 7%. Verify at open.
+2. CPI reaction still playing out — if Oct print was hot, rate-hike expectations rise, equities under pressure.
+3. PPI Friday Nov 13 — another inflation data point; don't lock in positions until after.
+4. NVDA earnings Nov 17 — massive AI sector overhang; broad tech may remain under pressure.
+5. AI regulation fears post-midterms — potential structural headwind for tech/AI names.
+6. Veterans Day lighter volume — today's price action less representative; wait for normal session.
+
+### Decision
+**HOLD — no new trades today.**
+- 100% cash. Patience > activity.
+- VIX uncertain — need to verify before any new position.
+- Both XOM and CVX fail the 2:1 R:R gate at current prices.
+- ETN and NVDA fail the trend gate.
+- Bond market closed today (Veterans Day) — lighter, less reliable volume signals.
+- PPI Friday is session-defining; wait for it before any new stock commitment.
+- Best upcoming opportunity: energy names (XOM/CVX) on a deeper pullback or clean MA50 reclaim; NVDA post-earnings if it beats and reclaims the 200-day MA.
