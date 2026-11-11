@@ -990,3 +990,77 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-11 — Pre-market Research (Day ~129, Wednesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: $0 (all cash, no positions).
+Phase P&L since launch (May 7): −$8,192.20 (−8.19%).
+SPY launch (May 7): $731.53 → SPY yesterday close: $749.93 → SPY since launch: +2.52%.
+We trail SPY by 10.71 pts since launch.
+
+### Market Context
+- **WTI / Brent:** Brent ~$92.20/bbl (+0.78% premarket) — geopolitical bid sustained
+- **S&P 500 futures:** +0.8%; Nasdaq-100 futures: +1.9% — positive risk-on open
+- **VIX:** ~18.4 (falling, −4–5% premarket) — well below 25 threshold; options sleeve permitted
+- **Semiconductors:** SOXX +4.9% premarket — oversold bounce; NVDA recovering from steep selloff
+- **10Y Treasury:** Near 5% — persistent headwind for growth multiples
+- **Veterans Day:** Bond market closed; equity markets open; lighter volume likely
+- **Today's catalysts:** Oversold semiconductor bounce; macro light day
+- **Earnings before open:** No major macro-relevant names
+- **Sector momentum:**
+  - Leading: XLV Healthcare (strong_uptrend, RSI 68.4, +20.86% YTD) ✅; XLP Consumer Staples (strong_uptrend, RSI 62.0, +18.21% YTD) ✅
+  - Lagging: XLK Technology (weakening, RSI 36.3); XLI Industrials (downtrend, RSI 51.0); XLB Materials (recovering, 20.3% of 52w range)
+
+### NVDA Review
+- Last: $168.78 | MA50: $218 | MA200: $204 → trend=**weakening** (below both MAs)
+- RSI 23.7 (oversold); 52-week range: 5.7% (near 1-year LOW); prior session volume: 18.1M (3.76× avg) — panic-level selling
+- Next earnings: est. Nov 17–18 (within 5-day pre-earnings window → options FORBIDDEN)
+- Action: **PASS** — trend gate fails (weakening, not uptrend); within pre-earnings window; oversold bounce does not = buy signal without confirmed uptrend
+
+### Trade Ideas
+
+1. **ABBV (AbbVie) — Healthcare / Q3 beat [CONSIDERED, FAILED R:R]**
+   - Catalyst: Q3 beat (SKYRIZI/RINVOQ record revenue), analyst PTs raised, 52-week high ✓
+   - Signals: trend=strong_uptrend | RSI 61.7 | 52w range 91.9% | ATR $7.01 (2.39%)
+   - Sector: XLV ✓ (leading)
+   - Entry: ~$294 | Stop: 10% = $264.60 (risk $29.40) | Target to get 2:1: $352.80
+   - Street-high analyst PT: ~$344 → R:R = $50/$29.40 = **1.70:1 → FAILS 2:1 gate ✗**
+   - Next earnings: Need to research before any re-entry
+   - Action: **PASS** — near 52-week high, insufficient defined upside for 2:1 R:R; revisit on 7–10% pullback
+
+2. **LLY (Eli Lilly) — Healthcare / GLP-1 leadership [CONSIDERED, FAILED R:R]**
+   - Catalyst: Q3 beat, GLP-1 (Zepbound/Mounjaro) dominance, sector rotation ✓
+   - Signals: trend=strong_uptrend | RSI 69.9 (near overbought) | 52w range 96.6% (AT high) | ATR $45.88 (3.20%)
+   - Sector: XLV ✓ (leading)
+   - Entry: ~$1,432 | Stop: 10% = $143 risk | Target for 2:1: $1,718
+   - Latest analyst PT: $1,600 → R:R = $168/$143 = **1.17:1 → FAILS 2:1 gate ✗**
+   - Action: **PASS** — at 52-week high, analyst PTs not far enough above current price; R:R gate fails
+
+### Risk Factors
+- Both leading-sector candidates (ABBV, LLY) are at/near 52-week highs; 10% stops with standard 20% targets structurally fail the 2:1 R:R gate
+- NVDA pre-earnings window + weakening trend = zero tech exposure; don't chase oversold bounce against broken trend
+- 10Y Treasury near 5% = persistent headwind for equities
+- Light Veterans Day volume may exaggerate intraday moves; widen spreads
+- Portfolio down −8.19% since launch vs SPY +2.52% — urgency is real but conviction gate is non-negotiable
+
+### Decision
+**HOLD — No new positions.**
+- VIX ~18.4: all rules active; no restrictions.
+- No candidate clears the 2:1 R:R gate today. ABBV at 1.7:1, LLY at 1.17:1.
+- NVDA: trend=weakening, within pre-earnings window, near 52-week low. PASS.
+- Sector landscape: XLV and XLP are leading but at all-time high territory where entries require unrealistic price targets for 2:1 R:R.
+- Monitor: ABBV and LLY pullbacks to 7–10% from recent highs (ABBV ~$265–275, LLY ~$1,290–$1,330) would restore R:R; check next earnings dates before re-initiating.
+- Patience > activity. 100% cash preserves optionality for a better entry window.
