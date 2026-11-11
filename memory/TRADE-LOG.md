@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 11 — EOD Snapshot (Day ~133, Wednesday — Veterans Day)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~133 (Wed Nov 11, Veterans Day). No positions, no open orders — portfolio 100% cash at $91,807.80. Day P&L $0 (all cash, no positions, no change). Phase P&L −$8,192 (−8.19%) vs SPY since launch +3.93% (SPY: $731.53 launch May 7 → $760.31 close today); we're behind the S&P 500 by 12.12 pts since launch. SPY today: +1.38% (prior close $749.93 → $760.31) — we were flat (all-cash drag), lagged by 1.38 pts today ⚠️. NOTE: EOD snapshots for Sep 3–Nov 10 not committed due to missing session runs. NVDA trailing stop (set at $207.42, HWM $230.47) implied triggered sometime between Sep 2 and today based on account equity decline from $93,461 → $91,808 (−$1,653). Implied NVDA exit ~$204/share — $1,793 realized loss on that trade. Trades today: 0. Trades this week (Mon Nov 9–Wed Nov 11): 0. Market: Veterans Day — bond markets closed, equity markets open with reduced volume (SPY 0.55× avg). SPY in pullback_in_uptrend (price $760.31, below MA50 $765, above MA200 $731, RSI 50.1 neutral/bullish). No new high-conviction entry identified today. Cash fully available to deploy when next setup emerges.
