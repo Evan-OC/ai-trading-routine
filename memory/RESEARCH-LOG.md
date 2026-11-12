@@ -990,3 +990,73 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-12 — Pre-Market Research (Day ~128, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — fully in cash
+- Open orders: 0 (no GTC trailing stops active)
+- Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: NVDA trailing stop (GTC $207.42, HWM $230.47) must have triggered between Sep 2 and today; last logged equity $93,461 → current $91,807. NVDA stop-out approx −$1,530 realized (not separately logged).
+
+### Market Context
+- **WTI**: ~$90.34 / **Brent**: ~$97.75 (as of Nov 8, 2026 — most recent dated data). Oil elevated; geopolitical supply-risk (Middle East) supportive. Source: [EnergyNow](https://energynow.ca/2026/10/oil-slips-as-rising-middle-east-exports-and-g7-reserve-release-add-supply-while-geopolitical-risks-limit-losses/)
+- **S&P 500**: SPY closed $759.80 on Nov 11 (up from $733 on Nov 5). Trend = pullback_in_uptrend; MA50 $764.98, MA200 $731.28. Yesterday market gained: "Nasdaq, S&P 500 rise after CoreWeave earnings beat; Apple hits record." Source: [TheStreet](https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-11-2026)
+- **VIX**: ~17 (estimated from most recent data July 2026 ~16–17 range; no specific Nov 12 reading found). Normal zone. No strategy overrides.
+- **CPI (Oct 2026)**: Released Nov 10. Headline +0.4% MoM (+0.3% core) vs +0.3% expected → hot. December rate hike risk elevated. Sources: [CNBC](https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html), [BLS](https://www.bls.gov/news.release/archives/cpi_11102026.htm)
+- **Today (Nov 12)**: Initial Jobless Claims 8:30am ET (consensus ~200–220K). No FOMC or CPI event today.
+- **Tomorrow (Nov 13)**: PPI (Oct 2026) 8:30am ET — key risk event.
+- **Sector momentum (Aug 2026, most recent)**: Energy (XLE) +39.4% YTD | Tech (XLK) +32.1% YTD | Comm Services −3.8% YTD. Source: [Westmount Fundamentals](https://westmountfundamentals.com/sp500-sector-performance-study-2026)
+- **AI/Chip theme**: CoreWeave (CRWV) crushed Q3 earnings Nov 11 (+13–17% premarket); NVDA +4.9% and AMD +6.4% premarket on Nov 11 in sympathy. Source: [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/premarket-movers-coreweave-nvidia-rally-130814151.html)
+
+### Current Position Review
+- No open positions. All cash $91,807.80.
+- NVDA stopped out (trailing stop $207.42 triggered between Sep 2 and today; exact date not logged due to missing sessions). Realized loss on NVDA batch: estimated −$1,530 (−8.16%).
+
+### Trade Ideas
+
+**1. AMD (Advanced Micro Devices) — WATCH for pullback entry**
+- Price: $552.82 | MA50: $550.37 | MA200: $420.02 | Trend: strong_uptrend | RSI: 53.6 (bullish_momentum)
+- 52w range: 77.5% (near high) | ATR $39.69 (7.18%) | Volume: 1.53× avg (elevated)
+- Q3 2026 results: $13.4B revenue (+45% YoY), EPS $2.09 (+74%). Q4 guide ~$17B. Record quarter. Source: [247WallSt](https://247wallst.com/investing/2026/11/06/amd-vs-nvidia-the-balance-of-power-shifts-to-amd-now/)
+- Next earnings: ~Feb 2, 2027 (inferred from Wall Street Horizon; Q4 2026, unconfirmed). No premium-buying restriction today.
+- Catalyst: AI infrastructure buildout (CoreWeave +$17B contract pipeline), AMD MI400 ramp, BofA Buy / $600 target. Tech sector YTD leading.
+- Entry target: pullback to $520–530 (after any PPI selloff Friday)
+  - At $525: Stop $472 (10%), target $650 → R:R = $125/$53 = 2.36:1 ✅
+- At current $552: Stop $497 (10%), target $658 (52w high) → R:R = $106/$55 = 1.93:1 ❌ (fails 2:1 gate by thin margin)
+- Gate check at $525 entry: Trend ✅ | Catalyst ✅ | Sector ✅ | IV rank unknown | Invalidation: break below MA50 $550 (would already be below at $525 — reconsider; below MA50 means invalidation isn't clean) → Actually at $525, MA50 at $550 would be overhead resistance. Trend gate for stock: price just needs to be in uptrend overall; even a dip to $525 leaves price well above MA200 $420. Flag as WATCH.
+- Action: HOLD today. Wait for PPI data tomorrow. If AMD dips to $520–530 and holds above MA200, revisit with fresh signals.
+
+**2. XOM (ExxonMobil) — WATCH for deeper pullback**
+- Price: $166.68 | MA50: $169.10 | MA200: $156.05 | Trend: pullback_in_uptrend | RSI: 41.8 (neutral)
+- 52w range: 70.7% | ATR $4.38 (2.62%) | Volume: 1.13× avg
+- Catalyst: WTI ~$90, geopolitical supply risk, Energy sector YTD #1 (+39.4%)
+- At current $167: Stop $150 (10%), target $188 (52w high) → R:R = $21/$17 = 1.24:1 ❌
+- Need entry ~$150–155 for 2:1 R:R toward $188+
+- Action: WATCH. Not actionable today.
+
+**3. NVDA — No entry**
+- Price: $173.85 | MA50: $217.14 | MA200: $204.46 | Trend: **weakening** | RSI: 28.8 (oversold)
+- 52w range: 12.1% (near 52w low $164.28) | Volume: 2.02× avg (unusual)
+- Earnings: **Nov 17, 2026 AH** (5 days away — within no-options-premium window)
+- Despite oversold RSI, trend = weakening fails stock gate (strategy: "follow sector momentum; exit sector after 2 failed trades"). We have now had 2 failed NVDA trades. NVDA sector gate FAILS per rule.
+- Action: NO ENTRY. Watch post-earnings for trend reset.
+
+### Risk Factors
+1. **CPI hot (+0.4% MoM)** → December rate hike back on table → headwind for growth/tech
+2. **PPI tomorrow (Nov 13)** → another hot print could trigger sell-off; hold cash dry powder
+3. **NVDA earnings Monday Nov 17 AH** → AI chip sentiment event; could move AMD ±5% in sympathy
+4. **VIX ~17** → Normal. No restrictions active, but CPI/PPI window warrants caution on new entries.
+5. **Sector gap**: Tech and Energy both leading, but SPY in pullback_in_uptrend (MA50 $765 overhead) → index headwind.
+
+### Decision
+**HOLD — no new positions today.**
+- AMD: best setup in the universe right now, but R:R fails at $552 (1.93:1). Need PPI pullback to $520–530 for clean 2:1 entry. Patience > activity.
+- XOM: energy catalyst intact but R:R fails badly at current price.
+- NVDA: broken trend, near earnings, 2 failed trades — sector gate closed.
+- Jobless Claims at 8:30am: wait for the number before committing.
+- PPI Friday: potential entry window for AMD if data disappoints and chips sell off.
