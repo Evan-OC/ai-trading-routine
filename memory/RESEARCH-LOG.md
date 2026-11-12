@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-12 — Pre-market Research (Market Open)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Daytrade Count | 0 |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$97–100/bbl; declining from Sep–Oct highs on US-Iran deal progress; oil fear premium fading
+- **S&P 500 futures:** −0.38% (~−29 pts); prior close Nov 11: S&P +1.3% to 7,619.38; Nasdaq +1.6% to 25,466
+- **VIX:** ~17.49–18.24 (rising overnight on NVDA news) — well below 25 threshold; no VIX-triggered restrictions; options sleeve technically permitted
+- **10Y Treasury:** ~5.10–5.12% (near 19-month highs); "bond yields surged most in 19 months" per Nov 12 coverage; structural headwind for equities
+- **SPY intraday (pre-market):** ~$754.06 vs yesterday close $759.80 → −0.76% (Nasdaq futures −0.70–0.79%)
+- **Today's catalysts:**
+  1. **NVDA CEO crisis** — Board opened independent investigation Nov 8 (affair admission + foreign intelligence probe); Jensen Huang future uncertain; NVDA −7.66% pre-market; full tech/AI supply chain contagion risk
+  2. **Bond yields surging** — 10Y ~5.12%, most in 19 months; Fed rate hike odds rising; structural growth headwind
+  3. **TTEK (Tetra Tech)** — BMO earnings beat, +8.42% pre-market; Industrials / environmental services
+  4. **CSCO + AMAT earnings after close** — AI networking + semiconductor equipment bellwethers; may set tone for tech tomorrow
+- **Earnings before open:** TTEK (beat, +8.42% pre-market); Nebius (AI cloud, BMO); no other large-cap market movers
+- **Economic calendar:** Oct CPI likely this week (Nov 9–13 window per economic calendar); no FOMC, no NFP today
+- **Sector momentum YTD (as of Nov 6, 2026):**
+  - Leading: XLE Energy +40.6% ▶ XLP Consumer Staples +18.2% ▶ XLB Materials +16.0% ▶ XLK Technology +14.8% (but −18% from Oct 6 peak — in confirmed drawdown)
+  - Lagging/drawdown: XLI Industrials +5.7% (−12% from Aug 14 peak) ▶ XLF ▶ XLC ▶ XLY
+  - **XLK gate status: ambiguous** — +14.8% YTD but massive drawdown; not confirming sector momentum; treat as LAGGING until stabilization
+  - Sources: [Total Real Returns](https://totalrealreturns.com/n/XLP,XLU,XLE,XLF,XLI,XLB,XLK), [Benzinga Nov 12](https://www.benzinga.com/markets/equities/26/11/63174263/stock-market-today-nvda-rout-drags-nasdaq-sp-500-futures-lower-as-nvidia-board-weighs-jensen-huangs-future-crwv-ttek-fnv-in-focus)
+
+### Trade Ideas
+
+1. **NVDA — HARD PASS**
+   - CEO governance crisis (Jensen Huang investigation + affair admission, foreign intel probe opened Nov 8); board reviewing future; NVDA −7.66% pre-market
+   - Both stock sleeve AND options gate fail: acute governance uncertainty; IV will be extreme post-news; XLK in confirmed drawdown
+   - Action: PASS — uninvestable until board resolution and stock/sector stabilization. Revisit once governance situation clarified.
+   - **Next earnings:** Q3 FY27 — est. late Nov 2026 (within or approaching 5-day pre-earnings window)
+
+2. **TTEK (Tetra Tech) — SKIP**
+   - Catalyst: BMO earnings beat (+8.42% pre-market); environmental services / government contracts
+   - Gate issues: (1) XLI Industrials at +5.7% YTD after −12% drawdown — sector not in confirmed leadership momentum; (2) gap-open chasing violates entry rules — need VWAP retest that hasn't materialized; (3) no catalyst follow-through beyond the single earnings beat
+   - Action: SKIP for today — sector gate questionable; gap-open entry violates rules
+
+3. **XLP/XLE defensive names (WMT, KO, PG, XOM, CVX) — WATCH only**
+   - Catalyst: Defensive rotation on NVDA/tech risk-off; XLP +18.2% and XLE +40.6% YTD are still leading
+   - Gate issue: No specific named catalyst today (rotation theme alone doesn't pass confidence gate); need a dated, specific catalyst
+   - Action: WATCH — if CSCO/AMAT beats AC tonight drive sector clarity, re-evaluate tomorrow AM
+
+### Risk Factors
+- **NVDA CEO crisis** — acute corporate governance shock; contagion to full tech/AI supply chain; AVGO, AMD, AMAT, TSM all at risk; could widen Nasdaq drawdown
+- **Bond yields (10Y 5.12%)** — structural headwind; Warsh Fed hawkish; no rate cuts expected; compresses multiples for all equities
+- **Tape risk-off** — Nasdaq futures −0.70–0.79% at open; not a tape to initiate new positions
+- **All cash, −8.19% since launch** — below SPY (+3.08% since launch); behind by 11.27 pts; need a high-conviction entry to begin recovering ground, NOT a forced trade in poor conditions
+- **CSCO/AMAT binary tonight** — if they miss, broader tech/AI selloff accelerates; if they beat, potential recovery setup for tomorrow
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA: governance crisis = hard pass; gates fail; IV extreme; zero edge today
+- TTEK: sector gate questionable; gap-open chasing violates rules; no entry
+- XLP/XLE: no specific named catalyst today; patience
+- Market context: Nasdaq risk-off, bond yields surging, NVDA contagion risk — worst conditions to initiate
+- **Strategy priority:** Monitor CSCO/AMAT tonight; re-evaluate pre-market tomorrow for any post-earnings entry
+- **Next action:** Tomorrow AM — assess CSCO/AMAT prints; check XLE/XLP names for dated catalyst; watch NVDA board resolution timeline
