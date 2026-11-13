@@ -990,3 +990,81 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-13 — Pre-Market Research (Day ~134, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — fully in cash
+- Open orders: 0 (no trailing stops active)
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: All positions closed. Last active position was NVDA 83 shares (avg $225.86); exited prior session. Last equity recorded 2026-11-12 (Veterans Day, market was open).
+
+### Market Context
+- **WTI**: ~$87–88/barrel | **Brent**: ~$95/barrel — oil prices elevated, slightly off late-Oct highs (~$100+). Sources: [LiveOilPrices](https://www.liveoilprices.com/commodity/WTI), [OneValor](https://www.onevalor.com/oil-gas-prices/)
+- **S&P 500 futures**: Not confirmed pre-open today. SPY closed -0.35% yesterday (Nov 12, $757.16 vs $759.80 Nov 11). SPY in pullback_in_uptrend per signals: price $757.16 < MA50 $764.82, above MA200 $731.59. Source: Alpaca signals
+- **VIX**: 18.70 (closed Nov 12, +6.92% on the day — elevated, prior close was 17.49). "Normal but on the high end of normal range." Sources: [Yahoo Finance](https://sg.finance.yahoo.com/quote/%5EVIX/), [CappNotes](https://cappnotes.substack.com/p/closing-look-thursday-november-12), [deanfi Market Pulse](https://deanfi.com/insights/marketpulse/2026-11-12/)
+- **Big event yesterday / today**: **Jensen Huang resigned as Nvidia CEO on Nov 12, 2026**. Board moved to oust him following an internal investigation; he stepped down immediately as CEO and board member. CFO Colette Kress is interim CEO; Harvey C. Jones (ex-Synopsys CEO) becomes first board chair. Intelligence agencies reportedly linked Huang to a Chinese business executive (suspected MSS asset) — CBS News. NVDA fell 4.34% on Nov 12 (closed $166.07), after opening down 13%. Sources: [CNBC](https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-ceo-jensen-141800527.html), [CBS News](https://www.cbsnews.com/news/nvidia-stock-dives-report-board-prepares-oust-jensen-huang/)
+- **NVDA earnings**: Nov 17, 2026 AH (confirmed by NVIDIA IR). Revenue guidance $108B ±2%. Now has management crisis layered on top of earnings. Source: [NVIDIA IR](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/)
+- **PANW earnings**: Nov 18, 2026 AH (confirmed). Consensus EPS $0.97, revenue $3.31B. Source: [Finviz](https://finviz.com/news/414245/palo-alto-networks-to-announce-fiscal-first-quarter-2027-financial-results-on-wednesday-november-18-2026)
+- **Other pre-market movers today**: MOD +22.5% (Samsung acquisition talks); LUNR +10% (Q3 beat); NU +3.1% (record Q3 results). SK Hynix -5.52%, Applied Materials slipping (semi selloff on NVDA CEO news). Sources: [Benzinga](https://www.benzinga.com/premarket), [Investing.com](https://www.investing.com/news/stock-market-news/premarket-movers-modine-surges-cerebras-jumps-on-microsoft-deal-5024934)
+- **Economic calendar**: CPI (Oct) was released this week (Nov 10). PPI (Oct) also released this week. No major scheduled release today (Friday Nov 13). FOMC minutes expected ~Nov 18. Next big data: Nov CPI ~Dec 10. Source: [StockHub macro weekly](https://stockhub.kr/en/insights/macro-weekly-20261109)
+- **Sector momentum (latest available, mid-Aug 2026)**: Energy (XLE) leading YTD; XOM and CVX near 52-week highs in late October after Q3 beats, then pulled back ~3%+. Source: [StockCharts](https://articles.stockcharts.com/article/energy-sector-power-play-why-exxon-and-chevron-could-win-into-year-end/)
+
+### Current Position Review
+No open positions. 100% cash.
+
+### Trade Ideas (3 candidates evaluated; all HOLD/WATCH)
+
+**1. XOM (Exxon Mobil) — WATCH; R:R gate fails at current price**
+- Price: $169.75 | MA50: $169.22 | MA200: $156.21 | Trend: strong_uptrend ✅
+- RSI: 46.9 (neutral) ✅ | ATR: $4.37 (2.57%)
+- 52-week range: 74.8% (mid range, 52w low $114.19, high $188.47)
+- Volume: 1.0× avg (prior session 448,612 vs 30d avg 450,204)
+- Next earnings: ~Jan 29, 2027 (est.) ✅ no event risk
+- Sector: Energy YTD leader; oil $87–88 WTI; seasonality favors energy Nov–Dec
+- Analyst consensus target: ~$169–173 (Goldman $169, consensus avg $169.91) — at or below current price ❌
+- **R:R gate check**: 10% trailing stop → risk $16.97/share. 2:1 target = $203.69. 52w high is $188.47 — target above 52w high, analysts say $169–173. Gate fails ❌
+- **Gate verdict**: sector ✅, trend ✅, oil catalyst ✅, RSI ✅, R:R ❌, analyst PT ❌
+- **Action**: WATCH. Revisit on a pullback to $155–162 where R:R becomes favorable. Next analyst PT confirmation needed above $200 to clear gate.
+
+**2. CVX (Chevron) — WATCH; same R:R issue, plus lower conviction volume**
+- Price: $216.49 | MA50: $215.33 | MA200: $195.56 | Trend: strong_uptrend ✅
+- RSI: 47.4 (neutral) ✅ | ATR: $4.97 (2.30%)
+- 52-week range: 77.8% (high end, 52w high $236.44)
+- Volume: 0.70× avg (below normal — reduced conviction ⚠️)
+- 10% stop risk $21.65/share. 2:1 target = $259.79 (above 52w high $236.44) ❌
+- **Gate verdict**: trend ✅, sector ✅, R:R ❌, volume ❌
+- **Action**: WATCH. Volume below normal confirms weak conviction. Avoid.
+
+**3. NVDA (Nvidia) — HARD AVOID**
+- CEO Jensen Huang resigned Nov 12. Trend: weakening (below MA50 $215.97 and MA200 $204.33) ❌
+- RSI: 25.9 (oversold, falling knife risk) | Volume: 4.16× (24M vs 4.17M avg) — panic-selling ⚠️
+- 52-week range: 18.3% (near 52-week low $148.80) ⚠️
+- Earnings Nov 17 (Mon, 2 trading days away) — earnings risk stacked on management crisis ❌
+- **Gate verdict**: ALL gates fail. Trend ❌, pre-earnings window ❌, management crisis ❌
+- **Action**: HARD AVOID. Do not buy. Watch for stabilization post-earnings and new CEO announcement before reconsidering any re-entry.
+
+**4. PANW (Palo Alto Networks) — WATCH, not today**
+- Price: $322.50 | MA50: $367.67 | MA200: $276.49 | Trend: pullback_in_uptrend ⚠️
+- RSI: 38.7 (approaching oversold) | ATR: $19.03 (5.9%)
+- Earnings: Nov 18, 2026 (Wednesday, 3 trading days) — high gap risk ❌; options forbidden within 5 days ❌
+- **Action**: WATCH. Review after earnings if report is clean and stock re-establishes above MA50 ~$367.
+
+### Risk Factors
+1. **NVDA management crisis**: Will weigh on AI/semiconductor sentiment for days or weeks; leadership vacuum creates uncertainty for the AI supply chain (AWS, hyperscalers may pause NVDA-heavy CapEx).
+2. **VIX elevated**: 18.70 and rising (up 6.92% yesterday). No new options triggers yet (need VIX >25 to pause options), but momentum toward fear suggests tightening discretion.
+3. **Market in pullback**: SPY below MA50, RSI 48.5 neutral. If NVDA panic extends to Nasdaq broadly, SPY may test MA200 ($731.59) — 3.4% below current price.
+4. **Earnings cluster**: NVDA Nov 17, PANW Nov 18 → potential gap risk in semis and cybersecurity this week. Stay out until clarity.
+5. **Oil rally sustainability**: WTI at $87–88, elevated vs prior months. Any ceasefire progress or OPEC supply increase could deflate energy sector quickly.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 18.70: all strategy rules active; no restrictions, but caution warranted.
+- 100% cash: protected from NVDA fallout.
+- Energy (XOM/CVX): compelling sector but R:R gate fails at current prices. Watch for pullback to entry zone.
+- NVDA and PANW: active management/earnings risk — stay out.
+- Patience > activity. Friday pre-earnings is the worst time to initiate. Wait for clarity after NVDA/PANW report (Nov 17–18) before committing new capital.
