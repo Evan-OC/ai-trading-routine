@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-16 — Pre-Market Research (Day ~119, Monday)
+
+> **GAP NOTE:** No research-log commits between 2026-08-18 and 2026-11-16. NVDA trailing stop (placed at $207.42 on Sep 2, 2026, HWM $230.47) has since fired — account is 100% cash at $91,807.80. The NVDA selloff was driven by a CEO investigation (Jensen Huang — Chinese intelligence probe, announced early Nov) plus a broad semiconductor correction. All prior positions are closed.
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power (margin): $367,231.20
+- Open positions: 0
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Since launch (May 7, 2026): −$8,192.20 (−8.19%)
+
+### Market Context
+- WTI crude: ~$90-93/bbl (fell from $101+ in late Oct; Iran tensions ongoing). Brent ~$97-100 est. Source: [5paisa Oct-Nov data](https://www.5paisa.com/blog/crude-oil-price-today-27-oct-2026)
+- S&P 500 futures: Edging lower pre-market (futures for Dow, S&P, Nasdaq all in slight negative territory). Markets bracing for Nvidia earnings tomorrow + Anthropic IPO + FOMC minutes Wednesday. Source: [1027wbow](https://1027wbow.com/2026/11/16/sp-500-nasdaq-futures-slide-as-nvidia-earnings-anthropic-debut-loom/), [Saxo](https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fed-chair-warsh-to-speak-today---16-november-2026-16112026)
+- VIX: ~17-20 (estimated from available data; below 25 threshold — no strategy overrides). Normal-to-nervous range.
+- Today's key event: **Fed Chair Kevin Warsh speaks in San Francisco.** Rate futures pricing 88% probability of 25bp hike at December FOMC (Dec 8-9). No major economic data today. Source: [Saxo Market Quick Take](https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---fed-chair-warsh-to-speak-today---16-november-2026-16112026), [Stocktwits](https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-edge-lower-as-markets-brace-for-nvidia-earnings-anthropic-ipo-fed-minutes-smmt-nbis-help-mstr-in-focus/cNb7ePKR9Xb)
+- This week's catalysts: NVDA earnings Tue Nov 17 AH ($108.8B rev est, $2.47 EPS Q3 FY27); Anthropic IPO; FOMC minutes Wed Nov 18; Retail Sales Tue Nov 17 8:30am ET; Housing Starts Wed Nov 18.
+- S&P 500 closed Fri Nov 13 at ~7,562 (SPY $754.27), up ~2.5% for the week (first weekly gain in 5 weeks). Source: [TheStreet](https://pro.thestreet.com/market-commentary/the-week-ahead-have-we-seen-the-q4-bottom)
+- Sector momentum YTD 2026 (approximate as of Nov 2026): Energy (XLE) ~+45% ▶ Materials ~+20% ▶ Staples ~+18% ▶ Industrials ~+15% | Lagging: Tech (XLK) ~-5% (NVDA crisis weighing), Financials ~-5%. Source: [FTPortfolios Aug update](https://www.ftportfolios.com/Commentary/MarketCommentary/2026/8/6/top-performing-sp-500-index-subsectors-ytd-thru-84), [TapeBoard Nov 10](https://tapeboard.com/blog/market-pulse-2026-11-10)
+
+### NVDA Context (position closed via trailing stop — do NOT re-enter before earnings)
+- NVDA last: $162.84 | MA50: $214.66 | MA200: $204.19 | Trend: weakening
+- RSI: 24.9 (oversold) | 52-week range: 14.9% (near 1-year low; 52w low $148.80, high $243.34)
+- Crisis: Nvidia launched internal investigation into CEO Jensen Huang (potential Chinese intelligence contact). Board backing Huang but uncertainty elevated. Stock wiped out ~$1.7T in value since October. Source: [Al Jazeera](https://www.aljazeera.com/economy/2026/11/9/nvidia-shares-slump-amid-investigation-into-ceo-jensen-huang), [Mitrade](https://www.mitrade.com/insights/news/live-news/article-8-2246254-20261111)
+- **Earnings: Nov 17, 2026 AH (TOMORROW) — massive binary event. NO options (within 5 days). NO new stock entry before report.**
+- Next earnings: Nov 17, 2026 (Q3 FY27 — revenue consensus $108.8B, EPS $2.47) [NVIDIA official press release Oct 28, 2026](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/)
+
+### Trade Ideas
+1. **XOM (ExxonMobil) — WATCH, do not enter today**
+   - Signals: trend=strong_uptrend | RSI 48.2 (neutral) | 52w range 76% (near 1-yr high) | ATR $4.21 (2.47%) | Vol 1.55× avg
+   - Price: $170.61 | MA50: $169.38 | MA200: $156.36
+   - Catalyst: Oil prices elevated ($90-93 WTI) + Iran tensions + energy infrastructure demand. XOM Q3 beat. Energy YTD leader ~+45%. Source: [247wallst](https://247wallst.com/investing/2026/11/02/exxon-is-up-59-this-year-after-another-beat-this-is-how-high-it-can-go/)
+   - R:R check: 10% stop → risk $17.06. For 2:1 need $204.73 target. UBS target $213 ✅ (passes). Consensus average ~$185 ❌ (fails). Gate: MARGINAL — only passes on bullish analyst outlier.
+   - Next earnings: Q4 2026 est. late Jan/early Feb 2027 — well outside window.
+   - Gate status: sector ✅, trend ✅, catalyst ✅, R:R ⚠️ marginal at current price, stop ✅
+   - **Action: WATCH.** Better entry at $155-160 (pullback) where UBS $213 target gives cleaner >2.5:1 R:R. Event week = potential pullback entry.
+
+2. **CVX (Chevron) — LOWER CONVICTION, watch alongside XOM**
+   - Signals: trend=strong_uptrend | RSI 51.9 (bullish_momentum) | 52w range 81.6% | ATR $4.86 (2.21%) | Vol 0.53× avg (light)
+   - Price: $219.85 | MA50: $215.51 | MA200: $195.80
+   - Catalyst: Same energy thesis as XOM.
+   - R:R check: 10% stop → risk $21.99. 52w high $236.44 → reward $16.59 → R:R 0.75:1 ❌ FAILS
+   - Volume very light (0.53×) — below-normal conviction. Worse R:R than XOM.
+   - **Action: Skip for now.** XOM is the cleaner energy name if we want to enter.
+
+3. **NVDA — POST-EARNINGS WATCH (Tue night / Wed morning re-evaluate)**
+   - Oversold (RSI 24.9), near 52-week low. CEO investigation uncertainty is the headwind.
+   - If earnings report is strong ($108B+ rev, beat on EPS) AND CEO situation stabilizes → sharp reversal possible from deep oversold.
+   - If earnings disappoint OR CEO exits → another leg down.
+   - **Action: WATCH ONLY pre-earnings. Re-evaluate Wednesday morning after the report.**
+
+### Risk Factors
+1. **NVDA binary event (tomorrow)**: Earnings miss or CEO resignation announcement → cascading tech selloff; beat → sharp relief rally. All-or-nothing.
+2. **Fed Chair Warsh speaking today**: Hawkish comments → rates spike → equities drop heading into event-heavy week.
+3. **FOMC minutes Wednesday**: Minutes from Oct meeting could reveal deeper divide on December hike → rate uncertainty.
+4. **Rate hike risk**: 88% probability of December 25bp hike. Elevated rates = headwind for growth/tech.
+5. **Portfolio drawdown**: We're at -8.19% since launch vs SPY +3.11%. Behind by 11.3 pts. Need high-conviction setups, not desperation trades.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~17-20: all rules active, no restrictions.
+- XOM: compelling energy setup but R:R gate marginal at current price. Wait for event-week volatility to offer a pullback entry at $155-160.
+- NVDA: DO NOT trade before tomorrow's earnings. Re-evaluate Wednesday.
+- Patience > activity: event-heavy week (Warsh, NVDA earnings, FOMC minutes) means waiting is the disciplined move.
