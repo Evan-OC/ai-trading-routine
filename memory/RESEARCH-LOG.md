@@ -990,3 +990,91 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-16 — Pre-market Research (Day ~129, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 (all cash) |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Note: NVDA trailing stop (stop $207.42, HWM $230.47) fired sometime after Sep 2 snapshot. Realized loss logged; portfolio now 100% cash.
+
+### Market Context
+- **WTI / Brent:** Oil news from Nov 6 cited renewed Iran-US tensions driving prices higher; likely WTI ~$80-85/bbl range based on recent trajectory. No confirmed live price available pre-open.
+- **S&P 500:** SPY closed $754.27 on Nov 13; quote at open shows $749.28 (−0.66% intraday). Broad risk-off Monday.
+- **VIX:** ~19-20 (spiked to 28.18 on Nov 5 election day, recovered to 19.92 by Nov 9; likely flat to slightly lower by Nov 16). Below 25 threshold — no strategy overrides triggered.
+- **Sector momentum (YTD through Nov 6):** Leading — XLE Energy +40.6%, XLP Consumer Staples +18.2%, XLB Materials +16.0%, XLK Technology +14.8% (but XLK −18.5% from Oct 6 peak — massive correction). Lagging — XLF Financials +5.6%, XLI Industrials +5.7%, XLU Utilities +3.1%. ([totalrealreturns.com](https://totalrealreturns.com))
+- **XLK correction:** Technology sector had deepest max drawdown (−18.45% from Oct 6 peak by Nov 6). NVDA down ~35% from peak; CEO succession crisis — Bessent called for "dramatic shakeup," CFO Colette Kress serving as interim CEO. ([Benzinga](https://www.benzinga.com/markets/equities/26/11/63280484/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-scott-bessent-presses-nvidia-over-china-chips-bidu-rklb-mstr-in-focus), [Cryptobriefing](https://cryptobriefing.com/nvidia-stock-drops-35-amid-leadership-turmoil-earnings-report-looms/))
+- **This week's catalysts:** NVDA Q3 FY27 earnings Tue Nov 17 AC (EPS est. $2.49, rev guidance $108B; options pricing ±7.8% move) | Home Depot earnings Tue Nov 17 BMO | Retail Sales Tue Nov 17 8:30 AM ET | Walmart earnings Thu Nov 19 BMO | Fed minutes (Dec 8-9 meeting upcoming).
+- **Defensive rotation:** Money rotating from XLK into XLP (Consumer Staples) — KO, PG highlighted as beneficiaries. XLP only −2% from Nov 4 peak vs XLK −18.5%. ([247wallst.com](https://247wallst.com/investing/2026/11/06/coca-cola-vs-pg-staples-rotation-crowns-a-clear-income-winner/))
+
+### Live Signals (pulled at open)
+| Ticker | Price | Trend | RSI | 52w Range | ATR% | Vol Ratio |
+|--------|-------|-------|-----|-----------|------|-----------|
+| KO | $99.25 | strong_uptrend | 73.2 (overbought) | 99.9% | 1.71% | 1.20× |
+| PG | $169.83 | strong_uptrend | 68.1 (bullish) | 97.3% | 1.85% | 0.72× |
+| WMT | $128.12 | recovering | 67.7 (bullish) | 80.6% | 2.15% | 0.84× |
+| XOM | $170.61 | strong_uptrend | 48.2 (neutral) | 76.0% | 2.47% | 1.55× |
+| CVX | $219.85 | strong_uptrend | 51.9 (bullish) | 81.6% | 2.21% | 0.53× |
+| SPY | $754.27 | pullback_in_uptrend | 47.0 (neutral) | 82.1% | 1.42% | 0.73× |
+
+### Next Earnings (from research)
+- KO: Q3 reported Oct 27; next Q4 → early 2027 ✅ (no near-term risk)
+- PG: Q1 FY27 reported Oct 23; next Q2 FY27 → Jan 2027 ✅
+- WMT: **Earnings Thu Nov 19 BMO** ⚠️ (within 5-day pre-earnings window → options FORBIDDEN)
+- XOM: Next earnings estimate Jan 2027 ✅
+- CVX: Next earnings estimate Jan 2027 ✅
+- HD: **Earnings Tue Nov 17 BMO** ⚠️ (too risky pre-earnings; PASS)
+
+### Trade Ideas
+
+1. **KO (Coca-Cola) — XLP Defensive Rotation [SKIPPED — R:R fails]**
+   - Catalyst: Rotation from XLK collapse into XLP; KO cited as income leader post-rotation
+   - Gate fails: RSI 73.2 (overbought) ✗ | At 52-week high (99.9%) ✗ | R:R: entry $99.25 / stop $89.33 (10% trail) / target needs $119 for 2:1 — 52-week high only $99.30 ✗
+   - Action: PASS — not buying at ATH with overbought RSI and negative R:R
+
+2. **PG (Procter & Gamble) — XLP Defensive Rotation [SKIPPED — R:R fails]**
+   - Catalyst: Same rotation thesis; PG at 97.3% of 52-week range
+   - Gate fails: At near-ATH ($169.83 vs high $170.73) ✗ | R:R: entry $169.83 / stop $152.85 / target needs $203 for 2:1 — no upside room ✗
+   - Action: PASS — same issue as KO; leading sector but no upside available
+
+3. **WMT (Walmart) — XLP [SKIPPED — earnings risk + R:R fails]**
+   - Catalyst: Consumer Staples sector, pre-earnings setup
+   - Gate fails: Trend = recovering (MA50 < MA200, not confirmed uptrend) ✗ | Earnings Thu Nov 19 (options forbidden) | R:R: entry $128 / stop $115.31 / 52-week high $135.14 → 0.55:1 ✗
+   - Action: PASS — multiple gate failures
+
+4. **XOM (ExxonMobil) — XLE Energy [SKIPPED — R:R fails]**
+   - Catalyst: Elevated WTI; Iran tensions persisting; energy sector leading YTD
+   - Positives: strong_uptrend, RSI neutral (healthy), elevated volume 1.55×
+   - Gate fails: R:R: entry $170.61 / stop $153.55 (10%) / 52-week high $188.47 → R:R = 1.05:1 ✗ (needs $204 for 2:1, well above ATH)
+   - Action: PASS — compelling signals but no room for 2:1 R:R; watch for deeper pullback
+
+5. **CVX (Chevron) — XLE Energy [SKIPPED — R:R fails + light volume]**
+   - Catalyst: Same energy thesis
+   - Gate fails: R:R: entry $219.85 / stop $197.87 / 52-week high $236.44 → R:R = 0.75:1 ✗ | Light volume 0.53× ✗
+   - Action: PASS
+
+### Risk Factors
+- **NVDA CEO succession crisis** — market-wide uncertainty; tech sell-off dragging SPY lower today
+- **NVDA earnings Tue Nov 17** — options pricing ±7.8% move; entire Nasdaq on edge
+- **All leading-sector stocks near ATHs** — XLP names (KO, PG) at 97-100% of 52-week range; R:R gate cannot be cleared with 10% stops from these levels
+- **Defensive rotation trade is "crowded"** — everyone fleeing to staples; entering at ATH is momentum-chasing, not conviction
+- **WMT/HD earnings this week** — pre-earnings window restricts Consumer Staples options
+- **VIX ~20** — below 25 threshold but elevated; not a low-fear environment to initiate new positions
+
+### Decision
+**HOLD — No new positions.**
+- R:R gate (≥ 2:1) is the hard blocker — every candidate fails because all leading sectors are near 52-week highs; with 10% trailing stops, 2:1 R:R is unachievable at current price levels
+- Patience > activity: the right setup is a pullback in a leading-sector name that creates room for 2:1 R:R
+- **What to watch:** XOM pullback to ~$155 would restore 2:1 R:R toward $188.47 high; XLP pullback in KO to $82-85 range (above 200d MA $83.36) would restore R:R
+- **NVDA post-earnings:** If NVDA reports Tuesday and the stock gaps down, XLK sector momentum changes — no tech trades until sector re-rates
+- Trades this week: 0
