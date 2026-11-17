@@ -990,3 +990,83 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-17 — Pre-Market Research (Day ~135, Tuesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: none — 100% cash (NVDA trailing stop auto-fired between Sep 2 and now; exact exit unlogged during session gap Sep 3–Nov 16)
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Scoreboard
+- Intraday: 0.00% (pre-market, all cash)
+- Since launch (May 7, 2026): −8.19% ($91,807.80 vs $100,000 starting capital)
+- SPY yesterday close (Nov 16): $740.04 | SPY launch close (May 7): $731.53
+- SPY since launch: +1.16%
+- **We are behind SPY by 9.4 pts since launch** ⚠️
+
+### Market Context
+- **Oil (WTI)**: ~$90/bbl, Brent ~$97/bbl (early-Nov data; Middle East tensions ongoing — Iran ceasefire uncertainty persists). Sources: EnergyNow.com, oilpriceapi.com
+- **S&P 500**: SPY closed Nov 16 at $740.04 — market in recovery after Nov 5 election-day crash (SPY fell 4.4%, VIX spiked to 28.18 on midterm ballot measures targeting AI/energy permitting). SPY now +10.3% YTD. Source: Tapeboard weekly recaps
+- **VIX**: ~18-20 estimated (was 28.18 Nov 5 → 25.64 Nov 6 → 19.92 Nov 9; continued declining into the Nov 9-13 recovery week). No strategy overrides triggered. Sources: FRED, Stockwirex
+- **Today's key releases**:
+  - 8:30 AM ET: Advance Retail Sales (Oct) — market-moving macro data
+  - 8:30 AM ET: Import/Export Price Indexes (Oct)
+  - After close: **NVDA Q3 FY2027 earnings** — the week's main event (confirmed tonight; source: CME Elite Group, PrimeXBT)
+  - Before open: **Disney (DIS) Q4 FY2026 earnings** — expects ~$4.9B segment operating income, 53rd-week contribution; source: WalnutInvest
+  - This week: FOMC minutes (not a rate decision)
+- **Sector momentum YTD (as of Nov 13, 2026)**:
+  - Energy (XLE): +42.3% ▶ Tech (XLK): +18.0% ▶ Staples: ~+16% ▶ S&P 500: +10.3% ▶ Industrials: +6.8% ▶ Comm Services: −7.0%
+  - Source: Tapeboard.com weekly recap Nov 2-6 and Nov 9-13
+
+### NVDA Exit Context (session gap)
+- Sep 2 EOD snapshot: NVDA 83 shares at $224.08; trailing stop at $207.42 (HWM $230.47)
+- Current: NVDA at $156.15 — weakening trend (below MA50 $213.18 and MA200 $204.01); RSI 22.7 (deeply oversold); 52w range 7.8% (near 1-year LOW)
+- Exit occurred between Sep 3 and Nov 16 when trailing stop at $207.42 fired; proceeds ~$17,215 returned to cash
+- Decline drivers (confirmed): Nov 5 midterm ballot measures targeting AI development permitting + Jensen Huang spy allegations + hyperscaler capex concerns. AMD gained during same period — decline appears company-specific. Source: 247WallSt, Trefis, Oplexa
+- **NVDA reports Q3 FY2027 tonight after close** — first hard test vs analyst expectations after -29% peak-to-trough selloff. Source: CME Elite Group, PrimeXBT
+
+### Trade Ideas
+
+**1. XLE (Energy ETF) — WATCH; potential BUY tomorrow**
+- Trend: pullback_in_uptrend (below MA50 $64.98, above MA200 $59.54) | RSI 44.6 (neutral) | Price $63.71 | ATR $1.56 (2.45%)
+- 52w range: 41.0% (mid-range; 52w high $92.36 — XLE corrected -31% from peak likely on Nov 5 election selloff)
+- Sector YTD: +42.3% (leading; energy fundamentals intact with oil $90/bbl)
+- Catalyst: Oil ~$90/bbl geopolitical risk premium; Middle East ceasefire uncertainty; energy infrastructure demand; Nov selloff appears bottomed
+- Entry: $63-65 | Stop: 10% trail → $57.34 initial (above MA200 $59.54 ✓) | Target: $76-78 → R:R 2:1 ✓
+- Gate check: sector ✓ | trend (pullback_in_uptrend) ✓ | catalyst ✓ | R:R 2:1 ✓ | no earnings risk (XOM Q4 expected Jan 28, 2027) ✓
+- **Not today**: NVDA earnings tonight creates direction risk for tomorrow AM; Retail Sales at 8:30 AM could move market pre-open. Wait for dust to settle.
+- Next earnings: N/A (ETF); underlying XOM reports ~Jan 28, 2027 (confirmed Q3 Oct 30)
+- Watch trigger: Retail Sales benign (8:30 AM) + XLE holds above $62 + NVDA reaction tomorrow is not deeply negative
+
+**2. NVDA — WATCHLIST only; NO entry today**
+- Trend: weakening (below both MAs) | RSI 22.7 (oversold) | Price $156.15 | ATR $9.82 (6.29%)
+- 52w range: 7.8% (near 1-year LOW $148.80); 52w high $243.34
+- Reports Q3 FY2027 tonight → options blocked (earnings within 5 trading days; strategy rule)
+- Stock position also inadvisable: trend broken, pure earnings gamble
+- Post-earnings re-entry trigger: beat + gap-up on volume + RSI recovery above 30 + price approaching MA200 $204 on subsequent sessions
+- Next earnings: Q4 FY2027 estimated late Feb 2027
+
+**3. XOM (Exxon) — HOLD/WATCH**
+- Trend: pullback_in_uptrend | Price $166.98 | RSI 43.2 (neutral) | ATR $4.21 (2.52%)
+- R:R: 52w high $188.47 → only 1.3:1 at 10% trailing stop → FAILS 2:1 gate ❌
+- Watch for pullback to ~$150-155 (better R:R) or breakout above $190 with volume
+- Next earnings: ~Jan 28-29, 2027 (not confirmed); Q3 EPS was $4.23 (Oct 30, 2026)
+
+### Risk Factors
+1. NVDA earnings tonight: a miss would likely extend AI sector selloff and weigh on broader market
+2. Retail Sales 8:30 AM ET: surprise miss could signal consumer slowdown; market-moving before we can react
+3. Election AI policy risk: Nov 3-5 midterm ballot measures may slow AI capex — overhang for tech sector
+4. VIX still elevated vs year lows (~18-20 vs <15 in October); fragile recovery could spike again on bad news
+5. Energy pullback: XLE corrected -31% from 52w high — energy losing momentum despite oil $90+; sector rotation risk
+
+### Decision
+**HOLD — no new positions today. Watchlist ready for tomorrow.**
+- NVDA earnings tonight is a session-defining event for the whole market. No deployment pre-report.
+- Retail Sales at 8:30 AM is an additional pre-open risk.
+- XLE is the best near-term opportunity IF: Retail Sales benign + market steady post-open + NVDA reaction tomorrow morning is not deeply negative.
+- Patience > activity: 100% cash, no urgency to chase.
