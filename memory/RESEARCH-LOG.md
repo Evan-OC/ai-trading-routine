@@ -990,3 +990,55 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-17 — Pre-market Research (Market Open Inline)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **SPY:** $738.62 intraday (−0.19% vs yesterday close $740.04); SPY above 200-day MA $732.13 — pullback_in_uptrend
+- **S&P 500:** Down 3 consecutive sessions (−1.92% yesterday, worst since Nov 5); near-term cautious tone
+- **VIX:** Estimated 18–22 (no live reading confirmed); below 25 threshold — no VIX-triggered restrictions
+- **10Y/30Y Treasuries:** ~5.13% (elevated, persistent headwind for growth equities)
+- **Today's dominant catalyst: NVDA Q3 FY2027 earnings AC (~4:20 PM ET)** — entire chip/AI supply chain on hold ahead of print; consensus $109B rev / $2.47 EPS; sell-the-news risk elevated; Huang board investigation adds uncertainty
+- **Other earnings today:** Disney (DIS) BMO Q4 FY2026 (beat/miss unclear); no other large-cap macro movers before open
+- **Sector momentum YTD 2026:**
+  - Leading: XLE (Energy) +48% ✅, XLP (Consumer Staples) +21% ✅, XLK (Technology) +19% (recovering to mid-tier)
+  - Lagging: XLI (Industrials), XLF (Financials), XLY (Discretionary)
+
+### Trade Ideas
+1. **XOM / CVX (Energy, XLE) — WATCH, no entry today**
+   - Catalyst: XLE +48% YTD is #1 sector; OPEC+ supply cuts; oil geopolitical bid
+   - Gate: sector ✓ | catalyst ✓ | R:R: unverified at current prices; XLE RSI mixed signals (MACD crossed bearish Nov 11)
+   - Action: WATCH — verify R:R at open; do not enter without completing gate check
+2. **XLP names (KO, PG, WMT) — WATCH, no entry today**
+   - Catalyst: Defensive rotation on NVDA-earnings uncertainty; Staples #2 YTD sector
+   - Gate: sector ✓ | no specific dated catalyst with verified signals today ✗
+   - Action: WATCH — assess entry tomorrow post-NVDA print
+3. **NVDA, tech names — PASS**
+   - IV elevated ahead of AC earnings; board investigation (Huang); sell-the-news risk
+
+### Risk Factors
+- NVDA Q3 FY2027 earnings AC tonight — binary event for entire Nasdaq; no tech entries today
+- Jensen Huang board investigation (Wachtell, Lipton retained) — corporate governance risk
+- SPY down 3 consecutive days into the print — could bounce or break
+- 30Y Treasury ~5.13% (elevated) — structural headwind compressing equity multiples
+- No pre-market research with verified signals for a specific catalyst-driven entry
+
+### Decision
+**HOLD** — No new positions today.
+- NVDA AC earnings is the single dominant event; entire market in wait-and-see mode
+- No high-conviction setup passes all gates (catalyst + sector + R:R verified + stop + IV)
+- SPY pullback_in_uptrend (above 200-day); not a breakdown — patience appropriate
+- Assess tape tomorrow AM post-NVDA print; Energy (XLE) and Staples (XLP) names are highest probability candidates for next entry
