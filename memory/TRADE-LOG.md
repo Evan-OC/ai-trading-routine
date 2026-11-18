@@ -166,3 +166,24 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### ~Oct/Nov — Trade Exit: NVDA Trailing Stop Triggered (Backfill)
+**Sold NVDA** | 83 shares | Estimated exit: ~$205–207 | Realized P&L: ~−$1,560 to −$1,650
+**Stop was:** 10% trailing GTC at $207.42 (HWM $230.47 as of Sep 2)
+**Current NVDA price (Nov 18):** $155.49 — well past the stop level
+**Evidence:** Sep 2 equity $93,461 (83sh NVDA + $74,855 cash) → Nov 18 equity $91,807.80 (100% cash). Delta −$1,653 is consistent with NVDA fill near $205-207 range (83sh × ~$207 ≈ $17,181; total ≈ $91,996 — small slippage/market-order discount accounts for the residual).
+**Context:** NVDA fell from $224 (Sep 2) through the stop level during the mid-Oct to Nov market correction driven by AI valuation selloff, Jensen Huang CEO departure (Nov 5), and new chip export curbs. NVDA reached a 52-week low near $148.80 by mid-Nov.
+**AUDIT NOTE:** Exact exit date and fill price unavailable — no session ran during this period. Backfilled Nov 18 from account equity and position data.
+
+---
+
+### Nov 18 — Market-Open Snapshot (Day ~132, Wednesday)
+**Portfolio:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Day P&L:** $0 (no positions) | **Phase P&L:** −$8,192.20 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day ~132 (Wed Nov 18, Week ~27). Market-open scan completed; no trades placed. 100% cash. NVDA trailing stop confirmed triggered at unknown date since Sep 2 — position fully closed. Market context: NVDA Q3 FY27 beat (revenue +103% YoY) driving pre-market relief rally (+0.8% SPY); VIX ~24.5 (closed 25.46 yesterday — borderline threshold); SPY at 200-day MA ($732.32) critical support; Fed minutes at ~2pm ET. Candidates evaluated — all skipped: KO/PG/COST near 52-week highs (R:R < 2:1); LLY best setup but no specific dated catalyst; WMT earnings tomorrow; JPM below 50-day MA. Decision: HOLD. Trades this week (Mon–Wed Nov 16–18): 0. SPY intraday (pre-market): +0.34% ($732.41 → $734.93). Us intraday: 0.0%. Since launch (May 7): Us −8.19% vs SPY +0.12% (SPY launch $731.53); behind by 8.31 pts ⚠️.

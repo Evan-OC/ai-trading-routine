@@ -990,3 +990,83 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-18 — Pre-market Research (Day ~132, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (all cash — NVDA trailing stop triggered at some point since Sep 2)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- S&P 500 futures: +0.8% (ES=F); Nasdaq-100 futures: +1.4% — relief rally on NVDA Q3 FY27 beat (revenue $115.8B, +103% YoY; FY28 guidance raised 75%). Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-18-dow-sp-500-nasdaq-nvidia-anthropic-ipo-090613569.html)
+- SPY pre-market: ~$734.93 (bid $734.88 / ask $734.98) vs yesterday close $732.41 (+0.34%). SPY is sitting exactly on its 200-day MA ($732.32) — critical support.
+- VIX: ~24.5 pre-market (closed 25.46 yesterday, up 11.13% — 4-session high, intraday 27.73). Strategy gate: VIX >25 = no new options. Currently ~24.5 — borderline. **Options off. Stock entries technically permitted, with heightened caution.**
+- Today's catalysts:
+  1. **NVDA Q3 FY27 beat (AH yesterday):** Revenue $115.8B (+103% YoY), data center $107.6B. Jensen Huang stepped down as CEO; interim CEO Colette Kress delivered the beat. $150B buyback announced. Sources: [CoinCentral](https://coincentral.com/stock-market-today-nvidia-revenue-jumps-103-in-first-report-after-huang-exit)
+  2. **TGT (Target) earnings BMO today (Nov 18):** Results due pre-open — direction unknown until print.
+  3. **WMT (Walmart) earnings BMO tomorrow (Nov 19):** Skip WMT — holding overnight into earnings violates caution rules. Sources: [ifyouspent.com](https://news.ifyouspent.com/en/news/retail-earnings-preview-walmart-home-depot-target-november-2026)
+  4. **Fed October meeting minutes (~2pm ET):** Oct 28 decision was hold at 3.75-4.0%. Minutes expected hawkish (possible 2 dissenters favored hike). Market-moving potential. Sources: [newstribune.com](https://www.newstribune.com/news/2026/oct/29/fed-leaves-rates-unchanged-as-it-awaits/)
+  5. **Anthropic IPO:** Pricing tonight (~$1.4T valuation); debut Thursday. Capital drain from equities; short-term headwind for tech.
+- Background (why SPY fell $780 → $732 in Oct-Nov): Nov 5 AI selloff (worst day since Liberation Day April 2025, S&P −4.36%) driven by AI valuation reckoning, Jensen Huang CEO departure at NVDA, new chip export curbs, Anthropic IPO capital drain. Recovery stalled $752-759 (Nov 9-13), then another leg down to $732.41 by Nov 17. Sources: [KOLD/AP](https://www.kold.com/2026/11/05/brutal-sell-off-ai-stocks-sends-wall-street-reeling-sp-500-sees-worst-day-since-2025-liberation-day-tariffs/), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-18-dow-sp-500-nasdaq-nvidia-anthropic-ipo-090613569.html)
+- Sector momentum (current):
+  - **Leading:** XLP Consumer Staples (strong_uptrend, RSI 59.9) ✅ | XLV Healthcare (strong_uptrend, RSI 56.5) ✅ | XLF Financials (strong_uptrend, RSI 50.4) ✅
+  - **Mixed:** XLU Utilities (bouncing_off_lows, RSI 55.4) | XLE Energy (pullback_in_uptrend, RSI 43.4)
+  - **Lagging:** XLI Industrials (downtrend) ❌ | XLK Technology (weakening) ❌ | XLB Materials (downtrend) ❌
+
+### Current Position Review
+- No open positions. 100% cash at $91,807.80.
+- NVDA trailing stop triggered at unknown date between Sep 2 and Nov 18. Last confirmed: Sep 2 equity $93,461, NVDA 83sh @ stop $207.42. Current equity $91,807.80 implies exit near $205-207 range. NVDA now $155.49 — well past the stop.
+
+### Trade Ideas
+
+1. **LLY (Eli Lilly) — WATCH, no entry today**
+   - Sector: XLV strong_uptrend ✅ | Trend: strong_uptrend ✅ | RSI 63.0 bullish_momentum ✅ | 52w range: 90.5% | ATR $41.62 (2.94%)
+   - R:R check: Entry ~$1,416, Stop 10% = $1,274 (risk $142/sh). For 2:1: target ≥$1,700 (+20%). 52w high $1,474 is only 4.2% above — below 2:1 target.
+   - Catalyst: GLP-1 drug demand (Mounjaro/Zepbound) is structural tailwind, but no specific dated catalyst today.
+   - Gate status: Sector ✅, Trend ✅, RSI ✅, Catalyst ❌ (no specific dated event), R:R ❌ (needs ~20% gain from near-52w-high to work at current entry)
+   - Next earnings: est. late Jan / early Feb 2027 — not imminent.
+   - Action: WATCH. Becomes actionable on: (a) analyst PT upgrade to $1,700+ with specific catalyst, (b) pullback toward $1,350 where 2:1 opens, or (c) specific FDA / GLP-1 market data catalyst.
+
+2. **KO (Coca-Cola) — SKIP**
+   - Sector: XLP strong_uptrend ✅ | Trend: strong_uptrend ✅ | RSI 68.9 (near overbought) | 52w range: 94.7%
+   - R:R fails: at $98.80, only 1.8% to 52-week high ($100.56). With 10% stop risk ($9.90), reward to the high is $1.76 — R:R 0.18:1. Far below the 2:1 requirement.
+   - Gate: R:R ❌
+
+3. **PG (Procter & Gamble) — SKIP**
+   - 52w range: 95.0% ($173.59 high). Price $171.78 — 1.0% below the high. Same R:R issue as KO.
+   - Gate: R:R ❌
+
+4. **COST (Costco) — SKIP**
+   - Trend: recovering (MA50 $975.09 < MA200 $977.24) | RSI: 74.9 — OVERBOUGHT | 52w range: 95.2% (near high)
+   - Gate: RSI overbought ❌, R:R ❌
+
+5. **WMT (Walmart) — SKIP**
+   - Trend: recovering | Earnings: Nov 19 BMO (tomorrow)
+   - Gate: Earnings risk ❌ (overnight into earnings on a fresh entry)
+
+6. **JPM (JPMorgan) — SKIP**
+   - Sector: XLF strong_uptrend ✅ | Trend: pullback_in_uptrend (price $329.87 below MA50 $339.56)
+   - R:R: Entry $330, Stop 10% = $297 (risk $33). 52w high $366 → reward $36. R:R 1.09:1 ❌
+   - Gate: Trend ❌ (not confirmed uptrend), R:R ❌
+
+### Risk Factors
+- **VIX ~24.5 (threshold ~25):** Any intraday volatility can spike VIX above 25 and trigger the no-new-positions rule. Fed minutes at 2pm ET are the primary risk.
+- **Fed minutes at ~2pm ET:** Hawkish surprise (2+ dissenters favored hike) could spike rates and hit growth stocks including XLV/LLY.
+- **SPY at 200-day MA ($732.32):** Critical support. A close below $730 would be technically bearish; next leg down could spike VIX toward 30 (no new positions).
+- **Anthropic IPO capital drain:** Largest IPO on record drawing cash from other positions this week.
+- **NVDA oversold:** RSI 22.5, near 52w low ($148.80), 2.63× volume spike yesterday. Sector XLK weakening — gate fails. Not actionable.
+
+### Decision
+**HOLD** — No new positions today.
+- VIX borderline at ~24.5 (closed 25.46 yesterday) — options off; stock entries cautious
+- No candidate clears the full confidence gate: LLY best setup but lacks specific dated catalyst; KO/PG/COST near 52w highs with R:R < 2:1; JPM below 50-day MA; WMT earnings tomorrow
+- Fed minutes at 2pm ET create intraday volatility risk
+- Patience > activity: 100% cash, ready to deploy when the right setup appears
+- Watch priority: LLY pullback toward $1,350 (improves R:R) or new XLV catalyst; fresh sector scan tomorrow
+
+---
