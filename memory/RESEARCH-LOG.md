@@ -990,3 +990,65 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-18 — Pre-market Research
+
+### Account
+- Equity: $91,807.80
+- Cash: $91,807.80 (100%)
+- Buying power: $367,231.20 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: none
+- Open orders: none
+
+### Market Context
+- WTI / Brent: WTI ~$85.72/bbl (Nov 17 settlement, −$2.84), Brent ~$92.44/bbl (−$3.40) — oil has pulled back from $100+ highs as Iran/Hormuz tension eased and supply surplus fears mount ([Newsquawk](https://www.newsquawk.com/headlines/crude-wrap-wti-z6-settles-usd-284-lower-at-8572bbl-brent-f7-settles-usd-340-lower-at-9244bbl), [HDFC Sky Nov 16](https://hdfcsky.com/news/brent-crude-oil-price-today-november-16-2026-brent-falls-1percent-to-94-86-wti-slips-below-88-as-supply-surplus-looms))
+- S&P 500 futures: Not confirmed at time of run (7:12 AM ET pre-market); SPY closed $732.41 Nov 17, essentially at 200-day MA ($732.32) — critical support level; market in pullback_in_uptrend per signals; biggest 3-day drop since June per TheStreet ([TheStreet Nov 16](https://pro.thestreet.com/stock-market-today/ai-stocks-drag-the-sp-500-back-toward-the-november-5th-lows))
+- VIX: Estimated 20-24 range (risk-off context); below 25 threshold, options technically permitted
+- Today's catalysts: (1) Housing starts & building permits 8:30 AM ET (consensus: starts 1,240K, permits 1,378K); (2) FOMC minutes release 2:00 PM ET (Oct 27-28 meeting, rates held at 3.50-3.75%, two dissented); (3) Fed speakers: Barr 1:35pm ET, Williams 2:30pm ET, Kashkari 4:15pm ET; (4) PANW Q1 FY2027 earnings after close 4:30pm ET
+- Earnings before open: No major names confirmed before open today
+- Economic calendar: Housing starts/permits 8:30 AM ET, FOMC minutes 2:00 PM ET ([TD Economics](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-13/upcoming.htm), [StockHub macro weekly](https://stockhub.kr/en/insights/macro-weekly-20261116))
+- Sector momentum (YTD, week ending Nov 13): Energy +42.3% (leading), Consumer Staples ~+16%, Technology +18.0% (falling hard), S&P 500 +10.25%, Industrials +6.84%, Comm Services −7.02% ([Tapeboard Nov 13 weekly recap](https://tapeboard.com/blog/weekly-recap-2026-11-13))
+- Macro narrative: Nvidia fell 9.26% on Nov 5 (midterm results, AI chip scrutiny); fell additional ~14.3% intraday on Nov 12 (China chip diversion allegations — total peak-to-trough loss $450B+ per 247WallSt); AI selloff dragging S&P 500 toward Nov 5 lows (TheStreet Nov 16); SPY now at 200-day MA support ($732.32) — inflection point; Nvidia lost 23.5% Oct-Nov vs SPY −5.7% same span ([InvestingCube](https://www.investingcube.com/shares/nvidia-stocks-losing-streak-and-why-its-bigger-than-post-earnings-profit-taking/), [247WallSt Nov 6](https://247wallst.com/investing/2026/11/06/nvidia-just-had-its-worst-day-since-deepseek-losing-about-450-billion/))
+
+### Trade Ideas
+
+1. **XLE (Energy ETF) — WATCH, no entry today**
+   - Catalyst: Still #1 YTD sector (+42.3%); oil at $85-92/bbl remains elevated historically
+   - Setup: Below MA50 $64.95 (bearish technical signal); above MA200 $59.60 (long-term intact); RSI 43.4 (neutral); prior session volume 2.4M vs avg 3.4M (0.70×, below-normal conviction)
+   - Entry: Wait for reclaim of MA50 ~$65 on above-normal volume, OR hold at MA200 zone ~$60-61; last price $63.35
+   - Stop: −10% trailing (~$57 from $63.35 current)
+   - Target: $75 (~+18% from current)
+   - R:R: ~1.8:1 at current price (improves to 2.5:1 if entry near MA200 $60); 2:1 gate requires entry ≤$62.50
+   - Gate check: Catalyst ✓ | Sector leading ✓ | Below MA50 ✗ (technical warning) | Volume below normal ✗ | No earnings
+   - Action: WATCH — below MA50 and below-normal volume; wait for technical confirmation
+   - Next earnings: N/A (ETF)
+
+2. **PANW (Palo Alto Networks) — WATCH, evaluate post-earnings tomorrow**
+   - Catalyst: Q1 FY2027 earnings tonight after close (4:30pm ET); analysts expect $3.37B rev (+33%), $0.99 non-GAAP EPS; cybersecurity in secular growth (prior Q: +34% rev, +63% NGen Security ARR to $9.1B); stock down ~28% from $432 52-week high to $309
+   - Setup: Above MA200 $278.58, far below MA50 $366.58; RSI 35 (approaching oversold); high earnings leverage play; last price $309.17
+   - Entry: Post-earnings tomorrow; if beat + strong guidance, entry near $310-320; stop −10% trail (~$280-288, near MA200)
+   - Target: $380-390 (MA50 reclaim, +22-25% from entry zone)
+   - R:R: ~2.5:1 at $315 entry — qualifies if entry confirmed post-earnings
+   - Gate check: Catalyst ✓ (tonight) | Above MA200 ✓ | Sector (Tech) — mixed (XLK +18% but falling) | Pre-earnings options ban ✓ today | R:R ✓ at target entry | Invalidation: break below MA200 $278
+   - Action: WATCH tonight; NO trade today (pre-earnings binary risk); evaluate at open tomorrow
+   - Next earnings: TODAY after close, November 18, 2026 (Q1 FY2027)
+
+### Risk Factors
+- SPY at 200-day MA ($732.32) — if breaks, correction accelerates; watch closely
+- Nvidia/AI selloff contagion spreading broadly; midterm election uncertainty on AI regulation
+- FOMC minutes (2pm ET): potential hawkish surprise — rates at 3.50-3.75% with no cut signal; two Oct dissents
+- PANW binary event tonight: miss or weak guidance = further tech selloff pressure
+- Oil declining trend: energy sector losing technical momentum despite strong YTD performance
+- China chip diversion concerns creating regulatory overhang for AI/semiconductor names
+- VIX potentially above 20 — if confirmed above 25, options sleeve closes; above 30 = no new positions
+
+### Decision
+**HOLD** — No new positions today.
+- Major event risk: FOMC minutes 2pm ET + PANW earnings after close
+- Market at critical technical support (SPY at 200-day MA)
+- XLE: leading sector but below MA50 and below-normal volume — not clean enough to enter
+- PANW: compelling setup but binary earnings risk tonight — wait for post-earnings clarity tomorrow
+- 100% cash preserves full optionality; patience > activity
