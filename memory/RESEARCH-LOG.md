@@ -990,3 +990,70 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-19 — Pre-Market Research (Day ~135, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — all cash
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA GTC trailing stop (HWM $230.47, stop $207.42) must have executed between Sep 3 and today — no EOD snapshots committed for that gap. Estimated exit near $207.42 is consistent with current equity $91,807.80 (Sep 2 equity was $93,461).
+
+### Market Context
+- **WTI / Brent**: ~$90 / ~$97 (Nov 8 est; likely lower — oil declined from Oct 28 highs at $101.65 WTI). No confirmed Nov 19 live quote. Source: [OilPriceAPI](https://oilpriceapi.com/oil-prices-today)
+- **S&P 500 / SPY**: SPY closed $730.33 on Nov 18, now BELOW 200-day MA ($732.52). Trend: weakening. Broad selloff this week driven by US AI chip export curbs to China (Nov 16-17) + December Fed rate hike expectations. Sources: [Saxo Markets](https://home.saxo/en-mena/content/articles/macro/market-quick-take---nvidia-tries-to-stabilize-after-strong-earnings---18-november-2026), [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-17-november-2026)
+- **VIX**: ~22 today (down ~10.7% from yesterday's spike to 25.46; inverted curve on Nov 18 signaled acute near-term fear). Still "nervous" (20–25) zone. Source: [Saxo Options Brief](https://home.saxo/en-ch/content/articles/options/nvidia-beats-into-an-inverted-volatility-curve---options-brief---18-november-2026-18112026)
+- **Big event this week**: NVDA Q3 FY2027 earnings (Nov 17 AH) — revenue $115.8B (+103% YoY vs $109B est); EPS $2.68 vs $2.48 est; Q4 guided $130B (±3%) with ZERO China DC revenue assumed; gross margin guided lower at 71–72% (prior 74.8%). First report under interim CEO Colette Kress after Jensen Huang's departure. Market reaction: NVDA fell to $150.86 (near 52-week low $148.80) on China ban + margin concern. Sources: [Newsquawk](https://www.newsquawk.com/headlines/nvidia-corporation-nvda-q3-fy27-usd-adj-eps-268-exp-248-revenue-1158bln-exp-109bln), [investor.nvidia.com](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)
+- **Today's calendar**: 8:30 AM ET — October Housing Starts (est 1.320M vs prior 1.256M), Building Permits, Initial Jobless Claims. Fed speakers: Hammack 8:50am, Goolsbee 12:30pm, Barr (AI) 2:15pm, Barkin 4:00pm. Earnings after close: Intuit (INTU) Q1 FY2027 (EPS est $2.47, Rev est $4.31B). Sources: [Newsquawk Weekly](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-16th---20th-november-2026), [FN2.ai](https://fn2.ai/earnings/intu)
+- **Sector momentum (YTD 2026, through Nov 13)**: Energy (XLE) +42.3% ▶ Tech (XLK) +18.0% ▶ Staples (XLP) +16.0% ▶ S&P 500 +10.25% ▶ Industrials (XLI) +6.8% | Lagging: Comms (XLC) −7.0%. Source: [Tapeboard](https://tapeboard.com/blog/weekly-recap-2026-11-13)
+- **SPY technical**: trend=weakening | price $730.33 < MA50 $762.52 AND below MA200 $732.52 | RSI 36.6 (neutral, downward bias) | 52w range 66.3% (mid-range) | ATR $11.00 (1.51%)
+
+### Current Positions
+None. 100% cash. Next action: await high-conviction setup meeting all strategy gates.
+
+### NVDA Signals (watch only — sector exit rule blocks re-entry)
+- Price: $150.86 | Trend: weakening | RSI: 21.1 (oversold) | 52w range: 2.2% (near 1-year low $148.80)
+- MA50: $210.31 | MA200: $203.71 — below both
+- ATR: $9.60 (6.36%) | Prior session volume: 8,953,568 (1.28× avg)
+- Next earnings: Q4 FY2027 ~Feb 2027
+
+### XOM Signals (watch only — R:R gate fails)
+- Price: $160.57 | Trend: pullback_in_uptrend | RSI: 35.8 (neutral) | 52w range: 62.4% (mid-range)
+- MA50: $169.59 | MA200: $156.72 — above 200-day but below 50-day
+- ATR: $4.31 (2.68%) | Prior session volume: 649,731 (1.31× avg)
+- Entry $160.57, stop 10% = $144.51 (risk $16.06), target 52w high $188.47 (reward $27.90) → R:R 1.74:1 ❌ (gate requires ≥2:1)
+- Next earnings: Q4 2026 ~late Jan/early Feb 2027 (verify before any entry)
+
+### Trade Ideas
+1. **NVDA — WATCH only. No entry (sector exit rule)**
+   - 2 prior NVDA positions stopped out (Jun 25 and ~Sep-Oct 2026). Strategy: "Exit a sector after 2 failed trades." Tech/NVDA on AVOID until market structure improves and strategy review clears it.
+   - Technically compelling (RSI 21, near 52w low, big beat) but structural headwinds too severe: China ban, margin compression, CEO departure.
+
+2. **XOM — WATCH only. R:R gate fails**
+   - Energy sector leading YTD (+42%) but showing technical weakness (XLE 10-day MA crossed below 50-day on Nov 11). XOM R:R 1.74:1 fails ≥2:1 gate at current prices.
+   - Would need pullback toward $148–152 to clear 2:1 with $188 target.
+
+3. **Defensive plays (XLP/XLV) — Monitor for catalyst-driven entry**
+   - In VIX 22 / SPY-below-200MA environment, defensive sectors could outperform.
+   - No specific catalyst identified today → confidence gate fails. Watch for a named driver.
+
+### Risk Factors
+1. SPY below 200-day MA ($732.52) — broad market in weakening technical structure
+2. VIX ~22 — elevated ("nervous" zone); yesterday hit 25.46 (rule: no options if VIX >25 applies to new opening positions)
+3. US AI chip export curbs to China — structural headwind for semis/AI sector
+4. NVDA gross margin compression (74.8% → 71–72%) — may signal broader AI hardware pressure
+5. Fed speakers today + December rate hike expectations — hawkish commentary risk
+6. FOMC minutes (released Nov 18) likely hawkish; market digesting December hike probability
+
+### Decision
+**HOLD** — No new positions today.
+- 100% cash, no stop management needed.
+- Tech sector on AVOID per 2-failed-trades rule (NVDA).
+- Energy (XOM) R:R gate fails (1.74:1 vs required ≥2:1).
+- SPY weakening trend + VIX elevated → patience required.
+- Watch triggers for re-entry: SPY reclaims 200-day MA ($732.52), VIX cools below 20, specific catalyst in Staples/Healthcare/Industrials with clean 2:1 setup.
+- Patience > activity: disciplined cash hold is correct in this volatile environment.
