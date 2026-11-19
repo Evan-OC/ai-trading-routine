@@ -990,3 +990,84 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-19 — Pre-market Research (Day ~135, Thursday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| Trades this week | 0 |
+| API Status | LIVE ✅ |
+
+Note: Last confirmed NVDA position (83 shares @ $225.86, Sep 2 close $224.08) has since been exited via trailing stop (stop $207.42 at Sep 2; NVDA subsequently fell to $150.86 by Nov 18). Account has been all-cash since the stop fired.
+
+### Market Context
+- **S&P 500:** SPY close yesterday $730.33; trend=weakening (below MA50 $762.52 AND below MA200 $732.52); RSI 36.6 (neutral, approaching oversold); down ~5.5% from Oct highs (~$773). Broad market in defensive rotation.
+- **VIX:** Estimated 18–22 (VIXY proxy $19.82–$21.11 at yesterday's close); below 25 threshold; all strategy rules active. Note: VIX spiked to ~36.80 around Nov 5-6 (above 30 threshold), but has since come down.
+- **Oil:** Data unavailable; prior trend shows oil declining from May highs on Iran peace deal progress; WTI now sub-$70s (vs $107 May peak).
+- **This week's catalysts (Nov 16–20):**
+  1. **NVDA Q3 FY27 (Nov 17 AH — REPORTED):** EPS $2.68 (beat $2.48), Rev $115.8B (beat $109B) — record quarter, +85% YoY revenue. Despite monster beat, stock SOLD OFF ("sell the news"). NVDA: Nov 17 close $155.49 → Nov 18 close $150.86. Near 52-week low $148.80.
+  2. **WMT Q3 FY27 (Nov 19 BMO — TODAY):** EPS $0.62 (beat $0.60), Rev $179.5B (beat est.); revenue +5.8% YoY. Consumer resilient.
+  3. **TGT Q3 (Nov 18 — REPORTED):** Reportedly down ~3% on results (margin squeeze; consumer trading down to Walmart).
+  4. **FOMC October meeting minutes** — this week (hawkish tone expected).
+  5. **APEC summit Shenzhen** — this week.
+  6. **Weekly jobless claims** — 8:30 AM ET today.
+- **Earnings before open today:** WMT (beat, see above).
+- **Economic calendar:** Weekly jobless claims (8:30 AM ET); no CPI, PPI, or FOMC meeting this week.
+
+### Sector Momentum (live signals as of 2026-11-18 close)
+| Sector | ETF | Trend | RSI | 52w Range | Assessment |
+|--------|-----|-------|-----|-----------|------------|
+| Consumer Staples | XLP | strong_uptrend | 58.5 bullish | 86.7% | **LEADING ✅** |
+| Healthcare | XLV | strong_uptrend | 47.5 neutral | 77.9% | **LEADING ✅** |
+| Financials | XLF | strong_uptrend | 46.5 neutral | 70.9% | **LEADING ✅** |
+| Energy | XLE | pullback_in_uptrend | 36.8 neutral | 36.1% | Mixed |
+| Technology | XLK | weakening | 34.7 neutral | 22.5% | **LAGGING ❌** |
+| Industrials | XLI | downtrend | 42.8 neutral | 42.7% | **LAGGING ❌** |
+| Materials | XLB | downtrend | 40.7 neutral | 15.2% | **LAGGING ❌** |
+
+### Trade Ideas
+
+1. **WMT (Walmart) — Consumer Staples / Q3 earnings beat [EVALUATED — SKIP]**
+   - Catalyst: Q3 FY27 today BMO: EPS $0.62 (beat), Rev $179.5B (beat) ✓ | Sector XLP strong_uptrend ✓
+   - WMT signals: trend=recovering (not strong_uptrend; MA50 $115.82 < MA200 $118.99, price $127.31 above both); RSI 64.2 bullish_momentum ✓
+   - Entry: ~$127.31 (yesterday close); today opening price TBD
+   - Stop: 10% trailing (~$114.58), risk $12.73/share
+   - Target gate fails: 52-week high $135.14 → $7.83 upside vs $12.73 risk = R:R **0.6:1** ← FAILS 2:1 ✗
+   - To hit 2:1 R:R: target needs to be $152.77 — 13% above 52-week high; no analyst PT support for this
+   - **Decision: SKIP** — R:R gate fails. The 52-week high cap prevents achieving required 2:1 R:R on a defensive Staples name.
+   - Next earnings: Q4 FY27 ~ February 2027
+
+2. **NVDA (Nvidia) — Technology / Post-earnings assessment [EVALUATED — SKIP]**
+   - Catalyst: Beat Nov 17 AH: EPS $2.68 vs $2.48, Rev $115.8B vs $109B ✓ — but severe sell-the-news reaction
+   - NVDA signals: trend=**weakening** (MA50 $210.31, MA200 $203.71 >> price $150.86) ✗ | RSI 21.1 oversold | 52w range 2.2% (near 52-week low $148.80) ✗ | XLK sector weakening ✗
+   - **Decision: SKIP** — triple gate fail: (1) price far below both MAs (trend=weakening), (2) XLK sector weakening not leading, (3) near 52-week low rather than technical breakout.
+   - Next earnings: Q4 FY27 ~ February 2027
+
+3. **XLF names (Financials) — WATCH, no entry today**
+   - XLF strong_uptrend ✅ | RSI 46.5 neutral, 52w range 70.9%
+   - No specific named catalyst for any individual Financial name today → confidence gate fails
+   - **Decision: HOLD** — revisit when specific catalyst identified
+
+### Risk Factors
+- **NVDA sell-the-news**: Beat massively, stock still fell. Near 52-week low $148.80. XLK sector weakening confirms Tech leadership has ended.
+- **SPY below 200-day MA ($732.52)**: SPY $730.33 — below the 200-day moving average. Historically a bearish signal. Selective entry only.
+- **TGT selloff**: Consumer divergence — Walmart winning but Target/others struggling. Consumer spending bifurcating.
+- **Market context**: November started with a VIX spike to 36.80 (Nov 5-6). Recovery attempt has stalled. SPY in weakening trend. Not an aggressive entry environment.
+- **Phase P&L**: −$8,192 (−8.19%) vs SPY −0.16% since launch — 8.03 points behind. Need high-conviction setups to close the gap, not marginal trades.
+
+### Decision
+**HOLD** — No new positions today.
+- WMT: Catalyst ✓, sector ✓, but R:R fails (0.6:1 to 52-week high; need 2:1; can't credibly target $152+ on a defensive Staples stock)
+- NVDA: Triple gate fail (trend weakening, XLK weakening, near 52-week low)
+- No Healthcare or Financials names with specific named catalyst meeting the confidence gate
+- SPY below 200-day MA — not a high-conviction entry environment
+- Patience > activity; next entry requires 2:1 R:R + named catalyst + leading sector; none meet the bar today
