@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 19 — EOD Snapshot (Day ~137, Thursday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~137 (Thu Nov 19, Week ~28). All-cash day — no positions, no trades. SPY fell −1.87% today ($730.33 → $716.70); we were 100% cash so Day P&L flat, beating SPY by +1.87 pts ✅. Since launch (May 7): Us −8.19% vs SPY −2.03% (SPY launch $731.53 → $716.70 today), behind by 6.16 pts ⚠️. Broad market selloff driven by Anthropic (ANT) IPO day volatility (opened +34% from $83 IPO at $111.50) and S&P 500 logging its seventh straight losing session — longest streak since April 2024. VIX reached 27.35 intraday (closed ~24.56); approaching no-new-options threshold (>25 per strategy rules). NVDA trailing stop (last recorded $207.42 as of Sep 2, HWM $230.47) must have triggered between Sep 2 and today — no session runs captured the fill; current account shows 0 positions and $91,807.80 cash. EOD snapshots for Sep 3–Nov 18 not committed due to missing session runs; Alpaca last_equity $91,807.80 on Nov 18 used for Day P&L baseline (all-cash, no change). Trades today: 0. Trades this week (Mon Nov 16 – Thu Nov 19): 0.
