@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-20 — Pre-market Research (Day ~137, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 (live, all cash) |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$84–87/bbl, Brent ~$92–94/bbl — elevated but pulling back from June war peak (~$107+). US crude stocks rose larger-than-expected; oil down ~1–2% weekly. Iran war still active, Hormuz partially recovered, but supply-disruption fears lower than summer peak. Sources: [Gulf News](https://gulfnews.com/business/energy/oil-slips-in-asia-led-by-murban-brent-wti-what-to-know-on-nov-18-2026-1.500751476), [Fortune](https://fortune.com/article/price-of-oil-11-18-2026)
+- **S&P 500:** SPY yesterday close $715.84; current intraday ~$707.57 (−1.15%). Market in 4–5 consecutive losing days through Nov 18–19; at lowest level since July. Nasdaq futures were higher Nov 18 on AI news but market fell again. Source: [StockAnalysis](https://stockanalysis.com/market-bullets/2026-11-18/)
+- **VIX:** ~24.52 (Nov 18 close, −3.69%); prior week high 28.18 on Nov 5. ⚠️ **APPROACHING 25 THRESHOLD** — just 0.48 points below. No new options; stock entries allowed but high caution. Source: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-ends-november-18-at-24-52-down-3-69-percent/70533036)
+- **Today's catalysts:**
+  1. **Anthropic (ANT) IPO debut** — priced above $70–78 range (~$1.5T+ valuation, 6× oversubscribed); Nasdaq debut around Nov 19; AI/tech sentiment catalyst. Source: [PitchBook](https://pitchbook.com/anthropic-ipo-live-updates)
+  2. **Walmart Q3 FY27 (Nov 19 BMO, already reported)** — reportedly "jumped premarket" on strong Q3; Consumer Staples sector watch. Source: [Yahoo Finance](https://finance.yahoo.com/news/walmart-jumps-premarket-reporting-strong-152254062.html)
+  3. **Fed speakers:** Waller remarks ~8:25am ET; Cook speaks on US economy ~12:15pm ET — hawkish tone expected; market watching for rate-hike signals
+  4. **State Employment & Unemployment (10:00am ET)** — October data; secondary market mover
+  5. **FOMC minutes** — released this week (Nov 16–20 window); minutes suggest "almost all see more hikes, couple floated bigger move"
+- **Earnings today (Nov 20):** Thin — no major US names. Prosafe SE (OL) only confirmed pre-market. Source: [Digrin](https://www.digrin.com/stocks/earnings_calendar/2026-11-20)
+- **Sector momentum YTD (through Nov 13):**
+  - **Leading:** Energy XLE +42.3%, Technology XLK +18.0%, Consumer Staples XLP +15.95%, Industrials XLI +6.84%
+  - **Lagging:** Communications XLC −7.02%, Financials XLF −5.7%, Discretionary XLY −4.6%
+  - Source: [Tapeboard Nov 13 recap](https://tapeboard.com/blog/weekly-recap-2026-11-13)
+
+### Trade Ideas
+
+1. **WMT (Walmart) — Consumer Staples / Post-Earnings Entry [WATCH]**
+   - Catalyst: Q3 FY27 beat (BMO Nov 19) with premarket gap-up; Consumer Staples XLP leading YTD (+15.95%); defensive name in risk-off environment
+   - Entry: Need live signals/price to confirm; check if gap has held or faded after Nov 19 open
+   - Stop: −10% trailing GTC
+   - Target: TBD (need live price and analyst PT)
+   - Gate: Catalyst ✓ | Sector XLP ✓ (leading) | R:R: TBD | VIX 24.5 ⚠️
+   - Next earnings: ~Feb 2027 (Q4 FY27; WMT fiscal year ends Jan)
+   - Action: **WATCH** — do not enter on a Friday in a 5-day losing streak without confirmed signal/R:R
+
+2. **XLE (Energy ETF) or XOM/CVX — Energy Leadership [WATCH]**
+   - Catalyst: Energy +42.3% YTD; Iran war ongoing; Hormuz still constrained; oil $84–87 WTI
+   - Gate issue: Oil declining from $107+ peak; momentum fading; R:R needs fresh check vs targets
+   - Action: **WATCH** — energy thesis weakening as oil retraces; skip until signals confirm
+
+3. **NVDA / AI sector — Technology XLK [WATCH]**
+   - Catalyst: Anthropic IPO creates fresh AI buzz; XLK +18% YTD (now a LEADING sector); NVDA Q3 FY27 earnings expected ~Nov 19 (need to confirm)
+   - Gate: XLK is now LEADING ✓; IV rank unknown; need signals check
+   - Action: **WATCH** — Anthropic IPO + potential NVDA earnings catalyst; but VIX near 25 and downtrend make fresh entries risky today; reassess Monday
+
+### Risk Factors
+- **VIX 24.52 — near 25 threshold:** One bad session pushes us into "no new options, tighten stops to 7%" territory; already prohibiting options today as a precaution
+- **Market in multi-day losing streak:** SPY −1.15% intraday today; 5th straight losing day pattern; chasing entries into this tape is a momentum trap
+- **Friday light volume:** Wider spreads, gap-fill risk, no catalyst clarity until Monday
+- **Fed hawkish pivot risk:** FOMC minutes + Waller/Cook speakers today = potential rate-hike signal; would compress all equity multiples
+- **Oil declining from peak:** Energy XLE still leads YTD but WTI at $84–87 (from $107+); momentum is fading; risk of further oil unwind if Iran deal progresses
+- **Anthropic IPO secondary effects:** ANT pricing above range burns capital from existing AI names (rotation into IPO = selling NVDA/AVGO); near-term headwind for AI sector despite long-term positive signal
+
+### Decision
+**HOLD** — No new positions.
+- VIX 24.52 approaching 25: options sleeve pre-emptively suspended; stock entries require higher conviction given proximity to threshold
+- Market in multi-day losing streak + Friday = worst session to initiate; risk of gap-down Monday if Fed speakers hawkish
+- WMT thesis intact (Consumer Staples leading + Q3 beat) but need post-earnings signal confirmation and confirmed R:R — reassess Monday pre-market
+- No high-conviction entry with named catalyst, confirmed R:R ≥ 2:1, and clear sector leadership confirmation available today
+- Cash 100% ($91,807) is the correct position when no edge is present; patience > activity
