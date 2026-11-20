@@ -990,3 +990,56 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-20 — Pre-Market Research (Day ~135, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: none
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: No session logs since Sep 2 (Day 81). NVDA trailing stop (at $207.42, HWM $230.47) auto-fired sometime in the Sep–Nov selloff as NVDA collapsed from $224.08 → $145.99. Realized loss from that exit is embedded in the current $91,807.80 equity balance.
+
+### Market Context
+- WTI: ~$82–83/bbl on Nov 19; ~$81.60 in early Nov 20 trading (sliding on recovering Middle East exports). Sources: [Forbes](https://www.forbes.com/advisor/investing/oil-prices-today/), [EnergyNow](https://energynow.com/2026/11/oil-prices-slide-as-recovering-middle-east-exports-push-wti-toward-81-and-brent-near-90/)
+- S&P 500 / SPY: Closed $715.84 on Nov 19 (below both MA50 $761.68 and MA200 $732.67). Trend: weakening. RSI 31.5. Broadening selloff noted on Nov 20. Sources: [Saxo Options Brief Nov 20](https://www.home.saxo/en-mena/content/articles/options/stocks-fall-together-as-near-term-volatility-jumps---options-brief---20-november-2026-20112026), [FXStreet/Deutsche Bank](https://fxstreet.com/news/equities-broadening-selloff-deepens-losses-deutsche-bank-202611200905)
+- VIX: ~28.4 on Nov 20 morning (rising; spiked 28.18 on Nov 5; fell back to ~22 by Nov 17; rising again). **ABOVE 25 THRESHOLD: no new options; tighten stock stops to 7% if positions held.** Sources: [Saxo](https://www.home.saxo/en-mena/content/articles/options/stocks-fall-together-as-near-term-volatility-jumps---options-brief---20-november-2026-20112026), [247WallSt](https://247wallst.com/investing/2026/11/19/wall-streets-fear-gauge-went-from-16-61-to-28-18-in-a-single-day-in-november-why-it-keeps-snapping-back/)
+- Today's releases: State Employment/Unemployment 10am ET; Fed's Waller remarks 8:25am ET; Fed's Cook speaks 12:15pm ET. No major CPI/PPI/jobs data today.
+- Sector momentum (through week ending Nov 13 — most recent): Energy +42.3% YTD, Tech +18.0% YTD, S&P 500 +10.25% YTD. Both sectors have pulled back significantly in the Nov 14–19 selloff. Source: [Tapeboard weekly recap](https://tapeboard.com/blog/weekly-recap-2026-11-13)
+
+### NVDA Update (prior position, now closed via trailing stop)
+- Last price: $145.99 (Nov 19 close); trend: weakening (MA50 $208.86, MA200 $203.57); RSI 19.6 (deep oversold); 52w range: 0.3% — near 52-week low ($145.71)
+- Q3 FY27 earnings reported Nov 17–18: revenue $115.84B (beat), Q4 guidance $130B (record). BUT Jensen Huang departed as CEO → leadership overhang → "sell the news" despite strong fundamentals.
+- Trailing stop at $207.42 (HWM $230.47) auto-fired between Sep 2 and today. Realized loss from that exit is baked into current $91,807.80 equity.
+- Next earnings: Q4 FY27, estimated ~Feb 24, 2027 (~96 days). Source: [days.to/WallStreetHorizon](https://days.to/nvidia-earnings/q4-fy2027)
+
+### Trade Ideas
+
+1. **NVDA — WATCHLIST, no entry today**
+   - Catalyst: Extreme oversold (RSI 19.6, 52-week low), earnings beat ($115.84B), strong Q4 guide ($130B), potential snap-back bounce.
+   - Gate status: Trend ❌ (weakening — below both MAs), Sector ❌ (broadening selloff, VIX >25), leadership uncertainty (Huang departure).
+   - Entry trigger: Bounce with volume confirmation (1.5× avg) + RSI recovery above 30. Would need price above $155–160 with momentum.
+   - Next earnings: ~Feb 24, 2027 (~96 days)
+
+2. **XOM (ExxonMobil) — WATCHLIST, no entry today**
+   - Catalyst: Energy sector YTD leader (+42%), pullback in uptrend (above MA200 $156.77), RSI 34.2 (nearing oversold), potential mean-reversion entry.
+   - Gate status: Trend ✅ (pullback_in_uptrend), Sector 🔶 (Energy still leading YTD but oil falling today on supply surplus), R:R unverified.
+   - Entry trigger: WTI stabilizes above $80, XOM holds above MA200 ($156.77), RSI starts recovering. Best entry zone $155–158 if oil holds.
+   - Next earnings: Q4 2026, estimated ~Jan 28–29, 2027 (~69 days). Source: [Bullstory](https://bullstory.io/en/stocks/xom/earnings/2026-q4)
+
+### Risk Factors
+1. VIX ~28.4 above 25 threshold: options sleeve locked out; stock entries face elevated volatility.
+2. Broadening market selloff on Nov 20 (Saxo, Deutsche Bank): "stocks fall together."
+3. Oil falling: Middle East supply recovering → energy sector headwind today; December WTI contract rollover adds volatility.
+4. Fed speakers (Waller 8:25am, Cook 12:15pm): hawkish commentary would extend selloff.
+5. NVDA leadership uncertainty: Jensen Huang departure is an ongoing overhang on AI/tech complex.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX 28.4 (above 25): options blocked. Stock positions can open (VIX <30) but conditions unfavorable.
+- Both trade ideas fail key gates today: NVDA trend ❌, XOM facing oil headwind on volatile day.
+- 100% cash preserves capital through market uncertainty. Market may be near a bottom (SPY RSI 31.5, NVDA RSI 19.6) but need confirmation before re-deploying.
+- Monitor NVDA: bounce above $155–160 on volume = re-evaluate. Watch XOM: oil holds above $80 + XOM above MA200 = re-evaluate.
