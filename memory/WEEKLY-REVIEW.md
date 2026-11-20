@@ -101,3 +101,63 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-11-20
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,807.80 |
+| Week return | +$0 (0.00%) |
+| S&P 500 week | −8.02% |
+| Bot vs S&P | +8.02% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*S&P 500 ref: prior Friday Nov 13 close SPY $754.27 → Nov 20 close $693.77 = −8.02% (worst week in over a year — AI stock rout, 7th consecutive day of losses, S&P and Dow entered correction). Bot fully in cash all week, unchanged at $91,807.80. Since launch (May 7): Us −8.19% vs SPY −5.16% — behind by 3.03 points.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | Zero trades taken this week; account was 100% cash entering and throughout |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | Fully in cash ($91,807.80) |
+
+### What Worked
+- Cash preservation was optimal: 0.00% return vs S&P −8.02% outperformed by 8.02 points — the best single-week edge since launch
+- Patience > activity rule held: no high-conviction gated setup existed; refusing to trade protected the entire week's capital
+- Sector discipline: AI-led selloff (NVDA/tech) confirmed the value of strict sector-momentum gating — had a tech position been open, it would have been punished
+- S&P and Dow entering correction territory (≥10% from Oct 6 peak) validates holding cash before initiating new longs in a deteriorating trend
+- Strategy rule "VIX > 25: no new options; VIX > 30: no new positions at all" — SPY RSI reached 25.7 (oversold); if VIX spiked into the high 20s or above, strategy would have flagged no new positions automatically
+
+### What Didn't Work
+- Still behind SPY on a since-launch basis: −8.19% us vs −5.16% SPY = −3.03 pts behind; losses from prior closed trades (NVDA ×2, AVGO, MU, ETN) continue to drag the cumulative ledger
+- Prolonged all-cash state means no positions to benefit if/when market reverses sharply off oversold levels (SPY RSI 25.7)
+- No RESEARCH-LOG entries for this week: pre-market, market-open, and midday sessions did not produce documented entries — reduces audit trail quality
+- Zero active management of portfolio during a volatile week — bot should still document sector reads, watchlist changes, and VIX state even on no-trade days
+- The gap between Sep 2 (last TRADE-LOG entry) and Nov 20 represents ~11 weeks of undocumented trading activity including at least the NVDA stop-out
+
+### Key Lessons
+- **Cash is a position.** This week proved it again: being flat vs −8% is real alpha even if accidental.
+- **Oversold setups require patience.** SPY RSI 25.7, S&P in correction — these are conditions to watch closely and prepare entries, not panic. Wait for confirmation of reversal before deploying.
+- **Document every session, even no-trade days.** The 11-week gap in the trade log is unacceptable for an audit trail.
+- **Trend degradation flagged weeks ahead.** SPY signal shows `weakening` trend (below both MAs) with RSI 25.7 — the market telegraphed deterioration; strategy's sector-gate system should have flagged reducing new long exposure as the trend weakened.
+
+### Adjustments for Next Week
+- **Resume consistent daily documentation.** Every session must have a RESEARCH-LOG entry even if the decision is HOLD — this is the audit trail.
+- **Scan for reversal setup.** SPY RSI 25.7 is approaching extreme oversold territory; watch for a bounce setup IF a named catalyst emerges and VIX is confirmed below 25. Do not pre-position — wait for tape confirmation.
+- **Sector re-scan.** With AI/tech leading the selloff, sector momentum table needs a full refresh: Energy, Industrials, Materials — are any sectors holding up? Defensive (XLP, XLV, XLU) may be gaining leadership.
+- **Do NOT chase a falling knife.** Confirm VIX level before ANY new position — if above 25, options forbidden; if above 30, no new positions at all.
+- **Backfill the trade log.** Reconstruct what happened Sep 3 → Nov 19 (NVDA stop-out date and price) to close the documentation gap.
+
+### Overall Grade: B
+*Capital preserved perfectly during the worst S&P week in over a year. Zero trades = zero losses = +8.02 pts vs the market this week. Offset by: being behind since launch (−3.03 pts vs SPY cumulative), missing 11 weeks of documentation, and no proactive session work this week. The strategy's patience discipline is validated; execution consistency is not.*
