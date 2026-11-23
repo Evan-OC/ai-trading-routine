@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 23 — EOD Snapshot (Day ~139, Monday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~139 (Mon Nov 23, Week ~28). No trades today. Account fully in cash ($91,808, 100%). NVDA position (83 shares @ $225.86 avg entry, stop $207.42 at Sep 2) has been liquidated at some point between Sep 2 and today — trailing stop likely triggered during the Nov sell-off (SPY fell from $765 on Sep 2 to $690.68 on Nov 20, −9.74%). Exact date/fill unknown; EOD sessions for Sep 3–Nov 22 not committed due to missing runs. Day P&L: $0 (0.00%) — all cash, zero market exposure. SPY bounced +4.75% today (Nov 20 close $690.68 → Nov 23 close $723.46) — strong Monday recovery but we sat out entirely. We lagged by 4.75 pts today. Phase P&L since launch (May 7): −$8,192 (−8.19%) vs SPY −1.10% (launch $731.53 → today $723.46), behind by 7.09 pts. Trades today: 0. Trades this week (Mon Nov 23): 0. No high-conviction entry identified. Next action: assess whether SPY bounce is follow-through or dead-cat; look for new entry in leading sectors.
