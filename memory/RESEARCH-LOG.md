@@ -990,3 +990,61 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-23 — Pre-Market Research (Day ~137, Monday / Thanksgiving Week)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — all cash
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: NVDA trailing stop triggered (est. ~$207.42) at some point between Sep 2 and Nov 20. No EOD snapshots committed for that period. Account moved from $93,461 (Sep 2 EOD) → $91,807.80 (current) = −$1,653 on NVDA exit.
+
+### Market Context
+- **VIX: 35.89** (Nov 20 close — highest since April 2025, intraday high 40.03) → HARD RULE TRIGGERED: **NO NEW POSITIONS**. Sources: [CEO Economy](https://ceoeconomy.com/article/vix-closes-at-2026-high-35-89-wall-street-fear-gauge-nov-2026), [Investing.com](https://www.investing.com/indices/volatility-s-p-500-historical-data)
+- SPY: $690.68 (Nov 20 close), trend=weakening (below MA50 $760.21 and MA200 $732.74), RSI 25 (oversold), 40.3% of 52w range ($629–$782).
+- Selloff driver: AI/chip collapse led by Nvidia + new U.S. export curbs. Nov 5 was S&P worst single day since April 2025 (−4.4%); continued through Nov 16-17. NVDA down ~48% from 52w high ($243 → $125). Sources: [StoneX](https://www.stonex.com/en-gb/news-and-analysis/sandp-500-update-spx-records-its-biggest-selloff-of-the-year-ahead-of-nfp-2026-11-05/), [The Street](https://pro.thestreet.com/stock-market-today/ai-stocks-drag-the-sp-500-back-toward-the-november-5th-lows)
+- Oil (Brent): ~$115/bbl as of Oct 27, 2026 (most recent confirmed). No Nov 23 live price available. Source: [Fortune](https://fortune.com/article/price-of-oil-10-27-2026/)
+- S&P 500 futures (Nov 23 pre-market): Not available yet — holiday-week pre-market is thin.
+- Economic calendar this week: Light — Thanksgiving week. Thu Nov 26 market closed, Fri Nov 27 early close (1pm ET). No major macro releases until after holiday. Next major events: Dec 4 jobs report, Dec 9 FOMC decision, Dec 10 CPI. Rate-hike odds Dec 9 ~65%. Sources: [Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-16th---20th-november-2026)
+- Sector leadership (as of Nov 13-17): XLP (Staples) +19% YTD — near ATH, only major sector in confirmed uptrend. XLE (Energy) pulled back sharply from +42% YTD peak to $60.58 (below MA50 $64.70). Tech sharply negative. Full defensive rotation underway. Source: [Tapeboard](https://tapeboard.com/blog/weekly-recap-2026-11-13), [The Street](https://pro.thestreet.com/trade-ideas/lock-in-the-consumer-staples-sector-with-this-etf)
+- Thanksgiving week: 3.5 trading days (Mon-Wed normal, Thu closed, Fri short). Low volume amplifies moves.
+
+### NVDA (Nvidia) — Stopped Out, Watchlist
+- Q3 FY27 earnings (Nov 17, 2026): Revenue $115.8B (+103% YoY), EPS $2.68 vs $2.47 est — strong beat. Q4 FY27 guidance: $130B. Source: [Nvidia IR](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx)
+- Despite the beat, stock crashed on new export curbs blocking AI chip sales to China.
+- Signals: price $125.65 | trend=weakening | RSI 15.1 (deeply oversold) | 52w range 1.0% (near $124.51 low) | ATR $10.63 (8.46%) | volume 2.3× normal
+- Next earnings: Q4 FY27 ~late February 2027.
+- Status: WATCH ONLY. VIX > 30 rules out entry. Even when VIX normalizes, need: (1) price to reclaim MA50 (~$207), (2) VIX < 25, (3) export situation stable.
+
+### XLP (Consumer Staples ETF) — Watchlist
+- Signals: price $90.51 | trend=strong_uptrend | RSI 54.9 (bullish momentum) | 52w range 82.5% (near $93.48 high) | ATR $1.51 (1.67%) | volume 1.87× normal
+- YTD +19% (as of mid-Nov) vs S&P approximately flat-to-negative. Clear defensive rotation winner.
+- R:R note: At $90.51 with 10% trailing stop, need $108+ target for 2:1 — above current ATH $93.48. Would require significant new ATH breakout. R:R gate FAILS at current prices. Watch for pullback to ~$84-86 (near MA50 $86.40) which improves setup.
+- Status: WATCH. Would be top candidate WHEN VIX < 25 AND after a pullback improving R:R.
+
+### XLE (Energy ETF) — Watchlist
+- Signals: price $60.58 | trend=pullback_in_uptrend | RSI 34.7 | 52w range 34.6% | ATR $1.53 (2.53%)
+- Has pulled back sharply from 52w high $92.36. Oil ~$115/bbl still supports long-term thesis.
+- Status: WATCH. Needs VIX < 25 and stabilization at MA200 $59.73 before entry consideration.
+
+### Trade Ideas (for when VIX normalizes)
+1. XLP — wait for pullback to ~$84-86 to improve R:R; entry only when VIX < 25 and trend intact.
+2. NVDA — deeply oversold but no entry until trend recovers (price > MA50 ~$207) and VIX < 25. Extreme patience.
+3. XLE — watch for MA200 bounce when VIX < 25.
+
+### Risk Factors
+1. VIX 35.89 — hard rule: zero new positions. No overrides.
+2. NVDA export curbs overriding strong fundamentals — AI/chip sector in distribution.
+3. 10-year yield ~5.1% — rates-higher headwind for growth/tech.
+4. Thanksgiving week thin volume — exaggerated moves on any headline.
+5. Dec 4 jobs + Dec 9 FOMC + Dec 10 CPI — three major macro catalysts in rapid succession post-holiday; sizing discipline critical when we resume.
+
+### Decision
+**HOLD** — VIX = 35.89 triggers absolute hard rule: no new positions. 100% cash. Correct posture.
+- Got stopped out of NVDA before the worst of the crash. Cash preserved capital.
+- Revisit when VIX drops below 30 (green light to research). Below 25 opens XLP/XLE as candidates.
+- Nothing meets the entry checklist today. Patience > activity.
