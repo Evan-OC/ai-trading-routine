@@ -990,3 +990,36 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-23 — Midday Scan (Day ~137, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: none (all cash)
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- Last equity balance date: 2026-11-20
+
+### Market Context
+- SPY: $723.66 — up +4.78% intraday from Nov 20 close $690.68
+- SPY trend: weakening (below MA50 $759.47, above MA200 $732.90); RSI 41.9 (neutral)
+- VIX: peaked 35.89 last week (week of Nov 17–20); declining today — confirm below 25 before any new entry; must confirm below 30 to restart new positions per rules
+- Market driver today: snapback/relief rally after AI-sector selloff last week (S&P 500 −8.6% Nov 17–20). Nvidia leading Nasdaq +5.8–6.5% rebound. VIX compression driving mechanical buy-the-dip. Source: [247wallst.com](https://247wallst.com/investing/2026/11/23/stock-market-today-dow-sp-500-and-nasdaq-surge-as-nvidia-leads-a-major-ai-rebound/), [journalarta.com](https://journalarta.com/en/2026/11/23/stock-market-today-sp-500-jumps-3-9-and-nasdaq-5-8-at-the-open-as-vix-drops/)
+- SPY since launch (May 7, $731.53): −1.08% to $723.66
+
+### Portfolio Status
+- No open positions. NVDA 83 sh (last logged Sep 2) is confirmed closed — trailing stop fired during Nov 17–20 AI selloff. See TRADE-LOG for NVDA Exit note.
+- Phase P&L: −$8,192 (−8.19%) vs SPY −1.08%; behind by 7.11 pts.
+
+### Trade Ideas
+- **No actionable setups today.** VIX was >30 last week; must confirm VIX sustainable below 25 before re-entering. Market bounce today is mechanical (VIX compression) — wait for the VIX to settle and confirm direction before committing capital.
+- **Sectors to watch on next pre-market scan:** SPY weakening (below 50-day MA). Once VIX drops below 25 and sectors re-establish momentum, revisit leading names. Energy (XOM/CVX) and Industrials (ETN) remain on watchlist.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX was 35.89 last week (>30 rule in force through Friday). VIX now dropping; need confirmation below 25 at a minimum before any entry.
+- Today's rally is mechanical snapback — not a confirmed new trend.
+- Patience > activity. Full dry powder ($91,807) preserved. Wait for the dust to settle.

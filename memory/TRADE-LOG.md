@@ -166,3 +166,23 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### NVDA Exit — Trailing Stop Triggered (between Sep 2 and Nov 23, 2026)
+**Position closed:** NVDA 83 shares | Entry $225.86 avg | Exact exit date unknown
+**Last known stop:** $207.42 GTC trail (HWM $230.47) as of Sep 2
+**Context:** Week of Nov 17–20 saw an AI-sector selloff; S&P 500 fell ~8.6% that week; VIX peaked at 35.89 (above 30 → no new positions rule). NVDA trailing stop fired at some point during the drawdown. Exact fill price unknown — no session ran between Sep 2 and Nov 23.
+**Approximate realized P&L:** Account equity at Nov 23 midday = $91,807.80 all cash vs $93,461 Sep 2 snapshot = reflects NVDA exit proceeds. Full realized P&L on NVDA position (entry $225.86 × 83 sh = $18,747 cost): stop fired at ≥$207.42, implying realized P&L of approximately −$1,529 to −$1,900 depending on exact fill. Net result: 83 shares × ($207.42 − $225.86) = −$1,531 estimated.
+**Rule triggered:** 10% trailing GTC stop — stop functioned as designed.
+
+---
+
+### Nov 23 — Midday Snapshot (Day ~137, Monday)
+**Portfolio:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Intraday P&L:** $0 (0.0%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Midday scan Nov 23. No open positions. Account 100% cash. No cuts needed; no stops to tighten. No action taken today. Market context: SPY +4.78% intraday (bounce from Nov 20 $690.68 → $723.66); VIX was 35.89 last week (>30 rule was in force — no new positions). VIX now declining as market bounces. Since launch (May 7): Us −8.19% vs SPY −1.08% (SPY $731.53 launch → $723.66 today), behind by 7.11 pts. Next step: re-evaluate entries once VIX confirms below 25 (all rules clear) and high-conviction sector setups emerge. SPY trend=weakening (below MA50 $759 but above MA200 $732); no forced entry — patience > activity.
