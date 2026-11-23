@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-23 — Pre-Market Research (Day ~133, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20 (4x margin)
+- Open positions: 0 (NVDA trailing stop triggered between Sep 2 and today; exact fill date unknown — not committed to log)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Balance as of: 2026-11-20
+
+### Market Context
+- **WTI:** ~$81–83/bbl — down sharply from $107 in Oct; Middle East tensions easing; Hormuz partially re-opened
+- **S&P 500 futures:** +2.1–3.0% premarket — relief rally; Nasdaq +3–3.5%; market in correction territory (~11.6% below Oct 6 record); SPY last close $690.68 (Nov 20), fell from $772 on Oct 28 (−10.5% in 3 weeks)
+- **VIX:** ~26–27 — **ABOVE 25 THRESHOLD** → NO new options trades; ALL stock stops tightened to 7% trailing
+- **Catalyst for selloff:** Jensen Huang resigned as Nvidia CEO (Nov 12); AI infrastructure spending doubts triggered AI-sector unwind; Anthropic IPO underperformance; Nasdaq erased all 2026 gains
+- **Short holiday week:** Thanksgiving; thin volume expected
+- **Sector momentum YTD 2026 (updated):** Leading — Financials (XLF +37%), Health Care (XLV +31%), Consumer Staples (XLP +14%); Energy (XLE +12%, fading sharply from +34% Oct high); Lagging — Technology (XLK near-flat), Consumer Discretionary
+
+### Signals Checked
+| Ticker | Price | Trend | RSI | 52W% | Verdict |
+|--------|-------|-------|-----|------|---------|
+| WMT | $128.04 | recovering | 64.0 | 78.5% | Near 52W high $135.14; R:R fails with 7% stop |
+| XOM | $159.99 | pullback_in_uptrend | 36.2 | 61.7% | Sector weakening; neutral RSI; weak catalyst |
+| XLV | $177.34 | strong_uptrend | 40.8 | 70.2% | Sector confirmed leading; no specific stock/catalyst identified |
+| XLF | $54.61 | pullback_in_uptrend | 37.4 | 56.1% | Leading sector but pulling back; no entry signal |
+| SPY | $690.68 | weakening | 25.0 | 40.3% | Oversold; relief rally today |
+
+### Trade Ideas
+1. **WMT — SKIPPED (R:R gate fails)**
+   - Entry ~$128; 7% stop = $119.08; risk/share $8.96
+   - 52-week high $135.14 = only +5.5% upside → R:R 0.6:1 — FAR below 2:1 gate
+   - Would need analyst target ~$147+ for 2:1; no specific dated catalyst to justify break to new ATH
+   - Action: SKIP
+
+2. **XOM — SKIPPED (sector weakening + weak catalyst)**
+   - Entry ~$160; 7% stop = $148.80; risk/share $11.20
+   - Target: prior 52W high $188.47; R:R 2.5:1 — passes gate mathematically
+   - BUT: trend = pullback_in_uptrend (not confirmed uptrend); RSI 36 (neutral); Energy sector fading from +34% to +12% YTD; no specific dated catalyst
+   - Multiple gate failures: trend gate ✗, specific catalyst ✗
+   - Action: SKIP
+
+3. **Healthcare names (XLV strong_uptrend) — WATCH, no entry today**
+   - Sector: strong_uptrend ✅; XLV in confirmed uptrend (above MA50 $176.51 and MA200 $160.88)
+   - No specific stock identified with a named catalyst + sufficient R:R
+   - To activate: need individual name with specific catalyst, R:R ≥ 2:1 at 7% stop, next earnings date clear of 5-day window
+   - Action: Research healthcare names for future session; potential entry if catalyst emerges
+
+### Risk Factors
+- **VIX ~26-27:** Options forbidden; 7% stops required; market still fragile after correction
+- **Relief rally sustainability:** This bounce likely driven by short-covering and oversold conditions; without structural catalyst, could fade intraday
+- **AI contagion ongoing:** No confirmation that AI spending narrative has stabilized; NVDA leadership vacuum risk
+- **Thanksgiving week:** Low volume amplifies volatility in both directions; not ideal for new entries
+- **NVDA stop-triggered loss (unlogged):** NVDA trailing stop fired between Sep 2 and Nov 23; details not in TRADE-LOG (missed session runs); portfolio $91,807 implies ~$1,654 additional realized loss beyond Sep 2 snapshot ($93,461 → $91,807)
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 26-27: options fully blocked; stock stops at 7% (not 10%)
+- WMT R:R gate fails at current price near 52-week high
+- XOM trend and catalyst gates fail; energy sector is fading leader
+- No specific healthcare name with named catalyst identified
+- Relief rally into correction = dead-cat bounce risk; patience > activity
+- Next action: Pre-market tomorrow, run full sector scan; identify Healthcare stock candidates with specific catalysts
