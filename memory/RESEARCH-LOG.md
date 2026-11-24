@@ -990,3 +990,68 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-24 — Pre-Market Research (Day ~132, Tuesday — Thanksgiving Week)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (NVDA trailing stop fired between Sep 2 and present — stop was $207.42, HWM $230.47)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- **WTI/Brent:** Brent ~$89/bbl (softened significantly from Oct highs ~$115); supply fears eased from earlier geopolitical spike. Sources: [Saxo Market Quick Take Nov 24](https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nvidias-ceo-returns-and-wall-street-rebounds---24-november-2026-24112026), [5paisa Oct 28 snapshot](https://www.5paisa.com/blog/crude-oil-price-today-28-oct-2026)
+- **S&P 500 / Futures:** Market in correction — S&P 500 and Dow down >10% from highs, Nasdaq -18% from highs. Monday Nov 23 saw a +4.6% SPY rally on Jensen Huang reinstatement. Futures today: mixed (sources disagree ±0.5% to -0.9%). Source: [Investrade Morning Preview Nov 24](https://investrade.com/morning-preview-november-24-2026/), [Saxo Nov 24](https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nvidias-ceo-returns-and-wall-street-rebounds---24-november-2026-24112026)
+- **VIX:** 26.62 (closed Nov 23), down from spike >40 on Nov 20 (highest since Apr 2025). ⚠️ **VIX >25: NO new options trades; stock stops tighten to 7%.** Source: [Yahoo Finance Nov 24](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-24-080800306.html), [Saxo Options Brief Nov 24](https://www.home.saxo/en-mena/content/articles/options/one-session-flattens-the-fear-curve---options-brief---24-november-2026-24112026)
+- **Today's key data:** Consumer Confidence (Conference Board) ~10am ET; earnings BMO: Best Buy, Dick's Sporting Goods, Dollar Tree. Source: [financecalendar.com Nov 24](https://www.financecalendar.com/events/category/economic-indicators/day/2026-11-24/)
+- **Thanksgiving week:** Market closed Thu Nov 26; early close at 1pm ET Fri Nov 27. Volume historically slumps mid-week.
+- **Fed:** Governor Waller hinted at possible 50bps rate hike — hawkish surprise. Rates-higher environment headwind for growth/tech.
+- **Big story:** Jensen Huang reinstated as NVDA CEO (Nov 23) after ~2-week absence following personal scandal. NVDA soared ~30% Monday. Today NVDA -5% pre-market (normal post-spike digestion). Source: [CNN](https://edition.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia), [CNBC NVDA premarket](https://www.cnbc.com/2026/11/24/nvidia-stock-jensen-huang-return.html)
+
+### Signals Pulled
+- **SPY:** last $722.56 | MA50 $759.45 | MA200 $732.90 | trend=weakening | RSI 41.5 (neutral) | 52w: 61.2% | ATR $15.04 (2.08%) | prior vol 2.4M (1.54× avg)
+- **NVDA:** last $165.19 | MA50 $206.10 | MA200 $203.24 | trend=weakening | RSI 42.9 (neutral) | 52w: 34.2% | ATR $13.14 (7.96%) | prior vol 21.1M (2.54× avg — massive; Huang reinstatement day)
+- **XLE:** last $59.84 | MA50 $64.61 | MA200 $59.77 | trend=pullback_in_uptrend | RSI 32.6 (near oversold) | 52w: 33.1% | ATR $1.51 (2.53%) | vol 1.11× avg
+- **XOM:** last $156.93 | MA50 $169.18 | MA200 $156.88 | trend=pullback_in_uptrend | RSI 33.0 (near oversold) | 52w: 57.5% | ATR $4.06 (2.59%) | vol 0.81× avg (below normal)
+- **XLP:** last $90.40 | MA50 $86.52 | MA200 $85.04 | trend=strong_uptrend | RSI 54.3 (bullish_momentum) | 52w: 81.8% (near 52w high) | ATR $1.49 (1.64%) | vol 1.54× avg
+
+### Next Earnings
+- **NVDA:** Q3 FY27 reported Nov 17, 2026 ($115.8B revenue, +103% YoY). Q4 FY27 inferred ~Feb 24, 2027. No event risk in near-term hold window. Source: [NVIDIA IR](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/)
+- **XOM:** Q3 2026 reported Oct 30, 2026. Q4 2026 expected ~Jan/Feb 2027. Source: [ExxonMobil IR](https://investor.exxonmobil.com/company-information/press-releases/detail/1212/exxonmobil-to-release-third-quarter-2026-financial-results)
+
+### Trade Ideas
+
+1. **NVDA — WATCH only, no entry**
+   - Catalyst: Jensen Huang reinstated as CEO; Q3 FY27 earnings beat ($115.8B, +103% YoY); next report ~Feb 2027
+   - Gate check: Trend FAILS ❌ (weakening — price $165.19 below both MA50 $206.10 and MA200 $203.24)
+   - Needs to reclaim 200-day MA ($203) on volume before stock entry is valid
+   - Entry/stop/target: N/A until trend gate clears
+
+2. **XOM (Exxon Mobil) — WATCH, no entry today**
+   - Catalyst: Pullback_in_uptrend, RSI 33.0 near oversold, holding above 200-day ($156.88); energy was YTD sector leader
+   - Entry ~$157 | Stop (7%, VIX>25): $145.95 | Target 52w area $178-188 → R:R $22/$11 = 2.0:1 ✅
+   - Gate issues: Volume 0.81× (below normal — weak conviction) ⚠️; energy sector showing bearish MA cross (Nov 11); oil softened from $115 to $89
+   - Conclusion: R:R works mathematically, but sector momentum fading + thin Thanksgiving volume. WATCH for confirmation.
+
+3. **XLP (Consumer Staples ETF) — WATCH, no entry**
+   - Catalyst: Defensive rotation into staples during S&P correction; strong_uptrend, RSI healthy, near 52w high
+   - R:R gate FAILS ❌: Stop (7%) at $84.07 → risk $6.33; target 52w high $93.48 → reward $3.08; R:R 0.49:1
+   - Conclusion: Can't get 2:1 R:R near the 52w high without speculating above it.
+
+### Risk Factors
+1. VIX 26.62 (>25): Options sleeve locked. Stock stops tighten to 7% per strategy rules.
+2. Market in correction: S&P −10%, Nasdaq −18% from highs; not confirmed bottomed — Monday's rally was one day
+3. Fed hawkish: Waller 50bps hint; rates-higher headwind for growth
+4. Thanksgiving week: Thin volume, Thursday closed, Friday early close — false signals risk higher
+5. NVDA post-spike reversal risk: +30% one-day moves typically give back 30-50% of gain in following sessions
+
+### Decision
+**HOLD — no new trades today.**
+- VIX >25: Options sleeve locked. Stock stops at 7%.
+- No position clears the full confidence gate: NVDA (trend fails), XOM (sector weakening, low volume), XLP (R:R fails at 52w high).
+- 100% cash is correct positioning during a market correction with elevated VIX.
+- Watch XOM/XLE if energy holds the 200-day and volume improves. Watch NVDA if it reclaims $200+ on sustained volume.
+- Patience > activity.
