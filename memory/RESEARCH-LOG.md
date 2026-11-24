@@ -990,3 +990,59 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-24 — Pre-Market Research (Day ~138, Tuesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: ~$183,616 (2x margin)
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- VIX: ~26.6–27.1 (Nov 23 close, fell ~9% on Monday's +4.73% SPY bounce); premarket Nov 24 ~28–29 ⚠️ **VIX > 25 → NO new options; tighten stock stops to 7%**
+- S&P 500 futures: ES −0.8–1%, NDQ −1.7–2% — futures negative, Nasdaq dragged by NVDA −6% premarket
+- SPY: last $722.56; trend=weakening (below MA50 $759.45 AND MA200 $732.90) — bearish market backdrop
+- WTI/Brent: normalized from Iran war peaks (was $107–110 May 2026); current level unconfirmed — OPEC+ meeting this week is key catalyst
+- Sector momentum YTD: Leading — Energy (XLE +42.3%), Consumer Staples (XLP +16%), Technology (XLK +18%), Industrials (XLI +6.8%); Lagging — Communications (XLC −7–10%), Financials (XLF), Consumer Discretionary (XLY)
+- Today's catalysts: Consumer Confidence (~10 AM ET, Conference Board); no major earnings BMO; NVDA CEO change (Jensen Huang resigned, Colette Kress interim CEO) → tech/AI sector uncertainty cloud
+- OPEC+ meeting this week: potential energy supply/demand decision — binary catalyst for XOM/CVX
+- Pre-Thanksgiving week: Thu Nov 26 markets closed, Fri Nov 27 early close — holiday-week low conviction
+
+### Signals Reviewed
+| Ticker | Trend | RSI | Price | MA50 | MA200 | Gate |
+|--------|-------|-----|-------|------|-------|------|
+| ETN | downtrend ❌ | 41.9 neutral | $336.08 | $391.58 | $396.92 | FAIL — below both MAs |
+| NVDA | weakening ❌ | 42.9 neutral | $165.19 | $206.10 | $203.24 | FAIL — CEO chaos, −6% premarket |
+| XOM | pullback_in_uptrend ⚠️ | 33.0 neutral | $156.93 | $169.18 | $156.88 | WATCH — below MA50, above MA200 |
+
+### Next Earnings (from research)
+- ETN: Q4 FY2026 est. early Feb 2027 (hold window open)
+- NVDA: Q3 FY27 reported Nov 17 2026 ✅; Q4 FY27 est. ~Feb 24 2027 (not official)
+- XOM: Q3 reported Oct 30 2026; Q4 est. ~Jan 28 2027 (not official)
+
+### Trade Ideas
+1. **XOM — Energy / OPEC+ week [WATCH, NOT ACTIONABLE]**
+   - Catalyst: OPEC+ meeting this week; Energy sector leading YTD +42.3%
+   - Signals: trend=pullback_in_uptrend (below MA50 $169.18, above MA200 $156.88); RSI 33 (neutral/beaten down)
+   - R:R at $157 entry with 7% stop ($146 risk $11): target 52w high $188.47 = reward $31.54 → 2.87:1 ✅
+   - Gate fails: trend not confirmed uptrend; VIX > 25 adds caution; futures −1%; binary OPEC+ outcome
+   - Action: WATCH — await MA50 recovery or confirmed bounce + VIX < 25
+
+### Risk Factors
+- VIX > 25: options sleeve completely banned; elevated market stress warrants extra caution on new stock entries
+- Futures negative (ES −1%, NDQ −2%): wrong tape for initiating new positions at open
+- NVDA CEO chaos (Jensen Huang resigned): tech/AI sector uncertainty; contagion risk to Industrials and other AI-infrastructure names
+- SPY trend weakening (below both MAs): no sector-rotation tailwind visible at broad index level
+- Pre-Thanksgiving week: holiday-week light volume, wider spreads, gap risk
+- Market context: SPY fell from ~$770 to ~$690 (Nov 5–20), bounced to $722 (Nov 23) — rally may be a dead-cat bounce; Nov 24 futures already fading it
+
+### Decision
+**HOLD** — No new positions.
+- VIX > 25 → options banned; heightened caution on new stock entries
+- Futures negative + market weakening → wrong tape for new positions
+- No name passes full gate: ETN in downtrend, NVDA in CEO chaos and weakening trend, XOM below MA50
+- OPEC+ meeting this week creates binary risk for energy entries — wait for the decision
+- Pre-Thanksgiving week: patience > activity
+- Preserve $91,808 cash; re-evaluate if VIX drops below 25, confirmed uptrend names appear, and OPEC+ outcome clarifies
