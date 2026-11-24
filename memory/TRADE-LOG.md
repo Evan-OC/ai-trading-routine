@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 24 — EOD Snapshot (Day 139, Tuesday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 139 (Tue Nov 24, Week ~28). No trades. Portfolio 100% cash. Day P&L $0 (0.00%); Us beat SPY by +0.77 pts (SPY −0.77% today, Us flat = all cash). Since launch (May 7): Us −8.19% vs SPY −1.98% (SPY launch $731.53 → $717.02); behind by 6.21 pts ⚠️. Major market context: S&P 500 −0.77% as chip stocks gave back part of Monday's historic +4.7% rebound. That Monday rally was driven by Jensen Huang's unexpected return as NVDA CEO after his Nov 12 resignation sent the stock down ~14%. Today NVDA reversed −7−8%; Anthropic below IPO price; market in correction territory (>10% below record). SPY weakening trend — below MA50 $758.64 and MA200 $733.01; RSI 39.8 (approaching oversold). All-cash posture maintained; no high-conviction entry in this environment. Trades today: 0. Trades this week (Mon Nov 23–Tue Nov 24): 0. NOTE: EOD snapshots missing for Sep 3–Nov 23 due to no scheduled runs. Last recorded snapshot Sep 2 (Day 81, $93,461 with NVDA 83 shares); NVDA trailing stop (stop $207.42, HWM $230.47 as of Sep 2) subsequently triggered per inferred account balance ($91,808 all cash = $74,855 prior cash + ~$16,953 NVDA proceeds ≈ $204/share exit vs $225.86 entry = ~−$1,794 realized loss; exact exit date/price unknown).
