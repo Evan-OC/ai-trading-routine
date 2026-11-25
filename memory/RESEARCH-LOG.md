@@ -990,3 +990,83 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-25 — Pre-Market Research (Day ~143, Wednesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | **0** (fully in cash) |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ (balance_asof: 2026-11-24) |
+
+Phase P&L since launch (May 7, $100,000): −$8,192.20 (−8.19%)
+
+**Note — NVDA stop-out inferred:** NVDA 83-share position (opened Aug 17 @ $225.86, trailing stop $207.42 at HWM $230.47) was not closed in any recorded session after Sep 2. Account declined from $93,461 (Sep 2) to $91,808 (Nov 24) = −$1,653. NVDA stop at $207.42 → −$18.44 × 83 = −$1,530 realized loss (consistent). The Nov 19–20 market crash (SPY −10% from highs, VIX spiked to 40) almost certainly triggered the stop. TRADE-LOG Sep 2 – Nov 24 not committed — gap to backfill.
+
+### Market Context
+- **WTI**: ~$81.53/bbl | **Brent**: ~$91.29/bbl — Hormuz attacks resuming; supply-disruption bid. Sources: [FXStreet](https://fxstreet.com/news/wti-oil-returns-above-8100-as-attacks-in-the-strait-of-hormuz-increase-202611251039), [OilPriceAPI](https://www.oilpriceapi.com/oil-prices-today)
+- **S&P 500 futures**: ES −1.58% to −1.83% (~7,085–7,103); Nasdaq-100 futures −2.3–2.4% — tariff fears + AI sell-off (Nvidia −5–6% premarket after Monday's +31% Jensen Huang return spike). Sources: [Premarketdaily.com](https://premarketdaily.com/2026/11/25/nasdaq-futures-test-7100-as-tariff-fears-eclipse-the-huang-revival/), [Investing.com](https://investing.com/news/stock-market-news/nvidia-shares-fall-5-premarket-after-huang-return-rally-wanes-5050114)
+- **VIX**: ~29.65–30.26 premarket ⚠️ — AT the "no new positions" threshold. Spiked to intraday 40.03 on Nov 20, dropped to ~26 by Nov 23, now re-accelerating. Sources: [FXStreet](https://fxstreet.com/analysis/bitcoin-slides-below-60k-gold-tests-3-500-support-as-natural-gas-explodes-945-ahead-of-core-pce-202611251034), [CryptoTicker](https://cryptoticker.io/en/crypto-news-nasdaq-futures-tariffs-vix-30)
+- **Today's catalysts** (all 8:30 AM ET):
+  1. PCE inflation (Oct) — Core PCE forecast ~3.8% YoY; Fed December rate-hike odds rising. Primary binary risk.
+  2. Q3 GDP (2nd estimate) — consensus +3.5% annualized.
+  3. Weekly jobless claims (released early due to Thanksgiving).
+  4. Durable goods orders.
+  5. Thanksgiving tomorrow (Nov 26) — thin liquidity; short Friday session.
+  Sources: [XTB](https://www.xtb.com/en/market-analysis/economic-calendar-us-pce-data-in-market-focus-25-11-2026), [Tickmill](https://www.tickmill.com/blog/daily-market-outlook-november-25-2026)
+- **Earnings before open**: DE (Deere & Company, Q4 FY2026 — EPS est $4.03/Rev est $10.38B); LI (Li Auto). Source: [EarningsWhispers](https://www.earningswhispers.com/calendar/20261125)
+- **Sector momentum YTD 2026**: Energy (XLE) +36% ▶ Healthcare (XLV) +23% ▶ Staples (XLP) +20% ▶ Materials (XLB) +16% ▶ Tech (XLK) +15% ▶ Industrials (XLI) +10% ▶ S&P500 +9% ▶ Financials (XLF) +6% | Lagging: Comm Services (XLC) −12%. Sources: [Investing.com](https://www.investing.com/news/stock-market-news/sp-500-sector-performance-energy-leads-with-42-ytd-gain-in-2026-93CH-4883146), [Alaric Securities](https://alaricsecurities.com/blog/sp500-sector-performance-2026/)
+
+### Trade Ideas
+
+1. **XLE (Energy ETF) — WATCH; no entry until VIX < 25**
+   - Catalyst: Hormuz attacks resuming → WTI bid; Energy sector leading YTD +36%; XLE testing 200-day MA ($59.80) support; oversold RSI 36.0.
+   - Entry: ~$60–62 on a confirmed hold above 200-day MA ($59.80)
+   - Stop: 7% (VIX >25 tightened rule) → ~$56.21 from $60.44 entry
+   - Target: $72 (pre-November support zone, ~19% upside)
+   - R:R: 2.73:1 — qualifies; blocked only by VIX level
+   - Gate: Catalyst ✓ | Sector ✓ (Energy leading) | Trend ↩️ pullback_in_uptrend ✓ | R:R ✓ | VIX ✗ (~30, blocks stock entry)
+   - Next earnings: ETF — no earnings date. Next ex-div ~Dec 21–22, 2026.
+   - Action: **WATCH** — top pick when VIX drops below 25; DO NOT enter today.
+
+2. **DE (Deere & Company) — PASS; watch post-earnings reaction**
+   - Catalyst: Q4 FY2026 earnings today BMO; FY2026 net income guidance $4.75–5.0B; ag-equipment cycle bottom thesis; EPS est $4.03 / Rev est $10.38B.
+   - Gate check: Sector = Industrials mid-tier ✗ | Trend: weakening (below both MAs) ✗ | VIX ~30 ✗
+   - Action: **PASS** — three gates fail. Watch post-print reaction; revisit if trend improves and VIX drops.
+   - Next earnings: TODAY (Q4 FY2026 BMO). No position ahead of report.
+
+3. **XLP (Consumer Staples ETF) — PASS; R:R fails at current price**
+   - Catalyst: Defensive sector; strong_uptrend; YTD +20%; RSI 59.9 (bullish momentum).
+   - Price: $91.88 (90.5% of 52-week range — near 52-week high $93.48).
+   - R:R check: Entry $91.88, stop 7% = $85.45 (risk $6.43). Need $104.74 target for 2:1 (requires 14% move past the 1-year high). Gate fails.
+   - Action: **PASS** — near-high entry with VIX >25; R:R gate fails. Revisit on a pullback to ~$80–82.
+   - Next earnings: ETF — no earnings date.
+
+### Risk Factors
+1. **VIX ~30 (critical)**: At or above "no new positions" threshold. Even if PCE is benign, tariff uncertainty and pre-holiday liquidity may keep VIX elevated.
+2. **PCE binary (8:30 AM ET)**: Hot print → rate-hike fears → further equity selloff and VIX spike. Futures already −1.7%.
+3. **Thanksgiving liquidity**: Market closed Nov 26; short session Nov 28. Thin liquidity = exaggerated moves both ways.
+4. **Trump tariff expansion**: Suppressing futures; Nasdaq −2.4% premarket. AI sector unwinding after Monday short squeeze.
+5. **NVDA stop-out gap**: TRADE-LOG missing Sep–Nov data; full account reconciliation needed before resuming trading.
+
+### Decision
+**HOLD** — No new positions.
+- VIX ~30 triggers the hard "no new positions" rule. This is not a close call.
+- Options: Absolutely forbidden (VIX >25).
+- Stocks: Effectively blocked (VIX ~30 and futures −1.7%).
+- Major macro data at 8:30 AM ET (PCE + GDP + jobless claims + durable goods) = four simultaneous binary outcomes.
+- Pre-holiday thin liquidity → exaggerated moves, wide spreads.
+- XLE is the best setup when VIX drops below 25. Watch for entry next session if VIX calms post-PCE.
+- Patience > activity.
+
+#### Next Earnings Recorded (for later routines)
+- XLE: ETF — no earnings; ex-div ~Dec 21–22, 2026
+- XLP: ETF — no earnings
+- DE: Q4 FY2026 — TODAY Nov 25, 2026 BMO (reported, results pending at time of writing)
