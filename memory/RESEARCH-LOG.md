@@ -990,3 +990,41 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-25 — Market-Open Inline Research (Day ~140, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- S&P 500: SPY $703.56 intraday (prev close $718.91; −2.1% today) — weakening trend (below MA50 $758.68 AND MA200 $733.02)
+- VIX: ~30.26 intraday — spiked to ~36 on Fri Nov 20 on tech selloff; recovered Mon/Tue; spiking again today on new US import duties targeting tech. STRATEGY OVERRIDE: VIX > 30 = NO NEW POSITIONS.
+- Sector momentum (November 2026): Leading — Consumer Staples, Health Care, Energy (XLE); Materials (XLB), Industrials (XLI) also elevated. Lagging — Technology (XLK) sharply; Financials, Consumer Discretionary.
+- Thanksgiving week: Market closed Thu Nov 26; half-day Fri Nov 27 (closes 1 PM ET).
+- Today's catalysts: (1) New US import duties on tech imports — triggered pre-market selloff in chips/tech; (2) PCE inflation report (Oct) — potential market mover today; (3) Holiday-shortened week = thin liquidity, amplified moves.
+- Recent context: SPY fell −8.6% week of Nov 17–20 on AI/tech-driven rout; partial recovery Mon/Tue +4%; today reversing on import duties news. Market in confirmed weakening trend — below both MAs.
+
+### Trade Ideas
+**NONE — VIX > 30 hard rule prohibits all new positions.**
+
+Watchlist for when VIX normalizes (<25):
+1. **XLE or CVX** — Energy sector leading, geopolitical bid intact; wait for VIX < 25 and confirmed entry with 2:1 R:R
+2. **XLV name (Healthcare)** — Healthcare leading in Nov; identify specific catalyst + name when VIX allows
+3. **Consumer Staples** — defensive sector leading; look for WMT or KO on pullback with clean R:R
+
+### Risk Factors
+- VIX ~30 — strategy override active; no new positions
+- SPY in weakening trend (below both MAs) — broad market structurally challenged
+- Holiday thin liquidity — amplifies volatility; wider spreads
+- Tech sector selloff accelerating on import duties — could drag entire market lower
+- PCE print today — if hot, bonds sell, equities sell further
+
+### Decision
+**NO TRADES** — VIX > 30 hard rule override. All entry gates fail by default.
+- Preserve capital; $91,807.80 cash (100% of portfolio) is the right position in a VIX > 30 environment.
+- Monitor VIX daily; resume trade evaluation when VIX drops back below 25.
+- Do NOT chase entries in thin holiday liquidity regardless of sector momentum.
