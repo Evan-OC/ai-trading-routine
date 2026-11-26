@@ -990,3 +990,29 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-26 — Market-Open Scan (Thanksgiving — Market CLOSED)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open Positions: 0 | Open Orders: 0 | Daytrade Count: 0
+- API Status: LIVE ✅
+
+### Market Context
+- **US markets CLOSED** — Thanksgiving Day (Nov 26, 2026). NYSE/Nasdaq holiday.
+- Next open: Black Friday Nov 27, 9:30am ET (half day; closes 1:00pm ET)
+- SPY prior close (Nov 25): $716.74 | SPY trend: weakening (below MA50 $757.93, above MA200 $733.14) | RSI 39.7 (neutral)
+- SPY since launch (May 7, $731.53): −2.02% (current $716.74)
+- Portfolio since launch: −8.19% ($91,807.80 from $100,000 start)
+- We trail SPY by 6.17 pts since launch
+
+### Trade Ideas
+- None. Market closed. No execution possible.
+
+### Decision
+**HOLD — Market closed for Thanksgiving.**
+- Zero positions, 100% cash. No stops to manage.
+- Resume Friday Nov 27 (half day): assess overnight/international developments, sector momentum, any catalyst names for a brief session.
+- SPY weakening trend (below MA50) warrants caution on new long entries Friday — shorter session reduces conviction window.
