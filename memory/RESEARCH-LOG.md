@@ -989,4 +989,80 @@ We trail SPY by 7.49 points since launch.
 - NVDA: hold, thesis intact, 7.1% stop cushion.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
+
+---
+
+## 2026-11-26 — Pre-Market Research (Thanksgiving — US Markets Closed)
+
+### Account
+- Equity: $91,807.80 (live from Alpaca, balance_asof 2026-11-25)
+- Cash: $91,807.80 (100% — fully in cash)
+- Buying power: $367,231.20 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: 0 (NVDA trailing stop fired between Sep 2 and Nov 25 — stop was $207.42, account declined from $93,461 to $91,807.80)
+- Open orders: 0
+
+### Market Context
+- **US Markets:** CLOSED today (Thanksgiving). Next session: Black Friday Nov 27 (short, thin). Full week resumes Mon Dec 1.
+- **WTI / Brent:** Brent ~$115, WTI ~$101.65 as of Oct 28 (most recent confirmed); trend through Nov unclear but XLE signals show significant pullback from $92 high to $60.88 — implies oil has retreated. No confirmed Nov 26 price. ([5paisa](https://www.5paisa.com/blog/crude-oil-price-today-28-oct-2026))
+- **S&P 500:** SPY closed $716.74 on Nov 25. Down from $769 (Oct 27) to $690.68 (Nov 20 low), partial recovery. Trend: weakening (MA50 $757.93, MA200 $733.14, RSI 39.7). Pre-Thanksgiving: "futures riding rate cut wave" — rate cut optimism building. ([MarketScreener](https://in.marketscreener.com/news/north-american-morning-briefing-stocks-futures-ride-rate-cut-wave-into-thanksgiving-ce7d5ed2d089f42d))
+- **VIX:** ~18–22 (estimated); no confirmed Nov 26 figure; below 25 threshold assumed, options sleeve technically permitted.
+- **Core PCE (Nov 25):** +3.3% YoY vs 3.2% est — hotter than expected; inflation still sticky. ([Kiplinger](https://www.kiplinger.com/investing/stocks/stock-market-today-stocks-stall-on-tariff-talk-inflation-data))
+- **Tariff risk:** USTR expected to release results of multi-month tariff investigation on China, EU, and 14+ other economies — timing imminent. AI chip names (Marvell, MACOM, KLA, Lam, Micron) fell on tariff headlines. Major binary event risk for tech/energy when announced. ([Kiplinger](https://www.kiplinger.com/investing/stocks/stock-market-today-stocks-stall-on-tariff-talk-inflation-data))
+- **Earnings before open:** None — market closed.
+- **Economic calendar:** No releases today (Thanksgiving). Fed Beige Book was Nov 25. Next: ISM Mfg Dec 1, ADP Dec 3, FOMC Dec 8–9.
+- **NVDA Q3 FY27 (reported Nov 17):** EPS $2.68 vs $2.47 est (+8.5% beat), rev $115.8B (+103% YoY). Q4 guidance $126.1B–$133.9B vs $124.5B est. Despite massive beat, NVDA stock crashed ~33% from Oct high to $149.32 (Nov 25). Tariff threat on AI chip exports to China is primary driver. ([Nvidia IR](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/), [StreetInsider](https://www.streetinsider.com/dr/news.php?gfv=1&id=27363954))
+- **Sector momentum (best available, mid-Nov):** Energy (XLE) still #1 YTD (~+39–48% at peak, now pulled back to XLE $60.88 from $92 high); Tech (XLK) recovered from lagging to ~+19% YTD; Industrials ~+21% YTD (older data).
+
+### Ticker Signals (pulled Nov 26)
+
+| Ticker | Price | Trend | RSI | 52W Range % | ATR (%) |
+|--------|-------|-------|-----|-------------|---------|
+| SPY | $716.74 | weakening | 39.7 | 57.4% | 2.14% |
+| NVDA | $149.32 | weakening | 37.5 | 20.9% | 8.93% |
+| CVX | $210.99 | pullback_in_uptrend | 45.2 | 71.7% | 2.24% |
+| XLE | $60.88 | pullback_in_uptrend | 38.4 | 35.2% | 2.46% |
+
+**NVDA next earnings:** Q4 FY27 inferred ~Feb 24, 2027 (not officially set). Dividend ex-date: Dec 2, 2026 ($0.25/share payable Dec 23). ([NVDA IR](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/))
+
+**CVX next earnings:** Not confirmed for this research; estimated late Jan / early Feb 2027.
+
+**XLE next earnings:** N/A (ETF).
+
+### Trade Ideas
+
+1. **XLE — Energy sector pullback recovery [#1 WATCH]**
+   - Catalyst: Elevated WTI/Brent sustained by Middle East tensions (Hormuz); energy sector #1 YTD; XLE testing 200-day MA support ($59.84); RSI 38.4 near oversold
+   - Entry: ~$61–62 on confirmed hold above 200-day MA ($59.84)
+   - Stop: -10% trailing GTC (~$55)
+   - Target: $75 (prior support/resistance zone; ~23% upside from $61)
+   - R:R: $14 reward / $6 risk = 2.3:1 — qualifies
+   - Gate check: Trend = pullback_in_uptrend ✓ (above 200-day) | Catalyst ✓ (oil elevated + energy YTD leader) | Sector leading ✓ | R:R ≥ 2:1 ✓ | Tariff risk on energy names ⚠️
+   - Action: WATCH for Friday/Monday; tariff announcement is a wildcard — if USTR targets energy exporters, entry deferred
+
+2. **NVDA — Post-crash recovery setup [#2 PASS for now]**
+   - Catalyst: Q3 FY27 massive beat ($115.8B, +103% YoY); market sold off 33% on tariff fears; potential oversold bounce if tariff situation clarifies
+   - Current state: WEAKENING trend (below MA50 $203.67 AND MA200 $202.87); RSI 37.5; at 20.9% of 52W range (near lows); ATR 8.93% (very volatile)
+   - Gate check: Trend ✗ (confirmed uptrend required) | Strategy rule: "trend + named catalyst + leading sector" — sector (XLK) status unclear
+   - Action: PASS. Strategy requires confirmed uptrend. Watch for NVDA to reclaim MA200 ($202.87) before considering entry. Next entry window earliest if price crosses $203+.
+
+3. **CVX — Energy major [#3 PASS on R:R]**
+   - Entry: $210.99 (current), Stop: $190 (10%), Target: $236 (52W high)
+   - R:R: $25 reward / $21 risk = 1.19:1 — DOES NOT QUALIFY (need ≥ 2:1)
+   - Action: PASS. Would need pullback to ~$186–188 to achieve 2:1 R:R.
+
+### Risk Factors
+1. **USTR tariff announcement (imminent):** Higher tariffs on China, EU, and 14+ economies = major binary event; chip stocks already pricing fear; energy names could be caught in retaliation
+2. **Core PCE +3.3% (hotter than est.):** Fed rate cut expectations may recede; rate-higher-longer headwind for equities
+3. **Market in correction:** SPY down ~10% from Oct peak; "weakening" trend; tariff uncertainty + rate headwinds = choppy recovery path
+4. **Black Friday Nov 27 — thin session:** Low volume, wide spreads, whippy price action; not an ideal day to initiate new positions
+5. **NVDA tariff risk specific:** Any new China chip export restrictions would pressure NVDA further below MAs
+
+### Decision
+**HOLD** — No new positions.
+- Market closed today (Thanksgiving). No execution possible.
+- For Friday Nov 27: thin-volume session, tariff announcement could drop any day — binary event risk; patience over activity.
+- XLE is the best setup (2.3:1 R:R, testing 200-day, oversold RSI) but tariff wildcard counsel patience until announcement clarity.
+- NVDA trend failed — below both MAs; strategy gate requires confirmed uptrend; watch for reclaim of $203+.
+- Resume full assessment Monday Dec 1 when full-week session begins and tariff situation clearer.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
