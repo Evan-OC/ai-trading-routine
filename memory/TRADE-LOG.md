@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Nov 26 — EOD Snapshot (Day 142, Thanksgiving — Market Holiday)
+**Portfolio:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Day P&L:** $0.00 (0.00%) — market closed | **Phase P&L:** −$8,192.20 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Thanksgiving Day (Nov 26, 2026) — US markets closed. Portfolio fully in cash at $91,807.80 (100%). No trades today. NVDA position (83 shares @ $225.86 avg entry, last seen Sep 2 at $224.08) has been liquidated — exact stop-out date/price not captured due to missing intermediate EOD commits. Equity reconciliation: $74,855 cash (Sep 2) + ~$17,215 estimated proceeds (83 sh × ~$207 stop-out) ≈ $92,071 vs current $91,807.80 — consistent with 10% trailing stop triggering around $207 during the AI-sector sell-off (Nov 5, SPY −4.4% on that session). Estimated realized loss on NVDA: ~−$1,531 (−8.2%). Phase P&L since launch (May 7): −$8,192.20 (−8.19%) vs SPY −2.02% (launch $731.53 → $716.74 Nov 25 close); we're behind by 6.17 pts ⚠️. Market context: SPY in weakening trend (below 50-day MA $757.93 and 200-day MA $733.14), RSI 39.7. AI sector triggered selloff Nov 5 on chip export concerns; S&P 500 record high was Oct 6, 2026 (~$781.59 SPY 52w-high). VIX ~23 mid-November — approaching the 25 threshold. Trades today: 0. Trades this week (Mon Nov 23–Thu Nov 26): 0. Markets reopen Friday Nov 27 (half day, close 1pm ET), then Monday Nov 30 full session.
