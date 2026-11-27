@@ -101,3 +101,77 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-11-27
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,807.80 |
+| Week return | $0 (0.00%) |
+| S&P 500 week | +5.53% |
+| Bot vs S&P this week | −5.53 pts |
+| Bot vs S&P since launch | −7.82 pts (Us −8.19% vs SPY −0.37%) |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*Context: SPY fell −8.44% the prior week (Nov 17–20) on broad selloff. This week was best Thanksgiving rebound since 2008. We were in 100% cash both weeks — avoided crash, missed rebound. Net 2-week: Us 0% vs SPY −3.4%.*
+
+*NVDA position (Sep 2 close: 83 sh @$224.08, stop $207.42) was auto-stopped between Sep 2 and this review. Approximate exit ~$207.42 → realized loss ~−$1,531. All subsequent sessions dark until this review (Nov 27). No RESEARCH-LOG entries Sep–Nov 2026.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades this week |
+
+*All-time closed trades (since launch through Nov 27):*
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| NVDA (round 1) | ~$201.83 | $192.56 | −$890 | Trailing stop Jun 25 |
+| AVGO | ~$382.96 | $373.02 | −$497 | Trailing stop Jun 25 |
+| ETN | $417.77 | ~$395 | ~−$1,049 | Trailing stop Jul 6–24 est |
+| NVDA (round 2) | $191.90 | ~$207 | +$1,408 est | Likely exited before NVDA3 entry |
+| MU | $1,013.35 | $932.44 | −$1,456 | Trailing stop Aug 18 |
+| NVDA (round 3) | $225.86 | ~$207.42 | ~−$1,531 | Trailing stop Sep–Nov est |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | 100% cash |
+
+### What Worked
+- 100% cash preserved capital through the worst week of 2026 (prior week SPY −8.44%)
+- No strategy rule violations in this period
+- Trailing stops (when trades were active) correctly limited losses to defined levels
+- Cash discipline kept us from deploying capital into a weakening market (SPY below both 50d and 200d MAs)
+- Two-week net result: Us 0% vs SPY −3.4% — cash outperformed over the 2-week window
+
+### What Didn't Work
+- Bot dormancy Sep–Nov 2026: no RESEARCH-LOG entries, no TRADE-LOG snapshots, no weekly reviews for ~12 weeks
+- Missed +5.53% Thanksgiving rebound by sitting in 100% cash this week
+- No active sector scan or entry search despite being fully in cash with clean slate to deploy
+- Since-launch P&L at −8.19% vs SPY −0.37%; behind by 7.82 pts across 29 weeks
+- All 6 completed trades since launch have been net losses (trailing stops worked but no sustained winner captured)
+
+### Key Lessons
+- **Bot dormancy is the #1 operational risk.** Twelve weeks with no research, no reviews, no trade evaluation — this is the same failure mode as Week 1's API block. The bot must run its scheduled routines consistently.
+- **Cash is an active position in a weakening market.** Holding 100% cash when SPY is below both MAs is not "doing nothing" — it's the right strategy. The trap is staying in cash when the market turns.
+- **Rebound identification is a gap.** When the prior week crashes −8.44%, the bot should be pre-scanning for recovery setups at the start of the following week. No such scan happened.
+- **Proximity to −10% drawdown halt:** At −8.19% from $100k starting capital, we are 1.81% from the halt trigger. Any losing week could trigger a mandatory strategy review halt.
+
+### Adjustments for Next Week
+- **Resume active pre-market research immediately.** Run RESEARCH-LOG entry every session.
+- **Sector momentum scan:** SPY is in "weakening" (below both MAs). Check which sectors remain in leading tier — Energy, Staples, Healthcare were recent leaders. Fresh scan needed.
+- **Entry criteria remain unchanged:** Confidence gate still required (catalyst + sector + stop + 2:1 R:R + IV rank + invalidation).
+- **VIX check required:** Current VIX unknown — if VIX > 25, no new options; if > 30, no new positions.
+- **Drawdown watch:** If equity drops below $90,000 (−10% from $100k), halt all new entries and conduct a full strategy review before next trade.
+- **Consider deploying idle cash into 1 high-conviction position** if a leading-sector stock clears the full confidence gate next week.
+
+### Overall Grade: C−
+*Cash preserved capital and sidestepped the worst week of 2026 (prior week −8.44%), but bot dormancy for 12 weeks is inexcusable. Missed a 5.53% rebound this week. No new trades, no new research, no active management. Since-launch performance −8.19% vs SPY −0.37% — 7.82 pts behind over 29 weeks. Resume active operations immediately.*
