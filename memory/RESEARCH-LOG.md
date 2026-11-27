@@ -990,3 +990,44 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-27 — Pre-Market Research (Day ~143, Black Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: Large gap in log since Aug 18 — EOD sessions appear to have missed. Last confirmed trade activity: MU trailing stop Aug 18 (realized −$1,456). Current equity $91,807.80 implies ~$1,048 in losses since Aug 18 (likely from NVDA position closing between Aug 18 and now, as confirmed by zero positions today).
+
+### Market Context
+- **WTI / Brent:** Brent ~$90.47 (−4.38% Nov 26) — energy softening from earlier highs; Iran ceasefire appears partially intact
+- **S&P 500:** SPY closed $716.74 Nov 25; down from ~$780+ Oct highs; broad Nov selloff ~−10%; partial bounce week of Nov 23 ($690 lows → $716–722 range
+- **Nasdaq:** In bear market territory per recent reports; chip sector (AVGO $300.86) sliding
+- **VIX:** ~28.29 — **ABOVE 25 THRESHOLD** → no new options; tighten stock stops to 7%
+- **SPY technical:** weakening (below MA50 $757.93 and MA200 $733.14; 50 > 200); RSI 39.7 (neutral)
+- **Sector momentum YTD 2026 (through mid-Nov):** Leading — Energy (XLE) ~+42% YTD, Consumer Staples (XLP) ~+16%, Technology (XLK) ~+18% (but heavy Nov selling); Lagging — Communications (XLC) ~−7%
+- **Today's catalysts:** None — Black Friday, half-day (1pm ET close), no earnings, no macro releases; retail Black Friday spending data; thin holiday volume (~47% below average)
+- **Earnings before open:** None
+
+### Trade Ideas
+1. **HOLD — no new positions today**
+   - VIX >25: no new options trades; stock stops would need to be at 7% per rules
+   - Black Friday half-day: 1pm ET close, thin tape, wide spreads — worst possible entry conditions
+   - SPY in weakening/downtrend: initiating new positions into broad market weakness is low-conviction
+   - All cash: no urgent position management needed
+
+### Risk Factors
+- VIX ~28: above 25 threshold triggers options ban and 7% stop tighten
+- Market in multi-week downtrend from $780+ highs to $716 — no confirmed bottom yet
+- Black Friday volume: ~47% below average → price moves less reliable, stops more likely to get triggered by noise
+- Tech/AI selloff: AVGO $300.86, Nasdaq in bear territory — previous AI thesis names under pressure
+- Energy softening: Brent down 4.38% → energy sector thesis weakening
+
+### Decision
+**HOLD** — No new positions.
+- VIX >25 hard rule: options banned; stock stop tighten to 7%
+- Black Friday half-day: patience is correct; wrong tape for new entries
+- Market context: broad weakening trend; no leading sector in confirmed uptrend
+- Portfolio: 100% cash, $91,807.80 — preserve dry powder; wait for confirmed trend change and VIX < 25 before deploying
