@@ -990,3 +990,66 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-27 — Pre-Market Research (Day ~143, Black Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: none
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: Black Friday — NYSE/Nasdaq half-day session, closes 1:00 PM ET
+
+### Market Context
+- WTI: ~$82–85/bbl | Brent: ~$90–92/bbl — down from Oct highs (~$115–117 Brent). Iran ceasefire collapsed per Aug entries; subsequent supply-disruption risk faded with OPEC+ production management. Sources: [Forbes Advisor](https://www.forbes.com/advisor/investing/oil-prices-today/), [OneValor](https://www.onevalor.com/oil-gas-prices/)
+- S&P 500 (pre-market): SPY $716.74 (last close Nov 25); no movement since holiday close Nov 26 (Thanksgiving). SPY below MA50 ($757.93) and MA200 ($733.14) — weakening trend. Weekly loss Nov 17–21: −8.6% (worst in 18+ months). Sources: Alpaca signals, [Tapeboard Nov 13](https://tapeboard.com/blog/weekly-recap-2026-11-13)
+- VIX: ~30.88 (Nov 25 close) — RULE TRIGGERED: VIX > 30 → NO new positions at all. Prior peak: 35.89 on Nov 20. Sources: [roic.ai](https://www.roic.ai/news/vix-jumps-454-points-to-3088-as-tech-turbulence-and-fed-uncertainty-rattle-markets-11-25-2026), [Finexus](https://api.finexus.net/api/news/events/efe91420-224b-4d74-a6aa-eed8228b0b37/html)
+- Today's catalysts: (1) No major macro data (day after Thanksgiving). (2) Black Friday retail spending data (soft signal). (3) Nvidia CEO transition overhang — CFO Colette Kress interim CEO after Jensen Huang resigned Nov 12 amid FBI investigation and personal scandal; board confirmed no reinstatement. Sources: [NVIDIA IR](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/), [Business Today IN](https://www.businesstoday.in/markets/story/nvidia-shares-crash-over-10-after-jensen-huangs-exit-750-billion-wiped-out-as-ai-stocks-tumble-567207-2026-11-12)
+- Earnings before open: None (Black Friday)
+- Economic calendar: No BLS/Fed data scheduled today. Next: Jobs report Fri Dec 4, Nov CPI Dec 10. Source: [BLS 2026 November schedule](https://www.bls.gov/schedule/2026/11_sched_list.htm)
+- Key context: Nvidia CEO Jensen Huang resigned Nov 12 (FBI investigation, personal scandal). CFO Colette Kress interim CEO; board ruled out reinstatement. NVDA −10%+, $600–750B market cap wiped. AI selloff cascaded to CoreWeave (−9.5%), Nebius (−18%), Intel, Marvell, Micron, global tech. S&P 500 fell 8.6% week of Nov 17–21; VIX peaked 35.89 Nov 20. Partial recovery: Nov 23 +4.7% (S&P), then Nov 24 gave back gains (Nvidia −5.9%, semis −8.58%). Sources: [Khaleej Times](https://www.khaleejtimes.com/global-ai-stocks-sink-as-nvidia-ceos-exit-deepens-sector-selloff), [Yahoo Finance Nov 24](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132051241.html)
+- Sector momentum YTD 2026 (approx.): Energy +38% ▶ Healthcare +21% ▶ Consumer Staples ~+18% ▶ S&P 500 ~+6% ▶ Technology ~+8% ▶ Comm Services −11%. Sources: [chartrow.com](https://chartrow.com/sp500/sector-performance), [Tapeboard Nov 13](https://tapeboard.com/blog/weekly-recap-2026-11-13)
+
+### Trade Ideas (Watchlist — not actionable today; VIX > 30 hard rule blocks all new positions)
+
+**Next earnings (searched per routine):**
+- XLV: N/A (ETF)
+- XLP: N/A (ETF)
+- XOM: ~late Jan/Feb 2027 (Q4 2026 earnings) — outside any 60-day hold window, no event risk
+
+1. **XLV (Healthcare ETF) — WATCH, cannot enter (VIX > 30)**
+   - Catalyst: Defensive rotation into healthcare during AI-driven tech selloff; sector #2 YTD (+21%); RSI 53.2 bullish momentum; volume elevated (1.73× avg prior session)
+   - Signals: trend=strong_uptrend | RSI 53.2 (bullish_momentum) | 52w range 82.7% | ATR $3.61 (1.97%) | volume 1.73× avg (prior session 1.84M vs avg 1.06M)
+   - Entry gate: Trend ✅ | Sector leading ✅ | Stop/invalidation ✅ (7% = $170.65 at current VIX) | R:R ⚠️ (need +14% to $209 — above 52w high $192.32) | VIX gate ❌ (VIX > 30)
+   - Action: WATCHLIST. Revisit Monday if VIX < 30. Consider pullback to $172–175 for better R:R.
+
+2. **XLP (Consumer Staples ETF) — WATCH, cannot enter (VIX > 30)**
+   - Catalyst: Defensive rotation, near 52-week high ($93.48); strong_uptrend; RSI 61.2; above-normal volume (1.44× avg prior session 2.71M vs avg 1.88M)
+   - Signals: trend=strong_uptrend | RSI 61.2 (bullish_momentum) | 52w range 92.9% | ATR $1.48 (1.61%) | volume 1.44× avg
+   - Entry gate: Trend ✅ | Sector leading ✅ | VIX gate ❌ (VIX > 30) | R:R ⚠️ (at 92.9% of 52w range, limited upside for 2:1)
+   - Action: WATCHLIST. Same VIX gate block.
+
+3. **XOM (ExxonMobil) — WATCH, cannot enter (VIX > 30 + R:R gate fails at $158)**
+   - Catalyst: Energy leads YTD (+38%); pullback_in_uptrend with RSI 35.7 (beaten down); oil $84–85 may be approaching support
+   - Signals: trend=pullback_in_uptrend | RSI 35.7 (neutral) | 52w range 59.2% | ATR $3.85 (2.43%) | volume 1.09× avg (prior session 570K vs avg 522K)
+   - Entry gate: VIX gate ❌ | R:R ❌ at $158 (10% stop $142.35, need +20% to $190 — barely below 52w high $188.47)
+   - Better entry: pullback to ~$148–152 for clearer 2:1 R:R to $175–188
+   - Action: WATCHLIST. Needs further pullback AND VIX < 30.
+
+### Risk Factors
+1. VIX ~30.88 on last close → hard rule: no new positions; await Monday's official reading
+2. Black Friday half-day (closes 1 PM ET) → thin volume; not a valid entry day regardless
+3. Nvidia CEO leadership vacuum — board confirmed no Huang return; AI-sector uncertainty and valuation reset ongoing
+4. Oil declining trend (WTI $84 vs Oct high $117, −28%) — energy sector leadership may be fading
+5. SPY technical damage — below both MA50 ($757.93) and MA200 ($733.14); market in confirmed weakening trend
+
+### Decision
+**HOLD** — No new positions.
+- VIX ~30.88 on last close: triggers VIX > 30 hard rule — NO new positions at all.
+- Black Friday half-day session reinforces hold (thin volume, no reliable price discovery).
+- Best technical setups (XLV, XLP) blocked by VIX gate; also face R:R challenges at current prices near 52-week highs.
+- All cash ($91,807.80) protected from the November AI selloff (market −8.6% in one week).
+- Resume full entry evaluation Monday Nov 30 when official VIX reading is available; threshold is VIX < 30 for any stock, VIX < 25 for options.
