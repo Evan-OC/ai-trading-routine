@@ -165,4 +165,15 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 |--------|--------|-------|-------|---------|----------------|------|
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
+---
+
+### Nov 30 — EOD Snapshot (Day 144, Monday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 144 (Mon Nov 30, Week 29). No trades today. Account fully in cash: $91,808. No open positions. Day P&L: $0 (0.00%); SPY +0.58% today ($728.86 → $733.10) — we held all cash, lagged by 0.58 pts. Since launch (May 7): Us −8.19% ($91,808 vs $100,000 start) vs SPY +0.21% ($731.53 → $733.10), behind by 8.40 pts ⚠️. DATA GAP: EOD snapshots not committed for Sep 3 – Nov 29 (Days 82–143); NVDA position (83 sh @ $225.86 avg, GTC stop $207.42 as of Sep 2) was liquidated at unknown date — Alpaca shows no open positions, balance_asof 2026-11-27, cash $91,807.80. Implied Sep 2 → today equity change: $91,808 − $93,461 = −$1,653 (from NVDA position loss, stop-out presumed). Market experienced significant Nov drawdown (SPY ~$770 Oct peak → $690.68 low Nov 20 → bouncing back to $733 today; SPY now in weakening trend: below MA50 $756.69, at MA200 $733.59). Trades today: 0. Trades this week (Mon Nov 30): 0. Portfolio: 100% cash.
+
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
