@@ -990,3 +990,84 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-30 — Market-Open Research (Day ~135, Monday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: $0.00 (0.00% — no positions, all cash).
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%).
+SPY launch anchor (May 7, 2026): $731.53.
+SPY current: $728.86 (−0.37% since launch).
+We trail SPY by 7.82 points since launch.
+
+### Market Context
+- **WTI / Brent:** Not confirmed; energy thesis inactive.
+- **S&P 500 futures:** NQ +1.1%, ES +0.6% — risk-on Monday open; AI-related bounce after Jensen Huang reinstatement.
+- **VIX:** ~23.7 — below 25 threshold (options technically permitted per rules) but elevated; monitor closely.
+- **Sector momentum (current signal trends):**
+  - **Leading (strong_uptrend):** XLP (Consumer Staples, RSI 60.3 bullish), XLV (Healthcare, RSI bullish), XLF (Financials, RSI bullish)
+  - Recovering: XLB, XLE (pullback_in_uptrend)
+  - **Lagging:** XLK (weakening), XLI (downtrend) ❌
+- **NVDA ($150.60) context:** CEO Jensen Huang resigned Nov 12 amid board investigation (foreign intelligence concern); reinstated Nov 23; Q3 FY27 revenue $115.8B (+103% YoY) beat estimates but stock fell on AI-capex durability fears; down ~37% from Oct high. NVDA: **trend=downtrend** (below both MA50 $202 and MA200 $202) — both stock sleeve and sector gates fail. PASS.
+- **Economic calendar this week:** JOLTS (Dec 1), Initial Claims (Dec 3), **NFP (Dec 4)** — primary market mover. FOMC Dec 16–17.
+- **Post-Thanksgiving note:** Low-volume session Nov 27; first full week back; watch for volume normalization.
+
+### Leading Sector Signal Review
+| Ticker | Trend | RSI | 52w Range % | ATR % |
+|--------|-------|-----|-------------|-------|
+| XLP | strong_uptrend | bullish | 95.4% | — |
+| XLV | strong_uptrend | bullish | 83.8% | — |
+| XLF | strong_uptrend | bullish | 76.9% | — |
+| KO | strong_uptrend | 58.2 bullish | 90.9% | 1.76% |
+| PG | strong_uptrend | bullish | 95.3% | 1.70% |
+| LLY | strong_uptrend | bullish | 87.0% | 2.81% |
+
+### Trade Ideas
+
+1. **LLY (Eli Lilly) — Healthcare / XLV leading sector [WATCH]**
+   - Catalyst: XLV #1 sector by trend; GLP-1/obesity drug demand sustained; defensive rotation.
+   - Signals: trend=strong_uptrend | RSI bullish | 52w range 87.0% | ATR $39.18 (2.81%)
+   - Entry: Need specific dated catalyst; no catalysts confirmed today. No imminent earnings near-term.
+   - R:R: Price $1,393.87; 10% stop risk $139.39; need $279+ upside = target ~$1,673. Feasible if LLY continues trend but no catalyst to anchor entry.
+   - Gate: Sector XLV ✓ | Trend ✓ | Catalyst ✗ (no specific dated catalyst today) | R:R: potentially ✓ if thesis confirmed
+   - Action: **WATCH** — upgrade to entry if specific catalyst emerges (FDA approval, earnings, pipeline data)
+
+2. **PG (Procter & Gamble) — Consumer Staples / XLP leading [WATCH]**
+   - Signals: strong_uptrend, RSI bullish, 95.3% 52w range (near high) | ATR $2.94 (1.70%)
+   - Gate: Near 52w high at 95.3% — limited R:R upside beyond $172.81. Need fresh catalyst to push through resistance.
+   - Action: **WATCH** — R:R likely fails at current level; near-high entries require exceptional catalyst
+
+3. **KO (Coca-Cola) — Consumer Staples / XLP [WATCH]**
+   - Signals: strong_uptrend, RSI 58.2 bullish, 90.9% 52w range | ATR $1.72 (1.76%)
+   - Gate: Entry $97.52; 10% stop risk $9.75; 52w high $100.56. Very limited upside to new high ≈ $3 = R:R 0.3:1. Fails 2:1 gate.
+   - Action: **PASS** — insufficient R:R at current price near 52w high
+
+### Risk Factors
+- **Account drawdown: −8.19%** — approaching the −10% peak-drawdown halt trigger. Next bad trade could force a full strategy review. Extra caution warranted.
+- **VIX ~23.7** — elevated; any escalation pushes toward 25 (options ban) or 30 (no new positions).
+- **NFP Friday Dec 4** — primary market mover this week; initiating positions ahead of jobs report adds binary macro risk.
+- **Market bounce is tech-driven** — NQ +1.1% but XLK=lagging. The bounce sector (tech) is not a tradeable sector for us per strategy gate.
+- **Low volume environment** — post-Thanksgiving week; spreads wider, conviction reads harder to confirm.
+- **No specific dated catalyst** — confidence gate requires named catalyst; none identified for leading sector names today.
+
+### Decision
+**HOLD** — No new positions.
+- VIX ~23.7 (elevated; caution), no specific catalyst, account near −10% halt trigger, NFP risk Friday.
+- LLY is the highest-quality setup in terms of trend/sector alignment but lacks a specific catalyst today.
+- KO fails R:R gate (near 52w high, only $3 upside).
+- PG near 52w high — same issue.
+- Tech bounce (NQ +1.1%) does not unlock XLK entry — sector remains lagging.
+- NVDA: downtrend, sector lagging — absolute PASS.
+- **Strategy rule confirmation:** "Patience > activity. Most weeks, no trade is correct." This is one of those weeks — no edge, no catalyst, no trade.
