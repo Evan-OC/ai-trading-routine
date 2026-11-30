@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-11-30 — Pre-Market Research (Day ~146, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — all cash
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position (83 shares @ $225.86 avg, stop $207.42, HWM $230.47 as of Sep 2) auto-sold via trailing stop sometime mid-to-late October as NVDA declined from $224 (Sep 2) toward $181 (Nov 5 plunge). Estimated exit ~$207, realized loss ~−$1,531. Account has been fully in cash since ~mid-October. No log entries filed Sep 3–Nov 29.
+
+### Market Context
+- **WTI**: ~$83.26/bbl (most recent data Nov 18; slightly up per Nov 28 summary); US crude stocks rose 3.4M barrels. Sources: [MNI Markets](https://www.mnimarkets.com/articles/us-oil-november-28-americas-end-of-day-oil-summary-crude-slightly-up-1764357939961), [Mitrade](https://www.mitrade.com/insights/news/live-news/article-2-2262025-20261118)
+- **S&P 500 / SPY**: SPY $728.86 (Nov 27 close); trend=weakening (below MA50 $757.26, below MA200 $733.33). SPY fell from $766 (Nov 4) to low $690.68 (Nov 20), then recovered to $728. Market in uncertain recovery, not confirmed uptrend.
+- **VIX**: ~18–20 estimated. Confirmed at ~22.22 around Nov 19–20 selloff peak; partial recovery since. No strategy restrictions triggered (<25 threshold).  Sources: [YCharts](https://ycharts.com/indicators/vix_volatility_index)
+- **Today's key data (Nov 30)**: End-of-month rebalancing. PCE likely released Nov 25. Possible ISM Manufacturing today. Light calendar. Sources: [Kiplinger](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
+- **Earnings BMO**: None major. Light post-Thanksgiving week. Sources: [EarningsWhispers](https://www.earningswhispers.com)
+- **Sector momentum YTD 2026** (through Nov 13): Energy +42.3% ▶ Tech +18% ▶ Staples ~+16% ▶ S&P 500 ~+10% (pre-selloff). Current signals: XLP strong_uptrend, XLV strong_uptrend, XLE pullback_in_uptrend, XLI downtrend, SPY weakening. Sources: [Tapeboard](https://tapeboard.com/blog/weekly-recap-2026-11-13)
+
+### NVDA Position Update (trailing stop auto-fired; position closed)
+- Last log: Sep 2, 2026 — NVDA 83 shares, entry $225.86, stop $207.42 (HWM $230.47)
+- Current price: $150.60 (trend=downtrend; below MA50 $202.30 and MA200 $202.68)
+- Stop fired at approximately $207.42 (estimated mid-to-late October)
+- MAJOR DEVELOPMENT: Jensen Huang resigned as CEO; CFO Colette Kress appointed interim CEO. Senate Banking Committee hearing scheduled. Sources: [StockStory](https://stockstory.org/us/stocks/nasdaq/nvda/news/earnings-call/nvidia-q3-cy2026-deep-dive-leadership-transition-and-surging-ai-demand-drive-outlook)
+- Q3 FY2027 earnings (Nov 17): Rev $115.8B, +103% YoY, beat by ~$6.65B; stock initially rose but resumed decline. Sources: [Mitrade](https://www.mitrade.com/insights/news/live-news/article-8-2260799-20261118)
+- Nov 5 plunge: −9.26% to $181.60 on AI regulation fears. Sources: [Mitrade](https://www.mitrade.com/insights/news/live-news/article-8-2264266-20261119)
+- Next earnings: Q4 FY2027 estimated Feb/Mar 2027
+- Action: NO re-entry. Downtrend + leadership uncertainty = fails trend gate and conviction gate.
+
+### Trade Ideas
+1. **PG (Procter & Gamble) — WATCH, no entry today**
+   - Signals: trend=strong_uptrend | RSI 65.5 (bullish_momentum) | 52w range 95.3% (near high) | ATR $2.94 (1.70%) | prior vol 160,498 vs avg 471,587 (0.34× — light)
+   - Next earnings: Jan 20, 2027 (Q2 FY2027, estimated) — 37 trading days away. No options window restriction. Sources: [Investing.com](https://ng.investing.com/equities/procter-gamble-earnings), [Bullstory](https://bullstory.io/en/stocks/pg/earnings/2027-q2)
+   - Thesis: Defensive rotation into staples; XLP strong_uptrend, sector leading YTD. PG best-in-class name. Would enter on a pullback to $168–170 for better R:R.
+   - Gate status: trend ✅, sector ✅, R:R marginal at current ATH prices (❌), SPY weakening (❌)
+   - Conclusion: WATCH. Enter only if SPY recovers above 200-day MA and PG pulls back to $168–170.
+
+2. **COST (Costco) — WATCH, no entry; earnings Dec 10 (7 trading days)**
+   - Signals: trend=strong_uptrend | RSI 64.8 (bullish_momentum) | 52w range 91.0% (near high) | ATR $18.48 (1.68%) | prior vol 44,806 vs avg 94,826 (0.47× — light)
+   - Next earnings: Dec 10, 2026 (Q1 FY2027, after close) — 7 trading days away. Confirmed. No options (approaching 5-day window). Stock hold through earnings would be fine per rules. Sources: [EarningsWhispers](https://www.earningswhispers.com/stocks/COST)
+   - Gate status: trend ✅, sector ✅, R:R marginal (❌), SPY weakening (❌), earnings imminent ⚠️
+   - Conclusion: WATCH. Preferred entry after Dec 10 earnings if strong beat with volume.
+
+### Risk Factors
+1. SPY below both MAs (weakening trend) — no confirmed recovery yet
+2. Account at −8.19% (approaching −10% drawdown halt trigger at $90,000)
+3. NVDA leadership vacuum (Jensen Huang out) — AI sector uncertainty
+4. VIX ~18–22 — elevated, options overpriced relative to typical conditions
+5. End-of-month rebalancing flows — unpredictable intraday volatility
+6. No high-conviction catalyst for available leading-sector names today
+
+### Decision
+**HOLD** — No new positions.
+- SPY below both MAs, market recovery not confirmed
+- Account drawdown −8.19%, within 1.81% of −10% halt trigger
+- PG and COST are watchlist candidates, not buy signals at current prices/conditions
+- Next trigger to revisit: SPY reclaim of MA200 ($733.33) or PG pullback to $168–170
+- Patience > activity.
