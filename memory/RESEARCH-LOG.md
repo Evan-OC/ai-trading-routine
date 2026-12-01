@@ -990,3 +990,99 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-01 — Market-Open Research (Day ~135, Tuesday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 (all cash) |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+**NOTE:** NVDA position (83 shares @ $225.86, last logged Sep 2 equity $93,461) confirmed closed. Trailing stop at $207.42 (HWM $230.47) must have triggered between Sep 2 and Nov 12 as NVDA fell on Jensen Huang resignation. Current NVDA price: $152.39 — in confirmed downtrend. Equity drop from $93,461 → $91,807.80 = −$1,653 matches estimated stop-out loss of ~$1,530 (83 shares × ($207.42 − $225.86)).
+
+### Portfolio Scoreboard (Intraday — market open Dec 1)
+- **Value: $91,807.80** — ▼ −$8,192 since launch (−8.19%)
+- **vs S&P 500 intraday:** Us 0.0% vs SPY +0.42% (pre-market) — we lag by 0.42 pts intraday ⚠️
+- **vs S&P 500 since launch:** Us −8.19% vs SPY +0.08% — behind by 8.27 pts ⚠️
+- **Cash: $91,808 (100% of portfolio)**
+
+```
+Intraday:        Us  ░░░░░░░░░░░░  0.0%
+                 SPY ▓             +0.42%
+
+Since launch:    Us  ░░░░░░░░░░░░  −8.19%
+                 SPY ▓             +0.08%
+```
+
+### Market Context
+- **SPY:** $735.19 pre-market (vs $732.13 Nov 30 close); trend=weakening — below MA50 $756.67 AND near MA200 $733.58. Market recovering from brutal Nov but technically still in weakening posture.
+- **VIX:** ~21–23 (Nov 30 close ~23.68, down from 35.89 peak on Nov 20). Below 25 threshold — no options ban, no stop-tighten rule. Normal rules apply.
+- **November recap:** S&P 500 −3.1%, Nasdaq −3.8% for the month. Dow −1.8%. NVDA plunged −14% at open Nov 12 on Jensen Huang resignation (affair, national-security concerns), interim CEO Colette Kress named.
+- **Dec 1 futures:** Nasdaq +1.1%, S&P +0.7% — positive open driven by AI/semi recovery bid and Jensen Huang congressional hearings today.
+- **Middle East:** Brent crude ~$92/barrel on fresh attacks — energy thesis revived somewhat.
+- **ISM Manufacturing PMI (10:00 AM ET):** Primary macro event today; Oct reading 55.5 (10th straight expansion). A beat would be bullish for Industrials/Materials.
+- **Earnings today:** No major reports.
+
+### Sector Momentum (best available as of late Nov 2026)
+- **Leading:** XLV (Healthcare) ✅, XLF (Financials) ✅, XLE (Energy) ✅
+- **Recovering:** XLC (Communication Services) — led Nov 30 session +1.66%
+- **Weakening/Lagging:** XLK (Technology) ❌ — NVDA fallout dragged sector; AVGO $324 in downtrend; XLK in correction from +33% mid-year peak
+- **Downtrend names:** NVDA (trend=downtrend, $152), AVGO (trend=downtrend, $324)
+
+### Signals Reviewed
+| Ticker | Price | Trend | RSI | 52w Range | ATR% | Gate Status |
+|--------|-------|-------|-----|-----------|------|-------------|
+| NVDA | $152.39 | downtrend ❌ | 39.2 (neutral) | 23.5% (near low) | 8.13% | FAIL — downtrend |
+| AVGO | $324.48 | downtrend ❌ | 48.7 (neutral) | 21.4% (near low) | 5.89% | FAIL — downtrend |
+| LLY | $1,394.30 | strong_uptrend ✅ | 56.4 (bullish_momentum) | 87.1% (near high) | 2.78% | Conditional — see below |
+| UNH | $355.01 | weakening ❌ | 39.8 (neutral) | 48.3% | 3.95% | FAIL — weakening |
+| XOM | $161.45 | pullback_in_uptrend | 42.2 (neutral) | 63.4% | 2.32% | R:R fails — see below |
+| JPM | $322.43 | weakening ❌ | 43.0 (neutral) | 49.7% | 2.34% | FAIL — weakening |
+| SPY | $732.13 | weakening ⚠️ | 46.6 (neutral) | 67.5% | 1.98% | Market backdrop negative |
+
+### Trade Ideas
+
+1. **LLY (Eli Lilly) — Healthcare / GLP-1 Medicare catalyst [#1 WATCH]**
+   - Trend: strong_uptrend ✅ | Sector: XLV (Healthcare, leading) ✅
+   - Catalyst: Medicare + Medicaid coverage for GLP-1 obesity drugs starting **January 2027** (1 month away). Jefferies raised PT to $1,700 on Nov 9, 2026 — highest on Street.
+   - Entry: ~$1,394 (current)
+   - Stop: 10% trailing GTC → ~$1,254
+   - Target: $1,700 (Jefferies PT; requires breaking to new all-time highs above $1,474 52w high)
+   - R:R: ($1,700 − $1,394) / ($1,394 × 10%) = $306 / $139.4 = 2.19:1 ✅ (using highest Street target)
+   - Position size: 13 shares = $18,124 (19.7% of equity — within 20% cap ✅)
+   - **Gate concerns:** (1) Using HIGHEST analyst PT ($1,700) for R:R — conservative consensus was lower; (2) 52-week range at 87.1% = already near prior high $1,474.71; breaking ATH needed for target; (3) SPY in weakening trend — market backdrop not supportive; (4) VIX peaked 35.89 on Nov 20, still elevated at ~22; (5) Sector leadership for XLV in Dec 2026 unconfirmed
+   - Action: **HOLD** — R:R only clears using most aggressive target; conviction gate fails on market backdrop + near-ATH entry
+
+2. **XOM (ExxonMobil) — Energy / Middle East re-escalation [#2 WATCH]**
+   - Trend: pullback_in_uptrend (below MA50 $168.77, above MA200 $157.03)
+   - Entry: $161.45 | Stop: $145.31 | Target: $188.47 (52w high) = R:R: $27/$16 = 1.68:1 ❌ **FAILS 2:1 gate**
+   - Catalyst: Brent $92 on Middle East attacks ✅
+   - Action: **PASS** — R:R fails at current price; need pullback to ~$148–152 for 2:1 to 52w high
+
+3. **NVDA / AVGO** — both in confirmed downtrend ❌ — PASS
+
+### Risk Factors
+1. **SPY weakening trend** — below MA50 $756 and near MA200 $733; market breadth negative
+2. **VIX recently at 35.89 (Nov 20)** — still recovering; elevated risk environment
+3. **Tech sector in correction** — XLK dragged by NVDA fallout; NVDA −35% from Sep, AVGO −35% from highs
+4. **NVDA CEO void** — Colette Kress interim; market uncertainty about AI strategy without Jensen Huang
+5. **LLY near ATH** — buying near 52w high requires breakout conviction
+6. **ISM PMI at 10 AM** — if below 55.5 (miss vs 10-month expansion), Industrials/Materials sell off; wider risk-off possible
+
+### Decision
+**HOLD** — No new positions today.
+- No name clears all gates simultaneously with high conviction.
+- Best setup (LLY): strong_uptrend + catalyst (Medicare Jan 2027) + sector ✅ but R:R only clears using highest Street target; entering near ATH without market breadth support fails conviction gate.
+- XOM: energy catalyst valid but R:R fails at current price.
+- NVDA/AVGO: confirmed downtrend — no entry.
+- SPY weakening trend + VIX still elevated post-35 spike = wrong environment to build positions without exceptional clarity.
+- **Watch:** LLY for pullback to ~$1,250–$1,300 where R:R improves toward 3:1 with $1,700 target. XOM for pullback to $148–152. Monitor ISM at 10 AM.
+- Trades this week: 0
