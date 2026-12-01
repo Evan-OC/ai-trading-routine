@@ -990,3 +990,69 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-01 — Pre-market Research
+
+### Account
+- Equity: $91,807.80 (live from Alpaca, all cash)
+- Cash: $91,807.80 (100%)
+- Buying power: $367,231.20 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: none
+- Open orders: none
+- **Session gap note:** Last RESEARCH-LOG entry was 2026-08-18. NVDA trailing stop (Sep 2 placement: $207.42, HWM $230.47) inferred to have fired during November market selloff (SPY fell ~10% in Nov, peak ~$770 → low ~$690). NVDA now $152.39 — stop clearly triggered. Estimated realized loss: ~-$1,531. Account moved from $93,461 (Sep 2) to $91,807.80.
+
+### Market Context
+- **WTI / Brent:** Brent ~$110–115 est. (last confirmed data Oct 27 at ~$115/bbl); up ~2% Dec 1 on renewed Strait of Hormuz tensions. No ceasefire signal. Source: [NordFX Market Pulse Dec 1, 2026](https://nordfx.com/market-news/market-pulse-december-01-2026), [Al Jazeera Jul 2026](https://www.aljazeera.com/economy/2026/7/13/oil-prices-jump-as-us-and-iran-trade-attacks-over-strait-of-hormuz)
+- **S&P 500 / futures:** Dec 1 closed: S&P 500 +0.7% (7,344.73), Nasdaq +1.5% (24,479), Dow +0.1% (50,823). AI/tech rally led by Alphabet +7.3% (Google renting SpaceX compute at $920M/month). Communication Services was sector leader. Source: [Yahoo Finance Dec 1 2026](https://ca.finance.yahoo.com/news/stock-market-news-dec-1-075900786.html), [Saxo Bank Dec 1 2026](https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026)
+- **VIX:** ~22 (fell ~8% on Dec 1 rally). Nervous range (20–25). Options permitted (VIX < 25); stock stops remain at 10% (no tightening needed). Source: [Yahoo Finance Dec 1 2026](https://ca.finance.yahoo.com/news/stock-market-news-dec-1-075900786.html)
+- **Today's data releases:** ISM Manufacturing PMI (morning), JOLTS job openings 10:00 AM ET
+- **Upcoming critical dates:** FOMC rate decision Dec 8–9; CPI (Nov) Dec 10; PPI (Nov) Dec 15. Source: [BLS schedule Dec 2026](https://www.bls.gov/schedule/2026/12_sched_list.htm), [CalendarX FOMC](https://www.calendarx.com/events/fomc-meeting-december-2026)
+- **AI/GOOGL catalyst:** Google renting compute from SpaceX ($920M/month, multi-year deal Oct 2026–Jun 2029) drove GOOGL +7.3% Dec 1. AI infrastructure spending accelerating. Source: [Deutsche Börse Live](https://live.deutsche-boerse.com/nachrichten/Google-mietet-fuer-viel-Geld-Rechenleistung-bei-Musks-SpaceX-797d8d87-b880-4f5c-96f2-52a2205e9495)
+- **NVDA update:** Q3 FY27 (reported ~Nov 2026): EPS $2.68 (+8.5% beat), Revenue $115.85B (+$7.1B beat), Q4 guidance $130B. Jensen Huang departed as CEO; Colette Kress is interim CEO. Stock slid on the beat — market concern about valuation + leadership vacuum. NVDA now $152.39 in downtrend. Next earnings: Q4 FY27 ~Feb 24, 2027 (est., unconfirmed). Source: [Yahoo Finance NVDA Q3](https://finance.yahoo.com/news/nvidia-stock-slides-after-q3-earnings-forecasts-top-estimates-with-sales-for-ai-chips-off-the-charts-210758368.html)
+- **Sector momentum (Dec 1 from Alpaca signals):**
+  - XLV Healthcare: strong_uptrend — $183.29, above MA50 $178.01 / MA200 $161.55; RSI 52.4 bullish_momentum
+  - XLC Comm Services: bouncing_off_lows — $109.26, above MA50 $107.92, below MA200 $111.76; RSI 58.0 bullish_momentum
+  - XLE Energy: pullback_in_uptrend — $62.20, below MA50 $64.33, above MA200 $59.91; RSI 45.4 neutral
+  - SPY: weakening — $732.13, below MA50 $756.67, above MA200 $733.58; RSI 46.6 neutral
+  - NVDA: downtrend ($152.39); GOOGL: downtrend ($294.89, below MA50 $315.70 / MA200 $336.05)
+
+### Trade Ideas
+
+1. **XLV (Healthcare ETF) — WATCH, entry on dip to $179–181**
+   - Catalyst: (1) FOMC Dec 8–9 — rate-cut odds ~87%, benefits rate-sensitive healthcare sector; (2) CPI Dec 10 — tame reading confirms rate-cut path; (3) sole major sector in confirmed strong_uptrend
+   - Entry: $179–181 (dip from $183 current; needed to achieve 2:1 R:R)
+   - Stop: 10% trailing GTC (~$163)
+   - Target: $217+ (20%+ from $181 entry = 2:1 R:R)
+   - Gate check: Catalyst ✓ (FOMC Dec 8–9, CPI Dec 10 — dated and named) | Sector ✓ (strong_uptrend, leading) | Stop ✓ (10% trail) | R:R ✓ at target entry | Position ✓ (~$18k = 20%)
+   - Next earnings: N/A (ETF)
+   - Action: WATCH. Wait for dip or post-FOMC/CPI clarity before entering. At $183, entry doesn't achieve 2:1 R:R without $220+ target — wait for better price.
+
+2. **XLE (Energy ETF) — WATCH, needs volume + MA50 confirmation**
+   - Catalyst: Brent up ~2% Dec 1 on Hormuz tensions; energy thesis intact
+   - Entry: ~$64–65 (above MA50 $64.33 breakout + volume confirmation)
+   - Stop: 10% trailing (~$57.60)
+   - Target: $75–78 (R:R ~2.1:1)
+   - Gate check: Catalyst ✓ (Hormuz/oil) | Sector: pullback_in_uptrend ✗ (not full uptrend) | RSI 45.4 neutral ⚠️ | Volume 0.80× below avg ⚠️
+   - Action: WATCH only. Need XLE above MA50 on above-normal volume before entering.
+
+3. **GOOGL — NOT actionable (downtrend blocks entry)**
+   - Catalyst: SpaceX compute deal is real and significant. GOOGL +7.3% Dec 1.
+   - Gate check: Trend = downtrend ✗ (below MA50 $315.70 AND MA200 $336.05)
+   - Next earnings: Q4 2026 ~Feb 3, 2027 (est., unconfirmed). Source: [Wall Street Horizon](https://www.wallstreethorizon.com/alphabet-earnings-calendar)
+   - Action: PASS. Watch for MA50 ($315) reclaim before reconsidering.
+
+### Risk Factors
+- VIX 22: options permitted but cautious; market in recovery from brutal November selloff
+- Hot ISM/JOLTS today could reset rate-cut odds and hurt healthcare/growth names
+- Hormuz escalation spike (oil >$120) → risk-off selloff even as energy briefly spikes
+- November scarring: SPY fell ~10% peak-to-trough in Nov; market fragile
+- NVDA CEO change (Jensen Huang out): semi/AI sector has leadership uncertainty
+- 100% cash at -8.19% from launch; urgency to find quality setups, but patience > chasing losers
+
+### Decision
+**HOLD** — No new positions today. XLV is the closest to a qualifying setup (only sector in strong_uptrend, FOMC/CPI catalysts dated and named) but entry at $183 current doesn't achieve 2:1 R:R. Wait for a dip to $179–181. XLE needs volume and MA50 breakout confirmation. FOMC (Dec 8–9) + CPI (Dec 10) will clarify macro backdrop before committing capital.
+
+---
