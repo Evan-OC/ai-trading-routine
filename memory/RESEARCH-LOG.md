@@ -990,3 +990,77 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-02 — Pre-market Research (Day ~148, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA trailing stop (HWM $230.47, stop $207.42) appears to have triggered between Sep 2 and today; equity declined from $93,461 to $91,807. No entry in TRADE-LOG for the exit; NVDA stop-out at ~$207 is consistent with the equity delta.
+
+### Market Context
+- **WTI / Brent:** WTI ~$87/bbl; Brent ~$94.79 (+4.8% yesterday on Strait of Hormuz shipping attacks) — fresh escalation; Hormuz shipping attacks Dec 1 driving the latest oil bid
+- **S&P 500 futures:** −0.2 to −0.3% premarket; Nasdaq futures −1% (chip weakness: NVDA −2.4%, MRVL −8% on soft sales guidance)
+- **VIX:** ~19.3 (closed Dec 1 at 19.26) — well below 25 threshold; all rules active; first close below 20 in weeks (peaked at 35.89 Nov 20)
+- **10Y Treasury:** ~5.07% — elevated; Fed rate hike Dec 9 widely expected; structural headwind for growth stocks
+- **Today's catalysts:**
+  1. **ADP private payrolls (released pre-market):** 76K jobs in November, missing 80K consensus — slightly dovish; limited market impact
+  2. **Strait of Hormuz shipping attacks (Dec 1):** Brent +4.8% yesterday; attacks driving fresh geopolitical oil premium; Energy sector #1 YTD (+38-39%)
+  3. **Chip sell-off:** NVDA −2.4%, MRVL −8% (soft Q3 guidance). Nasdaq futures −1%; tech names under pressure
+  4. **Dec 9 Fed meeting:** Rate hike (25bps) widely expected; this keeps pressure on valuations
+- **Upcoming:** NFP Friday Dec 4 (forecast ~92K vs 165K prior); Fed Dec 9 — both are near-term headwinds
+- **Sector momentum YTD 2026:**
+  - Leading: Energy (XLE) +38-39% ← #1; Technology (XLK) +33% ← #2
+  - Lagging: Financials (XLF) ~−1 to −8%; Consumer Discretionary (XLY) ~−5%; Communications (XLC) ~−10 to −14%
+  - Note: Chip stocks volatile today; non-chip tech "relatively firm"
+
+### Signals Summary
+| Ticker | Trend | RSI | Price | MA50 | MA200 | ATR% | 52w Range% |
+|--------|-------|-----|-------|------|-------|------|------------|
+| EOG | strong_uptrend | 52.2 (bullish) | $152.67 | $150.85 | $141.23 | 2.62% | 79.4% |
+| XOM | pullback_in_uptrend | 43.7 (neutral) | $162.19 | $168.85 | $157.10 | 2.34% | 64.4% |
+| SLB | downtrend ❌ | 49.8 (neutral) | $49.59 | $50.14 | $51.49 | 3.18% | 56.4% |
+
+### Trade Ideas
+
+1. **EOG (EOG Resources) — Energy / Hormuz oil catalyst [BEST SETUP, R:R GATE FAILS]**
+   - Catalyst: Strait of Hormuz shipping attacks Dec 1; Brent $94.79 (+4.8%); WTI ~$87; EOG lowest-cost shale operator (~$40/bbl breakeven) → massive FCF at $87 WTI; Energy sector #1 YTD (+38-39%)
+   - Signals: strong_uptrend ✓; RSI 52.2 (bullish_momentum) ✓; 52w range 79.4% (near 1yr high)
+   - Entry: ~$152.67 (yesterday close); VWAP confirm at open
+   - Stop: 10% trailing GTC → ~$137.40
+   - Risk: $15.27/share
+   - **R:R check:** To hit 2:1 → need target $183.21; 52-week high is $165.88 (only $13.21 above entry = 1.1:1). **R:R gate FAILS to nearest resistance.** Requires new 52-week high at $183+ (needs Brent to push $100-105 from current $95).
+   - Gate status: Catalyst ✓ | Sector ✓ | Trend ✓ | RSI ✓ | R:R ❌ (marginal — 2:1 target requires new high)
+   - Next earnings: Look up before any entry
+   - Action: **PASS** — R:R gate does not cleanly clear; $183 target requires Brent to push to $100-105 which is bullish scenario not yet confirmed. Patience > activity.
+
+2. **XOM (ExxonMobil) — Energy / Same thesis [R:R GATE FAILS]**
+   - Catalyst: Same Hormuz/oil thesis; XOM major beneficiary of sustained Brent $90+
+   - Signals: pullback_in_uptrend (below MA50); RSI 43.7 (neutral/weak); 52w range 64.4%
+   - Entry: ~$162.19; Stop 10% → $145.98; Risk $16.21
+   - **R:R check:** 52-week high $188.47 = $26.28 upside = 1.62:1. **R:R gate FAILS to 52-week high.** To hit 2:1 → need $194.59 (above 52-week high). Trend weaker than EOG (pullback_in_uptrend vs strong_uptrend).
+   - Gate status: Catalyst ✓ | Sector ✓ | Trend (weaker) ⚠️ | R:R ❌
+   - Action: **PASS** — R:R and trend weaker than EOG; both fail the gate
+
+3. **SLB (Schlumberger) — Energy services [DOWNTREND, FAIL]**
+   - Signals: downtrend (price $49.59 < MA50 $50.14 < MA200 $51.49) → **trend gate FAILS**
+   - Action: **PASS** — downtrend; skip
+
+### Risk Factors
+- NFP Friday Dec 4 (forecast 92K vs 165K): weak jobs → oil demand fears → energy names could sell off
+- Fed rate hike Dec 9: 25bps expected; risk-asset headwind on announcement day
+- Chip sell-off contagion: Nasdaq −1%, may drag broader equity sentiment
+- EOG at 79.4% 52-week range: near resistance; momentum may fade before 2:1 target
+- Catalyst is 1-day old (Hormuz attacks were Dec 1): initial surprise premium may have already been priced into EOG/XOM
+
+### Decision
+**HOLD** — No new positions today.
+- VIX 19.3: all rules active; no restrictions.
+- Both energy candidates (EOG, XOM) fail the 2:1 R:R gate at current price levels. EOG needs $183 (10.5% above 52-week high); XOM needs $194.59 (3.2% above 52-week high). Neither is "confirmed" at current oil prices of $95 Brent.
+- SLB: downtrend → gate fails immediately.
+- Chip names (NVDA, MRVL): down in premarket → no entry.
+- Best path: If oil continues to push (Brent $100+) and EOG breaks above $165.88 on volume, revisit with fresh R:R check at that level. A breakout above 52-week high with strong volume is a better confirmed entry than chasing into resistance.
+- Trades this week: 0 of 3 allowed.
