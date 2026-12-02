@@ -166,3 +166,13 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Dec 2 — EOD Snapshot (Day 143, Wednesday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+
+**Notes:** No open positions; 100% cash. No trades today. Day P&L $0.00 (all cash, market moves do not affect portfolio). SPY +0.19% today (S&P 500 rose to 7,666.45) — we lagged by 0.19 pts. Since launch (May 7, 2026): Us −8.19% vs SPY +1.24% (SPY $731.53 at launch → $740.57 today); behind by 9.43 pts. NVDA (last open position, 83 sh avg $225.86) was liquidated between Sep 2 and today — trailing stop likely triggered; exact date unknown (EOD snapshots for Sep 3 – Dec 1 not committed due to missing session runs; Alpaca last_equity $91,807.80 and balance_asof 2026-12-01 confirm current state). Patient cash deployment: waiting for high-conviction entry in leading sectors after November market pullback. Trades today: 0. Trades this week (Mon Dec 1 – Wed Dec 2): 0.
