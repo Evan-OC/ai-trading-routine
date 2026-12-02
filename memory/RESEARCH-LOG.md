@@ -990,3 +990,78 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-02 — Pre-Market Research (Day 145, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (all cash)
+- Open orders: 0 (no GTC stops active)
+- Daytrade count: 0
+- API status: LIVE ✅
+
+### Market Context
+- **WTI**: ~$88/bbl, **Brent**: ~$95/bbl — elevated on ongoing Iran war supply-disruption risk. OPEC+ kept December output targets steady (Nov 1 meeting) and adopted 2027 production baselines (Nov 29 ministerial). No production cuts or hikes near-term. Sources: [Star Advertiser](https://www.staradvertiser.com/2026/11/01/breaking-news/opec-keeps-december-oil-output-targets-steady-as-iran-war-disrupt-flows/), [Arab Asharq Al-Awsat](https://english.aawsat.com/business/5148374-opec-adopts-plan-2027-baselines)
+- **S&P 500**: SPY $739.16 (Dec 1 close); approximately 7% below the Oct 6 SPX peak of ~7,819. Trend: pullback_in_uptrend (below 50d MA $755.98, above 200d MA $733.87). RSI 49.6 (neutral). Futures direction for Dec 2 not confirmed at research time. Sources: [PiqMarkets](https://piqmarkets.com/story/s-p-500-down-7-from-october-6-peak-as-jobs-data-looms)
+- **VIX**: ~15.4 (undated Google Finance snapshot; 52-week range 13.38–35.30) — normal range (15–20); no strategy overrides triggered.
+- **MAJOR EVENT**: Warren Buffett died on Dec 1, 2026 at age 96. Announced by Berkshire Hathaway after U.S. market close. BRK.B dropped ~0.9% afterhours ($574.13 → $569.10). Greg Abel remains CEO (took over as chairman emeritus Sep 18, 2026). Succession well-prepared; analysts expect no near-term change. Sources: [Fox Business](https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96), [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html)
+- **Today's economic releases**: ADP November private payrolls at 8:15 AM ET (consensus: 80k, down from 86k in Oct); County Employment & Wages (Q2 2026) at 10:00 AM ET. Sources: [Finance Calendar](https://financecalendar.com/fed-information-calendar-december-2026), [FXBrokerTrust](https://www.fxbrokertrust.com/insights/us-november-adp-jobs-report-due-tonight-80k-expected-ahead-of-fed-meeting)
+- **This week**: NFP (Nov) on Friday Dec 4 (consensus: 90k, 4.1% unemployment). FOMC meeting Dec 8–9; market pricing 91.2% probability of 25bp HIKE (target range to 4.00–4.25%). Sources: [FXEmpire](https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-e-mini-futures-slip-as-traders-await-adp-jobs-report-1649094), [Traders4Traders](https://traders4traders.com/blog/us-jobs-report-december-2026-nfp-fed-risk)
+- **Sector momentum (midyear 2026 est)**: Energy +21%, Tech +27% (corrected off highs in Nov), Materials +11%, Industrials +10%, Financials +1–2%, S&P 500 +1% since launch (May 7). Sources: [Fidelity midyear](https://institutional.fidelity.com/app/item/SCIC_P00004346/2026-equity-sector-mid-year-update.html)
+
+### Ticker Signals
+
+**XOM (ExxonMobil):**
+- Price: $162.19 | MA50: $168.85 | MA200: $157.10 | trend: pullback_in_uptrend
+- RSI: 43.7 (neutral) | ATR: $3.80 (2.34%) | 52w range: 64.4%
+- Next earnings: ~Jan 29, 2027 (57 DTE) — no event risk in hold window
+- R:R check: Entry $162, stop $145.80 (10%), target $186 analyst consensus = R:R 1.47:1 → FAILS 2:1 gate
+- Gate verdict: R:R ❌ at current price. Watch for pullback to ~$150 (R:R improves to ~2.3:1)
+
+**BRK.B (Berkshire Hathaway Class B):**
+- Price: $574.03 (pre-market, AH dropped to ~$569 on Buffett death) | MA50: $544.70 | MA200: $504.86 | trend: strong_uptrend
+- RSI: 56.4 (bullish_momentum) | ATR: $8.28 (1.44%) | 52w range: 82.9% (near high)
+- Next earnings: ~Feb 2027 (Q4/FY2026, 86+ DTE) — no event risk in hold window
+- R:R check: Entry ~$574, stop $516.60 (10%), target $596 (52w high) = R:R 0.38:1 → FAILS badly
+- Gate verdict: R:R ❌ — stock already near 52w high, upside capped. WATCH only; no entry.
+
+**NVDA (Nvidia):**
+- Price: $156.75 | MA50: $199.49 | MA200: $202.37 | trend: downtrend ❌
+- RSI: 41.8 (neutral) — gate fails on trend, do not enter.
+
+**CVX (Chevron):**
+- Price: $213.59 | MA50: $215.37 | MA200: $197.46 | trend: pullback_in_uptrend
+- RSI: 49.1 (neutral) | ATR: $4.64 (2.17%) | 52w range: 74.6%
+- Next earnings: ~Jan 2027
+- R:R check: Entry $213.59, stop $192.23 (10%), target $233 (Bernstein PT) = R:R 0.91:1 → FAILS 2:1 gate
+
+**ETN (Eaton Corp):** Price: $351.39 | trend: downtrend ❌ — do not enter.
+
+### Trade Ideas
+1. **XOM — WATCH, no entry today**
+   - Catalyst: Iran war → elevated oil prices; Energy sector YTD leader (+21%); OPEC+ stable Dec output.
+   - Gate status: Sector ✅ | Trend ✅ (above 200d, pullback_in_uptrend) | Catalyst ✅ | R:R ❌ (1.47:1 at $162)
+   - Entry condition: Wait for pullback to ~$150–152. Would yield R:R ~2.3:1 to analyst PT $186.
+   - Stop: $145 (10% trail from entry); target $186 analyst consensus.
+
+2. **BRK.B — WATCH after Buffett death**
+   - Catalyst: Buffett death Nov 1 AH. "Buffett premium" may fade as Greg Abel leads. Could be a minor dip opportunity.
+   - Gate status: Trend ✅ (strong_uptrend) | Catalyst ✅ | R:R ❌ (near 52w high, upside capped)
+   - No actionable entry: stock too close to its high for 2:1 R:R. If it dips to $500–510 (near 200d MA), re-evaluate.
+
+### Risk Factors
+1. **ADP today (8:15 AM)**: Hot print (> 100k) → more hawkish Fed → risk-off; miss (< 60k) → rate-cut hopes → risk-on. Consensus 80k.
+2. **Dec 8–9 FOMC hike (91.2% probability)**: 25bp hike to 4.00–4.25% mostly priced in, but surprise hawkish language could hurt equities.
+3. **NFP Friday Dec 4**: Major binary event; stay mostly in cash ahead of it.
+4. **OPEC+ glut fears for 2027**: Cap on energy rally as supply potentially increases next year.
+5. **Buffett death sentiment**: BRK.B and "Buffett style" value stocks may see near-term selling pressure.
+
+### Decision
+**HOLD — no new positions today.**
+- VIX ~15.4: all rules active, no restrictions.
+- All trade candidates fail the entry gates (R:R or trend or both).
+- ADP print at 8:15 AM and NFP on Friday are session-defining — wait for data clarity.
+- Dec 8–9 FOMC hike is the larger overhang; commit new capital after the meeting passes.
+- Patience > activity.
