@@ -990,3 +990,69 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-03 — Pre-Market Research (Day ~148, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position (last logged Sep 2 — 83 shares @ $225.86, stop $207.42) presumed closed via trailing stop between Sep–Nov 2026. No session logs between Sep 2 and Dec 3; current account confirms all-cash.
+
+### Market Context
+- WTI / Brent: Not confirmed today; oil direction unclear; no Hormuz crisis active
+- S&P 500 futures: −0.67% (risk-off); Nasdaq 100: −0.53%; Dow: +0.70% (defensive rotation)
+- VIX: ~21–24 estimated (Cboe: VIX spiked to 1-year high ~35–36 Nov 23 week, then fell ~12pts to ~24 by Nov 30 week); confirmed below 25 threshold — options technically permitted but marginal. No confirmed live VIX quote today.
+- Today's catalysts: (1) Jensen Huang Senate hearing on AI chip export controls — binary for NVDA/semis; (2) ADP private payrolls; (3) NFP Friday Dec 4 (consensus ~90K, pre-positioning risk); (4) NSA quantum encryption warning driving cybersecurity premarket rally (+6–10% across NET, PANW, CRWD, FTNT)
+- Earnings before open: No major names confirmed before open today
+- Economic calendar: ADP (possible), Senate AI hearing; NFP tomorrow Dec 4 — market will be cautious
+- Sector momentum (live scan):
+  - XLK (Technology): trend=weakening | RSI 45.5 (neutral) | 52w range 22.6% (near low) → LAGGING ❌
+  - XLE (Energy): trend=pullback_in_uptrend | RSI 52.1 | 52w range 40.9% → Structurally bullish, pulling back ⚠️
+  - SPY: trend=pullback_in_uptrend | RSI 49.5 | 52w range 71.9%
+
+### Trade Ideas
+
+1. **NET (Cloudflare) — Cybersecurity / NSA quantum encryption catalyst [CONSIDERED, GATE FAILS]**
+   - Catalyst: NSA Dec 2–3 warning urging encryption upgrades → NET +10.3% premarket; post-quantum encryption leader
+   - Signals: trend=strong_uptrend | RSI 58.3 (bullish_momentum) | 52w range 81.1% | ATR $20.39 (6.18%) | prior close $330.06
+   - Entry: Would need VWAP retest post-open (premarket +10% → do not chase gap)
+   - Stop: -10% trailing GTC
+   - Target: +20% at $396 from $330 entry zone
+   - Gate check: Catalyst ✅ | Individual trend ✅ | **Sector XLK = WEAKENING ❌** | R:R TBD | VIX borderline
+   - **Decision: SKIP — sector gate fails. XLK in weakening trend (below both MAs). Individual name strength does not override sector classification.**
+   - Next earnings: ~Feb 2027 (clear)
+
+2. **PANW (Palo Alto Networks) — Cybersecurity / NSA quantum catalyst [CONSIDERED, GATE FAILS]**
+   - Catalyst: Same NSA quantum encryption catalyst → PANW +9.0% premarket; AI-native security platform
+   - Signals: trend=strong_uptrend | RSI 64.4 (bullish_momentum) | 52w range 90.6% (near high) | ATR $21.79 (5.38%) | prior close $404.58
+   - Gate check: Catalyst ✅ | Individual trend ✅ | **Sector XLK = WEAKENING ❌** | +10% gap = chasing ❌
+   - **Decision: SKIP — sector gate fails (same as NET). Also +9% premarket gap violates no-chase rule.**
+   - Next earnings: ~Feb 2027 (clear)
+
+3. **CRWD (CrowdStrike) — HARD FAIL**
+   - trend=DOWNTREND | 52w range 10.6% (near 1-year low; fell from $785 high) | Sector XLK weakening
+   - Decision: PASS — downtrend + sector both fail.
+
+4. **XLE / Energy names — No specific catalyst today**
+   - XLE trend=pullback_in_uptrend | RSI 52.1 | 52w range 40.9%
+   - No energy-specific catalyst identified today (no Hormuz crisis, no OPEC meeting)
+   - Decision: WATCH only — await re-entry signal with specific catalyst.
+
+### Risk Factors
+- **XLK weakening trend**: Entire tech/cybersecurity complex structurally vulnerable despite today's catalyst pop
+- **VIX ~21–24 (borderline)**: One bad headline away from hitting 25 (options gate off) or 30 (all positions off)
+- **Jensen Huang Senate hearing**: Binary for NVDA and all semis today; could widen to tech broadly
+- **NFP tomorrow (Dec 4)**: Consensus ~90K — if miss or beat, significant market move; hold dry powder
+- **Market risk-off**: Futures −0.67% with Dow/defensive rotation — breadth narrow; not a day to initiate new positions
+- **Cybersecurity gap**: Stocks gapping 10%+ premarket — no-chase rule prohibits entry at open; VWAP retest could take days
+
+### Decision
+**HOLD** — No new positions today.
+- XLK = weakening trend → sector gate fails for all cybersecurity names
+- No energy-specific catalyst → no XLE entry signal
+- VIX borderline (~21–24), market risk-off, NFP tomorrow
+- Patience > activity. All-cash position is correct here; dry powder preserved.
+- Monitor: NET and PANW for VWAP settlement over next 1–2 sessions + XLK sector re-rating if cybersecurity theme sustains.
