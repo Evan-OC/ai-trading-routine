@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-03 — Pre-Market Research (Day 145, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (all cash)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA 83-share position (entry $225.86 Aug 17) stopped out between Sep 2 and Dec 3 — trailing stop was $207.42 as of Sep 2 (HWM $230.47); NVDA has since fallen to $151.83. Exact stop-out date not captured (missed session logs Sep 3–Dec 2). Estimated realized loss: ~-$1,531 (83 sh × ($207.42 − $225.86)). ETN position (46 sh @ $417.77, Jul 6) also stopped out before Aug 17 (not reflected in Aug 17 snapshot); ETN now at $352.09 (downtrend).
+
+### Market Context
+- **WTI crude oil**: ~$95–102 (Oct 28, 2026 last confirmed: WTI $101.65, Brent $115.11; oil has likely pulled back from Oct highs per XLE signal data). Source: [5paisa Oct 28](https://www.5paisa.com/blog/crude-oil-price-today-28-oct-2026)
+- **S&P 500 / SPY**: SPY $738.85 pre-market (prior close $738.845, ~flat). SPY in pullback_in_uptrend — below MA50 $755.29, above MA200 $734.15; RSI 49.5 (neutral). SPY had a sharp AI-led sell-off Nov 20 to low $690.68 (−11.6% from Oct peak $781.59); recovered +6.9% since. Source: [MiTrade Nov 27](https://www.mitrade.com/insights/news/live-news/article-8-2280401-20261127)
+- **VIX**: ~17–19 est (Oct 29 2026 reading: 17.20 per Cboe; estimated slightly higher given Nov correction). No strategy overrides triggered (VIX < 25).
+- **Key events this week (data-heavy)**:
+  - **Tomorrow Dec 4**: November jobs report (NFP) 8:30am ET — MAJOR; Oct reading +165K jobs, unemployment 4.1%
+  - **Dec 8–9**: FOMC meeting — rate decision + quarterly dot plot
+  - **Dec 10**: November CPI 8:30am ET
+  - Today Dec 3: No major scheduled releases confirmed. Kroger (KR) may report (confirmed for week of Nov 30–Dec 4). Source: [TheStreet](https://pro.thestreet.com/earnings/week/2026-11-30); [fxnx economic calendar Dec 2026](https://fxnx.com/en/blog/december-2026-economic-calendar-jobs-4-dec-fomc-9-dec-cpi-10)
+- **Sector momentum (est.)**: Energy sector led YTD — XLE up ~56% at Oct peak; since pulled back (XLE now $63.62, 40.9% of 52-wk range, still above MA200 $60.01, RSI 52.1 bullish_momentum). Tech (NVDA) in downtrend. AI sell-off in Nov drove S&P correction. Source: [StockCharts Nov 2026](https://articles.stockcharts.com/article/energy-sector-power-play-why-exxon-and-chevron-could-win-into-year-end/)
+- **2027 outlook**: Goldman expects S&P 500 EPS growth to moderate to ~11% in 2027 from ~30% in 2026; BofA targets S&P 8,200 by end-2027; Bloomberg strategist avg 8,638 year-end 2027. Source: [Beinsure](https://beinsure.com/news/sp500-forecast-wall-street-sees-recovery-after-correction/)
+
+### Current Position Review
+*No open positions (all cash). Prior holdings already stopped out.*
+
+**NVDA (last price $151.83) — monitoring only, no position**
+- Signals: trend=downtrend (MA50 $197.95, MA200 $202.21 — both above price); RSI 39.7 (neutral); 52-wk range 23% (near 1-year low; low $124.51, high $243.34); ATR $11.73 (7.72%); prior session volume 3.09M vs 30d avg 9.40M → ratio 0.33 (very light — 0.33× normal)
+- Context: AI-led sell-off in Nov drove NVDA from ~$224 (Sep 2) to $151.83 (−32%). Q3 FY27 earnings Nov 17: revenue $115.8B beat guidance; Q4 guided $130B ± 3%; Vera Rubin GPU launched. Despite the beat, stock fell on P/E multiple compression (−32.2% multiple July–Nov per Trefis). Source: [AlphaSense Q3 transcript](https://www.alpha-sense.com/api/html-embed/file-ef0a711b4e336df35896b4a98c9c878ae4ba92c5-html/)
+- **Next earnings**: ~Feb 24, 2027 est (not confirmed; Nvidia has not issued official date). Source: [days.to](https://days.to/nvidia-earnings/q4-fy2027)
+- **Re-entry gate**: FAIL — downtrend (below both MAs), tech sector not leading. No entry until NVDA reclaims MA50 ($197.95); current price $151.83 is 30% below that level.
+
+### Trade Ideas
+
+**1. XOM (ExxonMobil) — WATCH, no entry at current price**
+- Catalyst: Energy sector leading YTD; Middle East supply disruptions keeping oil elevated; XOM in pullback_in_uptrend (above MA200 $157.19); seasonal tailwind (XLE Nov–Dec historically strong). Sources: [StockCharts](https://articles.stockcharts.com/article/energy-sector-power-play-why-exxon-and-chevron-could-win-into-year-end/), [MiTrade Nov 8](https://www.mitrade.com/insights/news/live-news/article-8-2239425-20261108)
+- Signals: price $163.08 | trend=pullback_in_uptrend (MA50 $168.94, MA200 $157.19) | RSI 45.5 (neutral) | 52-wk range 65.6% (mid range; low $114.61, high $188.47) | ATR $3.72 (2.28%) | prior session volume 399,673 vs avg 530,937 → ratio 0.75 (below-normal)
+- **Next earnings**: ~Jan 28, 2027 est (Bullstory; unconfirmed). Source: [Bullstory](https://bullstory.io/en/stocks/xom/earnings/2026-q4) — 56 days out; no earnings premium ban applies
+- Entry/stop/target at current price $163.08:
+  - Stop: 10% trailing → initial $146.77; Risk per share = $16.31
+  - Target: 52-week high $188.47 → Reward = $25.39
+  - **R:R = 1.56:1 — FAILS 2:1 gate ❌**
+- Alternative entry on pullback to MA200 ~$157:
+  - Stop: $141.30; Risk = $15.70; Target $188.47; R:R = 2.0:1 — marginally meets gate
+  - Alert price: $157.00
+- Gate status: sector ✅ | trend ✅ (pullback_in_uptrend) | catalyst ✅ | R:R ❌ at current price
+- **Conclusion**: WATCH — set alert at $157 for entry re-evaluation
+
+**2. XLE (Energy ETF) — PASS**
+- Price $63.62 | trend=pullback_in_uptrend | RSI 52.1 (bullish_momentum) | MA200 $60.01 | 52-wk range 40.9% | ATR $1.43 (2.26%)
+- R:R issue: 10% stop risk $6.36; need $12.72+ reward → target $76.34+ required for 2:1; at $63 that's 20% move with no specific catalyst in sight
+- **Conclusion**: PASS — XOM preferred if energy thesis plays out
+
+### Risk Factors
+1. **NFP tomorrow Dec 4** — single most important data point this week. Weak jobs → recession fears → risk-off sell-off. Hot jobs → "rates higher longer" → growth/tech sell-off. Either extreme could move SPY ±1–2%.
+2. **FOMC Dec 8–9 + CPI Dec 10** — market may drift or chop into the events; deploying capital before this sequence is premature.
+3. **SPY below MA50 ($755)** — still in correction; no confirmed recovery. The "bounce came on schedule, now comes the chop" (TheStreet Nov 30).
+4. **NVDA / tech downtrend** — AI sector not providing leadership; growth names under multiple compression; re-rating risk not fully priced in.
+5. **Oil / energy mean reversion** — if geopolitical tensions ease, oil prices could decline sharply, hitting XOM/XLE hard.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~17–18 est: all rules active, no restrictions triggered.
+- XOM: best available thesis but R:R fails 2:1 gate at $163. Need pullback to ~$157 (MA200).
+- NVDA: downtrend, sector gate fails — no entry.
+- NFP tomorrow is session-defining — wait for the print before committing new capital.
+- 100% cash, −8.19% from launch. Patience > activity.
