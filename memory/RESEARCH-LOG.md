@@ -990,3 +990,65 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-04 — Pre-market Research (run inline at market-open, no prior entry)
+
+### Account
+- Equity: $91,807.80
+- Cash: $91,807.80 (100%)
+- Buying power: $367,231.20
+- Daytrade count: 0
+- Open positions: none
+
+### Market Context
+- WTI/Brent: WTI ~$86/bbl, Brent ~$88–90 — down sharply from Oct highs (~$110); energy thesis weakening
+- S&P 500 / SPY: Premarket −0.45% ahead of NFP (QQQ −1.46% premarket); SPY yesterday close $739.03; pullback_in_uptrend (below MA50 $754.71, above MA200 $734.42)
+- VIX: ~20–24 (VIXY proxy $18.85); elevated but below 25 threshold; options technically permitted per rules
+- Today's catalysts: (1) **November NFP at 8:30 AM ET** — consensus 80–90K vs prior 165K; direct FOMC input (meeting next week); market implied ±0.66% move on the day — #1 binary risk event; (2) U. of Michigan consumer sentiment 10:00 AM (secondary)
+- Earnings before open: none market-moving
+- Sector momentum: Consumer Staples (XLP) in strong_uptrend ✅; Industrials (XLI) bouncing_off_lows; Energy (XLE) pullback_in_uptrend; Materials (XLB) recovering; most individual names in downtrends
+
+### Signals Checked
+- FCX: downtrend ($53.82 < MA50 $63.04 < MA200 $64.47) — FAIL
+- CAT: downtrend ($596 << MA50 $677 << MA200 $796) — FAIL
+- ETN: downtrend ($356 < MA50 $380 < MA200 $395) — FAIL
+- HON: recovering ($237.24 above MA50 $218.50 and MA200 $223.95; MA50 < MA200) — RSI 65.9 bullish; near 52w high 76.2%; R:R fails (target beyond $310 needed for 2:1 vs $213 stop)
+- XLI: bouncing_off_lows (above MA50 $167.45, below MA200 $173.02) — not confirmed uptrend sector
+- XLP: strong_uptrend ($91.67 > MA50 $87.75 > MA200 $85.16); RSI 56.3 bullish; 89.3% of 52w range (near high)
+- COST: strong_uptrend ($1,095.37 > MA50 $1,017.03 > MA200 $982.70); RSI 61.3 bullish; 90.0% of 52w range; volume 1.08× above normal
+
+### Trade Ideas
+
+1. **COST (Costco) — Consumer Staples momentum**
+   - Catalyst: Holiday season strong sales + Consumer Staples defensive positioning during market pullback; XLP sector strong_uptrend
+   - Entry: ~$1,095; Stop: 10% trailing (~$985); Target: $1,314 for 2:1 R:R
+   - Position size: 16 shares = $17,520 (19.1% of portfolio) ✅
+   - Next earnings: ~Feb 2027 (fiscal Q2 FY27) — no earnings risk in hold window ✅
+   - **Decision: SKIP** — Catalyst is seasonal/generic (not dated/specific); near 52w high $1,123 means 2:1 target $1,314 is a +20% stretch with no specific analyst PT; NFP binary risk today; R:R gate not fully cleared
+
+2. **HON (Honeywell) — Industrials**
+   - Trend: `recovering` only (MA50 < MA200) — confidence gate fails on trend
+   - Near 52w high $252 (76.2% range); need $310+ target for 2:1 R:R — not supported
+   - **Decision: SKIP** — Not in confirmed uptrend; R:R fails
+
+3. **FCX / CAT / ETN — Industrials/Materials**
+   - All confirmed downtrends — HARD FAIL on trend gate
+
+### Risk Factors
+1. **NFP at 8:30 AM ET** — consensus 80–90K vs prior 165K; binary event; FOMC next week
+2. **VIX ~20–24** — elevated, approaching 25 threshold; stay alert for intraday spike
+3. **SPY pullback_in_uptrend** — broad market below MA50; not ideal for new stock entries
+4. **Dollar at 20-month high** — headwind for commodities and materials
+5. **Most leading sector individual names in downtrends** — sector ETFs bouncing but stocks lagged
+
+### Decision
+**HOLD** — No new positions at market open.
+- Primary candidates (FCX, CAT, ETN) all in confirmed downtrends — trend gate fails
+- COST best available (Consumer Staples strong_uptrend) but: no specific dated catalyst; R:R to 2:1 requires $1,314 target (stretch); NFP binary risk
+- HON recovering but not confirmed uptrend; R:R fails at current price
+- Patience > activity; conviction gate not cleared
+- **Watchlist:** COST — monitor for specific catalyst (holiday sales data, analyst PT raise); re-evaluate if NFP prints well and market confirms direction mid-morning
+
+---
