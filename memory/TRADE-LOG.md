@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Dec 4 — EOD Snapshot (Day ~147, Friday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day ~147 (Fri Dec 4, Week ~30). No positions, no trades today. Portfolio 100% cash at $91,808. Day P&L $0 (0.00%); SPY fell −1.59% today ($739.03 → $727.29) — being in cash we outperformed by +1.59 pts ✅. Since launch (May 7, 2026): Us −8.19% ($91,808 vs $100,000 start) vs SPY −0.58% ($731.53 → $727.29), behind by 7.61 pts ⚠️. NVDA trailing stop triggered sometime between Sep 2 and Dec 4 (stop was $207.42 on Sep 2; Alpaca last_equity $91,807.80 as of 2026-12-03 confirms fully-in-cash exit, realized loss embedded in phase P&L). EOD snapshots for Sep 3–Dec 3 not committed due to missing session runs. Trades today: 0. Trades this week (Mon Dec 2–Fri Dec 4): 0.
