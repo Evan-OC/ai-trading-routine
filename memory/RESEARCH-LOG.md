@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-04 — Pre-market Research
+
+### Account
+- Equity: $91,807.80 (100% cash, no open positions)
+- Cash: $91,807.80
+- Buying power: $367,231.20 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: none
+- Open orders: none
+- API status: LIVE ✅
+- Note: Last committed EOD snapshot was Sep 2 at $93,461 (NVDA position). NVDA appears to have been stopped out between Sep 3 and Dec 3; account drifted from $93,461 → $91,807.80 over that period with no committed mid-period snapshots.
+
+### Market Context
+- WTI / Brent: WTI ~$85–87/bbl, Brent ~$93–95/bbl — elevated; fresh Hormuz shipping attacks renewing supply-disruption fears. Sources: [oilprice.net](https://oilprice.net/), [worldoilmonitor.com](https://worldoilmonitor.com/)
+- S&P 500 futures: −1.0% to −1.3% (ES); Nasdaq-100 futures −2.2% to −2.3% — driven by WSJ report that OpenAI is missing revenue targets. Risk-off pre-open. Sources: [CNBC](https://cnbc.com/2026/12/03/stock-market-today-live-updates.html), [KuCoin/MarsBit](https://www.kucoin.com/news/flash/marsbit-pre-market-s-p-500-futures-drop-1-1-crypto-and-quantum-computing-sectors-decline)
+- VIX: ~20 pre-open (Dec 3 close ~18.46, early Dec 4 reading ~20.16–20.45) — elevated, trending higher; below 25 threshold, all rules active. Sources: [JournalArta](https://journalarta.com/en/2026/12/04/vix-edges-up-to-18-46-but-stays-below-its-50-day-average/), [Investing.com](https://ca.investing.com/news/stock-market-news/)
+- Today's catalysts:
+  1. **November NFP at 8:30 AM ET** — consensus 90K vs prior 165K; last major macro print before FOMC Dec 8–9 rate decision. Source: [Saxo](https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--risk-sentiment-dips-on-openai-growth-target-miss--4-december-2026-04122026)
+  2. **OpenAI revenue miss (pre-market driver)** — WSJ reported OpenAI missing near-term revenue targets, hitting AI/tech sentiment broadly. Source: [nacionale.com](https://nacionale.com/en/articles/why-are-stock-futures-down-today-december-4-openai-revenue-target-miss-nasdaq)
+  3. **FOMC Dec 8–9** — rate hike priced in; market skittish into the meeting. Fed blackout period in effect today. Source: [fxnx.com](https://fxnx.com/en/blog/december-2026-economic-calendar-jobs-4-dec-fomc-9-dec-cpi-10)
+  4. **November CPI Dec 10, PPI Dec 15, Retail Sales Dec 16** — heavy macro week ahead.
+- Earnings before open: No major names (KNOP, CMCM, JFIN — all small-cap). Source: [EarningsWhispers](https://www.earningswhispers.com/calendar/20261204)
+- Sector momentum:
+  - **Leading YTD:** Energy ~+22%, Consumer Staples ~+16%, Materials ~+16%, Industrials ~+14%
+  - **Leading QTD (Dec):** Consumer Staples, Utilities, Healthcare — equal-weight S&P +6% QTD while cap-weight S&P −3% QTD (mega-cap tech drag)
+  - **Lagging:** Technology ~−4% YTD, Consumer Discretionary ~−5%, Financials ~−8%
+  - Sources: [Motley Fool Dec 3](https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/), [Zacks Dec 3](https://www.zacks.com/stock/news/3039406/5-manufacturing-stocks-to-buy-amid-strong-industrial-demand)
+
+### Trade Ideas (WATCH only — no entry today)
+
+1. **ETN (Eaton Corporation) — WATCH, do not enter**
+   - Catalyst: AI data-center electrical infrastructure demand; Q3 FY2026 record sales $8.9B, backlog +46%, organic growth guide raised to 13–15% (Nov 3); insider buy 1,650 shares @ $305.61 on Nov 25
+   - Signals: price $356.02 | trend=downtrend ❌ (MA50 $379.81, MA200 $395.17 — both above price) | RSI 51.7 bullish_momentum | 52w range 30.8% | ATR $16.32 (4.59%) | volume 0.54× avg
+   - Next earnings: ~Feb 2, 2027 (Q4 FY2026)
+   - Entry gate: trend criterion fails — no entry. Revisit on reclaim of MA50 (~$380) with volume confirmation.
+
+2. **GEV (GE Vernova) — WATCH, do not enter**
+   - Catalyst: Grid modernization + AI data-center power demand; on institutional industrial momentum watch lists Dec 2–3
+   - Signals: price $841.51 | trend=downtrend ❌ (MA50 $869.08, MA200 $950.48 — both above price) | RSI 54.9 bullish_momentum | 52w range 43.0% | ATR $48.71 (5.79%) | volume 0.64× avg
+   - Next earnings: ~Feb 2027 (Q4 2026, unconfirmed)
+   - Entry gate: trend criterion fails — no entry. Revisit on reclaim of MA50 (~$869) with volume confirmation.
+
+### Risk Factors
+1. **NFP at 8:30 AM ET** — binary event; strong print → rate hike confirmed → broad risk-off; weak print → mild relief but signals weakening economy
+2. **VIX ~20 and rising** — approaching 25 threshold; would trigger options ban and 7% stock stops if breached
+3. **OpenAI revenue miss** — contagion risk from AI/tech to industrials (ETN/GEV data-center thesis adjacent); Nasdaq futures already −2.2%
+4. **FOMC Dec 8–9 rate hike priced in** — rate-sensitive names under pressure all week
+5. **Both candidates in downtrend** — no high-conviction entry that clears all gates
+
+### Decision
+**HOLD** — No new positions today.
+- VIX ~20: rules active, no outright bans, but trending toward 25.
+- NFP binary event at 8:30: not the morning to initiate.
+- Both candidates (ETN, GEV) fail the trend gate — in confirmed downtrend.
+- 100% cash: preserve dry powder; re-evaluate after NFP and market open.
+- Monitor VIX — if it breaks 25, tighten mental stops for any subsequent entries to 7%.
+
