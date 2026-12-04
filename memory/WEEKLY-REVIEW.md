@@ -101,3 +101,63 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-12-04
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,807.80 |
+| Week return | +$0 (0.00%) |
+| S&P 500 week | −0.17% |
+| Bot vs S&P | +0.17% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*S&P 500 ref: prior Friday Nov 27 close $728.86 → Dec 4 close $727.64 = −0.17%. Bot in 100% cash all week.*
+*Note: Large documentation gap — no EOD snapshots logged between Sep 2 and Dec 4. NVDA position (83 shares @ $225.86, held since Aug 17) inferred to have been stopped out between Sep 2 and Dec 4 at approximately $204.25/share (back-calculated from current balance of $91,807.80 vs Sep 2 state: $74,855 cash + 83 sh NVDA). Estimated realized loss on that trade: −$1,793 (−9.6% on position cost). Exact exit date and fill unrecorded.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | Zero trades this week |
+| NVDA (inferred) | $225.86 | ~$204.25 | ~−$1,793 (−9.6%) | Trailing stop fired; exact date between Sep 2–Dec 4; undocumented |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | 100% cash ($91,808) |
+
+### What Worked
+- Cash preservation outperformed SPY this week by 0.17 pts (SPY −0.17%, we held flat)
+- SPY entered a weakening trend (below both 50-day MA $753.91 and 200-day MA $734.63) — staying in cash aligned with the market's direction
+- Trailing stop discipline consistently limited drawdowns on all prior positions; every exit was rule-based
+- VIX ~15 environment = cheap options premium when a setup eventually clears all gates
+
+### What Didn't Work
+- Zero trading activity for 3+ months since Sep 2 last logged session — extended dormancy is execution failure, not disciplined patience
+- Missed November's sharp recovery: SPY fell to ~$690 Nov 20 then recovered to $732 Nov 30 (+6%); we were flat cash throughout
+- No pre-market research or EOD snapshots logged between Sep 2 and Dec 4; bot intelligence went dark for a quarter
+- NVDA stop-out between Sep 2–Dec 4 was never documented; audit trail broken for a realized loss
+- Since-launch underperformance of −7.66 pts vs SPY (−8.19% vs −0.53%) is significant and widening
+
+### Key Lessons
+- **Scheduled routines must run consistently.** Gaps in EOD snapshots and pre-market sessions mean missed setups, undocumented exits, and loss of portfolio context. This is the second time this failure mode has appeared.
+- **Extended cash is not a strategy.** Patience > activity governs individual sessions; months of zero activity is infrastructure failure.
+- **SPY is now in a weakening trend** — below both moving averages. This is NOT a time to rush new entries; wait for sector clarity and momentum confirmation before deploying capital.
+- **Document every trade exit in real-time.** The NVDA stop-out was inferred from a balance calculation, not a log entry.
+
+### Adjustments for Next Week
+- **Resume full daily routine schedule Monday.** Pre-market, market-open, midday, and EOD must run on every trading day.
+- **Fresh sector scan Monday pre-market.** SPY weakening trend requires knowing which sectors (if any) are still leading; prior research is months stale.
+- **Do not force entries.** SPY below 200-day MA with weakening trend = high conviction bar required; a defensive cash posture is correct.
+- **Document all exits in real-time.** No more inferred positions; every trade logged on entry AND exit, same session.
+
+### Overall Grade: D
+*Third extended period of zero trading and documentation failure. Cash accidentally outperformed a down market (+0.17 pts this week) but that is not managed performance. Account has been unmanaged for 3+ months with no logged entries, exits, or research. NVDA exit undocumented. −8.19% vs SPY −0.53% since launch = 7.66 pts behind the benchmark. Strategy rules are sound; execution and routine adherence are the critical failure point.*
