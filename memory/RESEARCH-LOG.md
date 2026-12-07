@@ -990,3 +990,56 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-07 — Pre-Market Research (Day ~132, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: NVDA position (83 shares, opened Sep 2) has been closed by trailing stop at some point between Sep 2 and Dec 7. Account is fully in cash.
+
+### Market Context
+- **WTI / Brent:** Data unavailable — search returned no Dec 7 oil prices. Last known: Iran/energy thesis reversed in November (Energy sector −11.14% in November, one of two biggest sector decliners).
+- **S&P 500 / SPY:** SPY $724.97 intraday (−0.44% from Dec 4 close $728.16). Trend: weakening — below MA50 $753.93 and MA200 $734.63. Last full-session close: Dec 4 ($728.16, the session that saw the S&P fall ~1.47%).
+- **VIX:** ~18–20 (recovering from November spike to ~40 during "AI trade unwind" week of Nov 20). Dec 1: 19.26; Dec 2: 18.38. Below 25 threshold — options technically permitted, but caution warranted given recent extreme volatility. Sources: [247wallst.com](https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/), [cboe.com](https://www.cboe.com/insights/posts/week-of-11-23-2026-vix-jumps-to-1-year-high-but-no-panic-as-ai-trade-unwinds/)
+- **Futures (pre-open):** Dow +0.13%, S&P −0.09%, Nasdaq-100 −0.56%. Mixed/weak. Source: [stl.news](https://www.stl.news/stock-market-today-update-december-7-2026-630-am-et/)
+- **Fed meeting:** December 9–10 (this Wednesday–Thursday) — rate decision + updated dot plot. Major binary event 2 days away. Source: [ey.com](https://ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting)
+- **Week's key catalysts:** Fed rate decision (Dec 9), chip earnings, "Nvidia intrigue." Source: [yahoo finance](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html)
+- **November recap:** S&P fell −3.10%, Energy −11.14%, Technology −9.84%. AI trade unwind. VIX peaked ~40 on Nov 20. Source: [tapeboard.com](https://tapeboard.com/blog/monthly-recap-2026-11)
+- **Sector momentum (best available, through Nov 20 2026):** Consumer Staples YTD +18.7%, Health Care +15.9%. Energy reversed sharply in November — no longer leading. Industrials YTD position unclear. Source: [alainguillot.com](https://www.alainguillot.com/sp-500-sector-performance/)
+- **Earnings calendar this week:** No specific BMO movers identified. Chip earnings TBD.
+
+### Trade Ideas
+1. **Consumer Staples (WMT, COST) — WATCH only**
+   - Sector is YTD leader (+18.7% through Nov 20), defensive rotation from risk-off November
+   - Issue: At all-time highs — no entry signal with 2:1 R:R without specific pullback
+   - Issue: Fed meeting binary event Wednesday — entering at highs into Fed week fails conviction gate
+   - Action: PASS today; re-evaluate Wednesday post-Fed
+
+2. **Tech/AI (NVDA) — NO**
+   - AI trade unwind in November (sector −9.84%); "Nvidia intrigue" this week adds uncertainty
+   - No sector gate (Tech lagging), no IV rank data
+   - Action: PASS
+
+3. **Energy (XLE, CVX, XOM) — NO**
+   - Thesis broken: sector −11.14% in November (Iran ceasefire / normalization)
+   - Action: PASS
+
+### Risk Factors
+- **Fed meeting Dec 9–10:** Rate decision + dot plot update. Binary event for all sectors — entering positions today means immediate exposure to Wednesday's outcome.
+- **Market weakening trend:** SPY below both MAs. No leading sectors with clean entry signals.
+- **November AI/tech unwind:** Nvidia and chip sector under pressure; "Nvidia intrigue" this week.
+- **VIX recovering from 40:** Market still digesting the November volatility spike. VIX at 18–20 is not a screaming buy signal.
+- **All cash:** Good position for uncertainty; patience is the right call.
+
+### Decision
+**HOLD** — No new positions.
+- No high-conviction catalyst identified for any specific stock
+- Fed meeting Wednesday creates binary risk for any entry opened today
+- SPY in weakening trend — no leading sector confirmation
+- Patience > activity: one full week of extreme November volatility + Fed week = wrong time to force a trade
+- Next review: Wednesday post-Fed for updated sector momentum and entry signals
