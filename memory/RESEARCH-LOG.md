@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-07 — Pre-market Research
+
+### Account
+- Equity: $91,807.80
+- Cash: $91,807.80 (100% — no open positions)
+- Buying power: $367,231.20 (4× margin, paper)
+- Daytrade count: 0
+- Open positions: none
+- Last EOD snapshot in TRADE-LOG: Sep 2, 2026 ($93,461). Equity has drifted lower since; last_equity from Alpaca confirms $91,807.80 as of Dec 4 close.
+
+### Market Context
+- WTI: ~$82–84 (Dec 3 settle $84.36; Dec 4 extended losses — record US output 14.09M bbl/day for sixth consecutive week, inventory builds). Brent last quoted ~$115 Oct 27; both benchmarks have sold off sharply. Sources: [OilMonster](https://www.oilmonster.com/article/wti-crude-oil-futures-drop-3.02-on-dec.3-as-oil-prices-retreat/8870), [Morningstar](https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease)
+- S&P 500: SPY $728.16 (Dec 4 close). Trend = weakening — below MA50 $753.93 AND MA200 $734.63. RSI 44.7 (neutral). Market in confirmed distribution phase; significant pullback from Nov highs (~$762).
+- VIX: ~18–21 estimated (Dec 2 close ~18.38, Dec 3 hit 19–21 intraday; FOMC week adds uncertainty). Cboe Dec 3 piece: "first test is whether VIX closes back above 20." Sources: [247wallst Dec 3](https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/), [Cboe Dec 3 recap](https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound/)
+- **November jobs (released Dec 4):** -6,000 nonfarm payrolls vs +90,000 expected — shocking miss. Unemployment fell to 4.0%. Prior months revised down -78,000 combined. Sources: [Fox Business](https://foxbusiness.com/economy/us-jobs-report-november-2026), [The Street](https://pro.thestreet.com/market-commentary/november-payrolls-fall-unexpectedly-but-unemployment-drops-to-4-0)
+- Today's catalysts: (1) FOMC 2-day meeting opens today (Dec 7) → rate decision Wednesday Dec 9; (2) Productivity & Unit Labor Costs Q3 revision 8:30 AM ET; (3) Weak jobs data could shift Fed toward hold/cut vs prior hike expectations. Sources: [Trading Economics week-ahead](https://tradingeconomics.com/articles/12042026175734.htm), [Newsquawk weekly](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026)
+- Earnings before open: Toll Brothers (TOL) reporting. No major tech/mega-cap names.
+- Economic calendar: FOMC Day 1 today; FOMC decision Wed Dec 9; CPI (Nov 2026) Thu Dec 10 8:30 AM ET; US government funding deadline Fri Dec 11.
+- Sector momentum: Energy (oil refining) leading YTD per First Trust thru Dec 1 — oil refining subsector +118% YTD top performer. Consumer Electronics strong. YTD as of Aug 18 (last confirmed data): Energy +22.3%, Staples +16%, Materials +15.7%, Industrials +11.9%; Tech −3.8%, Financials −5.7%. XLE currently pullback_in_uptrend (held 200-day), ETN/Industrials now in downtrend. Source: [First Trust Dec 1](https://www.ftportfolios.com/blogs/MarketBlog/2026/12/3/top-performing-sp-500-index-subsectors-ytd-thru-121)
+
+### Next Earnings Lookup
+- **CVX (Chevron):** Q3 reported Oct 30, 2026. Q4 2026 results expected ~late Jan 2027. No event risk in any near-term hold window.
+- **XLE:** ETF — no earnings report.
+
+### Trade Ideas
+
+1. **CVX (Chevron) — WATCH, no entry yet**
+   - Catalyst: (1) Chevron announced $18.5–19.5B capex for 2027 (Dec 2, 2026) — disciplined capital allocation with Venezuela spending boost; (2) Q3 2026 earnings $9.9B ($5.06/sh); (3) YTD +46.67%; (4) Quarterly dividend $1.78/sh payable Dec 10.
+   - Entry thesis: If WTI stabilizes above $80 and CVX reclaims 50-day MA ($215.90) on above-normal volume post-FOMC, potential momentum re-entry in leading energy sector.
+   - Entry trigger: Close above $216 on volume ≥1.3× avg after FOMC clarity
+   - Stop: 10% trailing (~$194.07)
+   - Target: Prior high ~$236 (+11.1% from $212.30)
+   - R:R: ~1.1:1 — below 2:1 threshold; needs better entry near $200–205 to qualify
+   - Current signals: price $212.30 | trend=pullback_in_uptrend | RSI 47.2 (neutral) | 52w range 73.2% (▓▓▓▓▓▓▓▓___ mid range, high end) | ATR $4.35 (2.05%) | prior-session volume 155,923 vs avg 249,768 (0.62× — below normal) | next earnings ~late Jan 2027
+   - Action: WATCH. Currently below 50-day MA, oil declining, volume weak. R:R fails gate. Wait for FOMC/CPI clearance and oil stabilization.
+
+2. **XLE (Energy Select ETF) — WATCH, no entry yet**
+   - Catalyst: Energy sector leading YTD; XLE holding above 200-day MA ($60.08) = key support. If FOMC is dovish/hold and oil stabilizes, sector rotation back into energy possible.
+   - Entry trigger: Reclaim 50-day MA ($64.40) on volume ≥1.3× avg, post-FOMC
+   - Stop: 10% trailing (~$57.60)
+   - Target: Recovery toward prior highs; near-term resistance ~$73 (+16%)
+   - R:R: ~1.6:1 at current price — still below 2:1; better entry near $60.08 (200-day) would give 2:1+
+   - Current signals: price $62.90 | trend=pullback_in_uptrend | RSI 48.7 (neutral) | 52w range 39.4% (▓▓▓▓_______ mid range) | ATR $1.34 (2.14%) | prior-session volume 2,168,693 vs avg 3,457,849 (0.63× — below normal)
+   - Action: WATCH. No entry until FOMC decision + oil direction confirmed.
+
+3. **ETN (Eaton Corporation) — DO NOT ENTER**
+   - Current signals: price $342.73 | trend=downtrend (below MA50 $377.87 AND MA200 $395.00) | RSI 46.9 | 52w range 23.3% (near low)
+   - Sector gate fails: Industrials in downtrend
+   - Action: Off watchlist until full trend reversal confirmed.
+
+### Risk Factors
+1. FOMC decision Wednesday Dec 9: Shocking jobs miss (-6K vs +90K) may push Fed toward hold/cut, but Nov CPI Thursday could reinstate hike pressure if hot. Binary macro event.
+2. CPI Thursday Dec 10: Hot print → rates-higher narrative → risk-off; could break energy sector support and push VIX above 25.
+3. Government funding deadline Friday Dec 11: Potential shutdown risk; volatility spike possible.
+4. SPY below both MAs: Broad market in weakening/distribution phase — no broad tailwind for longs.
+5. Oil declining (WTI ~$82, down ~29% from $115 Oct peak): Energy sector headwind; XLE/CVX could break down further.
+6. VIX ~20: Borderline "no new options" threshold; if confirmed ≥25, also tighten stock stops to 7%.
+
+### Decision
+**HOLD** — No position meets the full entry criteria today.
+- Two binary macro events in 3 days (FOMC Wed + CPI Thu) = binary risk; no edge entering beforehand.
+- SPY weakening trend (below both MAs) = no broad market tailwind.
+- CVX and XLE R:R both fail the 2:1 gate at current prices.
+- Patience > activity. Next review window: post-FOMC Wednesday afternoon/Thursday morning.
+
+---
