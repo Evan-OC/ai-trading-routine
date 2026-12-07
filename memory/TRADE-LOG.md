@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Dec 7 — EOD Snapshot (Day ~147, Monday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** No open positions. All cash $91,807.80 (100%). Day P&L $0.00 (0.00%) — no positions, no price movement. SPY fell −1.09% today ($728.16 → $720.22); holding cash sidestepped the sell-off, outperforming SPY by +1.09 pts today ✅. Since launch (May 7): Us −8.19% vs SPY −1.55%, behind by 6.64 pts ⚠️. SIGNIFICANT GAP: EOD snapshots from Sep 3 through Dec 6 not recorded (~66 missing sessions). NVDA 83-share position from last Sep 2 snapshot (stop $207.42, HWM $230.47) is no longer in account — trailing stop triggered at some point after Sep 2; exact exit date/price not captured in TRADE-LOG. Estimated NVDA realized loss: portfolio dropped from $93,461 (Sep 2) to $91,808 today = approx −$1,653 total. Market environment: SPY weakening trend — below MA50 $752.90 and MA200 $734.79, RSI 41.5 (neutral). No high-conviction entry identified. Trades today: 0. Trades this week (Mon Dec 7): 0.
