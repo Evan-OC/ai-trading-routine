@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Dec 8 — EOD Snapshot (Day ~148, Tuesday)
+**Portfolio:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192.20 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| —      | —      | —     | —     | —       | —              | —    |
+
+**Notes:** Day ~148 (Tue Dec 8, Week ~30). No trades today. All cash ($91,807.80, 100%). Multiple EOD snapshots missing since Sep 2 (Day 81) — sessions did not run from Sep 3 through Dec 7. NVDA trailing stop (stop $207.42, HWM $230.47) has triggered at some point since Sep 2; exact exit date/price not logged. Approximate realized loss on NVDA exit: ~−$1,530 (83 sh × ($207.42 − $225.86) est). Equity drop from Sep 2 ($93,461) to now ($91,808) = −$1,653. Day P&L $0 (all cash, no market exposure). SPY today: +0.55% ($721.09→$725.09). Day comparison: Us 0.00% vs SPY +0.55% — lagged by 0.55 pts ⚠️. Since launch (May 7, $731.53): SPY −0.88% ($731.53→$725.09). Since-launch: Us −8.19% vs SPY −0.88% — behind by 7.31 pts ⚠️. VIX ~18-19 (Dec 2 close ~18; spiked to 36 on Nov 20, now settling). SPY trend: weakening (below both MA50 $752.11 and MA200 $735.01). Fed decision tomorrow Dec 9 — 92% market probability of a quarter-point cut. Trades today: 0. Trades this week (Mon Dec 7–Tue Dec 8): 0.
