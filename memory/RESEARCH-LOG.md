@@ -990,3 +990,66 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-08 — Pre-market Research (Day ~135, Monday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: $0.00 (0.00%) — all cash, no positions.
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%).
+SPY yesterday close (Dec 7): $721.09.
+SPY since launch (May 7, $731.53 anchor): −1.43%.
+We trail SPY by 6.76 pts since launch.
+
+### Market Context
+- **WTI / Brent:** Not confirmed today; prior context (Jul–Nov 2026) shows oil range ~$69–$107; Hormuz crisis resolved; Iran ceasefire collapsed Aug; Iran war conflict ongoing but oil markets normalized
+- **S&P 500 / SPY:** SPY $721.09 (Dec 7 close); trend=weakening (below both MA50 $752.92 and MA200 $734.79); RSI 41.9 (neutral). Week ending Dec 4, S&P closed ~7,297 (+6.4% YTD)
+- **VIX:** ~18 (confirmed Dec 2–3); recovered from spike to ~36 on Nov 20 (which would have blocked all new positions per strategy). Now below 25 — trading permitted, options sleeve technically active
+- **FOMC decision TOMORROW (Dec 9):** Fed funds currently 3.75%–4% (held at Oct 28 meeting). Rate decision at 2 PM ET December 9. THIS IS THE DOMINANT RISK EVENT THIS WEEK. High uncertainty; binary outcome for equities
+- **Sector momentum (Q4 2026 rotation):**
+  - Leading: Consumer Staples (XLP), Healthcare (XLV), Industrials (XLI) — defensives dominating; XLI +8.02% YTD as of Dec 4; Industrials led the week of Dec 4 (+4.73%)
+  - Worst performer: Technology (XLK) — AI trade has cooled in Q4 2026; NVDA quote ~$124–137 range (Dec 7 AH), implying massive decline from Aug highs ($225+)
+  - Defensives leading Monday Dec 8 (Benzinga: "Defensives Lead Sectors In Monday Trading As Growth Trails")
+- **Earnings before open:** No major macro-relevant names confirmed
+- **Economic calendar:** FOMC decision tomorrow Dec 9 (primary event this week); no CPI, PPI, or NFP today
+
+### Trade Ideas
+
+1. **WMT (Walmart) — Consumer Staples / Defensive rotation [WATCH, NO ENTRY]**
+   - Trend: strong_uptrend ✅ | RSI 49.5 (neutral) | Price $125.76 | MA50 $120.80 | MA200 $119.00
+   - 52-week high: $135.14 | 52-week range: 71.6% (near high)
+   - R:R check: $125.76 entry → $135.14 target = $9.38 reward; 10% stop = $12.58 risk → R:R **0.75:1 ❌ FAILS** (< 2:1 gate)
+   - Action: **PASS** — R:R insufficient; near 52-week high removes upside room; no specific catalyst today
+
+2. **HON (Honeywell) — Industrials / Defensive [WATCH, NO ENTRY]**
+   - Trend: recovering ✅ | RSI 56.1 (bullish_momentum) | Price $230.25 | MA50 $219.27 | MA200 $223.84
+   - 52-week high: $252.00 | 52-week range: 64.9% (mid range)
+   - R:R check: $230.25 entry → $252.00 target = $21.75 reward; 10% stop = $23.03 risk → R:R **0.94:1 ❌ FAILS** (< 2:1 gate)
+   - Action: **PASS** — R:R insufficient; no specific named catalyst; FOMC tomorrow adds binary risk
+
+### Risk Factors
+- **FOMC decision TOMORROW (Dec 9):** Initiating positions the day before a Fed decision = binary risk trap; patience is correct
+- **SPY weakening trend:** Below both MA50 and MA200; market is recovering from VIX >36 spike in November but not in a confirmed uptrend
+- **Tech sector Q4 collapse:** NVDA has fallen dramatically from Aug highs; AI trade cooled; sector rotation away from XLK ongoing
+- **R:R gate failures:** All leading sector names checked (WMT, HON) have compressed R:R near 1:1 — not actionable
+- **No specific named catalyst:** Conviction gate requires specific dated catalyst — none identified today for any watchlist name
+
+### Decision
+**HOLD — No new positions today.**
+- VIX ~18 → all rules active, no VIX-triggered restrictions
+- FOMC tomorrow (Dec 9) = primary blocker; never initiate the day before a binary Fed event
+- WMT: R:R 0.75:1 ❌ | HON: R:R 0.94:1 ❌ — both fail 2:1 gate
+- SPY weakening trend (below both MAs) = broad market backdrop negative for new long exposure
+- Correct action: preserve $91,807.80 cash; reassess post-FOMC Wednesday Dec 10 with fresh sector scan and known Fed direction
+- Next earnings dates to research when any new setup emerges: query before entry
