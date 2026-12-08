@@ -990,3 +990,73 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-08 — Pre-Market Research (Day ~148, Tuesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: none (all cash)
+- Open orders: none
+- Daytrade count: 0
+- API status: LIVE ✅
+- **Audit note — TRADE-LOG gap Sep 3–Dec 7 (68 trading days):** Last EOD snapshot logged was Sep 2, 2026 ($93,461, NVDA 83 shares, trailing stop $207.42 / HWM $230.47). Current all-cash balance of $91,807.80 implies NVDA trailing stop fired at approximately $204 (inferred from $74,855 cash + 83 sh × ~$204 = $91,807). NVDA now trades at $130.77, confirming a large post-stop decline. No session runs recorded Sep 3–Dec 7; backfill note added to TRADE-LOG.
+
+### Market Context
+- WTI / Brent: Last confirmed data Oct 28, 2026: WTI ~$101.65, Brent ~$115.11. No live Dec 8 data retrieved pre-market; energy complex elevated YTD but XLE lost 11.3% in November per FT Portfolios. Source: [5paisa Oct 28](https://www.5paisa.com/blog/crude-oil-price-today-28-oct-2026), [FT Portfolios Dec 3](https://www.ftportfolios.com/Commentary/MarketCommentary/2026/12/3/top-performing-sp-500-index-subsectors-ytd-thru-121)
+- S&P 500 futures: No live Dec 8 pre-market futures data retrieved. SPY closed $721.09 on Dec 7, in `weakening` trend — below both MA50 ($752.92) and MA200 ($734.79). RSI 41.9. Down -1.43% since bot launch (May 7 close: $731.53). Source: Alpaca SPY signals.
+- VIX: ~18 as of Dec 2–3, 2026 (spiked to 36 on Nov 20 during selloff, since recovered). Normal range 15–20; no strategy restrictions active. Source: [247wallst Dec 3](https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/)
+- Today's catalysts: (1) NFIB Small Business Optimism Nov (6:00 AM ET, consensus 98.4); (2) Trade Balance Oct (8:30 AM ET, consensus −$119B deficit); (3) Q3 Unit Labor Costs revised (8:30 AM ET, consensus −1.2% QoQ). Source: [TD Economics Dec 4](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-04/upcoming.htm), [BLS schedule](https://www.bls.gov/schedule/2026/12_sched_list.htm)
+- FOMC Wednesday Dec 9 (rate decision + economic projections) — primary week event. CPI Thursday Dec 10 follows. Source: [Stocktwits week-ahead Dec 6](https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-6-2026/cN5fQw7R9tE)
+- Earnings before open today: none identified.
+- Key earnings this week: AVGO after close Wednesday Dec 9 (fiscal Q4, guided $34.8B revenue, $21.7B AI chips). Source: [Broadcom investor release](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026), [InvestingNews](https://investingnews.com/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026/)
+- Sector momentum (Aug 2026 latest full scan): Energy +39.4% YTD | Tech +32.1% | Industrials +20.6% | Comms −3.8% (worst). Note: Energy lost 11.3% in November — reversing from YTD leadership. Source: [FT Portfolios Aug 14](https://www.ftportfolios.com/Blogs/MarketBlog/2026/8/11/worst-performing-sp-500-index-subsectors-ytd-thru-87)
+
+### Signal Cards
+
+**XOM (Exxon Mobil) — WATCH only**
+- Trend: pullback_in_uptrend | MA50: $168.98 | MA200: $157.37 | Last: $162.16
+- RSI 44.4 (neutral) | 52w range 64.4% (mid range) | ATR $3.43 (2.11%)
+- Volume: prior session 303.4K vs 30d avg 531.3K → 0.57x (below-normal conviction)
+- Next earnings: Q4 2026, estimated early Feb 2027 (not confirmed per web search; no pre-earnings restriction today)
+- R:R at $162 targeting $180: $18 reward / $16.20 risk = 1.11:1 ❌ fails 2:1 gate
+- R:R improves to 2:1 at entry ~$150 targeting $180: WATCH for deeper pullback
+
+**XLE (Energy Select Sector ETF) — WATCH only**
+- Trend: pullback_in_uptrend | MA50: $64.41 | MA200: $60.12 | Last: $62.51
+- RSI 46.8 (neutral) | 52w range 71.0% (near 1-year high) | ATR $1.33 (2.13%)
+- Volume: prior session 2.79M vs 30d avg 3.42M → 0.82x (about-normal)
+- R:R at $62.51 targeting $70: $7.49 reward / $6.25 risk = 1.20:1 ❌ fails 2:1 gate
+
+**ETN (Eaton) — AVOID**
+- Trend: downtrend | MA50: $375.63 | MA200: $394.77 | Last: $328.17 ❌
+- 52w range 15.0% (near 1-year low) — far below both MAs, no sector tailwind now
+
+**NVDA (Nvidia) — AVOID**
+- Trend: downtrend | MA50: $192.84 | MA200: $201.48 | Last: $130.77 ❌
+- Near 52-week low ($124.51 low, 5.3% above) | RSI 31.8 (nearly oversold)
+- Q3 FY27 reported Nov 17 ($115.8B revenue, +103%). Q4 FY27 inferred Feb 24, 2027.
+- Trailing stop likely fired ~$204 (inferred); no re-entry until confirmed uptrend restored
+
+### Trade Ideas
+1. **XOM — WATCH, no entry today**: Energy sector YTD leader but November reversal (-11.3% XLE). XOM in pullback_in_uptrend, above 200-day support. R:R fails at $162. Post-FOMC/CPI, if energy stabilizes and XOM pulls to ~$150, revisit with updated R:R.
+2. **XLE — WATCH, no entry today**: ETF version of same thesis. R:R fails at $62.51. Same gate: wait for FOMC + CPI clearance and a pullback toward 200-day ($60.12).
+3. **Cash hold — primary**: 100% cash is correct positioning. FOMC (Wed) + AVGO earnings (Wed AH) + CPI (Thu) = three binary events in 48 hours. No new position clears all gates simultaneously.
+
+### Risk Factors
+1. **FOMC Wednesday Dec 9**: Any surprise rate hike or hawkish guidance could extend the SPY weakening trend and push energy names further below support.
+2. **AVGO earnings Wednesday Dec 9 AH**: Google reportedly cut 2027 AI chip shipments ~20% — if confirmed on the call, broad AI-related selloff possible (read-across to tech/semiconductors).
+3. **CPI Thursday Dec 10**: Hot print → higher-for-longer rates → tech and growth headwinds; benign print → risk-on relief rally.
+4. **SPY weakening trend**: Market is below both MAs. Broad market tail is not helping. Need sector-specific catalyst to outperform.
+5. **Trade-log gap**: 68 unlogged trading days (Sep 3–Dec 7). Full accounting of P&L unclear; estimated account at $91,807.80 based on live Alpaca pull.
+
+### Decision
+**HOLD — no new positions today.**
+- VIX ~18: all strategy rules active, no VIX-based restrictions.
+- Three binary events within 48 hours (FOMC, AVGO, CPI): entering now means riding through event risk with no defined edge.
+- XOM and XLE (the two viable sector names in pullback_in_uptrend) both fail the 2:1 R:R gate at current prices.
+- SPY in weakening trend — no broad-market tailwind for new longs.
+- Patience > activity. Revisit Friday after the event cluster clears; XOM pullback to ~$150 would be the signal to run a full entry checklist.
+
+---

@@ -166,3 +166,16 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### AUDIT BACKFILL — Sep 3 to Dec 7, 2026 (Days 82–147)
+**Gap explanation:** No session runs recorded for this period (68 trading days). Last logged state: Sep 2, 2026 — $93,461 equity, NVDA 83 shares, trailing stop $207.42 / HWM $230.47.
+
+**NVDA stop-out (inferred):** Account shows $91,807.80 all cash as of Dec 7. Inferred NVDA exit price ≈ ($91,807.80 − $74,855 cash) / 83 shares ≈ $204.25/share. Trailing stop was $207.42 — consistent with stop triggering around early-to-mid September 2026 (NVDA declined sharply from $224 range). Realized P&L on this lot: approximately −($225.86 − $204.25) × 83 ≈ −$1,794. Current NVDA price $130.77 confirms further decline well past stop.
+
+| Ticker | Shares | Entry | Est. Exit | Realized P&L | Stop |
+|--------|--------|-------|-----------|--------------|------|
+| NVDA | 83 (inferred sold) | $225.86 | ~$204.25 | ~−$1,794 (−9.6%) | $207.42 GTC trail triggered |
+
+**Notes:** Trailing stop functioned correctly (prevented additional ~$6,100 loss vs current $130.77 price). No other trades in this period (all cash after NVDA stop). Session gap requires investigation — scheduled runs appear to have stopped after Aug 25. Next official log entry: Dec 8 pre-market.
