@@ -990,3 +990,71 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-09 — Pre-Market Research (Day ~131, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (fully in cash)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: NVDA position (last logged Sep 2 at $224.08) has been closed since then — trailing stop auto-triggered at unknown date between Sep 3 and Dec 9. Equity declined from $93,461 (Sep 2) to $91,808 (today) = ~$1,654 additional realized loss on NVDA close.
+
+### Market Context
+- WTI crude: ~$87/bbl (down ~19% from ~$108 a month ago per Dec 4 sources) — crack-spread compression pressure on refiners. Brent was $110.74 on Oct 21 (last confirmed).
+- S&P 500 futures: pointing LOWER pre-market (Benzinga Dec 9: "Dow Jones, S&P 500 Futures Fall Ahead of Fed Rate Decision") — risk-off ahead of FOMC
+- VIX: ~21.67 (Dec 7 close per 247wallst) — nervous territory (~21-22); no strategy override triggered (<25). Strategy: all rules active.
+- FOMC: Fed rate decision TODAY at 2:00 PM ET — markets pricing ~95% chance of a 25bps rate HIKE. Fed Chair Kevin Warsh leading December 8-9 meeting. Morningstar preview expects hike. Source: [Kiplinger Dec FOMC](https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary), [Benzinga](https://www.benzinga.com/markets/equities/26/12/63983966/stock-market-today-dow-jones-sp-500-futures-fall-ahead-of-fed-rate-decision-mod-snps-casy-in-focus)
+- CPI (Nov): tomorrow Dec 10 at 8:30 AM ET (BLS schedule) — back-to-back binary events
+- SPY technical structure: weakening trend — price $724.57 below MA50 $752.10 and below MA200 $735.00. Down ~5% since Sept 1. Third consecutive negative month.
+- Sector momentum YTD (Dec 1-4 data): Oil Refining subsector +118% ▶ Energy sector +24% ▶ S&P 500 +7.8% ▶ Tech/IT: declining in Nov. Sources: [247wallst Dec 4](https://247wallst.com/investing/2026/12/04/refiners-ruled-2026-and-these-4-energy-dividend-stocks-cashed-in/), [FT Portfolios](https://www.ftportfolios.com/retail/blogs/marketcommentary/index.aspx?ID=9072&Print=Y), [Zacks](https://zacks.com/stock/news/3033223/u-s-refiners-benefit-from-strong-margins-what-s-ahead-in-2027)
+
+### Current Position Review
+- NO OPEN POSITIONS. 100% cash.
+
+### Trade Ideas
+
+**1. XLP (Consumer Staples ETF) — WATCH, potential entry after FOMC/CPI clear**
+- Catalyst: Defensive rotation into staples as market corrects (-5% since Sept 1) and Fed tightens. XLP in strong confirmed uptrend; near 52-week high signals sector leadership.
+- Signals: trend=strong_uptrend | RSI 56.5 (bullish_momentum) | price $92.00 | MA50 $88.37 | MA200 $85.22 | 52w range $76.55-$93.74 at 89.9%
+- Entry target: ~$91-92 after FOMC/CPI events pass. Stop 10% = $82.80 (risk $9.20). Target $108-110 (+17-20%). R:R ≈ 1.95-2:1 — borderline passes gate.
+- Volume: prior session 1,047,300 vs avg 1,888,922 = 0.55× — below-normal conviction
+- Next earnings: N/A (ETF)
+- Gate status: trend ✅, sector ✅ (defensive leading), catalyst ✅ (risk-off rotation), R:R ⚠️ (borderline 2:1), IV/options: N/A (ETF — stock only)
+- Action: DO NOT enter today. Wait for FOMC + CPI to clear.
+
+**2. VLO (Valero Energy) — WATCH, NOT actionable today**
+- Catalyst: Oil refining #1 sector YTD (+118%); crack spreads elevated; global fuel tightness. VLO pulled back ~25% from ATH $461 to $346 — potential value.
+- Signals: trend=pullback_in_uptrend | RSI 43.4 (neutral) | price $346.15 | MA50 $385.61 | MA200 $306.62 | 52w range $159.92-$461.04 at 61.8%
+- Risk: WTI down ~19% in past month to ~$87 = crack-spread compression. Below MA50 = trend gate fails for options. Stock R:R to MA50 reclaim ($346→$385) only 1.1:1 — fails gate.
+- Next earnings: Q4 FY2026 est. late Jan/Feb 2027 — no immediate event risk
+- Action: WATCH ONLY. Need MA50 reclaim and WTI stabilization for a valid entry.
+
+**3. SNPS (Synopsys) — WATCH, mentioned as pre-market mover today**
+- Catalyst: EDA software / AI chip design tools. Mentioned in Benzinga Dec 9 pre-market movers alongside MOD, CASY.
+- No signals pulled. Would need full due diligence.
+- Action: WATCH. Research before any entry consideration.
+
+### Next Earnings (for watchlist)
+- VLO: Q4 FY2026 est. late Jan/Feb 2027
+- XLP: N/A (ETF)
+- SNPS: unknown — requires WebSearch before any entry
+
+### Risk Factors
+1. FOMC rate hike at 2pm ET today — tightening = headwind for equities, especially growth; market already in correction
+2. CPI (Nov) tomorrow Dec 10 at 8:30 AM — back-to-back binary events; gap risk
+3. SPY weakening trend (below both MAs for 3rd straight negative month)
+4. WTI down ~19% in a month → crack-spread compression pressure on energy thesis
+5. VIX ~21: elevated but no hard strategy overrides triggered
+
+### Decision
+**HOLD** — No new trades today.
+- Two back-to-back binary events (FOMC 2pm today, CPI 8:30am tomorrow) make new entries unattractive.
+- Market in confirmed correction (SPY below 200-day MA, down ~5% since Sept 1).
+- 100% cash is correct defensive posture heading into these events.
+- Best setup (XLP) is borderline on R:R and near 52-week high — not compelling enough before binary events.
+- Revisit after CPI clears tomorrow morning.
+- Patience > activity.
