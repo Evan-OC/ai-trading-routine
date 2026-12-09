@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-09 — Pre-market Research (Day ~148, Tuesday)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 (est.) |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** Not confirmed; oil context from prior research suggests normalized range; Hormuz crisis resolved ~June 2026; OPEC+ supply elevated.
+- **S&P 500 Futures:** −0.61% premarket; Nasdaq-100 futures −1.12%; DJIA −0.45% — sharp risk-off ahead of FOMC rate decision today. ([MarketAlleys](https://marketalleys.com/post/marketalleys-premarket-brief-2026-12-09), [TipRanks](https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision))
+- **VIX:** ~23–24 (up from 23.26 on Dec 7, sharply higher from 18.38 on Dec 2); approaching the 25 threshold that triggers "no new options." CNN Fear & Greed Index: 31 ("Fear" zone). ([journalarta.com](https://journalarta.com/en/2026/12/08/vix-surges-7-34-to-23-26-pressing-against-its-20-day-average/))
+- **Today's catalyst — DOMINANT: FOMC rate decision (~2 PM ET):** CME FedWatch: 92–95% probability of 25bps rate HIKE. Fed Chair Warsh presides. This is a session-defining binary event; no new positions should be initiated ahead of a rate-hike announcement. ([Saxo](https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--market-looking-for-fed-hike-late-today--9-december-2026-09122026), [Kiplinger](https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary))
+- **Asian markets:** Nikkei −1.1%; risk-off globally.
+- **NVDA:** Down 5 consecutive sessions on regulatory scrutiny; tech sector drag on sentiment.
+- **Sector momentum (live signals, Dec 8 close):**
+  - Leading: XLP Consumer Staples — strong_uptrend, RSI 56.5 (bullish_momentum), 89.9% of 52w range
+  - Recovering: XLE Energy — pullback_in_uptrend; XLB Materials — bouncing_off_lows
+  - Lagging/Downtrend: XLI Industrials — downtrend ❌; XLK Technology — weakening ❌
+  - SPY itself: weakening trend — below MA50 $752.10 and MA200 $735.00; RSI 43.8 (neutral)
+
+### Trade Ideas
+
+1. **WMT (Walmart) — XLP / Consumer Staples [WATCH ONLY]**
+   - Signals: trend=strong_uptrend | RSI 50.8 (bullish_momentum) | 52w range 73.0% | ATR $2.69 (2.13%) | prior session volume 857k (0.92× avg)
+   - R:R check: Entry $126.25; stop 10% = $113.63; risk $12.63/sh; 2:1 target = $151.51 (requires 20% gain; well above current 52w high of $135.14)
+   - Gate: Sector ✅ | Catalyst ❌ (no specific dated catalyst) | R:R ❓ (possible but requires new 52w high breakout) | FOMC event ❌
+   - Next earnings: WMT Q3 FY2027 est. mid-November 2026 (past); Q4 FY2027 likely February 2027
+   - Action: **WATCH** — no entry without specific catalyst and post-FOMC tape clarity
+
+2. **COST (Costco) — XLP / Consumer Staples [WATCH ONLY]**
+   - Signals: trend=strong_uptrend | RSI 55.2 (bullish_momentum) | 52w range 86.5% | ATR $18.36 (1.69%) | prior session volume 104k (1.08× avg, above normal)
+   - R:R check: Entry $1,085.57; stop 10% = $977.01; risk $108.56/sh; 2:1 target = $1,302 (above 52w high of $1,123.25)
+   - Gate: Sector ✅ | Catalyst ❌ | R:R ❌ (requires significant new-high breakout)
+   - Action: **WATCH** — no catalyst, R:R fails without clear upside thesis
+
+3. **KO (Coca-Cola) — XLP / Consumer Staples [WATCH ONLY]**
+   - Signals: trend=strong_uptrend | RSI 56.1 (bullish_momentum) | 52w range 89.4% (near 52w high of $100.56) | ATR $1.62 (1.67%)
+   - R:R check: Entry $97.03; stop 10% = $87.33; risk $9.70/sh; 2:1 target = $116.43 (requires 20% gain; significantly above 52w high $100.56)
+   - Gate: Sector ✅ | Catalyst ❌ | R:R ❌ (52w high too close for 2:1 without specific upside catalyst)
+   - Action: **WATCH**
+
+4. **PG (Procter & Gamble) — XLP / Consumer Staples [PASS]**
+   - Signals: trend=strong_uptrend | RSI 71.1 (OVERBOUGHT — >70) | 52w range 97.4% (near ATH of $178.16) | ATR $2.61 (1.48%)
+   - Gate: RSI overbought ❌ | Near ATH, chasing ❌
+   - Action: **PASS** — overbought and near ATH
+
+### Risk Factors
+- **FOMC rate hike today (~2 PM ET):** 92–95% probability 25bps hike; broad market could sell off 1–2% on hawkish Warsh language post-decision; worst possible day to initiate new positions
+- **VIX ~23–24 and rising:** Approaching 25 threshold; strategy triggers "no new options" at VIX 25; already in "fear" zone
+- **Broad market weakening:** SPY below both MAs; most sectors in downtrend or lagging; no supportive macro tailwind
+- **Consumer Staples near 52-week highs:** XLP names (WMT, COST, KO) all near tops, limiting upside R:R to 2:1+ without specific catalysts
+- **No specific named catalyst:** Confidence gate requires a specific dated catalyst — none identified for any candidate
+- **NVDA regulatory headwinds:** 5-day losing streak; tech drag weighing on broader sentiment
+
+### Decision
+**HOLD** — No new positions.
+- FOMC rate hike today is a session-defining binary event — initiating any position ahead of it violates basic risk discipline
+- VIX ~23–24 approaching the 25 threshold; no options trades (precautionary)
+- No specific named catalyst for any watchlist name — confidence gate fails for all candidates
+- Broad market in weakening trend; most sectors in downtrend or lagging; XLP names near 52w highs limiting R:R
+- Patience > activity; zero trades is the correct action today
+- **Watch for:** Post-FOMC clarity tomorrow; any named catalyst emerging in XLP or XLE names; monitor if VIX drops back below 20 as a re-entry signal for the market
