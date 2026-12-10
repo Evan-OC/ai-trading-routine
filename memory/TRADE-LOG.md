@@ -166,3 +166,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | NVDA | 83 | $225.86 | $224.08 | +3.05% | −$148 (−0.79%) | $207.42 GTC trail (HWM $230.47) |
 
 **Notes:** Day 81 (Wed Sep 2, Week 17). No trades today. NVDA bounced +3.05% to $224.08 on above-normal volume (1.15× avg; 4.92M vs 4.28M 30d avg). Day P&L +$559 (+0.60%); beat SPY +0.46% by 0.14 pts ✅. Since launch (May 7): Us −6.54% vs SPY +4.59% (SPY launch $731.53 → $765.13 today), behind by 11.13 pts ⚠️. NVDA Q2 FY27 earnings (Aug 26 AH) have passed; trailing stop auto-updated to $207.42 (HWM $230.47, 10% trail) — 7.4% cushion below current $224.08. NVDA technical structure intact: strong_uptrend — above MA50 $209.28 and MA200 $196.26; RSI 56.6 (bullish_momentum). Next earnings estimated ~late Nov 2026 (Q3 FY27). Trades today: 0. Trades this week (Mon Aug 31–Wed Sep 2): 0. Portfolio: 19.9% invested (NVDA 83 sh), 80.1% cash. NOTE: EOD snapshots for Aug 26–Sep 1 not committed due to missing session runs; Alpaca last_equity $92,902.21 on Sep 1 used for Day P&L baseline.
+
+---
+
+### Dec 10 — EOD Snapshot (Day 152, Thursday)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** Day 152 (Thu Dec 10, Week ~31). No trades today. Portfolio fully in cash at $91,808 — no open positions, no pending orders. Day P&L $0 (0.00%); SPY fell −2.70% ($724.61 → $705.04) driven by hot November CPI (+3.7% YoY), Federal Reserve +25bps rate hike with hawkish forward projections, and broad tech selloff (Nvidia −4.8%). We were sidelined, so we beat the market by 2.70 pts today ✅. Since launch (May 7, 2026): Us −8.19% vs SPY −3.62% (SPY $731.53 → $705.04), behind by 4.57 pts ⚠️. Last recorded position was NVDA 83 shares (Sep 2, stop $207.42 at HWM $230.47); NVDA stop was presumably triggered in the intervening period (account fully in cash today at $91,808, down from $93,461 on Sep 2). SPY now in "weakening" trend — below MA50 $750.16 and MA200 $735.25; RSI 36 (neutral, approaching oversold). No entry until market stabilizes and a high-conviction sector emerges. NOTE: EOD snapshots for Sep 3 – Dec 9 not committed due to missing session runs; Alpaca last_equity $91,807.80 on Dec 9 used as yesterday baseline.
