@@ -990,3 +990,67 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-10 — Pre-Market Research (Day ~148, Thursday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 — all cash
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: Last EOD snapshot committed was Aug 25 (Day 75). Portfolio has drifted to $91,807.80 since then; NVDA trailing stop has since fired (position no longer in Alpaca). Net drawdown from $100,000 starting capital: −$8,192.20 (−8.19%).
+
+### Market Context
+- **WTI oil**: ~$80–90/bbl estimated (latest confirmed Oct 28: $101.65; energy names pulling back from highs; XOM −13% from 52w high, VLO −25% from high — implies oil has softened). Source: [5paisa](https://www.5paisa.com/blog/crude-oil-price-today-28-oct-2026)
+- **S&P 500 / SPY**: SPY $724.61 (Dec 9 close). Trend=weakening — below both 50-day MA ($751.31) AND 200-day MA ($735.19). Index ~7% below October record. Recovering from Nov 20 spike (VIX hit ~36). Source: [Finbold](https://finbold.com/sp-500-prediction-for-december-2026/), Alpaca live data
+- **VIX**: ~18–20 (Dec 2 reading: ~18, down from ~36 on Nov 20). No strategy overrides triggered (VIX < 25). Source: [247wallst](https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/)
+- **CPI (November 2026)**: Due today at 8:30 AM ET — THE session catalyst. Prior print: 3.7% (September 2026 vs 3.6% expected — came in hot). Fed cut 25bp at Dec 9 FOMC to ~3.50–3.75%, signaling higher bar for further cuts. CPI will confirm whether inflation trajectory allows further easing. Source: [FXnx economic calendar](https://fxnx.com/en/blog/december-2026-economic-calendar-jobs-4-dec-fomc-9-dec-cpi-10), [ForexFundamentals](https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10), [MNI](https://www.mnimarkets.com/mni-fed-cuts-rates-higher-bar-for-more-resumes-asset-buys-1765393205377)
+- **FOMC (Dec 9)**: Fed cut rates; "higher bar for more" — signaling a pause after this cut. Dot plot unknown but likely 1 more cut in 2027 median. Source: [EY](https://ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting), [MNI](https://www.mnimarkets.com/mni-fed-cuts-rates-higher-bar-for-more-resumes-asset-buys-1765393205377)
+- **Earnings today (BMO)**: Ciena (CIEN) — optical networking, 8:30 AM webcast. Minor market read-through for tech/telecom. Sources: [Digrin](https://www.digrin.com/stocks/earnings_calendar/2026-12-10), [TheStreet](https://pro.thestreet.com/earnings/2026-12-10)
+- **Sector momentum (as of Nov 30, 2026)**: Energy 4th (top half ✅), Industrials 11th (last ❌). YTD: Oil & Gas Refining subsector +118% — refiners (VLO, PSX, MPC) are the top performers in the market. Source: [StockCharts Nov 30](https://articles.stockcharts.com/article/the-best-five-us-stock-market-sectors-this-week-nov-30-2026-91/)
+
+### SPY Signal (live)
+- Trend: weakening — below both 50-day ($751.31) and 200-day ($735.19) but 50-day still above 200-day
+- RSI 43.8 — neutral, slight downward bias
+- 52w range: 62.6% (mid-range)
+- ATR: $12.33 (1.70%)
+
+### Trade Candidates
+
+**VLO (Valero Energy) — WATCH, do not buy yet**
+- Price: $347.53 | Trend: pullback_in_uptrend (above 200-day $307.36, below 50-day $384.81)
+- Catalyst: Refining sector leading YTD (+118% subsector), oil price stabilization, rate-cut tailwind for energy infrastructure spending
+- R:R: Entry ~$348, 10% trail stop = $313.27, target $420–435 (prior resistance zone, ~20–25% upside) = 2.0–2.5:1 ✅
+- Next earnings: Jan 28, 2027 (49 days) — no earnings window risk
+- RSI 44.3 — neutral (not overbought) ✅
+- Volume: 0.87x avg (prior session) — below-normal, low conviction
+- Gate status: trend ✅ | sector ✅ | catalyst ✅ | stop ✅ | R:R ~2:1 ✅ | IV n/a (stock) | VOLUME ⚠️ | SPY weakening ⚠️
+- **Entry trigger**: Wait for CPI print at 8:30. If CPI ≤ 3.5% AND SPY recovers above $730, re-evaluate VLO entry near $345–350
+
+**PSX (Phillips 66) — WATCH, secondary to VLO**
+- Price: $249.66 | Trend: pullback_in_uptrend (above 200-day $212.64, below 50-day $264.44)
+- R:R: Entry $250, stop $225 (10%), target $299.27 (52w high) = +19.9% vs −10% = ~2:1 ✅
+- Next earnings: ~Feb 3, 2027 (55 days) — no earnings window risk
+- Volume: 0.66x avg — below-normal, weak conviction ⚠️
+- Gate status: Same as VLO but weaker volume signal
+
+**XOM (ExxonMobil) — PASS today**
+- R:R fails at current price: target $188.47 (52w high) = +15.4% vs −10% = 1.54:1 ❌
+
+### Risk Factors
+1. **CPI hot print** (>3.6%): Market could sell off sharply, energy names down on rate-higher fears
+2. **SPY weakening trend**: Market already below both moving averages — adding new longs into a weak market is against trend discipline
+3. **Low volume in energy names**: VLO and PSX both running below-normal volume last 3 sessions — no institutional conviction behind the bounce
+4. **FOMC "higher bar" guidance**: Removes easy-money tailwind; market may need to reprice risk premium upward
+5. **Portfolio drawdown**: At −8.19%, approaching the −10% drawdown trigger that requires a full strategy review. Preserving capital > chasing momentum.
+
+### Decision
+**HOLD — no new trades today.**
+- SPY is in a weakening trend (below 200-day MA) — the chassis for new longs is not in place
+- CPI at 8:30 AM is binary: a soft print could change the setup; a hot print confirms the hold
+- VLO is the best-positioned candidate but needs volume confirmation and a stable broader market
+- Portfolio at −8.19% drawdown — patience critical; a forced trade here would be disciplinary failure
+- Next re-evaluate: If CPI soft + SPY bounces above $735 (200-day), revisit VLO entry at market open
