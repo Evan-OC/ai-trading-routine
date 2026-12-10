@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-10 — Pre-market Research (Inline, Market-Open Routine)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Daytrade Count | 0 |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| API Status | LIVE ✅ |
+
+**NOTE:** NVDA position (83 shares @ $225.86, last seen Sep 2 TRADE-LOG) no longer appears. Trailing stop appears to have triggered between Sep 2 and Dec 10 — TRADE-LOG missing entries for that period. Last confirmed equity was $93,461 (Sep 2); current $91,807 suggests modest further decline since then.
+
+### Market Context
+- **WTI / Brent:** WTI ~$93–97/bbl (pulling back); Brent ~$99/bbl. Energy fading from peak.
+- **S&P 500 futures:** −0.63% pre-open; risk-off tone ahead of CPI; midday data shows SPY ~−0.19%.
+- **VIX:** ~20.7–21.3 (elevated; below 25 threshold — options technically permitted, but watch closely).
+- **Today's catalysts:** (1) **November CPI at 8:30 AM ET** — primary event; FOMC just hiked 25bps at December meeting, signaled 2 more hikes in 2027; CPI result drives rate-hike probability. (2) **AVGO (Broadcom) Q4 FY2026 results** — reported yesterday (Dec 9 AC); stock in focus post-print. (3) **MU (Micron) jumping** — $35.16B buyback program started Dec 9 + CEO bullish supply commentary (memory tighter through 2027–28) + pre-earnings run-up. Q1 FY2027 earnings expected mid-to-late December.
+- **Economic calendar:** November CPI (8:30 AM ET), FOMC policy context (hawkish; 2027 rate hikes signaled).
+- **Sector momentum (confirmed via ETF signals):**
+  - **Leading:** XLP (Consumer Staples) — strong_uptrend, RSI 53 (bullish_momentum), 86% of 52w range ✅
+  - **Leading:** XLV (Healthcare) — strong_uptrend, RSI 52 (bullish_momentum), 83% of 52w range ✅
+  - **Pulling back:** XLE (Energy) — pullback_in_uptrend (below MA50); RSI 48.5 (neutral); light volume (0.51×)
+  - **Lagging:** XLK (Technology) — AVGO in downtrend, MU in weakening trend; sector not leading
+  - **Broad market (SPY):** weakening trend — below MA50 $751, RSI 43.8 (neutral)
+
+### Trade Ideas (all evaluated)
+
+1. **AVGO — PASS ❌**
+   - Signal: trend=downtrend (price $316.40 below MA50 $335 and MA200 $367); RSI 46.2; 52w range 17.7% (near 1-year low)
+   - Gate fail: Downtrend + near 52-week low = no entry
+   - Q4 FY2026 results (yesterday AC): actual result not confirmed; stock apparently sold off post-earnings
+
+2. **MU — PASS ❌**
+   - Signal: trend=weakening (price $738.79 below MA50 $832, above MA200 $789); RSI 49.9; ATR 8.44% (extreme)
+   - Gate fail: Weakening trend (below MA50); XLK sector not leading; ATR 8.44% = one normal day can almost fire 10% stop
+   - Next earnings: likely ~Dec 17–20, 2026 (Q1 FY2027) — within 5-day options ban window; stock hold also high-risk into binary event
+
+3. **XOM — PASS ❌**
+   - Signal: trend=pullback_in_uptrend (price $163.30 below MA50 $169, above MA200 $157); RSI 47.1; volume 0.63× avg (below-normal)
+   - R:R check: entry $163.30, stop $146.97 (10% trail), target 52w high $188.47 → R:R = $25.17 / $16.33 = **1.54:1 ❌** (fails 2:1 gate)
+   - XLE sector in pullback_in_uptrend (not strong uptrend)
+
+4. **LLY — PASS ❌**
+   - Signal: trend=strong_uptrend (price $1,407.54 above MA50 $1,325 and MA200 $1,140); RSI 55.3; 52w range 89.2%
+   - R:R check: entry $1,407.54, stop $1,266.79 (10% trail), target 52w high $1,474.71 → R:R = $67.17 / $140.75 = **0.48:1 ❌** (fails 2:1 gate); near ATH, limited upside
+   - Next earnings: unknown; likely Q4 FY2026 in late Jan–Feb 2027 (OK for stock hold)
+
+5. **COST — PASS ❌**
+   - Signal: trend=strong_uptrend (price $1,081.62 above MA50 $1,031 and MA200 $985); RSI 53.6; 52w range 85.1%
+   - R:R check: entry $1,081.62, stop $973.46 (10% trail), target 52w high $1,123.25 → R:R = $41.63 / $108.16 = **0.38:1 ❌** (fails 2:1 gate); near ATH, very limited upside
+   - Next earnings: Costco Q1 FY2027 (Sep–Nov quarter) likely Dec 2026 — potential pre-earnings window risk
+
+### Risk Factors
+- **Broad market weakening:** SPY below MA50; overall market trend unfavorable for new longs
+- **CPI uncertainty:** November CPI at 8:30 AM ET is binary; FOMC hawkish + rate hikes in 2027 = headwind
+- **VIX ~21 approaching 25:** one market shock from triggering no-new-options rule; monitor
+- **All confirmed leading sectors (XLP, XLV) near 52-week highs:** R:R fails for entry — no room to run vs stop distance
+- **NVDA trailing stop gap:** Account equity $91,807 vs $93,461 on Sep 2 — NVDA likely stopped out between Sep 2 and Dec 10; TRADE-LOG needs backfill (future action item)
+
+### Decision
+**HOLD** — No new positions today.
+- 0/5 candidates pass confidence gate
+- Both leading sectors (XLP, XLV) are running but all individual stocks evaluated fail R:R (near 52-week highs; 10% stop distance >> remaining upside)
+- Broad market weakening; CPI event risk; VIX elevated
+- Portfolio: 100% cash, $91,807.80
