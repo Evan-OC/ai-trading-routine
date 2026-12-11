@@ -990,3 +990,79 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-11 — Pre-Market Research (Day ~148, Friday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0
+- Daytrade count: 0 (all cash)
+- API status: LIVE ✅
+- Note: NVDA position (83 shares, opened Aug 17) inferred to have stopped out between Sep 2 and today; trailing stop was $207.42 (HWM $230.47); NVDA now $125.44 (down ~44% from Sep 2 close of $224.08). Realized loss estimated ~−$1,500 (−8%). EOD snapshots Sep 3–Dec 10 not committed.
+
+### Market Context
+- **WTI**: ~$82/bbl | **Brent**: ~$90/bbl — supply-side risk from Gulf tanker attacks near Strait of Hormuz; US output at record highs weighing on price. Net: elevated geopolitical premium, capped by oversupply. Sources: [NST](https://www.nst.com.my/amp/business/economy/2026/12/1595311/oil-edges-lower-us-crude-and-fuel-inventories-rise), [BusinessToday MY](https://www.businesstoday.com.my/2026/12/09/oil-prices-edge-lower-on-rising-us-crude-and-fuel-inventories/)
+- **S&P 500 futures**: +0.1–0.3% tentative bounce; Nasdaq-100 +0.2–0.6% — Nvidia premarket rebound is the driver. Gains are fragile and narrow. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html), [Investing.com](https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820)
+- **VIX**: 26.23 (closed Dec 10) — highest since Thanksgiving; well above 25 trigger. VIX term structure in backwardation (VIX3M 25.83), signaling near-term fear dominates. **Strategy override active: NO new options; stock stops tightened to 7%.** Sources: [Deutsche Bank / TMGM](https://www.tmgm.com/en-eu/analysis/market-news/article/equities-ai-concerns-and-rate-fears-fuel-global-selloff-deutsche-bank-202612110756), [Saxo](https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026)
+- **Yesterday (Dec 10) selloff recap**: S&P 500 −2.91%, Dow −3.13%, Nasdaq −3%. All 11 sectors closed lower. Drivers: (1) Fed hiked 25bps to 4.00–4.25% on Dec 9 (unanimous); (2) dot plot hawkish — median rate 4.625% vs 4.125% prior, implying 2 more hikes in 2027; (3) Nov CPI 3.7% YoY (hotter than expected); (4) AI infrastructure financing doubts. Sources: [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/10/), [FXBrokerTrust](https://www.fxbrokertrust.com/insights/sp-500-falls-291-as-all-11-sectors-close-lower), [Stocktwits](https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/)
+- **Today's major catalyst**: US government funding deadline at midnight tonight (Sat 12:01am ET). Congress is deadlocked — Republicans need 7 Democratic Senate votes, standoff over Iran policy and defense spending. Prior stopgap from Sep expires. Shutdown risk is real. Sources: [Outlook India](https://www.outlookindia.com/international/us-government-shutdown-risk-grows-as-congress-faces-funding-deadline), [Yahoo News](https://www.yahoo.com/news/risk-congress-doesn-t-fund-222445070.html)
+- **Earnings before open today**: No major reports confirmed for Dec 11.
+- **Economic calendar**: No major data scheduled Dec 11 (CPI was Dec 10, FOMC was Dec 9).
+
+### Sector Momentum (live signals as of Dec 10 close)
+| Sector | ETF | Price | Trend | RSI |
+|--------|-----|-------|-------|-----|
+| Consumer Staples | XLP | $89.92 | strong_uptrend ✅ | 46 |
+| Energy | XLE | $61.79 | pullback_in_uptrend ⚠️ | 43 |
+| Technology | XLK | $154.15 | weakening ❌ | 39 |
+| Industrials | XLI | $162.45 | downtrend ❌ | 43 |
+
+**Key change**: XLP (Staples) is now the strongest sector trend — strong_uptrend, 77.8% of 52w range. Energy has pulled back below its 50-day MA. Tech and Industrials both broken. Update leading sectors: **Staples > Energy > all others**.
+
+### Current Position Review
+No open positions. 100% cash.
+
+### Trade Ideas
+
+**1. XOM (ExxonMobil) — WATCH, do not buy today**
+- Catalyst: Energy sector leading YTD, Gulf tanker attacks supporting oil geopolitical premium, oil ~$82 WTI
+- Signals: trend=pullback_in_uptrend | price $161.01 below MA50 $168.98, above MA200 $157.56 | RSI 42.5 neutral | 52w range 62.8% | ATR $3.25 (2.02%) | volume 0.86× avg
+- R:R with 7% stop (VIX >25 rule): Entry $161, stop $149.73 (−7%), target $188.47 (52w high) = $26.47 reward / $11.27 risk = **2.35:1 ✅** (passes gate)
+- Next earnings: ~Jan 28, 2027 (unconfirmed; prior Q3 Oct 30, 2026). No event risk.
+- Gates: Sector in leading tier ⚠️ (energy has pulled back; staples is now #1 leading), trend ⚠️ (pullback not uptrend), RSI neutral ⚠️, catalyst ✅, R:R ✅. **Fails trend gate and sector-is-leading gate today.**
+- Action: WATCH. Would become actionable if: (1) VIX drops back below 20, (2) XOM regains MA50 $168.98 on volume ≥1.5×, (3) government shutdown avoided.
+
+**2. XLP (Consumer Staples ETF or WMT/KO/PG) — WATCH, do not buy today**
+- Catalyst: Defensive rotation into staples as market reprices for higher-for-longer rates; XLP is in strong_uptrend with RSI 46 neutral — not overbought.
+- XLP signals: strong_uptrend | price $89.92 above MA50 $88.75 and MA200 $85.23 | 77.8% of 52w range | ATR $1.43 (1.59%) | volume 1.32× — above-normal ✅
+- Note: XLP individual holdings not yet signaled; need a specific stock entry with 2:1 R:R confirmation.
+- R:R for XLP ETF: Entry ~$89.92, stop $83.63 (−7%), target $93.74 (52w high) = $3.82 reward / $6.29 risk = **0.6:1 ❌** (ETF target too close to current; individual high-beta staples name needed)
+- Action: WATCH sector via XLP; pull individual stock signals (WMT, KO, PG) next session when VIX stabilizes.
+
+**3. NVDA (Nvidia) — AVOID**
+- Price: $125.44 | trend: downtrend | RSI 31.1 (neutral/nearly oversold) | 52w range: 0.8% ← near 52w LOW ($124.51)
+- Volume: 0.46× avg (very light; "be skeptical of the move")
+- Pre-market bounce today driven by short-covering / oversold relief, not a thesis change
+- Both MAs violated (MA50 $186.92, MA200 $200.52 — price is 32% below both)
+- Sector (XLK) in weakening trend; AI spending doubts are the driving narrative this week
+- Fails: trend gate ❌, sector gate ❌, 2× consecutive failed trades in NVDA ❌
+- Action: OFF the watchlist entirely. Per strategy rule, exit sector after 2 failed trades. NVDA has been a 3× loss (Jun 25 stop, Dec position stop, prior MU). No re-entry until XLK returns to strong_uptrend AND NVDA reclaims MA200.
+
+### Risk Factors
+1. **Government shutdown deadline tonight (midnight)** — if Congress fails, markets open Monday with shutdown headlines. Historically markets sell off 1–3% on shutdown open.
+2. **VIX backwardation** — near-term fear exceeds long-term; suggests potential for continued volatility spikes rather than quick mean-reversion.
+3. **Fed hawkishness**: 76% market probability of another 25bps hike in January. Higher-for-longer rates = headwind for equities through Q1 2027.
+4. **AI infrastructure financing doubts**: This is now a multi-week narrative (hit Nov 20 hard, then again Dec 10). Until resolved, tech/AI names face a structural headwind.
+5. **NVDA near 52w low**: If NVDA breaks $124.51 (52w low), could trigger further systematic selling across AI/semiconductor complex.
+
+### Decision
+**HOLD — no new positions today.**
+- VIX 26.23 > 25: **strategy override active**. No options. Stocks require 7% stops.
+- Friday + shutdown deadline = weekend gap risk. Never enter a position heading into a potential shock weekend.
+- Best sector (XLP/Staples) is in strong_uptrend but no individual name meets 2:1 R:R gate today.
+- Energy (XOM) passes R:R on paper but fails trend and sector-leadership gates.
+- Pre-market bounce is fragile, narrow, and driven by short-covering — not conviction buying.
+- Cash 100%: sitting out was the right call. Dec 10 (−2.92% SPY) cost us nothing.
+- Patience > activity. Wait for: VIX < 20, shutdown resolved, XOM back above MA50, or a staples name with clean 2:1 setup.
