@@ -101,3 +101,64 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-12-11
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,807.80 |
+| Week return | +$0 (0.00%) |
+| S&P 500 week | −3.08% |
+| Bot vs S&P | +3.08% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*Week SPY: $728.16 (Dec 4 close) → $705.75 (Dec 11 close) = −3.08%. Portfolio 100% cash all week. Drivers: AI/tech selloff (NVDA −5.7%, Jensen Huang before House Intelligence Committee Dec 10), Tesla −10% on SpaceX merger talks ending, Fed rate hike expected at Dec FOMC meeting.*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | 100% cash ($91,807.80) |
+
+*Note: NVDA position from prior period (83 shares @ $225.86, last logged Sep 2 at $224.08) has since been closed. Exact stop-out date/price unlogged — gap in records Sep 3 through Dec 11, 2026.*
+
+### What Worked
+- Cash preservation outperformed SPY by +3.08 pts (market fell on AI/tech concerns + rate hike fears + Tesla tumble)
+- No new positions entered during deteriorating tape — SPY trend=weakening, RSI 36.9; patience was correct
+- Risk management held: confidence gate prevented chasing positions into a declining market
+- SPY now −3.53% since launch (down from +4.59% in September) — benchmark is now more achievable
+
+### What Didn't Work
+- Zero trading activity since NVDA position closed (sometime after Sep 2 — no log entries Sep 3–Dec 11)
+- Large record-keeping gap: RESEARCH-LOG and TRADE-LOG both end early Sep 2026; 3-month blind spot in audit trail
+- Portfolio at −8.19% since launch vs SPY −3.53% (behind by 4.66 pts); correction has not helped close the gap
+- Dormancy: bot has not generated alpha in 3+ months; purely passive performance
+- NVDA stop-out details unlogged; $1,654 equity drop (Sep 2 $93,461 → Dec 11 $91,808) unaccounted in records
+
+### Key Lessons
+- **Record-keeping is a hard requirement.** Three months of unlogged sessions creates an audit black hole; every session must commit/push.
+- **Cash is a position, not a default.** Being in cash this week was correct (market fell 3%), but passive cash-holds don't generate alpha against a falling benchmark.
+- **Market regime has shifted.** SPY corrected ~8% from September peak; prior sector leaders (Energy, Industrials) have rotated; fresh sector scan required before any new entries.
+- **The since-launch gap (−4.66 pts) needs active alpha.** Benchmark being negative since launch is not an alibi — we need positive alpha, not just preservation.
+
+### Adjustments for Next Week
+- Run full sector scan Monday pre-market; identify new leading sectors (prior leaders may have shifted significantly)
+- Do NOT enter positions while SPY trend=weakening (RSI 36.9); wait for stabilization or confirmed oversold bounce
+- Monitor VIX before any options consideration; Fed rate hike expected at December FOMC = elevated uncertainty
+- Rebuild RESEARCH-LOG with Monday pre-market entry; ensure every session commits/pushes
+- Backfill NVDA position close into TRADE-LOG using available Alpaca order history
+
+### Overall Grade: D
+*0.00% return vs −3.08% market — passive outperformance by being in cash. No active management, no trades, 3-month record gap. Strategy rules were not violated, but the bot has been operationally dormant. Correct that no forced trades were made into a declining market; incorrect that sessions stopped running and logging. Grade reflects operational failure, not strategy failure.*
