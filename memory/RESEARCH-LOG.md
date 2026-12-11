@@ -990,3 +990,75 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-11 — Pre-market Research (Day ~148, Friday)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%)
+
+### Market Context
+- **WTI / Brent:** WTI ~$95–100 (estimated, elevated from Iran/Middle East tensions); energy sector XLE +39.75% YTD — still leading; exact current price not confirmed at open.
+- **S&P 500:** Closed −2.9% on Dec 10 (Dow −1,587 pts, Nasdaq −3.03%, ~95% of S&P 500 stocks lower). SPY closed $703.47. SPY is now in WEAKENING trend: last_price $703.47 < MA50 $750.13 < MA200 $735.24 (wait — price is BELOW the 200-day too). SPY RSI 35.6 (neutral, approaching oversold). Year-to-date S&P 500 still +2.94%.
+- **VIX:** 26.22 at close Dec 10 — spiked 26.5% (5.50 pts) on the session; biggest gain since Nov 5. **VIX > 25 triggers strategy hard rules:** (1) NO new options trades; (2) tighten all existing stock stops to 7%. VIX not yet > 30 (which would halt all new positions). ([Saxo](https://www.home.saxo/en-ch/content/articles/options/stocks-fall-as-one-and-the-curve-inverts---options-brief---11-december-2026-11122026))
+- **December FOMC (Dec 8–9):** Fed hiked rates to 4.00–4.25% (second hike in 2026). Hawkish posture intact; Warsh-era Fed; 30Y Treasury still elevated. Rate decision Wed Dec 9. ([Fed.gov](https://www.federalreserve.gov/newsevents/2026-december.htm))
+- **November CPI (released Dec 10):** Headline 3.7% YoY, Core 2.9% YoY — in-line with consensus but above Fed 2% target. Hot print was the primary Dec 10 catalyst alongside AI financing concerns. ([Schwab](https://www.schwab.com/learn/story/market-volatility))
+- **Today's catalysts (Dec 11, Friday):** No major economic releases; minor Fed speakers (Barkin, Goolsbee) at 2:40 PM ET; post-FOMC + post-CPI digestion day. Light calendar. ([TickerSpark](https://tickerspark.ai/market/fed-decision-cpi-and-g20-put-markets-on-edge-1796575566343))
+- **Sector momentum YTD:** Leading — XLE (Energy) +39.75% YTD; XLP (Staples) ~+21%; XLK (Tech) ~+18.7% but slammed yesterday; Lagging — XLC (Communications) −5.7%, XLI (Industrials) ~+5.7%, XLF (Financials) lagging. ([Motley Fool](https://www.fool.com/investing/2026/11/13/where-these-4-sector-etfs-stand-heading-into-year/))
+
+### Live Signals (pulled at open)
+**XOM:**
+- Price $161.01 | MA50 $168.98 | MA200 $157.56 | trend=pullback_in_uptrend
+- RSI 42.5 (neutral) | 52w range 62.8% | ATR $3.25 (2.02%)
+- R:R check (7% stop, VIX>25): Entry $161, stop $149.73 (risk $11.28), target $188.47 (52w high, reward $27.47) → R:R 2.43:1 (passes gate arithmetically)
+- **Gate blocker:** No specific named dated catalyst today. trend=pullback_in_uptrend (not confirmed uptrend). Friday post-crash — poor entry timing.
+
+**CVX:**
+- Price $210.06 | MA50 $216.44 | MA200 $198.45 | trend=pullback_in_uptrend
+- RSI 43.5 (neutral) | 52w range 70.7% | ATR $4.00 (1.91%)
+- R:R check (7% stop): Entry $210, stop $195.36 (risk $14.64), target $236.44 (52w high, reward $26.38) → R:R 1.80:1 (**FAILS 2:1 gate**)
+- **Gate blocker:** R:R fails. pullback_in_uptrend (not confirmed). No specific catalyst today.
+
+**SPY:**
+- Price $703.47 | MA50 $750.13 | MA200 $735.24 | trend=weakening | RSI 35.6
+
+### Trade Ideas
+1. **XOM — Energy / [WATCH ONLY]**
+   - R:R 2.43:1 with 7% stop (barely passes); BUT no specific named dated catalyst; trend is pullback_in_uptrend not confirmed uptrend; VIX 26.22 environment is hostile; Friday post-3% crash
+   - Gate: Catalyst ✗ (no specific dated catalyst) | Sector = XLE ✓ | Trend ✗ (pullback, not confirmed uptrend) | R:R ✓ (2.43:1 at 7% stop)
+   - Action: PASS today; watch for specific catalyst + confirmed uptrend re-entry if XOM recovers above MA50 $168.98 with volume
+
+2. **CVX — Energy / PASS**
+   - R:R 1.80:1 fails 2:1 gate. Same trend concern as XOM.
+   - Action: PASS
+
+3. **Options — ALL FORBIDDEN TODAY**
+   - VIX 26.22 > 25 → hard rule blocks all new options trades.
+
+### Risk Factors
+- **VIX 26.22 (> 25):** No new options; tighten stops to 7% (N/A — no open positions)
+- **Post-FOMC + post-CPI Friday:** Historically poor entry timing; tape volatile, volume may be light/erratic; gap risk both ways
+- **SPY in WEAKENING trend:** Price below both 50-day ($750) and 200-day ($735) MAs — market headwind; bottom-picking is not the strategy
+- **No specific catalyst identified:** Entry checklist requires "specific catalyst named and dated" — no qualifying catalyst found for any watchlist name today
+- **AI financing concerns (Dec 10 catalyst):** Market sold off on AI project financing doubts alongside hot CPI; XLK (tech) hit hard; no immediate resolution visible
+- **Friday + year-end dynamics:** December tax-loss selling possible; thin Friday tape after major events
+
+### Decision
+**HOLD — No new positions. All planned ideas PASS or WATCH-only.**
+
+- VIX > 25 → options hard-blocked; no options today by rule
+- No stock trade clears the full confidence gate: specific catalyst is missing for XOM/CVX; CVX R:R fails; SPY trend weakening
+- Market sold off 3% yesterday on FOMC hike + hot CPI; Friday after a crash is not the entry point
+- Next entries to watch: XOM if it recovers above MA50 ~$169 with specific catalyst (OPEC cut, supply shock); broader market entry if SPY stabilizes back above 200-day MA $735
+- Patience > activity — conviction gate protects capital; staying in cash is the correct discipline when no edge exists
