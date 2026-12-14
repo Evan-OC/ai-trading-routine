@@ -990,3 +990,92 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-14 — Pre-market Research (Market Open Session)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Daytrade Count | unknown (API not returning) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| API Status | LIVE ✅ |
+| Balance As Of | 2026-12-11 |
+
+### Market Context
+- **WTI / Brent:** Trending higher intraday on Trump renewed-Iran-offensive hint (Benzinga Dec 14 headline); WTI off recent lows but exact level unconfirmed at open.
+- **S&P 500 / SPY:** SPY Dec 11 close $705.35; futures +0.21% pre-open; S&P 500 ~7,066 intraday +0.3% per early reports. SPY trend: **weakening** (below both MA50 $748.96 and MA200 $735.32, RSI 36.7).
+- **VIX:** ~23.63 pre-open (+1.6% from Friday close ~23.25). Friday intraday spiked near/above 25 during week's sell-off. Currently below 25 — all strategy rules active normally.
+- **Fed backdrop:** Fed raised to 4.00–4.25% last week (hawkish). January hike on table. 10Y Treasury ~4.88% (near 1-year highs). Warsh-era persistent inflation headwind.
+- **Last week:** S&P 500 fell ~3.16% on Fed rate hike + hawkish signals.
+- **Sector momentum (Dec 14, 2026):**
+  - Leading YTD: Energy (XLE) +39.75%, Healthcare (XLV) +23%, Consumer Staples
+  - Recent weekly leaders (StockCharts Dec 7 ranking): XLV #1, XLP #2, XLE #3
+  - Lagging: Technology (XLK) LAST of 11 sectors; Communications Services −5.73% YTD
+  - Industrials (XLI): downtrend (below both MAs, MA50 < MA200)
+- **Earnings catalysts this week:**
+  - Oracle (ORCL) AC tonight Dec 14 — AI cloud/infrastructure read
+  - Micron (MU) Thu Dec 17 — HBM/AI memory read; inside 5-day pre-earnings options window
+
+### Sector Technical Signals (at open)
+| Sector | Trend | RSI | Notes |
+|--------|-------|-----|-------|
+| XLV Healthcare | pullback_in_uptrend | 43.5 | Best structure; above MA200 $162.68; at MA50 $180.43 |
+| XLE Energy | weakening | 32.1 | Below both MAs; oil catalyst intact (Iran) |
+| XOM | weakening | 30.5 | Below MA50 $168.75, near MA200 $157.58; R:R 2.36:1 |
+| CVX | weakening | 30.0 (oversold) | Below MA50 $216.27; at MA200 $198.53; R:R ~1.9:1 (fails) |
+| XLI Industrials | downtrend | 44.5 | Below both MAs, MA50 < MA200; no entry |
+| SPY | weakening | 36.7 | Broad market in technical retreat |
+
+### Trade Ideas
+1. **XOM — Energy / Iran catalyst [EVALUATED, SKIPPED]**
+   - Catalyst: Trump renewed Iran offensive hints → oil bid today; Energy sector #1 YTD (+39.75%)
+   - Signals: trend=weakening (price $152.53 vs MA50 $168.75 — 10.6% below 50d); RSI 30.5; 52w range 51.3%
+   - R:R: $152.53 entry, 10% stop ($137.28), target $188.47 (52w high) = $35.94/$15.25 = **2.36:1 qualifies**
+   - Gate fail: trend=weakening — not "trend + momentum name"; price must recover above MA50 before entry
+   - Next earnings: unknown — need WebSearch before any entry
+   - Decision: **SKIP** — wait for technical trend confirmation (price above MA50 ~$168)
+
+2. **CVX — Energy / Same thesis [EVALUATED, SKIPPED]**
+   - R:R: 1.91:1 (target $236.44 vs entry $198.48, 10% stop) — **fails 2:1 gate**
+   - Also trend=weakening
+   - Decision: **SKIP**
+
+3. **XLV (Healthcare) — Best technical structure [WATCH]**
+   - Trend: pullback_in_uptrend (above MA200 $162.68, below MA50 $180.43 by $0.96)
+   - Catalyst: **none specific/dated today**
+   - Decision: **WATCH** — upgrade to entry candidate if specific catalyst emerges
+
+4. **MU — Technology / Thu earnings [SKIPPED]**
+   - Inside 5-day pre-earnings window (reports Thu Dec 17) → options forbidden
+   - XLK = LAGGING (last of 11 sectors) → stock sleeve sector gate fails
+   - Decision: **SKIP** — both gates fail
+
+5. **ORCL — Technology / AC tonight [WATCH]**
+   - Reports tonight — cannot trade pre-earnings options (IV spike risk)
+   - XLK sector lagging → gate fails today; reassess if strong beat + sector re-rating
+   - Decision: **WATCH** — reassess Dec 15 pre-market
+
+### Risk Factors
+- **Fed hawkish hike + January hike threat**: 10Y at 4.88%; rate headwind for all growth/equities
+- **VIX ~23.6 (elevated)**: Below 25 but was near/above Friday; conservative posture warranted; no options today
+- **Broad market weakness**: SPY weakening trend, below both MAs; market in technical retreat
+- **MU earnings Thu (5 days)**: Affects tech/semiconductor sentiment this week
+- **Energy catalyst binary**: Any Iran ceasefire flash → XOM/CVX crash 5–10%
+
+### Decision
+**HOLD** — No new positions today.
+- All energy names (XOM, CVX, XLE) in weakening trend — fail "trend + momentum" gate despite leading sector
+- Healthcare (XLV) has best technical structure but no specific dated catalyst
+- Technology (XLK) last sector — MU/ORCL both have additional blockers
+- Market environment: Fed hike, elevated VIX, SPY weakening — patience > activity
+- Watch list: (1) XOM/CVX on trend recovery above MA50; (2) ORCL post-earnings setup Dec 15; (3) XLV on specific catalyst
+
+### Earnings Research
+- **MU next earnings:** Thu Dec 17, 2026 (confirmed from fork research — 5 trading days from today; options forbidden; stock gate fails XLK lagging)
+- **ORCL next earnings:** AC Dec 14, 2026 (tonight)
