@@ -990,3 +990,106 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-14 — Pre-Market Research (Day ~157, Monday)
+
+### Account
+- **Equity:** $91,807.80 | **Cash:** $91,807.80 (100%) | **Buying Power:** $367,231.20
+- **Open positions:** None (all-cash)
+- **Open orders:** None
+- **Daytrade count:** 0
+- **API status:** LIVE ✅
+- **Note:** NVDA position (83 shares, last logged Sep 2 at $224.08) has since stopped out — trailing stop ($207.42 on Sep 2) triggered at some point between Sep 2 and Dec 11. Account declined from $93,461 (Sep 2) to $91,807.80 (Dec 11), consistent with ~$1,531 realized loss on NVDA exit. No EOD snapshots committed for Sep 3 – Dec 13 period.
+
+### Market Context
+- **WTI crude:** ~$77–$78/bbl; **Brent:** ~$85.36–$85.71/bbl — fell ~7% last week. Disputed Strait of Hormuz mine reports (US denies); oil collapse relieving inflation pressure. Sources: [OneValor](https://www.onevalor.com/oil-gas-prices/) · [OilPriceAPI](https://www.oilpriceapi.com/live/wti-crude-oil-price)
+- **S&P 500 futures:** +0.57% to +0.8% (ES ~7,107) — bounce after SPX fell −3.2% last week, now 9.6% off its peak. Sources: [PremarketDaily](https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/) · [PrimeXBT](https://primexbt.com/news/sp-500-futures-rise-0-8-as-oracle-earnings-and-g20-summit-loom/)
+- **VIX:** ~23.25–23.5 — "nervous" zone (20–25); no strategy overrides yet (threshold 25 for no-options, 30 for no-new-positions). Close to the options ban. Sources: [Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/) · [InsiderFinance](https://www.insiderfinance.io/vix)
+- **Fed:** Hiked 25 bps Dec 9 to 4.00–4.25%. Policymakers discussed pausing after this. January hike bets at 85%. 10-yr yield ~4.899%, 30-yr ~5.274%. Sources: [Seeking Alpha](https://seekingalpha.com/article/4976555-feds-interest-rate-decision-december-9-2026) · [Yahoo Finance](https://finance.yahoo.com/news/fed-policymakers-discussed-pausing-rate-195515723.html)
+- **Today's events:** Oracle Q2 earnings after close (AI-infra spend test). Fed speeches: Musalem 7:30am ET, Bowman 6am ET. No CPI/PPI today.
+- **Tomorrow (Dec 15):** PPI Nov — forecast +0.2% vs prior +0.3%; core PPI +0.3% vs +0.5% — session-defining print. Source: [LiteFinance](https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/)
+- **This week:** Micron (MU) earnings (est. Dec 17–18); Nike (NKE); BoE/ECB/BoJ rate decisions Thu–Fri.
+
+### Sector YTD Performance (as of Dec 11, 2026)
+- Energy (XLE): +38.9% — but technically WEAKENING (below both MAs, XOM RSI 30.5, XLE RSI 32.1). Source: [ChartRow](https://chartrow.com/sp500/sector-performance)
+- Healthcare (XLV): ~+19% — #1 ranked, sector rotation in full swing. Source: [StockCharts Dec 7](https://articles.stockcharts.com/article/the-best-five-sectors-this-week-12-07-26-92/)
+- Consumer Staples (XLP): ~+18% — +11% in last 3 months while S&P fell ~5%.
+- Materials: ~+12.7%
+- Industrials: ~+10%
+- Technology (XLK): ~+7% (some sources say negative — mixed signals)
+- S&P 500 (SPY): +3.22% YTD through Dec 11. Last close $705.35. WEAKENING trend — below MA50 $748.96 AND MA200 $735.32; RSI 36.7.
+- Financials: ~−8% | Communications: ~−8.5%
+
+### SPY Technical
+- Last price: $705.35 | MA50: $748.96 | MA200: $735.32
+- Trend: WEAKENING (below both averages, 50-day still > 200-day)
+- RSI: 36.7 (neutral, approaching oversold)
+- Since launch (May 7, 2026, $731.53): −3.58%
+
+### Current Position Review
+No open positions. All cash ($91,807.80). NVDA exited (stop triggered, details unlogged — see Account note above).
+
+### Ticker Signals (Pre-Market, Dec 14, 2026)
+
+**LLY (Eli Lilly) — WATCHLIST (Healthcare, #1 sector)**
+- Last price: $1,374.45 | MA50: $1,333.71 | MA200: $1,143.61 | Trend: strong_uptrend
+- RSI: 48.6 (neutral) | 52-week range: 83.9% (near 1-year high $1,474.71)
+- ATR: $37.46 (2.73%) | Volume ratio: 0.59× (prior session below avg)
+- **Next earnings: ~early Feb 2027 (est., unconfirmed)** — 50+ days away; no blackout today
+- Catalysts: Retatrutide beat Zepbound in head-to-head TRIUMPH-5 trial (Dec 7) — pipeline milestone. 15% dividend raise + $30B buyback authorized (Dec 11). Q3 revenue +39% YoY $24.4B; FY2026 guidance raised $91–92B. Sources: [Motley Fool Dec 7](https://www.fool.com/investing/2026/12/07/eli-lilly-just-beat-its-own-blockbuster-drug-raised-its-dividend-15-and-announced-a-usd30-billion-buyback-is-the-stock-a-buy/) · [GuruFocus](https://www.gurufocus.com/news/9253316/eli-lilly-lly-raises-quarterly-dividend-15-to-199-authorizes-30b-buyback)
+- Risk: Novo Nordisk cutting Wegovy US list price to $675/month starting Jan 1 — pricing pressure
+- Entry checklist: Trend ✅ | Sector leading ✅ | Catalyst ✅ | Stop ✅ | Size ✅ | R:R ⚠️ (2:1 requires $1,648 target — 11.7% above 52-week high; achievable on GLP-1 momentum but a stretch near-term)
+
+**PG (Procter & Gamble) — WATCHLIST (Consumer Staples)**
+- Last price: $173.06 | MA50: $164.50 | MA200: $151.19 | Trend: strong_uptrend
+- RSI: 56.7 (bullish_momentum) | 52-week range: 87.4% (near 1-year high $178.16)
+- ATR: $2.57 (1.48%) | Volume ratio: 1.20× (above normal)
+- **Next earnings: ~Jan 20, 2027 (est., unconfirmed)** — 37 days away
+- Catalysts: Hit 52-week high mid-Dec, +23% YTD. TD Cowen Buy upgrade, PT $193. $15B shareholder returns FY2027. Defensive rotation into staples. Sources: [Motley Fool Dec 13](https://www.fool.com/investing/2026/12/13/procter-and-gamble-hit-a-52-week-high-in-december-is-it-still-a-buy/) · [CNBC Nov 30](https://www.cnbc.com/2026/11/30/this-boring-staple-stock-is-breaking-out-td-cowen-says-keep-buying.html)
+- Risk: Forward P/E 25× vs industry 20.7× — premium valuation; $1.4B commodity headwind
+- Entry checklist: Trend ✅ | Sector leading ✅ | Catalyst ✅ | Stop ✅ | Size ✅ | R:R ❌ (TD Cowen PT $193 = only 1.15:1 R:R; 2:1 requires $207.60 — above analyst consensus)
+
+**WMT (Walmart) — BACKUP WATCHLIST (Consumer/Defensive)**
+- Last price: $124.15 | MA50: $122.35 | MA200: $119.00 | Trend: strong_uptrend
+- RSI: 44.8 (neutral) | 52-week range: 66.7% (mid range)
+- ATR: $2.64 (2.12%) | Volume ratio: 1.01× (about normal)
+- **Next earnings: ~Feb 2027 (Q4 FY2027)** — well outside blackout
+- R:R: 2:1 requires $148.99 target (+20% from entry) — above 52-week high $135.14. ❌ fails gate.
+
+**NVDA (Nvidia) — DO NOT ENTER**
+- Last price: $127.39 | MA50: $184.85 | MA200: $200.23 | Trend: DOWNTREND
+- RSI: 32.6 | 52-week range: 2.9% (near 52-week low $123.89)
+- Severe downtrend. SEC/DOJ/Commerce Dept probes over export-control violations (Taiwan). YTD −33%. Source: [HeyGoTrade Dec 14](https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-14-2026/)
+
+**MU (Micron) — DO NOT ENTER**
+- Last price: $756.70 | MA50: $818.99 | MA200: $792.58 | Trend: WEAKENING
+- RSI: 51.6 | ATR: $62.28 (8.23% — extremely volatile)
+- Earnings this week (est. Dec 17–18) — within the 5-trading-day pre-earnings blackout. No entry.
+
+**XOM / XLE (Energy) — DO NOT ENTER**
+- XOM: weakening trend, RSI 30.5 (near oversold). XLE: weakening, RSI 32.1.
+- Energy is YTD leader (+38.9%) but technically breaking down — oil fell 7% last week.
+
+### Trade Ideas
+1. **LLY — WATCHLIST for entry tomorrow post-PPI** — Only viable candidate meeting most gates. R:R marginal (needs $1,648 target, 20% upside) but defensible given GLP-1 momentum + $30B buyback. Entry ~$1,374; stop $1,237; target $1,648.
+2. **PG — WATCHLIST** — R:R gate fails at current price (needs $207.60 for 2:1; analyst PT $193). Would reconsider if PG pulls back toward $160–165 or if defensive rotation accelerates price discovery above $200.
+3. **WMT — BACKUP** — Same issue: 2:1 requires 20% upside above 52-week high.
+
+### Risk Factors
+1. **PPI tomorrow (Dec 15):** Consensus +0.2% (soft) vs prior +0.3%. A hot print (+0.4%+) would resume the selloff and push VIX above 25 → options ban triggered.
+2. **VIX at 23.3:** One bad day pushes us past 25 → no new options; two bad days past 30 → no new positions.
+3. **Oracle earnings tonight:** AI-infra spending commentary could swing tech sentiment meaningfully — read-across to entire market.
+4. **Novo Nordisk pricing:** Jan 1 Wegovy price cut could pressure LLY sentiment even if fundamentals superior.
+5. **MU earnings this week:** Semiconductor earnings volatility ripple effect across the market.
+6. **Rates:** 10-yr at 4.9%, Fed at 4.0–4.25%. January hike at 85% bets. No relief likely near-term.
+
+### Decision
+**HOLD — no new positions today.**
+- VIX 23.3: rules active, but close to no-options threshold.
+- PPI tomorrow is session-defining — entering new positions the day before is poor timing.
+- Today's SPX futures bounce (+0.6–0.8%) may be a dead-cat bounce within the correction; confirm after PPI.
+- R:R gate marginal for all candidates at current prices.
+- **Trigger to enter Tuesday:** (a) PPI Nov ≤ +0.2%, (b) VIX drops below 22, (c) LLY holds above $1,350 → enter 13 shares LLY ~$1,374; stop $1,237; target $1,648.
+- Patience > activity.
