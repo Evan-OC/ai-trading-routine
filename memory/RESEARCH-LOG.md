@@ -990,3 +990,78 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-15 — Pre-market Research (Market-Open Inline, Day ~163)
+
+### Account
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 (all cash) |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+Day P&L: $0.00 (all cash, no positions)
+Phase P&L since launch (May 7, 2026): −$8,192.20 (−8.19%)
+SPY yesterday close: $697.40 | SPY launch (May 7): $731.53 | SPY since launch: −4.66%
+We trail SPY by 3.53 points since launch.
+
+**Note:** Last TRADE-LOG entry is Sep 2 (NVDA 83sh). NVDA is now at $123.54 (52-week low) — position was stopped out between Sep 2 and Dec 15 (trailing stop at $207.42 would have triggered). No intervening TRADE-LOG entries committed. Account has been all-cash since NVDA stop-out (confirmed by $0 long_market_value today).
+
+### Market Context
+- **WTI / Brent:** Declining trend — oil oversupply thesis growing; Netanyahu ousted (geopolitical risk premium unwinding); EIA projecting Brent ~$55 glut scenario; XLE weakening technically
+- **S&P 500 pre-market:** SPY +0.9% ($703.63 vs yesterday close $697.40) — rebounding after multi-week selloff; SPY down ~5.6% from Dec 3 ($739.03) to Dec 14 ($697.40)
+- **VIX:** ~24–25 ⚠️ (yesterday close ~24.61; intraday HIGH 25.30 on Dec 14) — AT the 25 strategy threshold; approaching no-options rule
+- **FOMC (Dec 8–9 — COMPLETED):** Rate raised to 4.00–4.25% (+25bps); projected 2 MORE hikes in 2027 — HAWKISH; next meeting Jan 26–27, 2027
+- **PPI November 2026 (released 8:30am ET today):** +5.7% YoY vs 5.9% expected (cooler ✓); core +4.9% YoY vs 5.1% expected (cooler ✓); core MoM +0.4% vs 0.2% expected (hotter ✗). Net: annual rate cooling but monthly still warm — slight net-positive vs expectations.
+- **NVDA:** $123.54 — at 52-week low (52w high $243.34); AI financing fears (Nscale data-center project paused Dec 9 on financing delays); NVDA flagged AI financing risks in a delayed SEC filing; down ~49% from high
+- **Oracle:** Beat Q2 FY27 (EPS $2.04 vs $1.89 est) — tech bounce catalyst pre-market; stock +4% pre-market
+- **Sector momentum (current signals):**
+  - pullback_in_uptrend: XLP (RSI 42.3), WMT (RSI 40.7), KO (RSI 41.3)
+  - weakening: XLE (RSI 30.6), XOM (RSI 29.1 — oversold), CVX (RSI 28.7 — oversold), XLB (RSI 38.4), XLK (RSI 38.9)
+  - downtrend: XLI (RSI 42.4), SPY (RSI 34.0)
+
+### Trade Ideas
+
+1. **WMT (Walmart) — Consumer Staples / HOLD [Best Technical Structure]**
+   - Trend: pullback_in_uptrend ✓ | Above MA200 $118.97, below MA50 $122.72 | RSI 40.7
+   - 52-week range: 62.0% (mid-range) | ATR $2.65 (2.16%)
+   - Catalyst: None specific today ✗ — confidence gate fails
+   - Next earnings: Q4 FY27 ~Feb 2027 (no near-term catalyst)
+   - Action: **WATCH** — #1 candidate; need specific catalyst to initiate; monitor for a breakout above MA50 $122.72 with volume
+
+2. **XOM (ExxonMobil) — Energy / Oversold, Not Entry-Ready**
+   - Trend: WEAKENING ✗ (below MA50 $168.49 AND MA200 $157.57) | RSI 29.1 (oversold)
+   - Gate fails: trend not confirmed uptrend; no specific oil catalyst; strategy requires trend ✓ for stock entry
+   - Action: **PASS** — wait for price to reclaim MA200 ~$157.57 as a floor before reconsidering
+
+3. **CVX (Chevron) — Energy / Oversold, Not Entry-Ready**
+   - Trend: WEAKENING ✗ | RSI 28.7 (oversold) | Below MA50 $216.07 and MA200 $198.58
+   - Gate fails: same as XOM; oil thesis weakening (Netanyahu ousted, oversupply)
+   - Action: **PASS** — wait for oil stabilization and trend re-establishment
+
+4. **NVDA — Technology / Do Not Catch Falling Knife**
+   - Trend: DOWNTREND ✗ | At 52-week low $123.54 | RSI 31.1 | AI financing fears as named catalyst (bearish)
+   - Gate fails: downtrend; named catalyst is bearish; XLK sector weakening
+   - Action: **PASS** — monitor for capitulation signal and reversal; not ready until trend re-establishes
+
+### Risk Factors
+- **VIX ~24–25:** At strategy threshold; no new options; if breaches 25, tighten stops to 7%
+- **FOMC hawkish (4.00–4.25%, +2 projected 2027):** Structural rate headwind; highest Fed funds rate since pre-2019; compresses all equity multiples
+- **AI financing fears:** NVDA at 52-week low; Nscale data-center pause; unknown how wide the AI-capex financing stress is
+- **Oil oversupply thesis:** EIA / analyst consensus; Netanyahu ousted reduces geopolitical risk premium; XLE/XOM/CVX in declining trend despite YTD leadership
+- **PPI core MoM +0.4% (vs 0.2%):** Monthly inflation re-acceleration risk; keeps pressure on bond yields
+- **Market breadth deteriorating:** ALL 11 sectors fell >1.5% on Dec 10; SPY below both MAs; no leading sector in confirmed uptrend
+
+### Decision
+**HOLD** — No new positions today.
+- All candidates fail confidence gate: trend ✗ (energy/industrials weakening/downtrend) OR catalyst ✗ (Consumer Staples, no named catalyst today)
+- VIX at 25 boundary → no options at all; stock entries require extreme conviction with specific catalyst
+- PPI slightly cooler annually → mild positive, but not enough to change market structure
+- Portfolio correctly positioned all-cash in declining market; preserve capital
+- **Revisit pre-market tomorrow:** WMT if catalyst emerges; XOM/CVX if oil stabilizes and RSI recovers above 40; NVDA only after clear reversal signal
