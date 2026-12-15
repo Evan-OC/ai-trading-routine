@@ -990,3 +990,72 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-15 — Pre-Market Research (Day ~128, Monday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 (all cash — trailing stops cleared all positions after Sep 2 last commit)
+- Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Note: Last EOD committed was Sep 2 (equity $93,461, NVDA 83 sh). NVDA trailing stop fired sometime between Sep 2 and Dec 14; account has been fully cash since. Decline $93,461→$91,808 = NVDA exit at a loss from $225.86 avg.
+
+### Market Context
+- **WTI oil:** ~$80 est — no live Dec 15 print. Brent was $110.74 on Oct 21 (Fortune). Energy stocks now in pullback from Oct highs despite +39.75% YTD sector leadership.
+- **S&P 500 / SPY:** Closed $697.40 on Dec 14, below MA50 ($747.51) and MA200 ($735.38). Trend: weakening. RSI 34 (neutral/near oversold). 52w range 44.7% (mid range). ATR $12.93 (1.85%). Pre-market theme per Yahoo Finance/AOL: "Stocks catch a break after bruising AI selloff / investors wait for rate clarity." [Yahoo Finance Dec 15](https://finance.yahoo.com/news/morning-bid-stocks-catch-break-113521972.html)
+- **VIX:** ~21.5 est (peaked at 35.89 on Nov 20; fell ~35% to ~21-22 through Dec 8-11). Nervous range (20-25). No strategy overrides yet (threshold is >25). [247wallst.com Dec 11](https://247wallst.com/investing/2026/12/11/vix-today-what-wall-streets-fear-gauge-is-telling-investors-this-morning/)
+- **Fed (Dec 9 FOMC):** Raised 25bps UNANIMOUSLY to 4.00-4.25%. Dot plot: 2 more hikes signaled for 2027. Chair Warsh: "inflation too high." Hawkish outcome — market digesting multiple compression. Sources: [Federal Reserve statement](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm), [Central Banking](https://www.centralbanking.com/node/7978186), [Greenleaf Trust summary](https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/)
+- **TODAY's key release — PPI at 8:30 AM ET:** November PPI (producer prices). October print was +6.5% YoY — elevated. Session-defining: a hot print = more Fed rate hikes priced in → equities lower; a cool print → potential relief bounce. Source: [BLS schedule](https://www.bls.gov/schedule/news_release/ppi.htm), [financecalendar.com](https://www.financecalendar.com/us-ppi-report/)
+- **Earnings today:** ~114 companies reporting before open (Earnings Whisper). No S&P 500 mega-cap confirmed. Source: [EarningsWhisper](https://www.earningswhispers.com/calendar/20261215/1)
+- **Sector momentum YTD 2026 (through Dec 9):**
+  - Energy: +39.75% | Industrials: ~+12% | Staples: ~+10% | S&P 500: +5.57% | Comms: ~−6%
+  - Oil & Gas Refining subsector: +118.4% YTD (top subsector). Sources: [FT Portfolios Dec 3](https://www.ftportfolios.com/Commentary/MarketCommentary/2026/12/3/top-performing-sp-500-index-subsectors-ytd-thru-121), [FT Portfolios Dec 8](https://www.ftportfolios.com/Commentary/MarketCommentary/2026/12/8/worst-performing-sp-500-index-subsectors-ytd-thru-124)
+
+### Ticker Research
+
+**XOM (Exxon Mobil)**
+- Price: $151.23 | Trend: weakening (MA50: $168.49, MA200: $157.57, price below both)
+- RSI: 29.1 — oversold (<30) | ATR: $3.58 (2.37%) | 52w range: 49.6% (mid range)
+- 52w low $114.61 / high $188.47 | Volume: prior 567,644 vs avg 517,777 = 1.10×
+- YTD: ~+27% but dropped from $188 high (~-20% from peak). [tikr.com](https://www.tikr.com/blog/lasting-improvements-exxonmobil-is-up-27-in-2026-but-oil-is-sliding-take-profits-or-buy-more)
+- Next earnings: Q4 2026 expected late Jan/Feb 2027 (Q3 was Oct 23, 2026 per TipRanks)
+- Gate check: Sector ✅, Trend ❌ (weakening — below both MAs), R:R fails 2:1 at current price
+- Potential watch entry: $155-160 IF price recovers above MA200 ($157.57) with volume
+
+**CVX (Chevron)**
+- Price: $196.90 | Trend: weakening (MA50: $216.07, MA200: $198.58, price below both)
+- RSI: 28.7 — oversold | ATR: $4.49 (2.28%) | 52w range: 56.0% (mid range)
+- 52w low $146.51 / high $236.44 | Volume: prior 269,073 vs avg 239,462 = 1.12×
+- YTD: ~+35% but dropped -9.27% in December alone. [247wallst.com Dec 12](https://247wallst.com/investing/2026/12/12/chevron-is-up-35-this-year-and-1000-from-five-years-ago-is-worth-more-than-2000/)
+- Next earnings: Q4 2026 on Jan 22-28, 2027 (Investing.com / Bullstory consensus). [Bullstory](https://bullstory.io/en/stocks/cvx/earnings/2026-q4), [Investing.com](https://uk.investing.com/equities/chevron-earnings)
+- Gate check: Sector ✅, Trend ❌ (weakening — price below MA200 by $1.68), R:R fails 2:1
+- Mizuho PT $206 (Outperform, Dec 12). [Yahoo Finance](https://finance.yahoo.com/news/chevron-cvx-highlighted-mizuho-2026-192216989.html)
+- Potential watch entry: $200+ above MA200 ($198.58) on volume confirmation
+
+**XLE (Energy ETF — sector reference)**
+- Price: $58.28 | Trend: weakening | RSI: 30.6 (neutral/near oversold)
+- MA50: $64.28, MA200: $60.26, price below both | Volume: 2.28M vs avg 3.41M = 0.67× (below-normal)
+- 52w range: 55.0% (mid range, 52w low $43.77 / high $70.15)
+
+### Trade Ideas
+1. **XOM — WATCH, no entry today:** Trend gate fails (below both MAs). RSI oversold (29.1). No entry until MA200 ($157.57) recovery confirmed. R:R at current prices: target ~$168 (+11%), stop -10% = ~$136 (-10%); that's 1.1:1 — fails 2:1 gate. Need XOM near $140-145 for a 2:1 setup or MA50 recovery at $168+ for momentum re-entry.
+2. **CVX — WATCH, no entry today:** Same situation. Trend breaks below MA200 by $1.68. RSI 28.7. If CVX holds $196-198 and reclaims MA200 with volume, could be compelling. R:R at current prices: target ~$215-216 (+9.3%), stop -10% = ~$177; that's 0.9:1 — fails 2:1 gate.
+3. **HOLD cash:** PPI at 8:30 AM ET is session-defining. Both energy names fail trend gate. Broad market weakening. No new position today.
+
+### Risk Factors
+1. PPI hot print (Oct was +6.5% YoY) → Fed hikes faster in 2027 → USD up, oil down, equities lower
+2. Fed signaling 2 more hikes in 2027 (dot plot) → sustained multiple compression, growth/value all hit
+3. Energy sector trend breakdown — XOM and CVX both below MA200; not a healthy pullback, may be rotation out
+4. VIX ~21.5 → elevated; "bruising AI selloff" per Dec 15 headlines adds sentiment risk
+5. We're behind SPY by 3.52 pts since launch. Gap narrowed from -11 pts (Sep 2) because SPY crashed -8.85% while we held cash — but we need to find a winner soon.
+
+### Decision
+**HOLD — no new trades today.**
+- VIX ~21.5: all rules active (no VIX >25 restriction). But stay defensive.
+- XOM: watch, trend gate fails. Monitor for MA200 recovery.
+- CVX: watch, trend gate fails. RSI near capitulation; could bounce, need confirmation.
+- PPI at 8:30 AM ET is session-defining. If cool: revisit energy entries tomorrow. If hot: stay cash.
+- Patience > activity: nothing meets full entry checklist today.
