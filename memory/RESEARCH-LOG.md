@@ -990,3 +990,56 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-16 — Pre-market Research (Market Open)
+
+### Account Snapshot
+| Field | Value |
+|-------|-------|
+| Equity | $91,807.80 |
+| Cash | $91,807.80 (100%) |
+| Buying Power | $367,231.20 (4× margin) |
+| Open Positions | 0 |
+| Open Orders | 0 |
+| Daytrade Count | 0 |
+| API Status | LIVE ✅ |
+
+### Market Context
+- **WTI / Brent:** WTI ~$82–85/bbl — elevated; Iran/Middle East tensions providing floor; well off May $107+ peak
+- **S&P 500 / SPY:** SPY $688.52 (Dec 15 close); down from $750 in early November (~−8.5% over 6 weeks); SPY below MA50 $745.78 AND MA200 $735.39 → confirmed weakening trend; RSI 31.2 (approaching oversold)
+- **VIX: ~25.1–25.4** — AT/above the 25 threshold; rose from low-teens (early Dec) after FOMC rate hike; touched 40 in late November (highest since April 2025 tariff spike); range 13.47–35.89 past 52 weeks
+- **TODAY'S STRATEGY OVERRIDES: VIX > 25 → NO new options trades; tighten stock stops to 7%**
+- **FOMC (Dec 9):** Fed raised rates +25bps to 4.00–4.25%; dot plot signals 2 more hikes in 2027; Warsh described as "removing accommodation"; Trump pressure ignored; NY Fed President Williams (Dec 15) said more hikes likely, AI is "persistent source of inflation," called market decline "a healthy reevaluation"
+- **Market tone:** "High-volatility bear" per Saxo; Dow erased all 2026 gains; S&P 500 and Nasdaq sinking; Nvidia falling; JPMorgan and Jefferies cut 2027 S&P targets
+- **Earnings today:** No major market-moving names identified
+- **Economic calendar:** No major releases today; market digesting Dec 9 FOMC aftermath
+
+### Sector Momentum (YTD 2026, as of Dec 9)
+- **Leading:** Energy (XLE) +39.75%, Healthcare (XLV) ~+23%, Industrials (XLI) ~+16–20% (fading)
+- **Lagging:** Communications (XLC) −5.73%, Consumer Discretionary (XLY) weak, Tech (XLK) faded from +33% mid-year high on current selloff
+- **Note:** SPY itself only +5.57% YTD as of Dec 9; market has sold off sharply in Oct–Dec on hawkish Fed pivot
+
+### Trade Ideas
+1. **Energy names (XLE leading +39.75%)** — only sector clearly in leading tier; would need individual R:R check; no specific catalyst today; VIX > 25 means no options, 7% stops required; tape is too risk-off to initiate without named catalyst
+2. **Healthcare (XLV ~+23%)** — cited as historically strong December sector; but no specific catalyst identified; would need R:R and individual name research
+3. **ALL OTHER SECTORS** — fail sector gate or have too much Fed/macro headwind
+
+### Risk Factors
+- **VIX > 25 (hard rule):** Options sleeve completely shut until VIX falls back below 25
+- **Fed hawkish rate-hike cycle:** 4.00–4.25% with 2 more projected; growth-multiple compression across all equities; worst macro backdrop of this challenge window
+- **SPY confirmed downtrend:** Below both MAs, down 12% from highs, RSI 31; buying into this tape requires extreme conviction and specific catalyst — neither present today
+- **NY Fed "healthy reevaluation" language:** Warsh Fed is not coming to the rescue; no policy put in this environment
+- **100% cash:** No positions to manage, no stops to tighten; preservation of capital is the correct posture
+
+### Next Earnings (Watchlist — for future reference)
+- Energy / Healthcare names: research before any entry
+
+### Decision
+**HOLD — No new positions. No trades today.**
+- VIX > 25 blocks options sleeve entirely
+- Market in confirmed downtrend; no stock trade passes the confidence gate with a named catalyst, sector gate, AND 2:1 R:R in this tape
+- 100% cash is the correct posture; $91,807.80 preserved
+- Revisit pre-market tomorrow if VIX retreats below 25 and a specific catalyst emerges in Energy (XLE) or Healthcare (XLV)
+- Patience > activity — conviction is rare; this tape is not the environment to force entries
