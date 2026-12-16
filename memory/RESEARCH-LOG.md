@@ -990,3 +990,74 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-16 — Pre-Market Research
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0
+- Daytrade count: 0
+- API status: LIVE ✅
+- Context: Last log entry Sep 2 (Day 81). Equity declined from $93,461 → $91,807.80 since then. NVDA trailing stop (HWM $230.47, stop $207.42) confirmed triggered after Sep 2 — consistent with equity math (83 sh × ~$207 exit = $17,181; cash $74,855 + $17,181 = $92,036 ≈ $91,808 after fees/slippage). NVDA governance crisis (Dec 4-11) confirms thesis and position are dead. Fully in cash entering today.
+
+### Market Context
+- WTI / Brent: ~$79.78 / ~$83.80 — Oil reversed sharply from mid-year highs (~$107 in May). Iran ceasefire materialized, demand concerns weigh. Sources: [commodity.com](https://commodity.com)
+- S&P 500 futures: Slight positive pre-market (overnight gains fading to nearly flat) — "futures cling to small gains after fading from overnight highs." Source: [TheStreet](https://pro.thestreet.com/stock-market-today/sp-500-futures-cling-to-small-gains-after-fading-from-overnight-highs)
+- VIX: ~21-22 (estimated) — Elevated; tested close above 20 on Dec 3 per 247wallst; SPY RSI 31.2 confirms elevated fear. Approaching but below 25 threshold; options technically permitted but exercise caution. Source: [247wallst Dec 3](https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/)
+- Today's catalyst: **November Advance Retail Sales (8:30am ET)** — primary session-defining event; consumer spending health read in a rate-hike environment. Sources: [fedratecalc.com](https://fedratecalc.com/us-economic-calendar/december-2026/), [Census Bureau](https://www.census.gov/retail/sales.html)
+- FOMC (Dec 8-9): Fed raised 25bps to 3.75–4.00%. Next meeting 2027. Hawkish headwind now embedded. Sources: [CME Group](https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.hideRightRail.hideHeader.hideSubnav.hideFooter.hideAddThisExt.html), [gomarkets](https://gomarkets.com/en-eu/articles/another-25-bps-fed-hike-how-decembers-fomc-dot-plot-could-reshape-wall-street-into-2027)
+- Economic calendar: Nov Retail Sales 8:30am ET (dominant); Dec 23 — Q3 GDP third estimate + Nov PCE. No FOMC, CPI, PPI, or NFP today.
+- Earnings before open: No major names today (light mid-December calendar).
+- Sector momentum YTD 2026: Leading — Energy (XLE) +39.75% ▶ Consumer Staples (XLP) ~+16% ▶ Materials (XLB) ▶ Industrials (XLI); Lagging — Communications (XLC) −5.73% ▶ Consumer Discretionary (XLY) −8.29%. 10 of 11 sectors positive YTD as of Dec 9. Sources: [FT Portfolios Dec 9](https://www.ftportfolios.com/Commentary/MarketCommentary/2026/12/8/worst-performing-sp-500-index-subsectors-ytd-thru-124), [SP Global SPDJI](https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-sector-2026-11.pdf)
+- SPY technical status: trend=weakening ($688.52 vs MA50 $745.78 and MA200 $735.39 — below both), RSI 31.2 (approaching oversold). S&P 500 worst December start since 2018.
+
+### NVDA Update (since Sep 2 last log entry)
+- Dec 4: Missed 10-Q deadline; SEC notified of material weakness in internal controls; stock fell 7.81% to $138.81. Sources: [stockstory.org](https://stockstory.org/us/stocks/nasdaq/nvda/news/why-up-down/why-nvidia-shares-are-plunging-today)
+- Dec 7: CBS report revealed secret 2020 agreement with Beijing about GPU supplies; stock fell 6.54%. Source: [pandaforecast](https://pandaforecast.com/financial-news/nvidia-secret-2020-china-agreement-mellanox-shares-fall/)
+- Dec 9: Filed delayed 10-Q; stock bounced +2.28% to $132.82; still −21% over one month. Source: [journalarta](https://journalarta.com/en/2026/12/10/nvidia-rises-2-28-as-earnings-growth-meets-leadership-scrutiny/)
+- Dec 10: Jensen Huang testified before House Intelligence Committee.
+- Current NVDA price ~$127-132. NVDA trailing stop ($207.42) confirmed triggered well before this crisis. No re-entry consideration — thesis and governance both broken.
+- Next NVDA earnings: Look up before any future consideration.
+
+### Trade Ideas
+
+1. **XOM (Exxon Mobil) — Energy leader / Oversold watch**
+   - Catalyst: Energy sector #1 YTD (+39.75%); XOM RSI 24.9 (oversold, may bounce); oil $80 near potential floor
+   - Entry: Only after trend improves — RSI recovery above 35, price reclaims $155+ (near 200-day $157.54); do NOT catch a falling knife
+   - Stop: 10% trailing GTC (~$132 from $147 current)
+   - Target: 52-week high $188.47
+   - R:R: ($188.47 − $146.66) / ($146.66 × 0.10) = 2.85:1 — QUALIFIES on R:R
+   - Gate check: Catalyst ✓ | Sector = Energy ✓ (leading) | R:R ✓ | Trend = weakening ✗ | Need trend inflection to enter
+   - Next earnings: ~Jan 30, 2027 (Q4 FY2026 est.); no near-term earnings risk
+   - Action: WATCH — alert at RSI>35 + price ≥ $155; HOLD today
+
+2. **XLP (Consumer Staples ETF) — Defensive leader / Deeper pullback needed**
+   - Catalyst: Sector leading YTD (~+16%); pullback below 50-day ($89.23) while above 200-day ($85.23)
+   - Entry: Only at $80-82 to achieve 2:1 R:R toward $93.74 high; current $87.93 R:R = 0.66:1 — FAILS gate
+   - Stop: 10% trailing GTC
+   - Target: Prior 52-week high $93.74
+   - R:R at current price: 0.66:1 — does NOT qualify
+   - Action: WATCH — alert at $82; do not enter today
+
+3. **ETN (Eaton) — PASS**
+   - trend=downtrend ($306 vs MA50 $362, MA200 $393); near 52-week low (2.6%). Was previous position. Thesis broken. Do not re-enter until confirmed trend recovery.
+
+### Risk Factors
+- SPY in downtrend (below both MAs, RSI 31.2) — broad market headwind for all new longs
+- VIX ~21-22 approaching 25 threshold — if VIX crosses 25, NO new options + tighten stock stops to 7%
+- Fed rate hike Dec 8-9 (now 3.75-4.00%) — fresh headwind into 2027
+- Retail Sales today (8:30am) — binary event; miss = broad sell-off
+- NVDA governance crisis ongoing — signals potential contagion to AI/semiconductor sector
+- S&P 500 worst December start since 2018
+- ETN in full downtrend; XOM weakening; previous leading-sector names have rolled over
+
+### Decision
+**HOLD** — No new positions.
+- No setup passes all entry gates simultaneously today
+- SPY downtrend + VIX ~22 + rate-hike headwind = wrong tape for initiating
+- Retail Sales at 8:30am is binary risk; wait for the print
+- XOM: best R:R (2.85:1) but trend gate fails; watch for $155 reclaim
+- XLP: sector leader but R:R fails at current price; need $82 for 2:1
+- Preserve $91,808 capital; patience > activity
