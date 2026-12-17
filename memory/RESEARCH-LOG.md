@@ -990,3 +990,63 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-17 — Pre-Market Research (Day ~158, Wednesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231.20
+- Open positions: 0 | Open orders: 0 | Daytrade count: 0
+- API status: LIVE ✅
+- NOTE: ~15-week log gap (Aug 18 → Dec 17). Last TRADE-LOG entry Sep 2 (Day 81, NVDA held). Current equity $91,807.80 all cash — NVDA position stopped out post-Sep 2 (trailing stop was $207.42 on Sep 2). Backfill needed in TRADE-LOG.
+
+### Market Context
+- **Oil (WTI):** ~$97-105/bbl estimated (Oct 16 data: $97.39 WTI, $105.45 Brent; exact Dec 17 price unavailable; energy sector +40% YTD confirms elevated prices). Sources: 5paisa, Fortune.
+- **S&P 500 futures (Dec 17 pre-market):** +0.9–1.27% (ES=F ~7,122); tech leading, second consecutive positive pre-market session. Recovering from Dec 15 selloff (S&P −1.3%) after Dec 16 bounce (+1.17%) on Anthropic AI news. Sources: Morningbeat, PremarketDaily, CNBC.
+- **VIX:** ~23–25 (Dec 15 reading: 25.40; bounced Dec 16; exact Dec 17 level unconfirmed). Elevated — approaching the VIX >25 options ban threshold. Peak was 35.89 on Nov 20. Source: Macrotrends, 247wallst.
+- **Fed:** Raised to 4.00–4.25% on Dec 9, 2026 (unanimous 12-0). Dot plot: median end-2027 at 4.60% (+2 more hikes). Hawkish environment; short-end yields rose on decision day. Sources: CNBC, MasEconomics, Raisin, CentralBanking.
+- **Key events today (Dec 17):**
+  - Micron (MU) Q1 FY27 earnings after close, ~4:30pm ET — consensus ~$35–38 EPS, $61.5B revenue
+  - Howard Lutnick (Commerce Secretary nominee) Senate hearing — Nvidia chip smuggling in China focus; semiconductors on watch
+  - Accenture, Nike, General Mills earnings pre-market
+- **Sector momentum YTD (through Dec 9, 2026, FT Portfolios / S&P Global):**
+  - Energy (XLE): +39.75% — clear leader
+  - 10 of 11 sectors positive through Dec 4; Communication Services last at −5.73%
+  - S&P 500 overall: ~+0.7% YTD (CNBC Dec 15–16; down from +14% peak in Oct)
+- **SPY technical:** Weakening trend — below MA50 ($744.12) and MA200 ($735.47). RSI 36.0. 52-week: 43.9% (mid range, $629.29–$781.59). SPY Dec 16 close: $696.11.
+
+### Trade Ideas
+
+**1. XOM (ExxonMobil) — WATCH only, no entry today**
+- Trend: weakening (price $146.74 below MA50 $167.79 and MA200 $157.51) — fails stock entry gate
+- RSI 25.1 — deeply oversold; prior session volume 1.83× normal (972,957 vs 530,551 avg) — elevated selling pressure
+- Catalyst: Energy sector leading +40% YTD; Dec 2 ExxonMobil raised 2027 guidance: 10% production increase, $20B buybacks, FCF growth. Source: BusinessWire/Boereport.
+- Entry gate: sector ✅, catalyst ✅, trend ❌ (weakening — below both MAs), R:R unverified at current prices → NO ENTRY
+- Next earnings: ~late Jan 2027 (inferred from Oct 23 Q3 pattern; Q4 FY26 likely Jan 30)
+- Action: WATCH for stabilization above MA200 ($157.51). Would need price reclaim of $155+ before reconsidering entry.
+
+**2. MU (Micron Technology) — POST-EARNINGS WATCH, no pre-earnings entry**
+- Earnings tonight (Q1 FY27, ~4:30pm ET) — strategy rule: no premium within 5 trading days of earnings
+- Current: $801.03, strong_uptrend (above MA50 $801.00 and MA200 $797.97), RSI 55.6 (bullish)
+- Context: Prior Q4 FY26 blowout — EPS $33.42 (beat by $1.60), revenue $54.23B (+379% YoY). Q1 guidance: $61.5B rev, $38.15 EPS adj. Source: SeekingAlpha/Finviz.
+- Pre-market catalyst: S&P 500 futures up ~1% partly on MU anticipation; prior session volume 0.99× normal (quiet ahead of print)
+- Next earnings: TODAY (Dec 17 after close) — event risk ⚠️
+- Action: Monitor tonight's report. If strong beat + guidance → evaluate stock entry Friday/Monday once event risk clears and trend confirmed intact.
+
+### Risk Factors
+1. VIX ~25: borderline options ban. If confirmed >25 → no new options; tighten stock stops to 7%. If VIX >30 → no new positions.
+2. Fed hawkish (4.25%, +2 hikes in 2027): rates-higher environment is a structural headwind for growth/tech.
+3. SPY in weakening trend (below both MAs): no broad market tailwind for new positions.
+4. Lutnick hearing + Nvidia chip smuggling: potential for expanded semiconductor export restrictions — overhang on chips sector.
+5. MU binary risk tonight: miss on earnings or weak guidance → semis selloff across the board.
+6. Log gap: ~15 weeks of trades/EOD snapshots not documented. Backfill needed to audit NVDA stop-out and any other activity.
+
+### Decision
+**HOLD — no new positions today.**
+- VIX ~25 (elevated): caution gates all new entries.
+- Market in recovery mode — wait for stability before committing capital.
+- XOM: oversold but failing trend gate — patience.
+- MU: earnings tonight — strategy rules prevent pre-earnings entry.
+- Pre-earnings next-earnings dates recorded: MU = Dec 17 2026 (today); XOM = ~Jan 30, 2027.
+- Tomorrow's pre-market brief: include MU earnings results and updated XOM/energy thesis.
