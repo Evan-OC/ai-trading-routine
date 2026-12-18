@@ -101,3 +101,54 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-12-18
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,807.80 |
+| Week return | +$0 (0.00%) |
+| S&P 500 week | +3.05% |
+| Bot vs S&P | -3.05% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*SPY ref: Dec 11 close $705.35 → Dec 18 close $726.86 = +3.05% (from Alpaca bars). Daily: Mon -1.12%, Tue -1.27%, Wed +1.10%, Thu +3.30%, Fri +1.08%. Since launch: Us -8.19% vs SPY -0.64% (May 7 $731.53 → $726.86), behind 7.55 pts. 100% cash since NVDA trailing stop filled Oct 15 ($214.49, 84 sh). EOD snapshots Sep 3–Dec 17 not committed (missing runs).*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | — |
+
+### What Worked
+- Cash was right on Mon–Tue: SPY fell -2.4% combined, we lost nothing
+- No forced/chased entries; no rule violations
+
+### What Didn't Work
+- Missed the Wed–Fri rebound (SPY +5.5% off Tue close); 0% invested all week
+- No new position since the Oct 15 NVDA stop-out — two months of cash while SPY recovered
+- Missing EOD/research logging for ~3.5 months weakens audit trail
+
+### Key Lessons
+- Prolonged all-cash is itself a risk to the beat-the-S&P goal; conviction gate is fine but the watchlist must be refreshed so setups get found
+- Sharp V-shaped reversals (Tue low → Fri high) punish waiting for confirmation
+
+### Adjustments for Next Week
+- Pre-market scan for stock-sleeve setups in leading sectors; deploy only if full gate passes
+- Resume daily EOD snapshots in TRADE-LOG
+- Check VIX each morning; rules unchanged
+
+### Overall Grade: C-
+*Capital preserved but flat vs SPY +3.05%. No rule violations, no activity. Rules unchanged.*
