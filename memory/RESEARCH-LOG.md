@@ -990,3 +990,39 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-18 — Pre-market Research (Friday)
+
+### Account Snapshot
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying power: $367,231 | Daytrade count: 0
+- Positions: none. Open orders: none. (Note: no EOD snapshots in TRADE-LOG since Sep 2; last_equity $91,807.80 used as yesterday's close.)
+- Since launch: −$8,192 (−8.19%). SPY $731.53 (May 7) → $719.07 = −1.70%. Behind by 6.5 pts.
+- SPY: Dec 16 $696.11 → Dec 17 $719.07 (+3.30%). Signals: weakening (below MA50 $742.96, above MA200 $735.64? no — price below both), RSI 47.9, 52w 58.9%.
+
+### Market Context
+- Dec 17: S&P 500 +3.19% to 7,196.60, Nasdaq ~+4.25%, Nvidia ~+12% — big AI rally after Dec 10/15 selloffs. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html), [Rio Times](https://riotimesonline.com/global-economy-briefing-december-18-2026)
+- Futures: ~−0.4% premarket after Micron's weak forward revenue guide (unconfirmed dating). Source: [CNBC premarkets](https://www.cnbc.com/markets/pre-markets/)
+- Oil: WTI ~$81.3, Brent ~$89.5 (−0.2%). Source: [Gulf News](https://gulfnews.com/business/energy/oil-prices-mixed-as-brent-and-wti-slip-murban-crude-jumps-42-will-global-surplus-emerge-in-2027-1.500788318)
+- VIX: 20.38 close Dec 17 (−14% from 23.77; was >25 around Dec 15 after Fed hike + signal of 2 more in 2027). Source: [Saxo](https://home.saxo/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026)
+- Today: quarterly options/futures expiry (quad witching, thin trading); UMich final + inflation expectations; BoJ hiked to 1.50%. Earnings light: CCL, DRI, WGO before open. Source: [Tickmill](https://www.tickmill.com/blog/daily-market-outlook-december-18-2026)
+- Sectors YTD: Energy leads (XLE ~+27%), Comm Services lags (~−8%). Dec 15 all sectors fell. Source: [DeanFi](https://deanfi.com/insights/marketpulse/2026-12-15/)
+
+### Signals (watch list; no holdings)
+- NVDA: $137.78 | downtrend | RSI 43.9 | 52w 15.6% | ATR 6.97% | vol 0.76x | next earnings: unknown (est. late Feb 2027)
+- XLE: $58.71 | weakening (below both MAs) | RSI 37.8 | 52w 56.3% | vol 0.71x
+- XLP: $88.02 | pullback_in_uptrend | RSI 39.1 | 52w 66.7% | vol 0.65x
+
+### Trade Ideas
+1. XLP — WATCH. Pullback in uptrend, defensive; wait for RSI turn/volume. Entry ~$88, stop ~$79.2 (10% trail), target ~$95.
+2. XLE — WATCH. Leading sector but trend weakening, RSI 37.8; needs reclaim of MA200 $60.28.
+3. NVDA — NO. Downtrend, below both MAs; fails trend gate.
+
+### Risk Factors
+- Whipsaw: ±3% index days; Micron guide-down may reverse yesterday's rally.
+- Quad witching, thin volume.
+- Fed hiking path (2 more in 2027) = pressure on growth.
+
+### Decision
+**HOLD.** 100% cash. VIX 20.4 (no restrictions) but no candidate passes trend + conviction; patience > activity.
