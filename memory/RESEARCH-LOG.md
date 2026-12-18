@@ -999,7 +999,7 @@ We trail SPY by 7.49 points since launch.
 - Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying power: $367,231 | Daytrade count: 0
 - Positions: none. Open orders: none. (Note: no EOD snapshots in TRADE-LOG since Sep 2; last_equity $91,807.80 used as yesterday's close.)
 - Since launch: −$8,192 (−8.19%). SPY $731.53 (May 7) → $719.07 = −1.70%. Behind by 6.5 pts.
-- SPY: Dec 16 $696.11 → Dec 17 $719.07 (+3.30%). Signals: weakening (below MA50 $742.96, above MA200 $735.64? no — price below both), RSI 47.9, 52w 58.9%.
+- SPY: Dec 16 $696.11 → Dec 17 $719.07 (+3.30%). Signals: weakening (price below MA50 $742.96 and MA200 $735.64), RSI 47.9, 52w 58.9%.
 
 ### Market Context
 - Dec 17: S&P 500 +3.19% to 7,196.60, Nasdaq ~+4.25%, Nvidia ~+12% — big AI rally after Dec 10/15 selloffs. Sources: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html), [Rio Times](https://riotimesonline.com/global-economy-briefing-december-18-2026)
