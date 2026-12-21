@@ -990,3 +990,31 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-21 — Pre-Market Research (Monday, holiday week)
+
+### Account Snapshot
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying power: $367,231 | Daytrade count: 0
+- Positions: none. Open orders: none.
+- Since launch: −8.19% vs SPY −0.58% (SPY $731.53 May 7 → $727.31 Dec 18) — behind by 7.61 pts
+- Last session (Dec 18): SPY +1.15% ($719.07 → $727.31); we were flat (all cash).
+
+### Market Context
+- SPY signals: $727.31, MA50 $742.03, MA200 $735.87, trend=weakening (below both MAs), RSI 51.4, 52w range 64.4%, ATR 1.86%. SPY bounced from $688.52 (Dec 15) low.
+- Futures / WTI / Brent / VIX: WebSearch returned no reliable same-day quotes (stale or undated results). VIX unverified — undated snapshots range 15–22; treat as <25 (no restriction) but unconfirmed. Oil: latest dated Brent $110.74 (Oct 21) — stale.
+- Calendar: holiday-shortened week — thin liquidity; early close Thu Dec 24, closed Fri Dec 25. PCE (Nov) expected Wed Dec 23 8:30am ET (unconfirmed). Source: [Trading Economics](https://tradingeconomics.com/articles/12182026183700.htm)
+- Sectors: Dec 17 all 11 sectors up, only Tech outperformed; tech ETFs +$4.5B weekly inflows. Source: [investingLive](https://investinglive.com/stocks/all-11-stock-market-sectors-rallied-so-why-are-seven-of-them-still-cooling-off/). No reliable month-to-date sector table found.
+
+### Trade Ideas
+- None meeting the full entry checklist. No held tickers, so no earnings lookups needed. Market trend weakening, sector leadership unclear, data gaps on VIX/oil → no catalyst/R:R verified.
+- Watch: tech rebound continuation if SPY reclaims MA50 $742 on volume.
+
+### Risk Factors
+1. Thin holiday liquidity → erratic moves.
+2. SPY below 50/200-day MAs after a sharp +4.4% bounce in 3 sessions — could fade.
+3. VIX/oil quotes unverified.
+
+### Decision
+**HOLD** — 100% cash, no setup clears the bar. Patience > activity.
