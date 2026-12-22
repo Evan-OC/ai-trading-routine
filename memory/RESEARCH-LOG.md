@@ -990,3 +990,42 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-22 — Pre-Market Research (Tuesday)
+
+### Account
+- Equity: $91,807.80 | Cash: $91,807.80 (100%) | Buying Power: $367,231 | Daytrade count: n/a (no trades)
+- Open positions: 0 | Open orders: 0
+- Since launch: −$8,192 (−8.19%) vs SPY +0.00% ($731.53 May 7 → $731.55 Dec 21). Behind by 8.2 pts.
+- Gap note: no EOD snapshots after Sep 2 in TRADE-LOG; account flat/all-cash as of Dec 21 (NVDA position no longer held; exit not logged).
+- API status: LIVE ✅
+
+### Market Context
+- S&P 500 futures: ~−0.2% to −0.35% (~7,390) after 4-session rally; chip-export-controls bill passed House → chips soft. Sources: [aktiencheck](https://aktiencheck.de/en/artikel/sp-500-vorboerse-22-12-2026), [marketdowntoday](https://marketdowntoday.com/)
+- SPY Dec 21 close $731.55 (+0.58%); trend=weakening (MA50 $741.09 > price > MA200 $736.16 barely below), RSI 53.2.
+- WTI ~$82, Brent ~$90 — Hormuz ship attacks supporting oil. Source: [OilPriceAPI](https://www.oilpriceapi.com/oil-prices-today)
+- VIX: ~17.4 (Dec 18 close; Dec 15 was 25.4, Dec 10 26.2 → vol collapsed). Source: [VIXChart](https://vixchart.com/learn/vix-level-today). No VIX overrides.
+- Today: Conference Board consumer confidence 10:00 ET. Wed Dec 23: PCE (core ~3.3% y/y exp), Q3 GDP 3rd est (prior 4.3%), claims (prior 181K). Holiday-thin liquidity. Sources: [heygotrade](https://heygotrade.com/en/news/weekly-economic-outlook-2026-12-21), [XTB](https://xtb.com/int/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026)
+- Yields: 10yr near 5% is the cited ceiling on equities; Fed hike fears drove Dec 10/15 selloffs (−2.9%, −1.3%). Source: [DeanFi](https://deanfi.com/insights/marketpulse/2026-12-10/)
+- Sectors Dec 21: Energy +1.4%, Industrials +0.8%, Staples −0.85%. YTD: Energy ~+31%, Staples ~+16%, Industrials ~+5%. Source: [EdgeConsultancy](https://edgeconsultancykw.com/us-market-wrap-21-december-2026/)
+
+### Signals
+- XLE $60.55: pullback_in_uptrend (MA50 $63.73, MA200 $60.32), RSI 46.8, 52w 63.3%, ATR 2.2%, vol 0.76×. Earnings: N/A (ETF).
+- XLI $166.80: bouncing_off_lows (MA50 $166.38 < MA200 $172.37), RSI 52.5, 52w 36.3%, ATR 1.9%, vol 0.84×. Earnings: N/A (ETF).
+- NVDA $141.45: downtrend (MA50 $172.38, MA200 $198.75), RSI 46.3, 52w 18.5%, vol 0.53×. Next earnings ~late Feb 2027 (est., not verified). Fails trend gate.
+
+### Trade Ideas
+1. **XLE — WATCH.** Catalyst: Hormuz attacks / oil $82. Leading sector. Needs reclaim of MA50 $63.73 w/ volume ≥1.5×. Entry >$63.8, stop −10%, target ~$68 (~+6%) → R:R <2:1 now. No entry.
+2. **XLI — WATCH.** Leading sector rebound; still below MA200. Needs close above $172.37. No entry.
+3. Semis: chip-export law = headline risk; NVDA in downtrend. Avoid.
+
+### Risk Factors
+1. PCE/GDP tomorrow; hot print → Fed-hike fear, repeat of Dec 10/15 selloffs.
+2. 10yr yield ~5%.
+3. Chip-export legislation / China retaliation.
+4. Thin holiday liquidity, gap risk.
+
+### Decision
+**HOLD** — 100% cash. No idea passes trend + R:R gates; PCE tomorrow. Patience > activity.
