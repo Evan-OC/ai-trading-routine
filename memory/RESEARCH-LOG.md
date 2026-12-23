@@ -990,3 +990,39 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-23 — Pre-Market Research
+
+### Account Snapshot
+- Equity $91,807.80 | Cash $91,807.80 (100%) | Buying power $367,231 | Daytrade count n/a
+- Positions: none. Open orders: none.
+- Since launch: −8.19% vs SPY −0.40% (SPY $731.53 → $728.62 Dec 22 close) — behind 7.79 pts.
+- Yesterday SPY −0.40% (731.55 → 728.62); we 0.0% (cash).
+
+### Market Context
+- S&P 500 futures ~+0.1% (sources mixed: +0.11% Fortune, −0.23% Union Star). Tue close 7,318.07 (−0.42%), Nasdaq −1.08% (chip/Nvidia weakness). Sources: [Fortune](https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia), [Premarket Daily](https://premarketdaily.com/2026/12/23/will-trump-sign-the-chip-bill-weighing-on-nvidia-as-pce-inflation-looms/)
+- Oil: WTI ~$82–84, Brent ~$91–93 (Iran/tanker attacks vs Trump "no immediate plans" for more action; Brent +~14% in a week). Sources: [FXStreet](https://fxstreet.com/news/wti-holds-losses-near-8400-as-traders-assess-rising-saudi-exports-escalating-middle-east-attacks-202612230058), [Invezz](https://invezz.com/news/2026/12/23/brent-crude-rebounds-nearly-14-in-a-week-is-100-oil-back-on-the-table)
+- VIX ~17.3 (Dec 22 close, single source) — all rules active. Source: [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-tuesday-1-76-prozent-higher-at-17-30-amid-chip-losses/70695856)
+- Today's data (8:30 ET): Nov PCE (core exp +0.2% m/m), Q3 GDP 3rd est (4.3%), durable goods; new homes 10:00; EIA 10:30. Earnings thin. Source: [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html)
+- Sectors: Energy best of 2026 by wide margin (~+28–30% YTD); tech is the Dec comeback leader but chip names slipping; S&P ~+2% YTD. Source: [Kalkine](https://kalkine.com/news/general-news/why-energy-is-2026s-best-performing-sector-while-tech-leads-decembers-comeback)
+- Trump chip-bill decision pending (headline risk for NVDA/semis).
+
+### Signals
+- SPY: weakening (below MA50 740.10, just under MA200 736.41 → 728.62), RSI 51.8, ATR 1.73%, 52w 65%.
+- XOM: $158.69, pullback_in_uptrend (MA50 166.70, MA200 157.59), RSI 49.5, 52w 58%, ATR $3.50 (2.2%), vol 1.29×. Next earnings ~Jan 29, 2027 (unconfirmed; [Zacks](https://www.zacks.com/stock/research/XOM/earnings-calendar)).
+- XLE: $61.44, pullback_in_uptrend, RSI 50.7, 52w 67%, vol 0.76×.
+
+### Trade Ideas
+1. **XOM — WATCH.** Catalyst: oil/Iran supply risk, energy leads 2026. Entry ~$155–158 on stabilization above MA200 $157.6; stop 10% trail (~$142); target $176 (~+11%). R:R ~1.1–1.5:1 → fails 2:1 intent; trend only "pullback" (below MA50). No entry.
+2. **XLE — WATCH.** Same thesis, same pullback. Needs reclaim of MA50 $63.6 on volume.
+3. None other meets bar. SPY itself below both MAs.
+
+### Risk Factors
+- PCE print 8:30 ET; hot core → rate-fear selloff.
+- Chip-bill/Nvidia headline risk; Nasdaq −1.08% yesterday.
+- Oil whipsaw on Iran headlines; thin holiday liquidity; market closes early Dec 24.
+
+### Decision
+**HOLD** — 100% cash, no position meets bar. Patience > activity.
