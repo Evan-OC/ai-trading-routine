@@ -177,3 +177,14 @@ Starting capital: $100,000 (Alpaca paper, account PA3KWFDK8Y28).
 | — | — | — | — | — | — | — |
 
 **Notes:** No open positions, no open orders, no trades today. 100% cash. Day P&L baseline = Alpaca last_equity $91,807.80 (no EOD snapshots logged Sep 3–Dec 21; last logged was Sep 2 at $93,461). Snapshot taken ~3:15pm ET (run fired before the close); SPY bar $731.55 → $726.86 = −0.64% so far today — we beat SPY by +0.64 pts by sitting in cash. Since launch (May 7, SPY $731.53): Us −8.19% vs SPY −0.64%, behind by 7.55 pts. Web search returned no confirmed Dec 22 S&P 500 close yet (Dec 18 close 7,301.33 per 247wallst). No research-log entry today; no new entry. Trades today: 0. Trades this week: 0.
+
+---
+
+### Dec 24 — EOD Snapshot (Thursday, early close)
+**Portfolio:** $91,808 | **Cash:** $91,808 (100%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,192 (−8.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — |
+
+**Notes:** No open positions, no open orders, no trades today. 100% cash. SPY bar $734.48 → $740.08 = +0.76%; we lagged by 0.76 pts by sitting in cash. Since launch (May 7, SPY $731.53): Us −8.19% vs SPY +1.17%, behind by 9.36 pts. Web search found no confirmed Dec 24, 2026 S&P 500 close; SPY used as proxy. SPY trend strong_uptrend, RSI 56.7. Trades today: 0. Trades this week: 0.
