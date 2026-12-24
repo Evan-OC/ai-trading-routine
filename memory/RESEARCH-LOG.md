@@ -990,3 +990,24 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+## 2026-12-24 — Pre-Market Research (Thursday, Christmas Eve, half-day)
+
+### Account Snapshot
+- Equity $91,807.80 | Cash $91,807.80 (100%) | Buying power $367,231 | Daytrade count: 0
+- No open positions, no open orders. Phase P&L −$8,192 (−8.19%) vs SPY +0.40% (SPY $731.53 → $734.48 at Dec 23 close).
+
+### Market Context
+- Markets close 1:00pm ET today (options 1:15pm); bonds 2:00pm; closed Fri Dec 25. Sources: [Coinpaper](https://coinpaper.com/40841/is-the-stock-market-open-on-christmas-eve-2026-nyse-and-nasdaq-holiday-hours), [Baltimore Chronicle](https://baltimorechronicle.com/finances/stock-market-hours-on-christmas-eve-2026-nyse-and-nasdaq-close-early-on-december-24/)
+- Futures / VIX / oil: WebSearch returned no reliable live Dec 24 quotes (unverified). Treat as thin holiday liquidity.
+- SPY Dec 23 close $734.48 (+0.80%); trend=weakening (MA50 $739.23 / MA200 $736.70), RSI 54.4, vol 0.56× avg.
+- Seasonality: "Santa Rally" window opens today (unverified for 2026).
+
+### Trade Ideas
+- None meet the bar. No signal cards pulled for candidates; thin half-day liquidity, SPY below MA50 and near MA200, VIX unverified. Earnings dates not researched (no candidates).
+
+### Risk Factors
+- Half-day thin liquidity / wide spreads; unverified VIX; 100% cash and lagging SPY by 8.6 pts is not a reason to force trades.
+
+### Decision
+**HOLD** — no new positions. Patience > activity.
