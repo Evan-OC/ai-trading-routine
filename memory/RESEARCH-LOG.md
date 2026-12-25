@@ -990,3 +990,22 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-25 — Pre-Market Research (Friday, Christmas Day)
+
+**Market status:** US markets CLOSED (Christmas holiday). No trading, no new quotes. Full WebSearch research skipped as stale/irrelevant.
+
+**Account snapshot:** Equity $91,807.80 | Cash $91,807.80 (100%) | Buying power $367,231 | Positions: 0 | Open orders: 0 | Phase P&L −$8,192 (−8.19%)
+**SPY:** Dec 24 close $740.08 (+0.76% vs Dec 23 $734.48). Since launch (May 7 $731.53): +1.17%. We trail by 9.36 pts.
+
+### Trade Ideas
+None. Market closed; no signals pulled. Next session: Mon Dec 28.
+
+### Risk Factors
+1. 100% cash in a rising market — lagging SPY since launch; no high-conviction setup identified, patience rule applies.
+2. Thin holiday-week liquidity.
+
+### Decision
+**HOLD** — market closed, no orders.
