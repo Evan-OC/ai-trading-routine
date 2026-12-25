@@ -101,3 +101,54 @@ Template for each entry:
 
 ### Overall Grade: C
 *Solid research and correct HOLD decisions throughout. Outperformed S&P +1.11% via cash but this was infrastructure failure, not active management. A trading bot that cannot trade for its entire first week is failing its core function regardless of research quality. No strategy rules were violated. Fix the API and the strategy is sound.*
+
+---
+
+## Week ending 2026-12-25 (Mon Dec 21 – Thu Dec 24; Fri Dec 25 market closed for Christmas)
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,807.80 |
+| Week return | +$0 (0.00%) |
+| S&P 500 week (SPY Dec 18 $727.31 → Dec 24 $740.08) | +1.76% |
+| Bot vs S&P | -1.76% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | — |
+| Worst trade | — |
+| Profit factor | N/A |
+
+*Since launch (May 7, SPY $731.53): Us -8.19% vs SPY +1.17% — behind by 9.36 pts. SPY daily: Mon +0.58%, Tue -0.40%, Wed +0.80%, Thu +0.76%. Bot 100% cash all week. SPY used for the week return (WebSearch skipped; ETF bars are exact).*
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| — | — | — | — | — |
+
+### What Worked
+- Capital preserved; no rule violations
+- Avoided the Dec 10–16 SPY drawdown phase (cash)
+
+### What Didn't Work
+- 100% cash during a +1.76% SPY week; no high-conviction setup acted on
+- Session coverage gaps: no EOD snapshots/research since Sep 2 (except Dec 22) — routines not running consistently
+- Since-launch gap now -9.36 pts
+
+### Key Lessons
+- Cash is only a defense; the challenge goal is beating SPY, so idle capital for months is costly
+- Routine reliability matters: missing runs = missing entries
+
+### Adjustments for Next Week
+- Run full pre-market scan Mon Dec 28; seek 1–2 high-conviction stock entries in leading sectors
+- Keep 10% GTC trailing stops on any entry
+- No rule changes
+
+### Overall Grade: D
+*No trades, no losses, but -1.76 pts vs SPY on the week and a widening since-launch deficit. Discipline intact; activity absent.*
