@@ -16,16 +16,27 @@ portfolio with selective, high-conviction options as a return amplifier.
 Treat the account as four sleeves with separate rules. (Restructured
 2026-12-31 — see "Strategy v2" below.)
 
-### SPY Baseline Sleeve (everything not used by picks/options/buffer)
-- ALL idle cash is held in SPY. The bot is never mostly cash.
-- Purpose: match the S&P 500 by default; picks only need to beat SPY to add value.
-- SPY is NOT a pick: no trailing stop, no -7% cut, does not count toward the
-  6-position limit, 20% cap, theme cap, or trade gates.
-- Fund new picks/options by selling just enough SPY (whole shares).
-- Sweep: at every market-open run, if cash > 5% of equity, buy SPY with
-  (cash − 3% of equity), whole shares.
-- SPY is held through VIX > 25 / VIX > 30 and the drawdown trigger; those rules
-  apply to picks and options only.
+### Core Sleeve (everything not used by picks/options/buffer)
+- ALL idle cash is held in the core. The bot is never mostly cash.
+- Fixed target weights WITHIN the core (added 2026-12-31):
+  - **SPY 80%** — S&P 500, the benchmark
+  - **GLD 10%** — gold, diversifier that tends to move differently from stocks
+  - **USMV 10%** — US minimum-volatility stocks, lower-beta equity
+- Purpose: track the S&P 500 by default with a modest defensive cushion; picks
+  only need to beat SPY to add value. Results are still measured vs SPY.
+- Core ETFs are NOT picks: no trailing stop, no -7% cut, do not count toward
+  the 6-position limit, 20% cap, theme cap, or trade gates.
+- Funding: to pay for a pick/option, sell whole shares from the core ETF that
+  is most overweight vs its target first, then the next, until covered.
+- Sweep: at every market-open run, if cash > 5% of equity, buy core ETFs with
+  (cash − 3% of equity), filling the most underweight vs target first.
+- Rebalance: at market-open, if any core ETF is > 5 percentage points away from
+  its target weight within the core (e.g. GLD at 15.1% or 4.9%), trade it back
+  to target. Otherwise leave it — no daily churn.
+- Weights are FIXED. Never tilt the core defensively based on VIX, news, or
+  judgment — only the Friday weekly review may change the 80/10/10 targets.
+- The core is held through VIX > 25 / VIX > 30 and the drawdown trigger; those
+  rules apply to picks and options only.
 
 ### Picks Sleeve (individual stocks)
 - 0-6 swing stock positions, max 20% each (~$20k)
@@ -42,9 +53,9 @@ Treat the account as four sleeves with separate rules. (Restructured
   NO weeklies on earnings names
 
 ### Cash Buffer
-- 2-5% of equity only (target 3%). Anything above 5% is swept into SPY.
+- 2-5% of equity only (target 3%). Anything above 5% is swept into the core.
 
-## Core Stock Rules (apply to picks — NOT to SPY)
+## Core Stock Rules (apply to picks — NOT to core ETFs SPY/GLD/USMV)
 1. 0-6 open pick positions, max 20% each
 2. 10% trailing stop on every pick as a real GTC order
 3. Manual cut at -7% if trail hasn't fired
@@ -125,12 +136,12 @@ Treat the account as four sleeves with separate rules. (Restructured
    the gate to fill a quota, and do not skip a clean setup because "we
    already traded this week."
 
-## Entry Checklist (use before EVERY pick or options trade — not SPY)
+## Entry Checklist (use before EVERY pick or options trade — not core ETFs)
 - [ ] Specific catalyst named and dated?
 - [ ] Sector in the leading momentum tier?
 - [ ] Picks: price > 50-day AND > 200-day MA, sector ETF top 3 by 1-month return?
 - [ ] Picks: theme has < 2 picks, sector ETF has < 2 picks, theme total ≤ 30% after this buy?
-- [ ] Funded by selling SPY if cash buffer is insufficient?
+- [ ] Funded by selling the most-overweight core ETF if cash buffer is insufficient?
 - [ ] Stop / invalidation level identified (7-10% for stocks; underlying
       level for options)?
 - [ ] Target gives ≥ 2:1 R:R vs stop?
@@ -143,9 +154,9 @@ Treat the account as four sleeves with separate rules. (Restructured
 - Max total drawdown trigger: if account drops -10% from peak, halt new entries
   and force a strategy review in WEEKLY-REVIEW.md
 - VIX > 25: no new options trades, tighten pick stops to 7%
-- VIX > 30: no new picks or options; manage existing only (SPY sleeve still
-  held and still swept)
-- Drawdown trigger above halts new picks/options only — SPY stays held
+- VIX > 30: no new picks or options; manage existing only (core sleeve still
+  held, swept, and rebalanced)
+- Drawdown trigger above halts new picks/options only — core stays held
 - Two failed options trades in a row → pause options sleeve for 1 week,
   document lessons in WEEKLY-REVIEW.md
 - **Five consecutive losing trades (any sleeve, all-time) → mandatory 1-week
@@ -164,11 +175,13 @@ Diagnosis of May–Dec 2026 (11 closed trades, 2W/9L, profit factor 0.07, −8.1
 3. Dip-buying in downtrends ("200-day support, RSI oversold") → strength-only
    entries (rule 12).
 4. Rules bent mid-week to justify re-entries → Friday-only rule changes (rule 13).
-5. Mostly/all cash since Oct 15 while the goal is beating SPY → SPY baseline sleeve.
+5. Mostly/all cash since Oct 15 while the goal is beating SPY → core sleeve
+   (SPY 80 / GLD 10 / USMV 10) holds all idle cash.
 Baseline for measuring v2: see PROJECT-CONTEXT.md.
 
 ## Philosophy
-SPY is the floor: by default we own the market. Picks are the chassis upgrade —
+The core is the floor: by default we own the market (with a small gold +
+low-vol cushion). Picks are the chassis upgrade —
 each must earn its place against SPY. Options are the turbo — used sparingly, with a clear
 thesis, defined risk, and an exit plan. Most weeks the bot will not trade
 options at all. That is correct behavior. Conviction is rare; act on it when

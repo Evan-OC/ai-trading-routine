@@ -42,7 +42,7 @@ today is already at a full normal day's volume by midday (i.e. heavy).
 Read next-earnings from today's RESEARCH-LOG entry. Compute Portfolio
 scoreboard inputs per CLAUDE.md spec.
 
-STEP 3 — Cut losers immediately. SPY is the baseline sleeve: NEVER cut, stop, or tighten SPY. For every PICK where
+STEP 3 — Cut losers immediately. The core sleeve (SPY, GLD, USMV) is NEVER cut, stopped, or tightened. For every PICK where
 unrealized_plpc <= -0.07:
   bash scripts/alpaca.sh close SYM
   bash scripts/alpaca.sh cancel ORDER_ID    # cancel its trailing stop

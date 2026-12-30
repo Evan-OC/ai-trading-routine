@@ -24,10 +24,12 @@ runs per trading day plus two ad-hoc helpers.
 
 ## Strategy Hard Rules (quick reference)
 
-SPY baseline (strategy v2, from 2026-12-31):
-- All idle cash is held in SPY; cash buffer 2-5% only. Never mostly cash.
-- SPY has no stop, no -7% cut, and doesn't count toward position limits.
-- Sell SPY to fund picks; sweep cash > 5% into SPY at market-open.
+Core sleeve (strategy v2, from 2026-12-31):
+- All idle cash is held in the core: SPY 80% / GLD 10% / USMV 10% (fixed).
+- Cash buffer 2-5% only. Never mostly cash.
+- Core ETFs have no stop, no -7% cut, and don't count toward position limits.
+- Fund picks by selling the most-overweight core ETF; sweep cash > 5% into the
+  most-underweight; rebalance any core ETF > 5 pts off target at market-open.
 
 Picks sleeve (individual stocks):
 - Max 6 open picks, max 20% each.
@@ -54,7 +56,7 @@ Options sleeve (0-15% of equity, HARD CAP):
 Always:
 - Patience > activity. Most weeks, no options trade is correct.
 - VIX > 25: no new options; tighten pick stops to 7%.
-- VIX > 30: no new picks/options (SPY stays held).
+- VIX > 30: no new picks/options (core stays held).
 - Rule changes only in the Friday weekly review.
 
 ## API Wrappers

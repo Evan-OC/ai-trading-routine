@@ -44,15 +44,15 @@ per CLAUDE.md spec.
 
 STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:
-- Total picks after trade <= 6 (SPY never counts)
+- Total picks after trade <= 6 (core ETFs SPY/GLD/USMV never count)
 - Position cost <= 20% of equity
 - STRENGTH GATE: price > 50-day MA AND > 200-day MA (signals SYM), and its sector ETF is top 3 by 1-month return (today's RESEARCH-LOG). No oversold/support entries.
 - THEME CAP: < 2 open picks in this theme AND < 2 in this sector ETF; theme total <= 30% of equity after the buy (size ~15% if it's the 2nd pick in a theme). Write the theme in TRADE-LOG.
-- VIX <= 30 for any new pick or option (SPY sweep still runs)
+- VIX <= 30 for any new pick or option (core sweep still runs)
 - Catalyst documented in today's RESEARCH-LOG
 - daytrade_count leaves room (PDT: 3/5 rolling business days)
 
-STEP 3b — FUND FROM SPY (strategy v2): if total cost of approved buys > (cash - 3% of equity), first sell just enough whole SPY shares (market, day TIF) to cover the shortfall and wait for the fill. SPY is the funding source; never skip a valid pick for lack of cash.
+STEP 3b — FUND FROM CORE (strategy v2): if total cost of approved buys > (cash - 3% of equity), first sell just enough whole shares from the core (SPY/GLD/USMV) to cover the shortfall — sell the ETF most overweight vs its 80/10/10 target first, then the next — market, day TIF, and wait for the fills. The core is the funding source; never skip a valid pick for lack of cash.
 
 STEP 4 — Execute the buys (market orders, day TIF):
   bash scripts/alpaca.sh order '{"symbol":"SYM","qty":"N","side":"buy","type":"market","time_in_force":"day"}'
@@ -67,9 +67,9 @@ If also blocked, queue the stop in TRADE-LOG as "PDT-blocked, set tomorrow AM".
 STEP 6 — Append each trade to memory/TRADE-LOG.md (matching existing format):
 Date, ticker, side, shares, entry price, stop level, thesis, target, R:R.
 
-STEP 6b — SPY SWEEP (strategy v2 — run EVERY market-open, even if no picks traded and even if VIX > 30; STEP 3 checks do NOT apply to SPY): re-pull account. If cash > 5% of equity, buy floor((cash - 0.03 x equity) / SPY ask) SPY shares, market, day TIF. NO trailing stop and NO -7% cut on SPY, ever. Log it in TRADE-LOG as "SPY sweep" (shares, price). An SPY sweep counts as a trade for STEP 8 (commit + push).
+STEP 6b — CORE SWEEP + REBALANCE (strategy v2 — run EVERY market-open, even if no picks traded and even if VIX > 30; STEP 3 checks do NOT apply to core ETFs). Core = SPY 80% / GLD 10% / USMV 10% (fixed targets, weights measured within the core). Re-pull account + positions. (a) SWEEP: if cash > 5% of equity, spend (cash - 0.03 x equity) on core ETFs, buying the most underweight vs target first so weights move toward 80/10/10 (whole shares, market, day TIF). (b) REBALANCE: if any core ETF is > 5 percentage points from its target weight within the core, sell the overweight one / buy the underweight one(s) back to target. Otherwise do nothing. NO trailing stop and NO -7% cut on SPY, GLD, or USMV, ever. Never tilt weights on VIX/news. Log each fill in TRADE-LOG as "Core sweep" or "Core rebalance" (ticker, shares, price). Core trades count as trades for STEP 8 (commit + push).
 
-STEP 7 — ClickUp notification. Only if at least one pick/option trade fired, or an SPY sweep/sale > $5,000 happened (SPY-only: one short line, e.g. "Moved $X idle cash into SPY"). Plain
+STEP 7 — ClickUp notification. Only if at least one pick/option trade fired, or core sweep/rebalance/funding trades > $5,000 happened (core-only: one short line, e.g. "Moved $X idle cash into the core: SPY $X / GLD $X / USMV $X"). Plain
 English, every trade explained, peers shown, news cited. Use this
 template verbatim, one "Bought" block per trade.
 

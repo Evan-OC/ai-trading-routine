@@ -18,7 +18,7 @@ STEP 2 — Pull current state + scoreboard inputs:
   bash scripts/alpaca.sh bars SPY 30
   bash scripts/alpaca.sh signals SPY
 
-STEP 3 — Cut losers immediately. SPY is the baseline sleeve: NEVER cut, stop, or tighten SPY. For every PICK where
+STEP 3 — Cut losers immediately. The core sleeve (SPY, GLD, USMV) is NEVER cut, stopped, or tightened. For every PICK where
 unrealized_plpc <= -0.07:
   bash scripts/alpaca.sh close SYM
   bash scripts/alpaca.sh cancel ORDER_ID    # cancel its trailing stop
