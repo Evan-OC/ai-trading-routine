@@ -42,7 +42,7 @@ today is already at a full normal day's volume by midday (i.e. heavy).
 Read next-earnings from today's RESEARCH-LOG entry. Compute Portfolio
 scoreboard inputs per CLAUDE.md spec.
 
-STEP 3 — Cut losers immediately. For every position where
+STEP 3 — Cut losers immediately. SPY is the baseline sleeve: NEVER cut, stop, or tighten SPY. For every PICK where
 unrealized_plpc <= -0.07:
   bash scripts/alpaca.sh close SYM
   bash scripts/alpaca.sh cancel ORDER_ID    # cancel its trailing stop
@@ -51,7 +51,7 @@ Log the exit to TRADE-LOG: exit price, realized P&L, "cut at -7% per rule".
 STEP 4 — Tighten trailing stops on winners. For each eligible position,
 cancel old trailing stop, place new one:
 - Up >= +20% -> trail_percent: "5"
-- Up >= +15% -> trail_percent: "7"
+- Up >= +8% -> trail_percent: "7" (strategy v2 breakeven lock: at +8% a 7% trail sits at/above entry. Skip if the current trail is already <= 7%.)
 Never tighten within 3% of current price. Never move a stop down.
 
 STEP 5 — Thesis check. If a thesis broke intraday, cut the position even

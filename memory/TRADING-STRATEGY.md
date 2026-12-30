@@ -13,10 +13,22 @@ portfolio with selective, high-conviction options as a return amplifier.
   soft discipline check.
 
 ## Portfolio Sleeves
-Treat the account as two sleeves with separate rules.
+Treat the account as four sleeves with separate rules. (Restructured
+2026-12-31 — see "Strategy v2" below.)
 
-### Core Equity Sleeve (target 70-85% of equity)
-- 4-6 swing stock positions, max 20% each (~$20k)
+### SPY Baseline Sleeve (everything not used by picks/options/buffer)
+- ALL idle cash is held in SPY. The bot is never mostly cash.
+- Purpose: match the S&P 500 by default; picks only need to beat SPY to add value.
+- SPY is NOT a pick: no trailing stop, no -7% cut, does not count toward the
+  6-position limit, 20% cap, theme cap, or trade gates.
+- Fund new picks/options by selling just enough SPY (whole shares).
+- Sweep: at every market-open run, if cash > 5% of equity, buy SPY with
+  (cash − 3% of equity), whole shares.
+- SPY is held through VIX > 25 / VIX > 30 and the drawdown trigger; those rules
+  apply to picks and options only.
+
+### Picks Sleeve (individual stocks)
+- 0-6 swing stock positions, max 20% each (~$20k)
 - Trend + momentum names in leading sectors
 - Held days to weeks
 
@@ -29,14 +41,18 @@ Treat the account as two sleeves with separate rules.
 - NO short premium, NO naked options, NO undefined-risk spreads, NO 0DTE,
   NO weeklies on earnings names
 
-### Cash Sleeve
-- 0-15% dry powder for new entries / volatility events
+### Cash Buffer
+- 2-5% of equity only (target 3%). Anything above 5% is swept into SPY.
 
-## Core Stock Rules
-1. 4-6 open stock positions, max 20% each
-2. 10% trailing stop on every stock position as a real GTC order
+## Core Stock Rules (apply to picks — NOT to SPY)
+1. 0-6 open pick positions, max 20% each
+2. 10% trailing stop on every pick as a real GTC order
 3. Manual cut at -7% if trail hasn't fired
-4. Tighten trail: 7% at +15% open profit, 5% at +20%
+4. Tighten trail (by open profit vs entry):
+   - **+8% → replace with 7% trailing stop** (stop ≥ entry price = breakeven
+     lock; a trade that reaches +8% can no longer become a loss). Added 2026-12-31.
+   - +15% → 7% (already in place from the +8% step)
+   - +20% → 5%
 5. Never place a stop within 3% of current price; never move a stop down
 6. No weekly trade-count cap — open as many positions as conviction supports,
    subject to position-count and sleeve-size limits above
@@ -58,6 +74,16 @@ Treat the account as two sleeves with separate rules.
       why the elevated daily volatility is acceptable (e.g. smaller position size)
     - ATR% > 10%: automatic skip — a 10% trailing stop is less than 1 normal
       daily move; the position is structurally unsound
+11. **Theme cap (added 2026-12-31):** max 2 picks per theme (e.g. AI chips,
+    AI infrastructure, mega-cap tech, energy, banks) AND max 2 per sector ETF
+    (XLK, XLE, XLI, ...). Combined theme exposure ≤ 30% of equity — two picks
+    in one theme are sized ~15% each. Record each pick's theme in TRADE-LOG.
+12. **Strength-only entries (added 2026-12-31):** a pick may be opened ONLY if
+    price > 50-day MA AND price > 200-day MA AND its sector ETF is top 3 by
+    1-month return. No "oversold", "near support", or "bounce off the 200-day"
+    entries. This is a hard pass/fail check, not a judgment call.
+13. **Rule changes only in the Friday weekly review (added 2026-12-31).** No
+    other routine may edit this file or reinterpret a rule to permit a trade.
 
 ## Options Rules (the new part — read carefully)
 1. **10% max premium-at-risk per options trade.** Position size = total debit
@@ -99,9 +125,12 @@ Treat the account as two sleeves with separate rules.
    the gate to fill a quota, and do not skip a clean setup because "we
    already traded this week."
 
-## Entry Checklist (use before EVERY trade — stocks or options)
+## Entry Checklist (use before EVERY pick or options trade — not SPY)
 - [ ] Specific catalyst named and dated?
 - [ ] Sector in the leading momentum tier?
+- [ ] Picks: price > 50-day AND > 200-day MA, sector ETF top 3 by 1-month return?
+- [ ] Picks: theme has < 2 picks, sector ETF has < 2 picks, theme total ≤ 30% after this buy?
+- [ ] Funded by selling SPY if cash buffer is insufficient?
 - [ ] Stop / invalidation level identified (7-10% for stocks; underlying
       level for options)?
 - [ ] Target gives ≥ 2:1 R:R vs stop?
@@ -113,8 +142,10 @@ Treat the account as two sleeves with separate rules.
 - Max total premium-at-risk in options sleeve: 15% of equity
 - Max total drawdown trigger: if account drops -10% from peak, halt new entries
   and force a strategy review in WEEKLY-REVIEW.md
-- VIX > 25: no new options trades, tighten stock stops to 7%
-- VIX > 30: no new positions at all; manage existing only
+- VIX > 25: no new options trades, tighten pick stops to 7%
+- VIX > 30: no new picks or options; manage existing only (SPY sleeve still
+  held and still swept)
+- Drawdown trigger above halts new picks/options only — SPY stays held
 - Two failed options trades in a row → pause options sleeve for 1 week,
   document lessons in WEEKLY-REVIEW.md
 - **Five consecutive losing trades (any sleeve, all-time) → mandatory 1-week
@@ -124,8 +155,21 @@ Treat the account as two sleeves with separate rules.
   days AND after the review is documented. (Added 2026-06-26 — 5/5 all-time
   loss record triggered this rule.)
 
+## Strategy v2 (effective 2026-12-31) — why these changes
+Diagnosis of May–Dec 2026 (11 closed trades, 2W/9L, profit factor 0.07, −8.19%):
+1. Concentration — 9/11 trades were the same AI trade (NVDA ×6, AVGO, MU, ETN);
+   correlated selloffs hit everything at once → theme cap (rule 11).
+2. Winners round-tripped — NVDA hit +9.6%, +10.8%, ~+12% and exited at
+   −1.35%, −2.35%, +0.5% → breakeven lock at +8% (rule 4).
+3. Dip-buying in downtrends ("200-day support, RSI oversold") → strength-only
+   entries (rule 12).
+4. Rules bent mid-week to justify re-entries → Friday-only rule changes (rule 13).
+5. Mostly/all cash since Oct 15 while the goal is beating SPY → SPY baseline sleeve.
+Baseline for measuring v2: see PROJECT-CONTEXT.md.
+
 ## Philosophy
-Stocks are the chassis. Options are the turbo — used sparingly, with a clear
+SPY is the floor: by default we own the market. Picks are the chassis upgrade —
+each must earn its place against SPY. Options are the turbo — used sparingly, with a clear
 thesis, defined risk, and an exit plan. Most weeks the bot will not trade
 options at all. That is correct behavior. Conviction is rare; act on it when
 present, sit still when not.

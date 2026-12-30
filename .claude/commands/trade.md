@@ -11,10 +11,12 @@ Args: SYMBOL SHARES SIDE (buy or sell). If missing, ask.
    (trend, RSI, 52w range, ATR, volume). WebSearch SYMBOL's next earnings
    date if not already in today's RESEARCH-LOG.
 2. For BUY, validate:
-   - Total positions after fill <= 6
-   - Trades this week + 1 <= 3
+   (SYMBOL = SPY: skip all checks below — SPY is the baseline sleeve, no stop.)
+   - Total picks after fill <= 6 (SPY excluded)
    - SHARES * P <= 20% of equity
-   - SHARES * P <= available cash
+   - Strength gate: price > 50-day AND > 200-day MA; sector ETF top 3 (1-month)
+   - Theme cap: < 2 picks in theme and sector ETF; theme total <= 30% after fill
+   - If SHARES * P > cash - 3% of equity: sell just enough SPY first to fund it
    - daytrade_count < 3
    - Catalyst documented (ask for thesis if not in today's RESEARCH-LOG)
    If any fail, STOP and print the failed checks.
@@ -22,7 +24,7 @@ Args: SYMBOL SHARES SIDE (buy or sell). If missing, ask.
 4. Print order JSON + validation results, ask "execute? (y/n)".
 5. On confirm:
      bash scripts/alpaca.sh order '{"symbol":"SYM","qty":"N","side":"buy|sell","type":"market","time_in_force":"day"}'
-6. For BUYs, immediately place 10% trailing stop GTC (same flow as market-open).
+6. For BUYs (not SPY), immediately place 10% trailing stop GTC (same flow as market-open).
 7. Log to memory/TRADE-LOG.md with full thesis, entry, stop, target, R:R.
 8. ClickUp notification. Use the same rich "Bought <TICKER>" block as
    `routines/market-open.md` STEP 7 (plain English, peer-comparison bar

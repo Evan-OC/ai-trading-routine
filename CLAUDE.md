@@ -24,11 +24,18 @@ runs per trading day plus two ad-hoc helpers.
 
 ## Strategy Hard Rules (quick reference)
 
-Stocks sleeve (70-85% of equity):
-- Max 4-6 open stock positions, max 20% each.
+SPY baseline (strategy v2, from 2026-12-31):
+- All idle cash is held in SPY; cash buffer 2-5% only. Never mostly cash.
+- SPY has no stop, no -7% cut, and doesn't count toward position limits.
+- Sell SPY to fund picks; sweep cash > 5% into SPY at market-open.
+
+Picks sleeve (individual stocks):
+- Max 6 open picks, max 20% each.
+- Max 2 picks per theme and per sector ETF; theme total ≤ 30% of equity.
+- Entry only if price > 50-day AND > 200-day MA, sector top 3 (1-month).
 - No weekly trade-count cap. Conviction is the gate, not the calendar.
-- 10% trailing stop on every stock as a real GTC order.
-- Cut losers at -7% manually. Tighten trail to 7% at +15%, to 5% at +20%.
+- 10% trailing stop on every pick as a real GTC order.
+- Cut losers at -7% manually. Tighten trail to 7% at +8% (breakeven lock), to 5% at +20%.
 - Never within 3% of current price. Never move a stop down.
 - Follow sector momentum. Exit a sector after 2 failed trades.
 
@@ -46,8 +53,9 @@ Options sleeve (0-15% of equity, HARD CAP):
 
 Always:
 - Patience > activity. Most weeks, no options trade is correct.
-- VIX > 25: no new options; tighten stock stops to 7%.
-- VIX > 30: no new positions at all.
+- VIX > 25: no new options; tighten pick stops to 7%.
+- VIX > 30: no new picks/options (SPY stays held).
+- Rule changes only in the Friday weekly review.
 
 ## API Wrappers
 

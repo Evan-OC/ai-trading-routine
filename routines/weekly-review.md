@@ -49,6 +49,8 @@ STEP 3 — Compute the week's metrics:
 - Win rate (closed trades only)
 - Best trade, worst trade
 - Profit factor (sum winners / |sum losers|)
+- Since v2 (baseline in memory/PROJECT-CONTEXT.md, 2026-12-31 close): Us % vs SPY % — report this every week; it is the headline metric for strategy v2
+- Picks-only contribution: return of picks vs SPY over the same holding periods
 
 STEP 4 — Append full review section to memory/WEEKLY-REVIEW.md:
 - Week stats table
@@ -60,7 +62,7 @@ STEP 4 — Append full review section to memory/WEEKLY-REVIEW.md:
 - Adjustments for next week
 - Overall letter grade (A-F)
 
-STEP 5 — If a rule needs to change (proven out for 2+ weeks, or failed
+STEP 5 — Rule changes happen ONLY here (strategy v2 rule 13). If a rule needs to change (proven out for 2+ weeks, or failed
 badly), also update memory/TRADING-STRATEGY.md and call out the change
 in the review.
 

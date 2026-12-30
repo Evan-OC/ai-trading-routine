@@ -26,7 +26,7 @@ STEP 1 — Read memory for continuity:
 - tail of memory/TRADE-LOG.md (find most recent EOD snapshot -> yesterday's
   equity, needed for Day P&L)
 - Count TRADE-LOG entries dated today (for "Trades today")
-- Count trades Mon-today this week (for 3/week cap)
+- Count trades Mon-today this week (no weekly cap)
 
 STEP 2 — Pull final state of the day + scoreboard inputs:
   bash scripts/alpaca.sh account
@@ -43,6 +43,8 @@ Compute Portfolio scoreboard inputs per CLAUDE.md spec.
 STEP 3 — Compute metrics:
 - Day P&L ($ and %) = today_equity - yesterday_equity
 - Phase cumulative P&L ($ and %) = today_equity - starting_equity
+- Since v2 (strategy v2 baseline in memory/PROJECT-CONTEXT.md): Us % vs SPY % since the 2026-12-31 close; include it in the Notes and the ClickUp scoreboard.
+- ON 2026-12-31 ONLY: replace the two "TBD" baseline lines in memory/PROJECT-CONTEXT.md with today's closing equity and today's SPY close.
 - Trades today (list or "none")
 - Trades this week (running total)
 
@@ -114,7 +116,7 @@ use your native WebSearch tool with the query "S&P 500 daily return
     Last known portfolio value: $XXX,XXX. No trades today."
 
 STEP 6 — COMMIT AND PUSH (mandatory — tomorrow's Day P&L depends on this):
-  git add memory/TRADE-LOG.md
+  git add memory/TRADE-LOG.md memory/PROJECT-CONTEXT.md
   git commit -m "EOD snapshot $DATE"
   git push origin main
 On push failure: git pull --rebase origin main, then push again. Never force-push.

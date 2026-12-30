@@ -65,7 +65,9 @@ routines can read it without re-querying.
 STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Account snapshot (equity, cash, buying power, daytrade count)
 - Market context (oil, indices, VIX, today's releases)
-- 2-3 actionable trade ideas WITH catalyst + entry/stop/target
+- 2-3 actionable trade ideas WITH catalyst + entry/stop/target + theme. For each idea show PASS/FAIL on the strategy v2 gates: price > 50-day AND > 200-day MA, sector ETF top 3 by 1-month return, theme cap (max 2 per theme / sector ETF, theme <= 30%). Ideas that fail any gate go under "Rejected", not trade ideas.
+- Sector ETF 1-month return ranking (top 3 named) so market-open can check the strength gate
+- SPY sleeve % and cash % of equity (cash should be 2-5%; SPY holds the rest)
 - Risk factors for the day
 - Decision: trade or HOLD (default HOLD — patience > activity)
 

@@ -28,7 +28,7 @@ STEP 1 — Read memory for today's plan:
 - memory/TRADING-STRATEGY.md
 - TODAY's entry in memory/RESEARCH-LOG.md (if missing, run pre-market
   STEPS 1-3 inline using your WebSearch tool — do NOT use Perplexity)
-- tail of memory/TRADE-LOG.md (for weekly trade count)
+- tail of memory/TRADE-LOG.md (open picks, their themes, entries, stops)
 
 STEP 2 — Re-validate with live data + scoreboard inputs:
   bash scripts/alpaca.sh account
@@ -44,11 +44,15 @@ per CLAUDE.md spec.
 
 STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:
-- Total positions after trade <= 6
-- Trades this week <= 3
+- Total picks after trade <= 6 (SPY never counts)
 - Position cost <= 20% of equity
+- STRENGTH GATE: price > 50-day MA AND > 200-day MA (signals SYM), and its sector ETF is top 3 by 1-month return (today's RESEARCH-LOG). No oversold/support entries.
+- THEME CAP: < 2 open picks in this theme AND < 2 in this sector ETF; theme total <= 30% of equity after the buy (size ~15% if it's the 2nd pick in a theme). Write the theme in TRADE-LOG.
+- VIX <= 30 for any new pick or option (SPY sweep still runs)
 - Catalyst documented in today's RESEARCH-LOG
 - daytrade_count leaves room (PDT: 3/5 rolling business days)
+
+STEP 3b — FUND FROM SPY (strategy v2): if total cost of approved buys > (cash - 3% of equity), first sell just enough whole SPY shares (market, day TIF) to cover the shortfall and wait for the fill. SPY is the funding source; never skip a valid pick for lack of cash.
 
 STEP 4 — Execute the buys (market orders, day TIF):
   bash scripts/alpaca.sh order '{"symbol":"SYM","qty":"N","side":"buy","type":"market","time_in_force":"day"}'
@@ -63,7 +67,9 @@ If also blocked, queue the stop in TRADE-LOG as "PDT-blocked, set tomorrow AM".
 STEP 6 — Append each trade to memory/TRADE-LOG.md (matching existing format):
 Date, ticker, side, shares, entry price, stop level, thesis, target, R:R.
 
-STEP 7 — ClickUp notification. Only if at least one trade fired. Plain
+STEP 6b — SPY SWEEP (strategy v2 — run EVERY market-open, even if no picks traded and even if VIX > 30): re-pull account. If cash > 5% of equity, buy floor((cash - 0.03 x equity) / SPY ask) SPY shares, market, day TIF. NO trailing stop and NO -7% cut on SPY, ever. Log it in TRADE-LOG as "SPY sweep" (shares, price). An SPY sweep counts as a trade for STEP 8 (commit + push).
+
+STEP 7 — ClickUp notification. Only if at least one pick/option trade fired, or an SPY sweep/sale > $5,000 happened (SPY-only: one short line, e.g. "Moved $X idle cash into SPY"). Plain
 English, every trade explained, peers shown, news cited. Use this
 template verbatim, one "Bought" block per trade.
 
