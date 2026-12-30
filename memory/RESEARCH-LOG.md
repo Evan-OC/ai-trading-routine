@@ -990,3 +990,36 @@ We trail SPY by 7.49 points since launch.
 - MU: hold on HIGH ALERT — manual cut at $942.42; monitor at open.
 - Energy (XOM): compelling catalyst but R:R unverified at current prices — no entry without completing 2:1 check.
 - Market risk-off (Nasdaq futures −0.76%, PPI beat, Middle East) — patience > activity.
+
+---
+
+## 2026-12-30 — Pre-Market Research (Wednesday)
+
+### Account
+- Equity $91,807.80 | Cash $91,807.80 (100%) | Buying power $367,231 | Daytrade count n/a (no trades)
+- Positions: none | Open orders: none
+- Since launch: −8.19% vs SPY +0.64% (SPY $736.21 vs launch $731.53) — behind 8.83 pts
+- Intraday: 0.00% (last_equity = equity); SPY prior day −0.32% ($738.63 → $736.21)
+
+### Market Context
+- S&P futures ~flat (CNBC 6:29am ET: ES 7,458.5, +3.5 vs 7,418.97 prior close; other sources −0.04% to −0.14%). Sources: [CNBC](https://www.cnbc.com/markets/pre-markets/)
+- Dec 29 close: S&P 500 7,393 (−0.34%), Nasdaq 24,936 (−0.61%). Source: [Fidelity](https://digital.fidelity.com/prgw/digital/research/sector)
+- WTI ~$78.6, Brent ~$88.9 (Dec 29 late; sources vary). Sources: [OilPriceAPI](https://www.oilpriceapi.com/oil-prices-today), [Investing.com](https://www.investing.com/commodities/brent-oil)
+- VIX ~15.8 (+2.5% Dec 29) — normal, no overrides. Source: [Yahoo Finance](https://finance.yahoo.com/markets/options/articles/vix-today-wall-street-fear-142509687.html)
+- 10-yr yield >5.0% (5.08%); S&P 50-day fell below 200-day. Source: [Premarket Daily](https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/)
+- Today: Chicago PMI 9:45am, EIA crude 10:30am, Fed minutes (Dec 8-9) 2:00pm ET; markets price ~85% chance of a Jan hike. Earnings: negligible (small caps only). Source: [Earnings Whispers](https://www.earningswhispers.com/calendar/20261230)
+- Sectors 2026: Energy ~+41% YTD leader, Staples ~+16-17%; Tech the drag (only sector down in Q4; chips hit, NVDA −37.9% since Sep 30). Sources: [LPL](https://www.lpl.com/research/blog/weekly-market-performance-december-18-2026.html), [24/7 Wall St](https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/)
+- SPY signals: trend=downtrend (MA50 737.43 < MA200 737.75, price 736.21), RSI 54.5, 52w range 70.2%, ATR $10.81 (1.47%). Next earnings: n/a (ETF).
+
+### Trade Ideas
+1. **Energy (XLE/XOM) — WATCH.** Leading sector, but no fresh per-ticker signals/earnings pulled; extended after +40% YTD; no entry without 2:1 R:R check. Next earnings: not looked up (no entry planned).
+2. **Staples (XLP) — WATCH.** Defensive leader if yields/Fed hawkishness pressure growth. No catalyst named; fails gate today.
+3. Tech/semis — AVOID until trend repairs (downtrend; yields >5%).
+
+### Risk Factors
+- Fed minutes 2pm ET with hike odds ~85% — hawkish surprise risk.
+- 10-yr >5% pressures equities/valuations; S&P 50/200 cross turned bearish.
+- Thin holiday-week liquidity.
+
+### Decision
+**HOLD** — 100% cash, nothing meets the bar. VIX 15.8 (no restrictions). Patience > activity.
