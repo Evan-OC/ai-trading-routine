@@ -67,7 +67,7 @@ If also blocked, queue the stop in TRADE-LOG as "PDT-blocked, set tomorrow AM".
 STEP 6 — Append each trade to memory/TRADE-LOG.md (matching existing format):
 Date, ticker, side, shares, entry price, stop level, thesis, target, R:R.
 
-STEP 6b — SPY SWEEP (strategy v2 — run EVERY market-open, even if no picks traded and even if VIX > 30): re-pull account. If cash > 5% of equity, buy floor((cash - 0.03 x equity) / SPY ask) SPY shares, market, day TIF. NO trailing stop and NO -7% cut on SPY, ever. Log it in TRADE-LOG as "SPY sweep" (shares, price). An SPY sweep counts as a trade for STEP 8 (commit + push).
+STEP 6b — SPY SWEEP (strategy v2 — run EVERY market-open, even if no picks traded and even if VIX > 30; STEP 3 checks do NOT apply to SPY): re-pull account. If cash > 5% of equity, buy floor((cash - 0.03 x equity) / SPY ask) SPY shares, market, day TIF. NO trailing stop and NO -7% cut on SPY, ever. Log it in TRADE-LOG as "SPY sweep" (shares, price). An SPY sweep counts as a trade for STEP 8 (commit + push).
 
 STEP 7 — ClickUp notification. Only if at least one pick/option trade fired, or an SPY sweep/sale > $5,000 happened (SPY-only: one short line, e.g. "Moved $X idle cash into SPY"). Plain
 English, every trade explained, peers shown, news cited. Use this

@@ -3,9 +3,17 @@
 These are the prompts pasted verbatim into Claude Code cloud routines.
 Each routine is one cron job; together they form the production trading bot.
 
-All cron strings below assume timezone **America/New_York** (Eastern). Set the
-timezone field on each routine to `America/New_York` so DST is handled automatically —
-the cron strings stay the same year-round.
+The table shows intended local times (Eastern). The live routines run on **UTC**
+cron strings (set 2026-12-30), chosen so each run lands after the open/close
+in both EST and EDT:
+
+| Routine       | Live UTC cron    | EST (winter)  | EDT (summer)  |
+|---------------|------------------|---------------|---------------|
+| pre-market    | `0 12 * * 1-5`   | 7:00 AM       | 8:00 AM       |
+| market-open   | `35 14 * * 1-5`  | 9:35 AM       | 10:35 AM      |
+| midday        | `0 16 * * 1-5`   | 11:00 AM      | 12:00 PM      |
+| daily-summary | `15 21 * * 1-5`  | 4:15 PM       | 5:15 PM       |
+| weekly-review | `0 21 * * 5`     | 4:00 PM Fri   | 5:00 PM Fri   |
 
 | Routine          | Cron (America/New_York) | Local time      | What it does                               |
 |------------------|-------------------------|-----------------|--------------------------------------------|

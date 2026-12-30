@@ -47,7 +47,7 @@ STEP 6 — Append each trade to memory/TRADE-LOG.md:
 Date, ticker, side, shares, entry price, stop level, thesis, target, R:R.
 
 STEP 6b — SPY SWEEP (strategy v2 — run every market-open, even if no
-picks traded and even if VIX > 30): if cash > 5% of equity, buy
+picks traded and even if VIX > 30; STEP 3 checks do NOT apply to SPY): if cash > 5% of equity, buy
 floor((cash - 0.03 x equity) / SPY ask) SPY shares, market, day TIF.
 No trailing stop and no -7% cut on SPY. Log as "SPY sweep".
 
