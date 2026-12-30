@@ -42,8 +42,22 @@ Treat the account as two sleeves with separate rules.
    subject to position-count and sleeve-size limits above
 7. Follow sector momentum (currently leading: Energy, Staples, Industrials,
    Materials per latest scan — refresh each pre-market)
-8. Exit a sector after 2 consecutive failed trades
+8. Exit a sector after 2 consecutive failed trades. The exit resets when that sector transitions from the lagging tier to the leading tier — re-entry is then permitted under the full confidence gate. (Clarified 2026-07-17: XLK exit after NVDA+AVGO May losses reset when XLK became #1 sector in July; NVDA re-entry at 200-day MA Jul 7 was correct.)
+8a. **Individual Stock Re-Entry Gate (added 2026-10-23):** After 2 consecutive
+    losing trades in the same ticker, that ticker is RESTRICTED for 30 calendar
+    days from the second exit date. Re-entry after the restriction period requires
+    a materially different catalyst (new earnings beat, new product launch, new
+    analyst upgrade, confirmed sector rotation). This prevents serial re-entry
+    into a repeatedly failing name. Past restriction (expired): NVDA restricted until
+    2026-11-14 (5 consecutive losses; last exit Oct 15, 2026).
 9. Patience > activity — conviction is the gate, not the calendar
+10. **ATR gate (added 2026-08-21):** Before any new stock entry, confirm
+    ATR% (14-day average) vs the planned stop distance:
+    - ATR% < 7%: OK to enter
+    - ATR% 7–10%: require written override note in RESEARCH-LOG explaining
+      why the elevated daily volatility is acceptable (e.g. smaller position size)
+    - ATR% > 10%: automatic skip — a 10% trailing stop is less than 1 normal
+      daily move; the position is structurally unsound
 
 ## Options Rules (the new part — read carefully)
 1. **10% max premium-at-risk per options trade.** Position size = total debit
@@ -103,6 +117,12 @@ Treat the account as two sleeves with separate rules.
 - VIX > 30: no new positions at all; manage existing only
 - Two failed options trades in a row → pause options sleeve for 1 week,
   document lessons in WEEKLY-REVIEW.md
+- **Five consecutive losing trades (any sleeve, all-time) → mandatory 1-week
+  trading pause.** Before placing the next trade, complete a full root-cause
+  review in WEEKLY-REVIEW.md. Document: which gates were checked at entry,
+  which gates were not, and the corrective action. Pause ends after 5 trading
+  days AND after the review is documented. (Added 2026-06-26 — 5/5 all-time
+  loss record triggered this rule.)
 
 ## Philosophy
 Stocks are the chassis. Options are the turbo — used sparingly, with a clear

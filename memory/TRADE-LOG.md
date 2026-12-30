@@ -2757,4 +2757,4 @@ NVDA hit intraday high of $234.75 on Sep 4. Trailing stop GTC auto-updated: new 
 | Sep 18 | 84 | $219.65 | Oct 15 $214.49 (trail stop, gapped) | −$433 (−2.35%) |
 
 **State since Oct 15:** 100% cash, $91,807.80, no positions, no open orders. Phase P&L −$8,192 (−8.19%).
-**Pending:** 4 strategy-rule additions from weekly reviews (Jun 26, Jul 17, Aug 21, Oct 23) never reached main → not yet in TRADING-STRATEGY.md.
+**Strategy:** 4 rule additions from weekly reviews (Jun 26, Jul 17, Aug 21, Oct 23) that never reached main are now applied in TRADING-STRATEGY.md.
