@@ -46,10 +46,10 @@ STEP 3 — Hard-check rules BEFORE every order. Skip any trade that fails
 and log the reason:
 - Total picks after trade <= 6 (core ETFs SPY/GLD/USMV never count)
 - Position cost <= 20% of equity
-- STRENGTH GATE: price > 50-day MA AND > 200-day MA (signals SYM), and its sector ETF is top 3 by 1-month return (today's RESEARCH-LOG). No oversold/support entries.
+- STRENGTH GATE: price > 50-day MA AND > 200-day MA (signals SYM), and its sector ETF is top 5 by 1-month return (today's RESEARCH-LOG). No oversold/support entries.
 - THEME CAP: < 2 open picks in this theme AND < 2 in this sector ETF; theme total <= 30% of equity after the buy (size ~15% if it's the 2nd pick in a theme). Write the theme in TRADE-LOG.
 - VIX <= 30 for any new pick or option (core sweep still runs)
-- Catalyst documented in today's RESEARCH-LOG
+- Catalyst documented in today's RESEARCH-LOG: named dated event OR momentum breakout (range_52w_pct >= 98, or close > prior 20-day high on volume_ratio >= 1.5). Buy EVERY candidate that passes all checks (neutral execution — no bias toward holding).
 - daytrade_count leaves room (PDT: 3/5 rolling business days)
 
 STEP 3b — FUND FROM CORE (strategy v2): if total cost of approved buys > (cash - 3% of equity), first sell just enough whole shares from the core (SPY/GLD/USMV) to cover the shortfall — sell the ETF most overweight vs its 80/10/10 target first, then the next — market, day TIF, and wait for the fills. The core is the funding source; never skip a valid pick for lack of cash.

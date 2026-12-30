@@ -34,7 +34,9 @@ Core sleeve (strategy v2, from 2026-12-31):
 Picks sleeve (individual stocks):
 - Max 6 open picks, max 20% each.
 - Max 2 picks per theme and per sector ETF; theme total ≤ 30% of equity.
-- Entry only if price > 50-day AND > 200-day MA, sector top 3 (1-month).
+- Entry only if price > 50-day AND > 200-day MA, sector top 5 (1-month).
+- Catalyst = named dated event OR momentum breakout (near 52w high, or
+  20-day-high breakout on >= 1.5x volume).
 - No weekly trade-count cap. Conviction is the gate, not the calendar.
 - 10% trailing stop on every pick as a real GTC order.
 - Cut losers at -7% manually. Tighten trail to 7% at +8% (breakeven lock), to 5% at +20%.
@@ -54,7 +56,8 @@ Options sleeve (0-15% of equity, HARD CAP):
 - No weekly options trade cap; max 3 open at once and ≤15% total premium-at-risk.
 
 Always:
-- Patience > activity. Most weeks, no options trade is correct.
+- Neutral execution: trade when every check passes, skip when any fails.
+  Options gate is strict — most weeks, no options trade is correct.
 - VIX > 25: no new options; tighten pick stops to 7%.
 - VIX > 30: no new picks/options (core stays held).
 - Rule changes only in the Friday weekly review.

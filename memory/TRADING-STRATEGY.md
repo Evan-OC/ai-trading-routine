@@ -77,7 +77,9 @@ Treat the account as four sleeves with separate rules. (Restructured
     analyst upgrade, confirmed sector rotation). This prevents serial re-entry
     into a repeatedly failing name. Past restriction (expired): NVDA restricted until
     2026-11-14 (5 consecutive losses; last exit Oct 15, 2026).
-9. Patience > activity — conviction is the gate, not the calendar
+9. Neutral execution (changed 2026-12-31): trade when a candidate passes EVERY
+   check; skip when any check fails. No bias toward holding and no bias toward
+   trading — the checks decide, not mood.
 10. **ATR gate (added 2026-08-21):** Before any new stock entry, confirm
     ATR% (14-day average) vs the planned stop distance:
     - ATR% < 7%: OK to enter
@@ -90,9 +92,20 @@ Treat the account as four sleeves with separate rules. (Restructured
     (XLK, XLE, XLI, ...). Combined theme exposure ≤ 30% of equity — two picks
     in one theme are sized ~15% each. Record each pick's theme in TRADE-LOG.
 12. **Strength-only entries (added 2026-12-31):** a pick may be opened ONLY if
-    price > 50-day MA AND price > 200-day MA AND its sector ETF is top 3 by
-    1-month return. No "oversold", "near support", or "bounce off the 200-day"
-    entries. This is a hard pass/fail check, not a judgment call.
+    price > 50-day MA AND price > 200-day MA AND its sector ETF is top 5 (of the
+    11 SPDR sector ETFs) by 1-month return. No "oversold", "near support", or
+    "bounce off the 200-day" entries. This is a hard pass/fail check, not a
+    judgment call. (Widened from top 3 to top 5 on 2026-12-31.)
+14. **Catalyst (widened 2026-12-31):** a pick needs EITHER (a) a named, dated
+    event catalyst (earnings beat, guidance raise, product launch, contract,
+    upgrade, sector tailwind with a source) OR (b) a momentum breakout:
+    range_52w_pct >= 98 (at/near a new 52-week high) OR a close above the prior
+    20-day high on volume_ratio >= 1.5. Both come from `alpaca.sh signals`/`bars`.
+15. **Candidate search (added 2026-12-31):** pre-market ranks the 11 SPDR sector
+    ETFs (XLK XLF XLV XLE XLI XLY XLP XLU XLB XLRE XLC) by 1-month return, takes
+    the ~10 largest holdings of each top-5 sector, runs `signals` on each, and
+    keeps those passing the strength gate and ATR% < 10%. From the survivors it
+    writes up 5-8 candidates with catalyst/breakout, entry, stop, target, theme.
 13. **Rule changes only in the Friday weekly review (added 2026-12-31).** No
     other routine may edit this file or reinterpret a rule to permit a trade.
 
@@ -137,9 +150,9 @@ Treat the account as four sleeves with separate rules. (Restructured
    already traded this week."
 
 ## Entry Checklist (use before EVERY pick or options trade — not core ETFs)
-- [ ] Specific catalyst named and dated?
+- [ ] Catalyst: named dated event OR momentum breakout (52w-range >= 98%, or close > prior 20-day high on volume >= 1.5x)?
 - [ ] Sector in the leading momentum tier?
-- [ ] Picks: price > 50-day AND > 200-day MA, sector ETF top 3 by 1-month return?
+- [ ] Picks: price > 50-day AND > 200-day MA, sector ETF top 5 by 1-month return?
 - [ ] Picks: theme has < 2 picks, sector ETF has < 2 picks, theme total ≤ 30% after this buy?
 - [ ] Funded by selling the most-overweight core ETF if cash buffer is insufficient?
 - [ ] Stop / invalidation level identified (7-10% for stocks; underlying

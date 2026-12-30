@@ -62,14 +62,16 @@ ticker), pull the full signal card AND look up next earnings:
 Record next earnings in the RESEARCH-LOG entry per ticker so later
 routines can read it without re-querying.
 
+STEP 3b — CANDIDATE SEARCH (strategy v2, rule 15): (1) Rank the 11 SPDR sector ETFs by 1-month return: for each of XLK XLF XLV XLE XLI XLY XLP XLU XLB XLRE XLC run bash scripts/alpaca.sh bars SYM 35 and compute last close / close ~21 trading days earlier - 1. Mark the top 5. (2) For each top-5 sector, take its ~10 largest holdings (one WebSearch "<ETF> top 10 holdings" per ETF). (3) Run bash scripts/alpaca.sh signals on every one of those tickers (~50). Keep only those with last_price > ma_50 AND last_price > ma_200 AND atr_pct < 10. (4) For survivors, check the catalyst rule: named dated event (WebSearch news) OR momentum breakout (range_52w_pct >= 98, or close > prior 20-day high on volume_ratio >= 1.5 — use bars SYM 25). (5) Apply the theme cap vs current picks. Write up the best 5-8 that pass everything; list the rest briefly under Rejected with the failed gate. Look up next earnings for each written-up candidate.
+
 STEP 4 — Write a dated entry to memory/RESEARCH-LOG.md:
 - Account snapshot (equity, cash, buying power, daytrade count)
 - Market context (oil, indices, VIX, today's releases)
-- 2-3 actionable trade ideas WITH catalyst + entry/stop/target + theme. For each idea show PASS/FAIL on the strategy v2 gates: price > 50-day AND > 200-day MA, sector ETF top 3 by 1-month return, theme cap (max 2 per theme / sector ETF, theme <= 30%). Ideas that fail any gate go under "Rejected", not trade ideas.
-- Sector ETF 1-month return ranking (top 3 named) so market-open can check the strength gate
+- 5-8 candidates from STEP 3b WITH catalyst type (event or breakout) + entry/stop/target + theme. For each idea show PASS/FAIL on the strategy v2 gates: price > 50-day AND > 200-day MA, sector ETF top 5 by 1-month return, theme cap (max 2 per theme / sector ETF, theme <= 30%). Ideas that fail any gate go under "Rejected", not trade ideas.
+- Full 11-sector ETF 1-month return ranking (top 5 marked) so market-open can check the strength gate
 - Core sleeve: % of equity, and SPY/GLD/USMV weights within the core vs 80/10/10 targets (flag any > 5 pts off); cash % of equity (should be 2-5%)
 - Risk factors for the day
-- Decision: trade or HOLD (default HOLD — patience > activity)
+- Decision: TRADE (list every candidate that passes all gates, best first) or NO TRADE (none pass). Neutral — no default toward holding; the checks decide.
 
 STEP 5 — ClickUp notification. ALWAYS send one pre-market briefing (the
 user wants to know what's coming, not just what fired). Use this template
@@ -136,8 +138,7 @@ Cite news inline as [source](url). Scale unicode bars so the biggest is
   - <risk 2>
 
   ## Decision
-  **<TRADE / HOLD>** — <one sentence>. <If HOLD: "patience beats activity,
-  nothing meets our bar today.">
+  **<TRADE / NO TRADE>** — <one sentence>. <If NO TRADE: "no stock passed every check today.">
   MSG
   )"
 

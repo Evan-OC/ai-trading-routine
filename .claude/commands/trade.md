@@ -14,7 +14,8 @@ Args: SYMBOL SHARES SIDE (buy or sell). If missing, ask.
    (SYMBOL = SPY, GLD, or USMV: skip all checks below — core sleeve, no stop.)
    - Total picks after fill <= 6 (core ETFs excluded)
    - SHARES * P <= 20% of equity
-   - Strength gate: price > 50-day AND > 200-day MA; sector ETF top 3 (1-month)
+   - Strength gate: price > 50-day AND > 200-day MA; sector ETF top 5 (1-month)
+   - Catalyst: named dated event OR momentum breakout (52w-range >= 98%, or 20-day-high breakout on >= 1.5x volume)
    - Theme cap: < 2 picks in theme and sector ETF; theme total <= 30% after fill
    - If SHARES * P > cash - 3% of equity: sell just enough of the most-overweight core ETF (SPY/GLD/USMV) first to fund it
    - daytrade_count < 3
