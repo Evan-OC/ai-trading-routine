@@ -20986,3 +20986,46 @@ None. Market closed; no signals pulled. Next session: Mon Dec 28.
 
 ### Decision
 **HOLD** — 100% cash, no trades. Patience > activity.
+
+## 2026-12-31 — Pre-Market Research (Thursday, strategy v2 day 1)
+
+### Account Snapshot
+- Equity $91,807.80 | Cash $91,807.80 (100%) | Buying power $367,231 | Daytrade count: 0
+- No positions, no open orders. Phase P&L −$8,192 (−8.19%).
+- SPY Dec 30 close $729.58 (−0.90% on day; $736.21 prior). Since launch ($731.53): −0.27%. We trail by 7.92 pts.
+- SPY signals: downtrend (MA50 736.69 / MA200 738.06), RSI 50.8, 52w 65.9%, ATR 1.47%.
+
+### Market Context
+- Futures / oil / VIX: WebSearch returned no reliable Dec 31 quotes (unverified). VIX: ~21 one-month average per [247WallSt Dec 29](https://247wallst.com/investing/2026/12/29/vix-today-what-wall-streets-fear-gauge-is-telling-investors-before-the-opening-bell/); unverified today, assume < 25 (no VIX override).
+- Calendar: weekly jobless claims 8:30am ET (last 181k, near 57-yr low, [TheStreet](https://pro.thestreet.com/stock-market-today/initial-unemployment-claims-hold-at-57-year-lows-but-state-data-problems-persist)); Fed Dec minutes likely (unconfirmed). Year-end, thin volume. Dec 29 note: futures lower to start final week ([247WallSt](https://247wallst.com/investing/2026/12/29/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-4/)).
+
+### Sector 1-Month Ranking (Nov 30 → Dec 30 close)
+1. XLC +4.81% ★ | 2. XLK +2.23% ★ | 3. XLRE +1.37% ★ | 4. XLE +0.76% ★ | 5. XLI +0.59% ★
+6. XLF −2.48% | 7. XLV −1.45% | 8. XLU −1.22% | 9. XLY −2.07% | 10. XLP −3.36% | 11. XLB −5.15%
+(Rank order by return: XLC, XLK, XLRE, XLE, XLI, XLU −1.22, XLV −1.45, XLY −2.07, XLF −2.48, XLP −3.36, XLB −5.15.) SPY 1-mo: 739.16→729.58 ≈ −1.3%.
+
+### Candidate Scan (holdings from memory, ~35 names; signals pulled)
+Strength gate (price > MA50 & MA200, ATR% < 10) PASSED: META, DIS, VZ, AVGO, PLTR, CSCO (XLC/XLK); WELL, AMT, EQIX (XLRE); COP, WMB (XLE); GE, RTX, HON, LMT (XLI).
+Catalyst check (52w ≥ 98 OR 20-day-high close on volume ≥ 1.5x; named dated event):
+- PLTR $212.88: 20d-high close yes, but volume 0.98x, 52w 97.1 → FAIL catalyst
+- CSCO $137.34: 20d-high yes, vol 0.75x, 52w 96.0, RSI 78 → FAIL
+- LMT $634.41: 20d-high yes, vol 1.24x, 52w 73.5 → FAIL
+- DIS 52w 96.1 / VZ 96.3 (no 20d high, vol 0.3–0.5x) → FAIL
+- META, AVGO, WELL, AMT, EQIX, COP, WMB, GE, RTX, HON: no breakout, no dated event found → FAIL
+
+### Trade Ideas
+None. No candidate passes every gate. Near-misses (volume-only fail on holiday-thin tape): PLTR, CSCO, LMT. No dated-event catalysts were researched/verified for them; next earnings NOT looked up (no candidate passed, so not written up).
+
+### Rejected (failed gate)
+GOOGL, NFLX, TMUS, NVDA, MSFT, AAPL, ORCL, AMD, MU, PLD, SPG, XOM, CVX, EOG, SLB, CAT, UBER, GEV, BA, UNP, DE: below MA50 and/or MA200 (strength gate).
+
+### Core Sleeve
+- Core = $0 (0% of equity); cash 100% (target 2–5%). SPY/GLD/USMV weights N/A (not yet held). Market-open must sweep: buy core with cash − 3% of equity (~SPY 80 / GLD 10 / USMV 10).
+
+### Risk Factors
+1. Year-end thin liquidity; unverified VIX/futures/oil.
+2. SPY below MA200 (downtrend), −0.9% yesterday.
+3. Fed minutes (hawkish hike in Dec) could jolt the open.
+
+### Decision
+**NO TRADE (picks/options)** — none pass every gate. Core sweep at market-open per v2.
