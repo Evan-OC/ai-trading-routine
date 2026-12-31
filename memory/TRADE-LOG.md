@@ -2758,3 +2758,9 @@ NVDA hit intraday high of $234.75 on Sep 4. Trailing stop GTC auto-updated: new 
 
 **State since Oct 15:** 100% cash, $91,807.80, no positions, no open orders. Phase P&L −$8,192 (−8.19%).
 **Strategy:** 4 rule additions from weekly reviews (Jun 26, Jul 17, Aug 21, Oct 23) that never reached main are now applied in TRADING-STRATEGY.md.
+
+### 2026-12-31 — Market-open: Core sweep (strategy v2 day 1)
+- Core sweep BUY SPY 98 sh @ $726.32 ($71,189)
+- Core sweep BUY GLD 27 sh @ $328.33 ($8,865)
+- Core sweep BUY USMV 86 sh @ $102.44 ($8,810)
+- Total $88,864 deployed; cash left ~$2,944 (3.2%). No picks/options (none passed gates). No stops on core ETFs.
