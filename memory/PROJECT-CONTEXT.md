@@ -30,7 +30,7 @@
   profit factor 0.07, equity $100,000 → $91,807.80 (−8.19%) vs SPY
   $731.53 → $727.81 (−0.51%)
 - Baseline point = 12/31 CLOSE (after the initial core buy):
-  - Equity at 12/31 close: TBD — daily-summary fills this in on 2026-12-31
-  - SPY close 12/31: TBD — daily-summary fills this in on 2026-12-31
+  - Equity at 12/31 close: $91,454.12 (filled by weekly review 2027-01-01)
+  - SPY close 12/31: $723.07 (filled by weekly review 2027-01-01)
 - Report "since v2" = (equity / baseline equity − 1) vs (SPY / baseline SPY − 1)
   in every daily summary and weekly review.

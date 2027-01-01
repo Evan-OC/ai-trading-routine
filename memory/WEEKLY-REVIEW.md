@@ -1490,3 +1490,58 @@ The "2 consecutive failed trades = exit sector" rule (Rule 8) needed a clarifica
 
 ### Overall Grade: D
 *No trades, no losses, but -1.76 pts vs SPY on the week and a widening since-launch deficit. Discipline intact; activity absent.*
+
+## Week ending 2026-12-31 (Fri Jan 1 market closed; Mon Dec 28 – Thu Dec 31)
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $91,807.80 |
+| Ending portfolio | $91,454.12 |
+| Week return | −$353.68 (−0.39%) |
+| S&P 500 week | −2.30% (SPY $740.08 → $723.07; web search found no published index weekly figure, SPY proxy) |
+| Bot vs S&P | +1.91 pts |
+| Trades | 0 picks/options; core sleeve initial buy 12/31 (SPY 98 / GLD 27 / USMV 86) (W:0 / L:0 / open:0 picks) |
+| Win rate | n/a (no closed trades) |
+| Best trade | n/a |
+| Worst trade | n/a |
+| Profit factor | n/a |
+| Since v2 (baseline 12/31 close) | Us 0.00% vs SPY 0.00% (baseline set today: equity $91,454.12, SPY $723.07) |
+| Since launch | Us −8.55% vs SPY −1.16% (behind 7.39 pts) |
+| Picks-only contribution | none — no picks opened |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | none this week |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| SPY 98 | $726.32 | $723.41 | −$285 (−0.40%) | none (core) |
+| GLD 27 | $328.33 | $326.88 | −$39 (−0.44%) | none (core) |
+| USMV 86 | $102.44 | $102.10 | −$29 (−0.33%) | none (core) |
+Cash $2,954 (3.2%).
+
+### What Worked
+- Cash Mon–Wed avoided SPY −1.4% drift
+- Strategy v2 core deployed 12/31; cash back inside the 2–5% band
+- Discipline held: CVX rejected at 1.499x volume, no forced picks
+
+### What Didn't Work
+- Core bought on a −0.9% day; SPY downtrend (below MA50 & MA200)
+- Still no pick entries; no dated catalysts researched for near-misses (PLTR, CSCO, LMT, CVX)
+- No 12/31 EOD snapshot or trade-log entry for the core buy; v2 baseline left "TBD"
+
+### Key Lessons
+- Breakout volume gate misses on holiday-thin tape; catalyst search should include dated events, not only breakouts
+- Daily-summary must fill the baseline and log core buys
+
+### Adjustments for Next Week
+- Mon Jan 4: verify core weights after gap; rebalance only if >5 pts off
+- Research dated events (Q4 earnings late Jan) for near-miss names
+- Watch Jan 8 jobs report; VIX check daily
+- No rule changes
+
+### Overall Grade: C
+*Beat SPY by 1.9 pts (cash then core) with no rule violations, but no picks and still −7.4 pts behind since launch. Rules unchanged.*
