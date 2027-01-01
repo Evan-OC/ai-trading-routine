@@ -2758,3 +2758,16 @@ NVDA hit intraday high of $234.75 on Sep 4. Trailing stop GTC auto-updated: new 
 
 **State since Oct 15:** 100% cash, $91,807.80, no positions, no open orders. Phase P&L −$8,192 (−8.19%).
 **Strategy:** 4 rule additions from weekly reviews (Jun 26, Jul 17, Aug 21, Oct 23) that never reached main are now applied in TRADING-STRATEGY.md.
+
+---
+
+### Jan 01 — EOD Snapshot (Friday, US markets closed — New Year's Day)
+**Portfolio:** $91,454.12 | **Cash:** $2,953.58 (3.2%) | **Day P&L:** $0 (0.00%) | **Phase P&L:** −$8,546 (−8.55%) | **Since v2:** 0.00% vs SPY 0.00%
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| SPY (core) | 98 | $726.32 | $723.41 | 0.00% | −$285 (−0.40%) | none (core) |
+| GLD (core) | 27 | $328.33 | $326.88 | 0.00% | −$39 (−0.44%) | none (core) |
+| USMV (core) | 86 | $102.44 | $102.10 | 0.00% | −$29 (−0.33%) | none (core) |
+
+**Notes:** Market closed; no session, no trades, no open orders. Day P&L $0. Carried Dec 31 close: $91,807.80 → $91,454.12 (−0.39%) vs SPY −0.90% ($729.58 → $723.07) — beat by 0.5 pts. (No Dec 31 EOD snapshot was logged; this covers it.) Since launch (May 7, SPY $731.53): Us −8.55% vs SPY −1.16%, behind by 7.4 pts. Since v2 baseline (12/31 close $91,454.12 / SPY $723.07): 0.00% vs 0.00%. Core weights SPY 80.1 / GLD 10.0 / USMV 9.9, cash 3.2% — no rebalance needed. Trades today: 0. Trades this week (Mon Dec 28–Thu Dec 31): 0 picks/options (core buy Dec 31).
