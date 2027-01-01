@@ -21029,3 +21029,51 @@ GOOGL, NFLX, TMUS, NVDA, MSFT, AAPL, ORCL, AMD, MU, PLD, SPG, XOM, CVX, EOG, SLB
 
 ### Decision
 **NO TRADE (picks/options)** — none pass every gate. Core sweep at market-open per v2.
+
+## 2027-01-01 — Pre-Market Research (Friday — US MARKETS CLOSED, New Year's Day)
+
+### Account Snapshot
+- Equity $91,454.12 | Cash $2,953.58 (3.2%) | Buying power $259,616 | Daytrade count: 0
+- Positions (core only): SPY 98 ($70,894), GLD 27 ($8,826), USMV 86 ($8,781). No open orders. No picks/options.
+- Dec 31 move: $91,807.80 → $91,454.12 = −$354 (−0.39%) vs SPY −0.90% ($729.58 → $723.07) → beat by 0.5 pts.
+- Since launch: Us −8.55% vs SPY −1.16% (SPY $731.53 May 7 → $723.07) → behind 7.4 pts.
+- SPY signals: downtrend (MA50 735.77 / MA200 738.32), RSI 47.3, 52w 61.6%, ATR 1.49%, vol 0.84x.
+
+### Market Context
+- NYSE/Nasdaq closed today; CME equity futures also closed. Trading resumes Mon Jan 4. Sources: [Goodreturns](https://www.goodreturns.in/news/us-stock-market-holiday-on-new-years-day-january-1-2027-when-dow-jones-nasdaq-sp-500-futures-reopen-1557527.html), [Kalkine](https://kalkine.com/news/general-news/is-the-stock-market-open-on-new-years-day-2027-and-what-should-spdr-sp-500-etf-nysearcaspy-investors-expect-in-the-last-sessions-of-2026).
+- VIX close Dec 31: 17.69 (+5%) — normal, no VIX gate. S&P 500 −0.9% to ~7,266; 4 straight down days; 2026 gain ~+6.1% (smallest since 2022). Sources: [Portfolio Terminal](https://portfolio-terminal.com/markets/stock-market-close/december-31-2026), [Swingfolio](https://swingfolio.com/daily/us/2026-12-31/afternoon).
+- Oil Dec 31 (sources disagree, thin holiday tape): WTI ~$79–81, Brent ~$87–90, up ~4% on Iran/Houthi headlines. Sources: [Arbiterz](https://arbiterz.com/oil-prices-today-wti-climbs-to-79-71-brent-rises-to-87-72), [FT Mercati](https://www.ftmercati.com/en/oil-price-trends.html).
+- Week ahead: Mon Jan 4 no major data; Tue Jan 5 ISM Mfg + JOLTS 10am ET; Wed Jan 6 Fed minutes (date less certain); Thu Jan 7 ISM Services; Fri Jan 8 Dec jobs report (Nov payrolls −6k). FOMC Jan 27. Source: [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027).
+
+### Sector 1-Month Ranking (Dec 1 → Dec 31 close, 21 trading days)
+1. XLC +2.80% ★ | 2. XLRE +0.25% ★ | 3. XLE −0.52% ★ | 4. XLV −0.61% ★ | 5. XLK −1.61% ★
+6. XLI −2.71% | 7. XLU −2.87% | 8. XLP −2.93% | 9. XLF −3.38% | 10. XLY −3.75% | 11. XLB −5.34%
+(Leadership shifted vs Dec 30 list: XLE/XLV/XLK now top 5; XLI dropped out.) SPY 1-mo ≈ −2.2%.
+
+### Candidate Scan (holdings from memory, ~50 names, signals pulled)
+Strength gate PASS (price > MA50 & MA200, ATR% < 10):
+- XLC: META, DIS, VZ, CMCSA, T | XLRE: WELL, AMT, EQIX, CCI | XLE: CVX, COP, WMB, PSX | XLV: ABBV, ABT, TMO, AMGN | XLK: AVGO, CSCO, PLTR, IBM
+Catalyst gate (52w ≥ 98, OR close > prior 20d high on vol ≥ 1.5x, OR named dated event):
+- No name at 52w ≥ 98 (closest TMO 96.0, VZ 95.8, PLTR 94.9). All volumes 0.3–0.7x (holiday) except CVX.
+- CVX $215.69: close > prior 20d-high close ($215.17) BUT volume_ratio = 357,887 / 238,719 = 1.499x (< 1.5) → FAIL by a hair. Energy, strong uptrend, ATR 1.75%, XLE top 5 (#3). Next earnings Jan 22 (unconfirmed; [Gurufocus](https://www.gurufocus.com/news/9235469/chevron-stocks-rise-19-as-hormuz-mine-strikes-keep-oil-near-95)) — inside hold window. Watch on Jan 4: re-check if volume confirms.
+- No named dated event verified for any survivor (Q4 earnings mostly late Jan; not looked up since none pass).
+
+### Trade Ideas
+None. No candidate passes every gate.
+
+### Rejected (failed gate)
+- Strength gate: GOOGL, NFLX, TMUS, PLD, PSA, SPG, O, DLR, EOG, SLB, MPC, XOM, LLY, JNJ, UNH, MRK, ISRG, PFE, NVDA, MSFT, AAPL, ORCL, AMD, MU, CRM (below MA50 and/or MA200).
+- Catalyst gate: META, DIS, VZ, CMCSA, T, WELL, AMT, EQIX, CCI, COP, WMB, PSX, ABBV, ABT, TMO, AMGN, AVGO, CSCO, PLTR, IBM; CVX (vol 1.499x).
+- Data glitch: EA (no MA200, stale Aug data) — ignored.
+
+### Core Sleeve
+- Core $88,501 = 96.8% of equity; cash 3.2% (target 2–5% ✅).
+- Weights within core: SPY 80.1% (t 80) | GLD 10.0% (t 10) | USMV 9.9% (t 10). All within 5 pts — no rebalance.
+
+### Risk Factors
+1. Market closed today; gap risk at Mon Jan 4 open after 4 straight down days; SPY below MA200 (downtrend).
+2. Iran/Houthi oil headlines; Fed minutes + jobs report (Jan 8) after a −6k November print.
+3. Year-end/new-year rebalancing flows; thin data.
+
+### Decision
+**NO TRADE** — no pick/option passes every gate (CVX missed volume gate by 0.001x). Core held at target. Market closed.
